@@ -3,37 +3,43 @@ import { Slot as SlotPrimitive } from "radix-ui";
 import type * as React from "react";
 import { cn } from "../../lib/utils";
 
+// Base + variants per design/primitives.md §Button.
+// Motion tokens: transition-colors duration-fast ease-out (motion.md §3).
+// Focus ring: 2px ring-ring, 2px offset from bg-canvas (a11y.md §1).
+// Sizes: 24 / 32 / 40 row heights (space-radius.md §4 Button).
 const buttonVariants = cva(
 	[
 		"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md font-medium",
-		"transition-[background-color,border-color,color,box-shadow] duration-150",
+		"transition-colors duration-fast ease-out",
 		"disabled:pointer-events-none disabled:opacity-50",
-		"focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
-		"focus-visible:ring-offset-canvas",
-		"[&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0",
+		"focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-bg-canvas",
+		"[&_svg]:pointer-events-none [&_svg]:shrink-0",
 	].join(" "),
 	{
 		variants: {
 			variant: {
-				primary:
-					"bg-accent text-accent-fg hover:bg-accent-hover border border-transparent",
+				default:
+					"bg-accent text-accent-fg border border-transparent hover:bg-accent-hover active:bg-accent-soft",
 				secondary:
-					"bg-accent-2 text-accent-2-fg hover:bg-accent-2-hover border border-transparent",
-				soft: "bg-accent-wash text-fg border border-accent-line hover:bg-accent-soft",
+					"bg-bg-elevated text-text-primary border border-border-default hover:bg-bg-sunken hover:border-border-strong",
+				ghost:
+					"bg-transparent text-text-secondary border border-transparent hover:bg-bg-elevated hover:text-text-primary",
 				outline:
-					"bg-transparent text-fg border border-border-default hover:bg-elevated hover:border-border-strong",
-				ghost: "bg-transparent text-fg-secondary hover:bg-elevated hover:text-fg border border-transparent",
-				link: "bg-transparent text-accent underline-offset-4 hover:underline p-0 h-auto",
+					"bg-transparent text-text-primary border border-border-default hover:bg-bg-elevated hover:border-border-strong",
+				destructive:
+					"bg-status-danger text-status-danger-fg border border-transparent hover:bg-status-danger/90",
+				// `link` ignores size (per primitives.md); pad + height zeroed so
+				// it inlines with the surrounding text.
+				link: "bg-transparent text-accent border border-transparent underline-offset-4 hover:underline p-0 h-auto",
 			},
 			size: {
-				sm: "h-8 px-3 text-xs",
-				md: "h-9 px-4 text-sm",
-				lg: "h-11 px-6 text-base",
-				icon: "h-9 w-9",
+				sm: "h-6 px-2 py-1 text-sm [&_svg]:size-3.5",
+				md: "h-8 px-3 py-1.5 text-lg [&_svg]:size-4",
+				lg: "h-10 px-4 py-2 text-xl [&_svg]:size-4.5",
 			},
 		},
 		defaultVariants: {
-			variant: "primary",
+			variant: "default",
 			size: "md",
 		},
 	},
@@ -45,6 +51,7 @@ export interface ButtonProps
 	asChild?: boolean;
 }
 
+// No forwardRef: React 19 passes `ref` as a normal prop through Slot / <button>.
 export function Button({
 	className,
 	variant,
@@ -55,6 +62,7 @@ export function Button({
 	const Comp = asChild ? SlotPrimitive.Root : "button";
 	return (
 		<Comp
+			data-slot="button"
 			className={cn(buttonVariants({ variant, size, className }))}
 			{...props}
 		/>
