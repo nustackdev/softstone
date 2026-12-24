@@ -16,7 +16,7 @@ from concurrent.futures import ProcessPoolExecutor
 
 from shapely import STRtree
 from shapely.geometry import LineString, Point, Polygon
-from shapely.ops import unary_union
+from shapely.ops import nearest_points, unary_union
 
 from nuglyph import pen
 from nuglyph.library import CATEGORIES, STATES, STATUS, load, names, variants
@@ -28,11 +28,12 @@ RULES = {
     'draws': 'the file can be drawn, in both states',
     'about': 'lucide name, category, tags and status are there',
     'box': 'nothing is closer than 1 to the edge of the box',
-    'thin': 'no line is thinner than 2, or 2.8 in a filled sign',
+    'thin': 'no line is thinner than 2, or 2.8 in a filled sign. A line that says heavy is held to that, never under 2',
     'thick': 'no outlined line is thicker than 2',
     'white': 'no white is thinner than 1.5',
     'outline': 'no outline crosses itself',
     'curve': 'every bend is our curve or a piece of it',
+    'circle': 'no true circle, but in the icon that is named after it',
     'corner': 'no corner is raw',
     'crumb': 'no piece is too small to see',
     'svg': 'one path of M, L, C and Z',
@@ -92,9 +93,27 @@ def ours(s):
     return abs(1 / t - HANDLE) < .02 and abs(1 / k - HANDLE) < .02 if t and k else False
 
 
+def too_thin(ink, width):
+    """what a round brush a little smaller than the line cannot reach. Corners leave a rest too, so its size counts"""
+    brush = width * .42
+    return ink.difference(ink.buffer(-brush).buffer(brush * 1.02))
+
+
+def heavy_lines(icon):
+    """{thickness: where the filled lines lie that say `heavy`}: they are held to their own thickness, never under 2"""
+    out, drawn = {}, len(pen.DRAWN)
+    for i, p in enumerate(icon.parts):
+        if p.kind == 'line' and 'heavy' in p.more and not icon.inside(i):  # inside a body it is white, not ink
+            wide = p.more['heavy']
+            lies = shape(p.when_filled().form(wide), []).buffer(.05)
+            out.setdefault(max(wide, LINE), []).append(lies)
+    del pen.DRAWN[drawn:]       # these bends are not part of the icon
+    return {wide: unary_union(some) for wide, some in out.items()}
+
+
 def foreign(path):
-    """bends that are neither ours nor a piece of a bend of ours"""
-    own = [b for b in pen.DRAWN if ours(b)]
+    """bends that are neither ours nor a piece of a bend of ours. A true circle from the pen has a rule of its own"""
+    own = [b for b in pen.DRAWN if ours(b)] + pen.CIRCLES
     lines = [LineString([at(b, i / 40) for i in range(41)]) for b in own]
     tree = STRtree(lines) if lines else None
     out = [('curve', 'the pen drew a bend that is not ours')] if any(
@@ -115,6 +134,7 @@ def state_faults(entry, state):
     bad = []
     filled = state == 'filled'
     pen.DRAWN.clear()
+    pen.CIRCLES.clear()
     path = entry.icon.draw(filled)
     if not contours(path):
         return None, [('draws', 'nothing is drawn')]
@@ -123,11 +143,11 @@ def state_faults(entry, state):
     if min(x0, y0) < BOX[0] or max(x1, y1) > BOX[1]:
         bad.append(('box', f'reaches from {x0:.2f}, {y0:.2f} to {x1:.2f}, {y1:.2f}'))
     width = SIGN if filled and entry.icon.sign else LINE
-    # What a round brush a little smaller than the line cannot reach. Corners leave a rest too, so its size counts
-    brush = width * .42
-    for p in pieces(ink.difference(ink.buffer(-brush).buffer(brush * 1.02))):
-        if p.area > .7:
-            bad.append(('thin', f'{where(p)}, rest {p.area:.2f}'))
+    own = heavy_lines(entry.icon) if filled else {}
+    for place, wide in [(ink.difference(unary_union(list(own.values()))), width)] + [(at, w) for w, at in own.items()]:
+        for p in pieces(too_thin(ink, wide).intersection(place)):
+            if p.area > .7:
+                bad.append(('thin', f'{where(p)}, rest {p.area:.2f}'))
     if not filled:
         dots = [Polygon(points(contours(pen.outline(p.points))[0])) for p in entry.icon.parts if p.kind == 'dot']
         for p in pieces(ink.buffer(-LINE * .62).difference(unary_union(dots))):  # a joint may swell a little
@@ -137,11 +157,20 @@ def state_faults(entry, state):
     for p in pieces(ink.buffer(brush).buffer(-brush * 1.02).difference(ink)):
         if p.area > .75:
             bad.append(('white', f'under {WHITE} {where(p)}, rest {p.area:.2f}'))
+    # The brush overlooks a tip that comes near an edge: the narrow place is short. So pieces are measured too
+    apart = pieces(ink)
+    for i, one in enumerate(apart):
+        for other in apart[:i]:
+            if one.distance(other) < WHITE - .05:
+                spot = nearest_points(one, other)[0]
+                bad.append(('white', f'two pieces {one.distance(other):.2f} apart at ({spot.x:.1f}, {spot.y:.1f})'))
     for contour in contours(path):
         for i, turned in raw(contour, 32):
             x, y = contour[i][0]
             bad.append(('corner', f'at ({x:.1f}, {y:.1f}), {math.degrees(turned):.0f} degrees'))
     bad += foreign(path)
+    if pen.CIRCLES:
+        bad.append(('circle', 'a true circle. Round things are round_form'))
     if not re.fullmatch(r'[MLCZ0-9 .\-]+', path_data(path)):
         bad.append(('svg', 'the path has something other than M, L, C and Z'))
     bad += [('crumb', f'{where(p)}, area {p.area:.1f}') for p in pieces(ink) if p.area < 4]

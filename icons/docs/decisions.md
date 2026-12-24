@@ -2,6 +2,10 @@
 
 What was decided and why, newest first.
 
+- **`circle` is a true circle and `square` an even square.** The only exception to the one curve. Why: they are named after the shape, and drawn our way the two were hard to tell apart when filled
+- **Square frames stand at 1.5 to 22.5.** Why: at 2 to 22 every side fell between two pixels at 16 and turned into two grey rows
+- **The logo of github is not part of the set.** Why: it belongs to someone else, products use it as it is
+- **`target` has an arrow and rounder rings than the other round icons.** Why: rings of our curve inside each other read as a camera
 - **Symmetrical things stay symmetrical.** One big bend on a house door, a bin, a letter, a lock, a person and a bell was tried next to the even ones. Why not: things we know as even look bent
 - **What stands is taller than wide, what turns or looks has equal sides.** Why: with equal sides everywhere, heads became stamps
 - **The cloud keeps its eight sided lobe.** Why: the smoother one with long quarters read as a boot at 16 px, and being understood comes first

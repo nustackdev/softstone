@@ -35,7 +35,7 @@ It has six uses in an icon. Only the size and the angle change:
 
 The curve gives the voice. The laws keep everything in its place.
 
-1. **One curve.** Every bend is the cubic superellipse, large or small, stretched or laid into a slant. No circles, no second curve. Why: one curve makes one family, with nupen and nubend. *Checked by code*
+1. **One curve.** Every bend is the cubic superellipse, large or small, stretched or laid into a slant. No circles, no second curve. One exception: an icon that is nothing but a shape shows that shape. `circle` is a true circle, `square` has four equal corners. Why: one curve makes one family, with nupen and nubend. *Checked by code*
 
    ![a circle, and our round form](laws/curve.svg)
 2. **A bend needs firm corners.** A form gets its big bend in one place, or in a matching pair. The other corners stay firm. Only round things, like a head or a clock, bend all the way round. Why: bend all four and the form rolls away. The firm ones keep it in place. *Checked by a reviewer*

@@ -5,6 +5,7 @@ LUCIDE = 'settings'
 CATEGORY = 'layout'
 TAGS = 'gear, options, preferences, configure'
 STATUS = 'approved'
+ALLOWED = {'white': 'the hub is 1.26 from the body between the teeth. Approved that way, it reads at 16 px'}
 
 
 def draw():

@@ -16,6 +16,7 @@ from nuglyph.pen import (
     round_form,
     soften,
     stroke,
+    true_circle,
     unit,
 )
 
@@ -40,14 +41,39 @@ class body(Part):
         return cut(self.solid(), outline(inside))
 
 
+class disc(body):
+    """a true circle, for the icon `circle` and nothing else: what is round is `round_form`. The check refuses it unless
+    the file of the icon says ALLOWED = {'circle': the reason}. That is why it is not in parts.py"""
+
+    def __init__(self, x, y, r):
+        super().__init__(round_form(x, y, r))
+        self.circle = x, y, r
+
+    def solid(self):
+        return true_circle(*self.circle)
+
+    def ring(self):
+        x, y, r = self.circle
+        return cut(self.solid(), true_circle(x, y, r - LINE))
+
+
 class line(Part):
     """a line along its middle. Inside a body it turns white in the filled set, outside it stays ink. hinge=(0, 2): the
-    white stops 2 before the edge at its last end, so the piece behind it does not float loose"""
+    white stops 2 before the edge at its last end, so the piece behind it does not float loose. Only when filled:
+    filled=(p, p) puts it elsewhere, so that equal parts stay equal, and heavy=2.8 draws it that thick"""
     kind = 'line'
 
     def __init__(self, *points, closed=False, **more):
         super().__init__(list(points), **more)
         self.closed = closed
+
+    def when_filled(self):
+        """the line as the filled set has it"""
+        if 'filled' not in self.more:
+            return self
+        moved = line(*self.more['filled'], closed=self.closed, **self.more)
+        moved.over = self.over
+        return moved
 
     def form(self, w, longer=(0, 0), end=None):
         if self.closed:
@@ -120,7 +146,7 @@ class Icon:
             return p.form(LINE + 2 * p.over, (p.over, p.over), 1.4)
         return outline(grow(p.points, p.over))
 
-    def _inside(self, i):
+    def inside(self, i):
         """is part i inside a body that comes before it"""
         p = self.parts[i]
         if 'ink' in p.more:
@@ -136,6 +162,8 @@ class Icon:
         ink = pathops.Path()
         w = SIGN if filled and self.sign else LINE
         for i, p in enumerate(self.parts):
+            if filled and p.kind == 'line':
+                p = p.when_filled()
             if p.over:
                 ink = cut(ink, self._wide(p))
             if p.kind == 'body':
@@ -152,22 +180,23 @@ class Icon:
                 ink = cut(ink, form) if filled else add(ink, cut(form, outline(grow(p.points, -LINE))))
             elif p.kind == 'dot':
                 form = outline(p.points)
-                ink = cut(ink, form) if filled and self._inside(i) else add(ink, form)
+                ink = cut(ink, form) if filled and self.inside(i) else add(ink, form)
             elif p.kind == 'line':
-                if self._inside(i):
+                if self.inside(i):
                     solid = self._bodies_before(i)
                     longer = [2 if not p.closed and self._at_edge(q, solid) else 0 for q in (p.points[0], p.points[-1])]
-                    form = p.form(LINE, longer)
+                    thick = p.more.get('heavy', LINE) if filled else LINE
+                    form = p.form(thick, longer)
                     if filled and 'hinge' in p.more:
                         h, q = pair(p.more['hinge']), list(p.points)
                         for i, j, k in ((0, 1, 0), (-1, -2, 1)):
                             if h[k]:
                                 u = unit(q[i], q[j])
                                 q[i], longer[k] = (q[i][0] + u[0] * h[k], q[i][1] + u[1] * h[k]), 0
-                        form = stroke(q, LINE, longer)
+                        form = stroke(q, thick, longer)
                     ink = cut(ink, form) if filled else add(ink, both(form, solid))
                 else:
-                    ink = add(ink, p.form(w))
+                    ink = add(ink, p.form(p.more.get('heavy', w) if filled else w))
         return soften(ink)
 
     @staticmethod

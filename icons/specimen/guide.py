@@ -52,7 +52,7 @@ def keylines():
         return cell(drawn(Icon(), False, 190, edge + form), name, text)
     return grid(5, [
         key(round_form(12, 12, 10.5), 'round', '21 x 21'),
-        key(box(2, 2, 22, 22, FIRM, FIRM, BIG, FIRM), 'square', '20 x 20'),
+        key(box(1.5, 1.5, 22.5, 22.5, FIRM, FIRM, BIG, FIRM), 'square', '21 x 21'),
         key(box(1.5, 3, 22.5, 21, FIRM, FIRM, BIG, FIRM), 'wide', '21 x 18'),
         key(box(3, 1.3, 21, 22.7, FIRM, FIRM, BIG, FIRM), 'tall', '15 to 18 x 21.4'),
         key(turn(box(-2, 8, 26, 16, 1.5, 3, 3, 1.5), -45), 'diagonal', 'corner to corner')])

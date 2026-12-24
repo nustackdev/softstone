@@ -26,7 +26,7 @@ __all__ = [
     'BIG', 'END', 'FIRM', 'GAP', 'HANDLE', 'LINE', 'REACH', 'Icon', 'math',
     'body', 'clear', 'dot', 'hole', 'line', 'opening', 'over', 'seam',
     'blunt', 'box', 'grow', 'mirror', 'move', 'round_form', 'turn',
-    'page', 'folder', 'circle', 'square', 'head', 'shoulders', 'feet', 'person',
+    'page', 'folder', 'circle', 'square', 'lens', 'corners', 'head', 'shoulders', 'feet', 'person',
     'plus_mark', 'minus_mark', 'x_mark', 'check_mark', 'chevron', 'arrow', 'badge', 'slash',
     'envelope', 'month', 'bell', 'eye', 'users',
 ]
@@ -51,9 +51,9 @@ def circle(r=10.5):
     return [body(round_form(12, 12, r))]
 
 
-def square():
-    """a plain container: big bend lower right"""
-    return [body(box(2, 2, 22, 22, FIRM, FIRM, BIG, FIRM))]
+def square(bend=BIG):
+    """a plain container on whole pixels: big bend lower right. Give a smaller bend if inner lines need the room"""
+    return [body(box(1.5, 1.5, 22.5, 22.5, FIRM, FIRM, bend, FIRM))]
 
 
 def head(x=12, y=6.4, r=4.8, tall=5.3):
@@ -75,6 +75,18 @@ def feet(l=3.2, r=20.8, bottom=22.8):
 def person():
     """a head on open shoulders"""
     return [head(), shoulders(), feet()]
+
+
+def lens(c=10, r=7.6, end=21.7, **ring):
+    """a ring around (c, c) and its handle, which ends at (end, end). For signs. What else is given goes to the ring"""
+    edge = c + r * REACH / math.sqrt(2)
+    return [line(*round_form(c, c, r), closed=True, **ring), line((edge, edge), (end, end))]
+
+
+def corners(at, arm, bend):
+    """the four corners of a frame. They stand at `at`; the arms are `arm` long, below 0 they point out of the frame"""
+    corner = [(at, at + arm), (at, at, bend), (at + arm, at)]
+    return [line(*turn(corner if arm > 0 else corner[::-1], 90 * k)) for k in range(4)]
 
 
 # ---- marks: a sign inside a body or on its own; (x, y) is the middle, r half the size to the end of the line

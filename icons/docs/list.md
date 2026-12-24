@@ -1,6 +1,6 @@
 # The list
 
-501 icons in 11 categories. The names are those of lucide 0.564. Nobody edits this list to add an icon: whether one is drawn or approved stands in its own file.
+500 icons in 11 categories. The names are those of lucide 0.564. Nobody edits this list to add an icon: whether one is drawn or approved stands in its own file.
 
 - **bold**: in use in the code of nustack, 204 icons. They come first
 - *slanted*: only in tests, stories and examples there, 18 icons
@@ -10,7 +10,7 @@ In use means: imported from lucide-react, or given by name as an icon. Names tha
 
 The icon picker of the ui-kit offers all of lucide, and people may already have stored any of its names. Icons outside this list need an answer there: lucide as the fallback, or only ours.
 
-`github` is the logo of someone else. It keeps its form, only size and box are fitted.
+`github` is the logo of someone else and not part of the set. Products use it as it is.
 
 What is drawn and what is open: `uv run python -m nuglyph.plan`. The order of work is in [batches.md](batches.md).
 
@@ -60,7 +60,7 @@ Category `layout`, 50 icons, 30 in use
 
 Category `code`, 48 icons, 19 in use
 
-**code**, **braces**, **brackets**, **binary**, **github**, **database**, **server**, **cpu**, **bot**, **network**, **waypoints**, **share-2**, **package**, **box**, **boxes**, **component**, **shapes**, **keyboard**, **rss**, *terminal*, *key*, *lock*, code-xml, bug, bug-off, git-branch, git-commit-horizontal, git-merge, git-pull-request, hard-drive, brain, workflow, share, webhook, plug, power, package-open, blocks, puzzle, key-round, lock-open, fingerprint-pattern, qr-code, globe, cloud, cloud-download, wifi, wifi-off
+**code**, **braces**, **brackets**, **binary**, **database**, **server**, **cpu**, **bot**, **network**, **waypoints**, **share-2**, **package**, **box**, **boxes**, **component**, **shapes**, **keyboard**, **rss**, *terminal*, *key*, *lock*, code-xml, bug, bug-off, git-branch, git-commit-horizontal, git-merge, git-pull-request, hard-drive, brain, workflow, share, webhook, plug, power, package-open, blocks, puzzle, key-round, lock-open, fingerprint-pattern, qr-code, globe, cloud, cloud-download, wifi, wifi-off
 
 ## Media, devices, charts
 

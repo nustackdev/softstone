@@ -21,6 +21,7 @@ END = .85       # the corner of a flat end
 INSIDE = .7     # the least corner of the white inside a body
 HANDLE = .7832  # one cubic with this handle runs through the middle of |x|^3 + |y|^3 = 1
 REACH = (3 * HANDLE + 4) / 8 * math.sqrt(2)  # how far a round form reaches on its diagonal, of its half width
+CIRCLES = []    # every bend of a true circle, kept apart: the check allows it only where an icon asks for it
 DRAWN = []      # every bend drawn since the list was last cleared: the check compares an icon with it
 
 
@@ -108,6 +109,21 @@ def outline(corners):
             bend = start, handle, other_handle, end
             pen.curveTo(*bend[1:])
             DRAWN.append(bend)
+    pen.closePath()
+    return path
+
+
+def true_circle(x, y, r):
+    """not our curve. Only for the icon that is named after this shape"""
+    path = pathops.Path()
+    pen = path.getPen()
+    k = r * 4 / 3 * (math.sqrt(2) - 1)      # the handles that come closest to a circle
+    pen.moveTo((x, y - r))
+    for a, b in ((0, -1), (1, 0), (0, 1), (-1, 0)):     # where a quarter starts: above, right, below, left
+        start, end = (x + a * r, y + b * r), (x - b * r, y + a * r)
+        bend = start, (start[0] - b * k, start[1] + a * k), (end[0] + a * k, end[1] + b * k), end
+        pen.curveTo(*bend[1:])
+        CIRCLES.append(bend)
     pen.closePath()
     return path
 

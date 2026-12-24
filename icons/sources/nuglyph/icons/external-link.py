@@ -5,6 +5,7 @@ LUCIDE = 'external-link'
 CATEGORY = 'arrows'
 TAGS = 'open, new window, leave'
 STATUS = 'draft'
+ALLOWED = {'white': 'the arrow head comes too close to the box. A draft, to be redrawn in its batch'}
 
 
 def draw():

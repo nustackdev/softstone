@@ -42,7 +42,7 @@ A point is `(x, y)` or `(x, y, bend)`. The box is 24 x 24, y runs down, bodies r
 | `clear(points)` | make room | cut away | cut away |
 | `over(part, ...)` | lies on top of what came before | keeps 1.6 away | keeps 1.6 away |
 
-Order counts: `clear`, `over` and white lines act on what comes before them. `line(..., ink=True)` forces ink where the tool would guess white. `Icon(..., sign=True)`: see below. A line that joins another line or a body ends **in the middle of it**: 1 inside the edge of a body, not on the edge. The tools round every raw joint. If the check finds a raw corner or a thin gap at a joint, the end is on the edge: push it 1 further.
+Order counts: `clear`, `over` and white lines act on what comes before them. `line(..., ink=True)` forces ink where the tool would guess white. `Icon(..., sign=True)`: see below. A line that joins another line or a body ends **in the middle of it**: 1 inside the edge of a body. On the edge works too where it meets a long straight side (`calendar` does it), at a slant or near a bend it does not. The tools round every raw joint. If the check finds a raw corner or a thin gap at a joint, the end is on the edge: push it 1 further.
 
 ## Box and keylines
 
@@ -50,9 +50,11 @@ Order counts: `clear`, `over` and white lines act on what comes before them. `li
 
 Everything stays inside 1 to 23. Fill the keyline: too small is the most common mistake.
 
-- round 21 x 21, square 20 x 20, wide 21 x 18, tall 15 to 18 x 21.4, diagonal from corner to corner
+- round 21 x 21, square 21 x 21, wide 21 x 18, tall 15 to 18 x 21.4, diagonal from corner to corner
 - signs alone (plus, x, chevron) are smaller, 14 to 18
-- put long straight edges on multiples of 1.5 where the form allows it (1.5, 3, 4.5, 21, 22.5). They are whole pixels at 16
+- put long straight edges on multiples of 1.5 where the form allows it (1.5, 3, 4.5, 21, 22.5). They are whole pixels at 16. `square()` and every square frame stand there too, 1.5 to 22.5: at 2 to 22 each side falls between two pixels and turns into two grey rows. Inner lines divide the form evenly, and even parts come before whole pixels
+
+**Grids and tables.** Inner lines divide the form evenly. If a line would meet the edge inside the big bend, make the bend smaller until the line stands free: 6 instead of 7 for three rows. If it would need less than 5, take a row away.
 
 ## Numbers
 
@@ -73,6 +75,8 @@ Everything stays inside 1 to 23. Fill the keyline: too small is the most common 
 
 Every bend is |x|^3 + |y|^3 = r^3, large or small, stretched or laid into a slant. No circles, no second curve, no handles of your own. The pen knows nothing else and the check looks at every bend.
 
+**The exception: an icon that is nothing but a shape** and is named after it. `circle` is a true circle, `square` has four equal firm corners. It says what it is, so it has to be it. The same goes for `triangle`, `diamond` and `hexagon`: all corners alike. As soon as something stands in it or breaks it (`circle-check`, `square-pen`, `circle-dashed`), it is one of ours again, with our curve and our bend.
+
 **Round forms** are four bends with nothing between them: `round_form(x, y, h, v)`. In a thin line and with equal sides they soon read as a tile, so give them what nupen gives its o, 0 and a:
 
 - **Sides.** What turns or looks (lens, iris, hub, clock) has equal sides. What stands (head, bow) is a little taller than wide, about 1.1
@@ -86,6 +90,13 @@ Every bend is |x|^3 + |y|^3 = r^3, large or small, stretched or laid into a slan
 - A full lobe is the hard one, and `cloud` is the only one so far: an eight sided frame, every bend takes half of each edge beside it. It reads as a cloud at 16 px and shows its sides a little when large. One long bend for each quarter was smoother and made a boot. Ask before you draw another lobed form from it
 - Where two lobes meet, the first one turns down before the step, about 2.5 deep, so the step is seen in the black shape. Lobes are unequal, equal ones are a hat
 - It must be named from the filled silhouette alone
+
+**Pointed forms.**
+
+- Triangle that stands (warning): cut its three points flat with `blunt` and give the cut soft bends, as in `triangle-alert`. One single bend in a point of 60 degrees droops. Feet and top look alike
+- Triangle that lies (play): one bend of 3.4 in each corner is enough, it is small and turned
+- Shield: firm corners above, one long bend on each side into a soft point, as in `shield`. Take that drawing as the base for every shield
+- Sheet seen from above (layers, box): a flat diamond with softer bends above and below than at the sides, as in `layers`
 
 ## Where the big bend goes
 
@@ -114,7 +125,16 @@ Same silhouette, same size, same place. Switching must look like the icon fills 
 6. **What names the icon must survive filling.** The pupil of an eye, the rings of a calendar, the clapper of a bell. Ask what a stranger needs to name it, then look for it in the solid: a ring drawn as a closed `line` keeps its dark middle, a stub outside goes on as a white slot inside (`seam(..., longer=0)`), a small part under the body is a body and fills too
 7. No piece floats loose and no cut breaks a corner of the outer shape. Let the white stop short: `line(..., hinge=(0, 2.4))` ends it before the edge, so the ear of a page stays on the page. If a cut parts a body in two large pieces, both its ends run out, and both on a straight stretch of the edge
 8. Similar darkness across a family. `uv run python -m nuglyph.check --report` shows the ink against the category. A solid far above it wants a white part it already has in outlined, a sign far below it is normal
-9. **Signs, the exception to "same shape".** If nothing can fill (plus, x, check, arrows, chevrons, lists, charts) or you look through it (search, the bow of a key), set `sign=True`: same drawing, line 2.8 instead of 2. Open lines grow to both sides by .4, closed rings only to the inside. This is on purpose: a thin sign gets lost between solids. One body in the icon that fills: not a sign
+9. **Signs, the exception to "same shape".** If nothing can fill (plus, x, check, arrows, chevrons, lists, charts) or you look through it (search, the bow of a key), set `sign=True`: same drawing, line 2.8 instead of 2. Open lines grow to both sides by .4, closed rings only to the inside. This is on purpose: a thin sign gets lost between solids. Only the thickness grows, not the length. A mark in a lens (zoom) has a radius of 3.5, so the white around it stays above 2 when filled. One body in the icon that fills: not a sign
+
+**Look at filled as an icon of its own.** Most faults of the first batch were here, while outlined was fine:
+
+- **Equal parts are equal in both states.** Three columns that are even as white come out as 6, 4, 6 when solid. The cuts of the filled state may move up to .7 to make the parts even. Nobody sees this when the icon switches
+- **A foot to stand on.** Between a cut and the big bend at least 1.5 of straight edge stays. In a narrow strip (the right panel, the last column) the bend gets smaller until it does
+- **On must look on.** If filled is only a slightly thicker outline, the icon has no second state. Look for a part that can fill
+- **An open frame fills** when a sign breaks it, as in `square-pen`: the frame is a body, the sign has white around it
+- **A sign in a ring or lens** stays 2 thick when its arms are shorter than 3.5. A thicker one is a clot
+- **A line beside large solids** (the chevron of `between-...`) is 2.8 when filled. A thin one is lost, and it is the part that says what the icon does
 
 ## Ends, joints, diagonals, inner detail
 
@@ -124,6 +144,7 @@ Same silhouette, same size, same place. Switching must look like the icon fills 
 - Inside a body: one mark or two or three short lines. If the white between them falls under 1.5, take one away
 - Think in pixels: 1.5 units are one pixel at 16. What is under one pixel will be gone
 - An inner line meets the outline on a straight piece, never on the big bend, and not within 3 of a corner
+- Dashes of a ring: cut square to the ring, all equally heavy, no pinched inside. The frame is drawn whole, then cut
 - Rays, ticks and other short bits: 2 thick, at least 2.6 long, 2 away from the body
 - Do not run two lines side by side nearly parallel, or at an angle under 30 degrees
 
@@ -150,7 +171,7 @@ Same silhouette, same size, same place. Switching must look like the icon fills 
 - **Media**: play is one body with bends 3.4. Bars are bodies 6.5 wide when alone, lines beside a triangle
 - **Charts**: axes are one line with a bend in the corner, 4. Bars are lines. Three bars, no more. Signs
 - **Devices**: a body, bends on both lower corners, 5. Foot and buttons are lines
-- **Also ready**: `envelope() month() bell() eye()`. If three icons share a thing, say so: it becomes a function in `parts.py`
+- **Also ready**: `envelope() month() bell() eye() lens() corners()`. If three icons share a thing, say so: it becomes a function in `parts.py`
 
 ## Not so
 

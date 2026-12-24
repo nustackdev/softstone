@@ -79,6 +79,16 @@ def test_signs_are_heavier_when_filled():
     assert filled[3] - filled[1] == pytest.approx(SIGN, abs=.01)
 
 
+def test_a_line_may_move_and_get_heavier_when_filled():
+    icon = Icon(SQUARE, line((9, 3), (9, 21), filled=((8, 3), (8, 21))))
+    plain = Icon(SQUARE, line((9, 3), (9, 21)))
+    assert ink(icon, False).equals(ink(plain, False))
+    assert sorted(round(part.bounds[0], 2) for part in ink(icon, True).geoms) == [2, 9]
+    beside = Icon(SQUARE, line((23, 3), (23, 21), ink=True, heavy=SIGN))
+    assert ink(beside, False).bounds[2] == pytest.approx(24, abs=.01)
+    assert ink(beside, True).bounds[2] == pytest.approx(24.4, abs=.01)
+
+
 def test_seam_is_for_filled_and_opening_for_outlined():
     plain = [ink(Icon(SQUARE), f).area for f in (False, True)]
     seamed = [ink(Icon(SQUARE, seam((2, 9), (22, 9))), f).area for f in (False, True)]

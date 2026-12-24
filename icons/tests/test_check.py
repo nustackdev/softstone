@@ -2,7 +2,7 @@
 import pytest
 
 from nuglyph import check, library
-from nuglyph.icon import Icon, body, dot, line, opening
+from nuglyph.icon import Icon, body, clear, disc, dot, line, opening
 from nuglyph.library import Entry
 from nuglyph.parts import circle
 from nuglyph.pen import box
@@ -44,6 +44,26 @@ def test_an_exception_needs_a_reason_and_then_holds(monkeypatch):
     assert 'thick' not in rules(monkeypatch, WRONG['thick'], allowed={'thick': 'a test'})
 
 
+def test_a_line_may_be_thin_on_purpose_but_not_by_accident(monkeypatch):
+    def sign(*parts):
+        return rules(monkeypatch, Icon(line((3, 6), (21, 6)), *parts, sign=True))
+    assert sign(line((3, 14), (21, 14), heavy=2)) == set()
+    assert 'thin' in sign(line((3, 14), (21, 14), heavy=1.4))
+    half = box(0, 14.2, 24, 24, 0)      # cuts the line along its length
+    assert 'thin' in sign(line((3, 14), (21, 14)), clear(half))
+    assert 'thin' in sign(line((3, 14), (21, 14), heavy=2), clear(half))
+    # one line that is thin on purpose excuses no other
+    assert 'thin' in sign(line((3, 12), (21, 12), heavy=2), line((3, 18), (21, 18)), clear(box(0, 18.2, 24, 24, 0)))
+
+
+def test_a_tip_may_not_come_near_an_edge(monkeypatch):
+    def arrow(far):     # it points at a bar; both grow when filled, so there is less white
+        return rules(monkeypatch, Icon(
+            line((6, 6), (12, 12, 1), (6, 18)), line((12 + far, 3), (12 + far, 21)), sign=True))
+    assert arrow(5) == set()
+    assert arrow(3.6) == {'white'}
+
+
 def broken(points, bends=False):
     """a path that did not come from the pen"""
     import pathops
@@ -76,12 +96,26 @@ def test_finds_another_curve(monkeypatch):
     assert 'curve' in rules(monkeypatch, Foreign(circular))
 
 
+def test_a_true_circle_is_for_the_icon_that_asks_for_it(monkeypatch):
+    plain, reason = Icon(disc(12, 12, 10)), {'circle': 'a test'}
+    assert rules(monkeypatch, plain) == {'circle'}
+    assert rules(monkeypatch, plain, allowed=reason) == set()
+    assert 'circle' in rules(monkeypatch, Icon(body(box(1.5, 1.5, 22.5, 22.5)), disc(12, 12, 5)))
+    # the permission is for the circle of the pen only, not for any other curve
+    circular = broken([(2, 12), (2, 6.48), (6.48, 2), (12, 2)], bends=True)
+    assert 'curve' in rules(monkeypatch, Foreign(circular), allowed=reason)
+
+
+def test_only_the_icon_circle_has_a_true_circle():
+    assert [name for name in library.names() if 'circle' in library.load(name).allowed] == ['circle']
+
+
 def test_an_icon_that_cannot_be_read_is_named_not_thrown():
     assert check.faults('no-such-icon')[0][1] == 'draws'
 
 
 def test_every_rule_is_tested():
-    tested = {*WRONG, 'about', 'corner', 'outline', 'curve'}
+    tested = {*WRONG, 'about', 'corner', 'outline', 'curve', 'circle'}
     assert set(check.RULES) - tested == {'svg'}, 'svg cannot be broken from here: path_data writes nothing else'
 
 
