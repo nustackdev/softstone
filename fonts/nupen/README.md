@@ -93,3 +93,7 @@ Bold is finished. Next:
 - Letters with accents
 - Figures of equal width, for tables
 - A higher hyphen in front of >, so that `->` makes a straight arrow
+
+## License
+
+Proprietary, all rights reserved. Copyright 2026 Gor Arakelyan. See [LICENSE](LICENSE).

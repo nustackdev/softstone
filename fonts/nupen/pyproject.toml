@@ -2,6 +2,8 @@
 name = "nupen"
 dynamic = ["version"]
 description = "nupen, the typeface of nustack"
+license = "LicenseRef-Proprietary"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["fonttools[woff]", "skia-pathops"]
 

@@ -71,6 +71,7 @@ def test_names(fonts):
     for font in fonts.values():
         names = {record.nameID: str(record) for record in font['name'].names}
         assert (names[1], names[2], names[4], names[6]) == ('nupen', 'Bold', 'nupen Bold', 'nupen-Bold')
+        assert names[0] == build.COPYRIGHT and names[13] == build.LICENSE
         assert names[5] == f'Version {VERSION}' and round(font['head'].fontRevision, 3) == float(VERSION)
         assert font['OS/2'].usWeightClass == 700
         assert font['OS/2'].fsSelection == 1 << 5 | 1 << 7 and font['head'].macStyle == 1

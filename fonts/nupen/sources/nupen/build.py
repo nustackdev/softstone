@@ -33,7 +33,8 @@ from .pen import GLYPHS, Outline
 from .pieces import box
 
 FAMILY = 'nupen'
-COPYRIGHT = 'Copyright 2026 The nupen Project Authors'
+COPYRIGHT = 'Copyright 2026 Gor Arakelyan. All rights reserved.'
+LICENSE = 'Proprietary. No use, copying, change or sharing without written permission from the copyright holder.'
 DATE = 2026, 12, 24  # of the release, for the date fields of the files; the clock would make every build different
 OUT = Path(__file__).resolve().parents[2] / 'fonts'
 SETS = [marks, maths, code, signs, figures, spacing]  # the first one that names a pair decides its kerning
@@ -200,6 +201,7 @@ def names(w):
         'fullName': f'{FAMILY} {w.name}',
         'version': f'Version {VERSION}',
         'psName': f'{FAMILY}-{w.name}',
+        'licenseDescription': LICENSE,
     }
     return out if linked else out | {'typographicFamily': FAMILY, 'typographicSubfamily': w.name}
 
