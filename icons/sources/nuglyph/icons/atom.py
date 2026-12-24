@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'atom'
 CATEGORY = 'things'
 TAGS = 'science, physics, react, nucleus'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'an orbit is a circle seen from the side, with our curve it is a loop with corners'
 
 

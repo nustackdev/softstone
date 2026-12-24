@@ -2,6 +2,8 @@
 
 What was decided and why, newest first.
 
+- **Some icons look nearly the same, as in lucide.** `chevrons-left-right` and `code`, `scan` and `maximize`, `square-arrow-out-up-right` and `external-link`. Why: products know them by these names, and nobody shows both in one menu
+- **`play` keeps its corners.** A fuller one was tried. Why not: each corner had a flat piece between two bends, and at 16 px nobody saw the difference
 - **Our curve, unless the icon breaks with it.** Tried both ways on 29 icons, the owner chose ours for all but `history`, the rotates, `refresh-cw`, `database` and `cloud`. Why: with a looser rule, "where it helps", 24 icons went natural in one go and the set lost its voice. A circle nearly always looks nicer alone, so that is no reason. Before, the curve was a law without exceptions. Why not: `history` was squeezed, and passed because the rule said so
 - **Pure shapes are pure, and our form is `squircle`.** `circle`, `square` and their dashed versions show exactly what they are called, `squircle` and `squircle-dashed` show our curve. Why: a dashed form of ours next to a true circle looked like a mistake. In a row of states (not started, in progress, done) products use `squircle-dashed`, `squircle` and `circle-check`: they share one outline
 - **`circle` is a true circle and `square` an even square.** The only exception to the one curve. Why: they are named after the shape, and drawn our way the two were hard to tell apart when filled

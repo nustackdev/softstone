@@ -1,0 +1,14 @@
+"""A check in a shield, a little above its middle."""
+from nuglyph.parts import *
+
+LUCIDE = 'shield-check'
+CATEGORY = 'status'
+TAGS = 'security, protected, safe, verified'
+STATUS = 'approved'
+
+
+def draw():
+    return Icon(
+        body(mirror([(12, 23.4, 2.4), (3, 17.8, (8.2, 8.6)), (3, 4.6, 2), (7.6, 4.4, 3), (12, 1, 2.4)])),
+        check_mark(12, 11.4, 4.2),
+    )

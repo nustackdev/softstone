@@ -6,7 +6,7 @@ from nuglyph.pen import outline
 LUCIDE = 'scale'
 CATEGORY = 'life'
 TAGS = 'balance, law, justice, compare'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {
     'thick': 'two strings meet the beam in one point',
     'white': 'the space between two strings runs to a point under the beam',

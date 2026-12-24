@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-headphone'
 CATEGORY = 'files'
 TAGS = 'audio, sound, music, podcast, document'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

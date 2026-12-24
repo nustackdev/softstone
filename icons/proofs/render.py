@@ -149,9 +149,9 @@ def show(studio, some, to):
 
 def readme(studio):
     """the approved icons, in the colours of the brand"""
-    cells = ''.join(f'<div class=r style="gap:14px;justify-content:center">{both(n, 62, 14)}</div>' for n in names('approved'))
-    studio.shoot(f'<div style="background:#0f1826;color:#eef2f7;display:grid;grid-template-columns:repeat(5,1fr);gap:46px 0;'
-                 f'padding:56px 30px">{cells}</div>', HERE / 'nuglyph.png', 960, 2)
+    cells = ''.join(f'<div class=r style="gap:8px;justify-content:center">{both(n, 30, 8)}</div>' for n in names('approved'))
+    studio.shoot(f'<div style="background:#0f1826;color:#eef2f7;display:grid;grid-template-columns:repeat(10,1fr);gap:28px 0;'
+                 f'padding:44px 24px">{cells}</div>', HERE / 'nuglyph.png', 960, 2)
 
 
 def main():

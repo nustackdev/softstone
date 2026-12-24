@@ -1,0 +1,15 @@
+"""A plain sheet in nine cells. The cuts move when filled: equal as white first, then equal as solids."""
+from nuglyph.parts import *
+
+LUCIDE = 'grid-3x3'
+CATEGORY = 'layout'
+TAGS = 'table, cells, matrix, tiles'
+STATUS = 'approved'
+
+
+def draw():
+    lines = []
+    for at, solid in ((8.83, 8.17), (15.17, 15.83)):
+        lines += [line((at, 2.5), (at, 21.5), filled=((solid, 2.5), (solid, 21.5))),
+                  line((2.5, at), (21.5, at), filled=((2.5, solid), (21.5, solid)))]
+    return Icon(square(4.1), lines)

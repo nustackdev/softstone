@@ -92,7 +92,7 @@ Everything stays inside 1 to 23. Fill the keyline: too small is the most common 
 | waves and dials: `rss`, `volume-2`, `gauge` | `database`, `coins`: a round lid seen from the side became a folded sheet |
 | nodes and links: `git-branch`, `share-2`, `link` | `cloud`, `moon`, `flame`, `palette`: one lobe needed many small bends, or became a tile |
 | lenses, faces, talk: `camera`, `webcam`, `smile-plus`, `message-circle` | `target`, `chart-pie`, `infinity`: read as a camera, lost its middle, stopped on its way |
-| arrows that only swing back: `undo-2`, `redo-2` | |
+| arrows that only swing back: `undo-2`, `redo-2` | `hand-grab`: small round knuckles became battlements |
 
 - Draw it ours, and draw it well: most icons that look squeezed need another proportion, not another curve. Try at least two
 - It is broken when it is named wrong, when a turn stops turning, or when one bend has to become many. Nothing else counts
@@ -110,6 +110,14 @@ Everything stays inside 1 to 23. Fill the keyline: too small is the most common 
 **Letters beside a sign** (sort a to z): they share its top and its foot, and are as dark as it is.
 
 **An arrow in front of a bar** keeps 1.8 of white at its tip when filled.
+
+**Signs in a frame** (`circle-arrow-right`, `square-code`) have firmer elbows than free ones, 1.4 to 1.5, and share one field: an x is 3.8 from its middle to its ends. What meets the frame meets it at a clear angle, or stands 1.5 free of it.
+
+**Marks in a list** stand in the middle of their row. The rows have one distance, the text is longer than the mark. Beside a minus the row is short, or the two read as a dashed line.
+
+**Things struck through** leave no crumbs: a piece beside the slash is long enough to read, or it goes. White on one side of the slash is enough (`eye-off`, `shield-off`).
+
+**Hands** have fingers of equal width when filled, their white is a whole pixel at 16, and the thumb joins without a lump.
 
 **Pointed forms.**
 

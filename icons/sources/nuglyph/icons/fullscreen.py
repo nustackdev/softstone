@@ -1,0 +1,11 @@
+"""The corners of a frame around a small screen."""
+from nuglyph.parts import *
+
+LUCIDE = 'fullscreen'
+CATEGORY = 'layout'
+TAGS = 'full screen, present, enlarge, display'
+STATUS = 'approved'
+
+
+def draw():
+    return Icon(corners(3, 4, 3.4), body(box(6, 7.5, 18, 16.5, 1.6, 1.6, 3, 1.6)), sign=True)
