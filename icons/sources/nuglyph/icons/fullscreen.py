@@ -8,4 +8,4 @@ STATUS = 'approved'
 
 
 def draw():
-    return Icon(corners(3, 4, 3.4), body(box(6, 7.5, 18, 16.5, 1.6, 1.6, 3, 1.6)), sign=True)
+    return Icon(corners(3, 4, 3.4), body(box(6, 7.5, 18, 16.5, 2.2, 2.2, 3.4, 2.2)), sign=True)

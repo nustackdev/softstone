@@ -30,7 +30,7 @@ __all__ = [
     'body', 'clear', 'dot', 'hole', 'line', 'opening', 'over', 'seam',
     'blunt', 'box', 'grow', 'mirror', 'move', 'round_form', 'turn',
     'arc', 'wheel', 'ellipse',      # natural curves: the file says why, CURVE = '...'
-    'page', 'folder', 'circle', 'square', 'lens', 'corners', 'head', 'shoulders', 'feet', 'person',
+    'page', 'folder', 'circle', 'square', 'triangle', 'lens', 'corners', 'head', 'shoulders', 'feet', 'person',
     'plus_mark', 'minus_mark', 'x_mark', 'check_mark', 'chevron', 'arrow', 'turning', 'badge',
     'slash',
     'envelope', 'month', 'bell', 'eye', 'users',
@@ -46,9 +46,10 @@ def page(fold=True):
 
 
 def folder(seams=True):
-    """a folder: big bend lower right. Room for a mark: centre (12, 13.8)"""
-    out = [body([(1.5, 3, FIRM), (9.3, 3, 1.5), (12, 6.2, 1.5), (22.5, 6.2, FIRM), (22.5, 21, BIG), (1.5, 21, FIRM)])]
-    return out + ([seam((1.5, 10.9), (22.5, 10.9))] if seams else [])
+    """a folder: big bend lower right. Room for a mark: centre (12, 13.8). The upper right corner is
+    smaller than FIRM: the seam needs a straight side"""
+    out = [body([(1.5, 3, FIRM), (9.3, 3, 1.5), (12, 6.2, 1.5), (22.5, 6.2, 3), (22.5, 21, BIG), (1.5, 21, FIRM)])]
+    return out + ([seam((1.5, 11.5), (22.5, 11.5))] if seams else [])
 
 
 def circle(r=10.5):
@@ -59,6 +60,12 @@ def circle(r=10.5):
 def square(bend=BIG):
     """a plain container on whole pixels: big bend lower right. Give a smaller bend if inner lines need the room"""
     return [body(box(1.5, 1.5, 22.5, 22.5, FIRM, FIRM, bend, FIRM))]
+
+
+def triangle(x, y, side, turned=0):
+    """three equal sides around (x, y), point up; turned by 90 it points right. One soft bend in each corner"""
+    r, soft = side / math.sqrt(3), .4 * side
+    return turn([(x, y - r, soft), (x + side / 2, y + r / 2, soft), (x - side / 2, y + r / 2, soft)], turned, x, y)
 
 
 def head(x=12, y=6.4, r=4.8, tall=5.3):
@@ -161,9 +168,10 @@ def slash():
 
 # ---- things that come in many versions
 
-def envelope(deep=13.6):
-    """a letter with its flap; deep is how low the point of the flap comes"""
-    return [body(box(1.5, 3, 22.5, 21, FIRM, FIRM, 6.2, 6.2)), line((1.5, 6.6), (12, deep, 3.2), (22.5, 6.6))]
+def envelope(deep=15.2):
+    """a letter with its flap; deep is how low the point of the flap comes. The upper corners are smaller than
+    FIRM: the flap needs a straight side"""
+    return [body(box(1.5, 3, 22.5, 21, 3, 3, 6.2, 6.2)), line((1.5, 8.3), (12, deep, 3.2), (22.5, 8.3))]
 
 
 def month():

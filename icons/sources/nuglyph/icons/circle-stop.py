@@ -8,4 +8,4 @@ STATUS = 'approved'
 
 
 def draw():
-    return Icon(circle(), hole(box(7.5, 7.5, 16.5, 16.5, 1.2)))
+    return Icon(circle(), hole(box(7.5, 7.5, 16.5, 16.5, 1.8)))

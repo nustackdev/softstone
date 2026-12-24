@@ -8,4 +8,4 @@ STATUS = 'approved'
 
 
 def draw():
-    return Icon(envelope(11.4), badge('check'))
+    return Icon(envelope(12.4), badge('check', top=14))

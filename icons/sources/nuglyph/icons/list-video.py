@@ -8,5 +8,5 @@ STATUS = 'approved'
 
 
 def draw():
-    rows = [line((2.5, y), (x, y)) for y, x in ((4, 21.5), (12, 9.5), (20, 9.5))]
-    return Icon(rows, body([(13, 8.2, 3.8), (23.4, 15.4, 3.6), (13, 22.6, 3.8)]), sign=True)
+    return Icon([line((2.5, y), (x, y)) for y, x in ((4, 21.5), (12, 9.5), (20, 9.5))],
+                body(triangle(16.36, 15.4, 14.4, 90), white=grow(triangle(16.36, 15.4, 10.94, 90), -1)), sign=True)

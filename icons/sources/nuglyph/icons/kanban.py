@@ -9,5 +9,5 @@ STATUS = 'approved'
 
 def draw():
     w = 17 / 3
-    return Icon([body(box(x, 1.5, x + w, low, 1.6, 1.6, 2.8, 1.6))
+    return Icon([body(box(x, 1.5, x + w, low, 2.1, 2.1, 2.8, 2.1))
                  for x, low in ((1.5, 16), (3.5 + w, 11), (22.5 - w, 22.5))])

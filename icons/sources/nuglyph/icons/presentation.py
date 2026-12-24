@@ -9,7 +9,7 @@ STATUS = 'approved'
 
 def draw():
     return Icon(
-        body(box(3, 2, 21, 16.5, .3, .3, 2, 2)),
+        body(box(3, 2, 21, 16.5, .3, .3, 3.2, 3.2)),
         line((1.5, 3), (22.5, 3), ink=True),
         line((6.4, 21.8), (12, 15.4, .5), (17.6, 21.8), ink=True),
     )

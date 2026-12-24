@@ -64,7 +64,7 @@ def numbers():
         return (f'<line x1="{x}" y1="{y}" x2="{to_x}" y2="{to_y}" stroke="{PINK}" stroke-width=".1"/><circle cx="{x}" cy="{y}" r=".22" fill="{PINK}"/>'
                 f'<text x="{to_x + aside}" y="{to_y + .3}" font-size=".95" font-weight="500" text-anchor="{anchor}" fill="{INK}">{text}</text>')
     icon = Icon(body(box(5.5, 5.5, 22.5, 22.5, FIRM, FIRM, BIG, FIRM)), line((2.5, 17), (2.5, 2.5, 5.6), (17, 2.5)), line((10, 14), (17.6, 14)))
-    notes = (note(21.5, 10, 26, 9, 'line 2') + note(20.6, 20.6, 26, 20, 'big bend 7') + note(22, 6, 26, 5, 'firm corner 2.7')
+    notes = (note(21.5, 10, 26, 9, 'line 2') + note(20.6, 20.6, 26, 20, 'big bend 7') + note(22, 6, 26, 5, 'firm corner 4')
              + note(17.6, 14, 26, 14, 'text line 2, flat ends') + note(4.5, 12, -2, 12, 'gap 2', 'end')
              + note(2.5, 17, -2, 18, 'flat end, corner .85', 'end') + note(4, 4, -2, 4, 'same bend, turned', 'end')
              + note(8, 8, -2, 7.6, 'inside corner .7', 'end'))

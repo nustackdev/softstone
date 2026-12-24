@@ -1,15 +1,12 @@
-"""The play triangle in a round body, a little to the right of the middle, where it looks centred. Its left
-points are cut."""
+"""The play triangle in a round body, a little to the right of the middle, where it looks centred."""
 from nuglyph.parts import *
 
 LUCIDE = 'circle-play'
 CATEGORY = 'status'
 TAGS = 'start, run, media, video'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():
-    play = [(8, 4.8), (18.9, 12, 2.4), (8, 19.2)]
-    for k in (2, 0):        # one bend in a point this small would lean over
-        play = blunt(play, k, 2.6, 1.2)
-    return Icon(circle(), hole(play))
+    inner = line(*triangle(11.9, 12, 11.34, 90), closed=True)      # softens the white inside the outlined triangle
+    return Icon(circle(), hole(triangle(11.9, 12, 14.8, 90)), inner)

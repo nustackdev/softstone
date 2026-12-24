@@ -8,4 +8,4 @@ STATUS = 'approved'
 
 
 def draw():
-    return Icon(square(), dot(7.6, 7.7, 2), line((6.7, 21.5), (15.3, 9.7, 1.8), (21.5, 13)))
+    return Icon(square(), dot(7.6, 7.7, 2), line((9, 21.5), (16, 10.2, 1.8), (21.5, 13.1)))

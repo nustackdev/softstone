@@ -8,4 +8,4 @@ STATUS = 'approved'
 
 
 def draw():
-    return Icon(page(), hole([(7.6, 9.9, 2.2), (17.2, 14.8, 2.4), (7.6, 19.7, 2.2)]))
+    return Icon(page(), hole(triangle(10.62, 14.8, 10.8, 90)))

@@ -70,7 +70,7 @@ def test_a_line_keeps_its_width_through_a_bend():
 
 
 def test_a_body_is_a_line_and_then_a_solid():
-    assert ink(Icon(SQUARE), False).area == pytest.approx(4 * 18 * LINE, rel=.05)
+    assert ink(Icon(SQUARE), False).area == pytest.approx(4 * 18 * LINE, rel=.06)
     assert ink(Icon(SQUARE), True).area == pytest.approx(400, rel=.05)
 
 

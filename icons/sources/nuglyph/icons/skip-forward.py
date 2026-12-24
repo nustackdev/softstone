@@ -8,5 +8,5 @@ STATUS = 'approved'
 
 
 def draw():
-    return Icon(body([(2.5, 2.2, 3), (18.4, 12, 3.2), (2.5, 21.8, 3)]),
-                line((21, 3), (21, 21), heavy=2.8, filled=((20.7, 3), (20.7, 21))))
+    return Icon(body(triangle(7.68, 12, 21.4, 90)),
+                line((21, 3.4), (21, 20.6), heavy=2.8, filled=((20.7, 3.4), (20.7, 20.6))))

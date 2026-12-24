@@ -9,7 +9,7 @@ STATUS = 'approved'
 
 def draw():
     sheet = page()
-    sheet[0].points[3] = (21, 22.7, 4)      # little of the page is left, so its bend is smaller
+    sheet[0].points[3] = (21, 22.7, (6.5, 4.3))      # little of the page is left, so its bend is smaller
     cups = [dot(3, 20, ink=True), dot(11.8, 20, ink=True)]
     cups[0].points = box(1.2, 17.4, 4.9, 22.8, .3, 1.5, 1.8, 1.8)
     cups[1].points = box(9.9, 17.4, 13.6, 22.8, 1.5, .3, 1.8, 1.8)

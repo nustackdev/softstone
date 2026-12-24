@@ -66,7 +66,7 @@ Everything stays inside 1 to 23. Fill the keyline: too small is the most common 
 | gap between two parts that stand apart | 2 |
 | white around a part that lies on top | 1.6 |
 | least white anywhere | 1.5, one pixel at 16 |
-| firm corner of a body | `FIRM` 2.7. Small bodies 1.2 to 2 |
+| firm corner of a body | `FIRM` 4. Small bodies 1.2 to 2 |
 | big bend | `BIG` 7. Smaller bodies: about a third of the short side |
 | inside corners, ends, joints | done by the tools |
 | dot | 2.7 wide, 3.4 when it stands alone |
@@ -115,14 +115,25 @@ Everything stays inside 1 to 23. Fill the keyline: too small is the most common 
 
 **Marks in a list** stand in the middle of their row. The rows have one distance, the text is longer than the mark. Beside a minus the row is short, or the two read as a dashed line.
 
+**Marks and tools on a page or folder.** A mark (plus, minus, x, check, arrow up or down) stands in the middle. A tool (lens, pen, gear, lock) stands over the lower left corner, all in one field of about 9.5. The ear, the tab and the big bend stay whole.
+
+**Cuts and corners.** A cut, a joint or an open end starts 1.5 after a firm corner, never inside it. If there is no room, move the inner line first, then make this one corner smaller, 2.4 to 3.4. Bodies under 10 wide or high have corners of 2 to 3.
+
+**An arrow that crosses the edge** of a filled body is white inside and dark outside (`clipboard-copy`, `file-input`). Pairs do it at the same height.
+
+**Letters** that stand alone share top and foot. Made squatter, a letter of nupen gets a smaller bend. A letter cut by a line is drawn whole first. Numbered headings share one H in one place.
+
+**People.** Marks beside a person stay 2 when filled. A person behind keeps a head and a shoulder. A bust too small for its notch is solid. Round shoulders are one full bend without a peak.
+
+**Arrows are lines,** also `reply` and `forward`. What differs in lucide between two near twins stays different here.
+
 **Things struck through** leave no crumbs: a piece beside the slash is long enough to read, or it goes. White on one side of the slash is enough (`eye-off`, `shield-off`).
 
 **Hands** have fingers of equal width when filled, their white is a whole pixel at 16, and the thumb joins without a lump.
 
 **Pointed forms.**
 
-- Triangle that stands (warning): cut its three points flat with `blunt` and give the cut soft bends, as in `triangle-alert`. One single bend in a point of 60 degrees droops. Feet and top look alike
-- Triangle that lies (play): one bend of 3.4 in each corner is enough, it is small and turned
+- Triangle (play, skip, warning): `triangle(x, y, side)`. Three equal sides, one bend in each corner, 0.4 of a side long, so a fifth of each side stays straight. No cut points and no second bend, that gives flat pieces. A soft triangle looks small, so its side is longer than the space it seems to fill
 - Shield: firm corners above, one long bend on each side into a soft point, as in `shield`. Take that drawing as the base for every shield
 - Sheet seen from above (layers, box): a flat diamond with softer bends above and below than at the sides, as in `layers`
 
@@ -217,7 +228,7 @@ Same silhouette, same size, same place. Switching must look like the icon fills 
 - **People**: `person()`, `head()`, `shoulders()`, `feet()`, `users()`. A bust open below, on two flat feet. The person behind is smaller and lies under the front one
 - **Clouds, bubbles**: steps in an outline get a soft inside corner of 1.6 or more. A message bubble has a short tail, lower left. Without it nobody reads it
 - **Waves, signals**: true arcs round one middle, 2 apart or more, flat ends. Beside a filled speaker 2.4 thick, 2.8 clots. **Nodes** on a way (`git-branch`, `share-2`): true circles of radius 3.6 or more, joined by lines that end in their middle
-- **Media**: play is one body with bends 3.4. Bars are bodies 6.5 wide when alone, lines beside a triangle
+- **Media**: play is one body, `triangle`. Bars are bodies 6.5 wide when alone, lines beside a triangle
 - **Charts**: axes are one line with a bend in the corner, 4. Bars are lines. Three bars, no more. Signs
 - **Devices** you hold (`smartphone`, a remote): a body, bends on both lower corners, 5. Screens are flat boards. Foot and buttons are lines
 - **Also ready**: `envelope() month() bell() eye() lens() corners()`. If three icons share a thing, say so: it becomes a function in `parts.py`

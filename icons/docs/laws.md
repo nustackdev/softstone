@@ -25,7 +25,7 @@ It has six uses in an icon. Only the size and the angle change:
 | Use | Size | What it does |
 |---|---|---|
 | **Big bend** | 7 on a full size form | the warm one. A sheet has it lower right, a thing that holds something on both lower corners, a thing that stands on its shoulders |
-| **Firm corner** | 2.7 | holds the big bend in place |
+| **Firm corner** | 4 | holds the big bend in place |
 | **Round** | half the form | four bends and nothing between them, like the o of nupen |
 | **Elbow** | 2.4 to 3.2 | the curve laid into a slant. It turns the tip of an arrow |
 | **End** | .85 | lines end flat. A flat end stands, a round one rolls |

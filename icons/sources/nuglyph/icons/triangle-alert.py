@@ -1,4 +1,4 @@
-"""A line and a dot in a triangle. Its points are cut flat, a single bend there droops."""
+"""A line and a dot in a soft triangle."""
 from nuglyph.parts import *
 
 LUCIDE = 'triangle-alert'
@@ -8,11 +8,4 @@ STATUS = 'approved'
 
 
 def draw():
-    shape = [(12, -1.1, 5), (24.7, 21.5, 5), (-.7, 21.5, 5)]
-    for k in (2, 1, 0):
-        shape = blunt(shape, k, 2.8, 2)
-    return Icon(
-        body(shape),
-        line((12, 8), (12, 13)),
-        dot(12, 16.6),
-    )
+    return Icon(body(triangle(12, 13.59, 27.4)), line((12, 8), (12, 13)), dot(12, 16.6))

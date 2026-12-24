@@ -8,4 +8,4 @@ STATUS = 'approved'
 
 
 def draw():
-    return Icon(body([(4, 1.4, 3.4), (22.6, 12, 3.6), (4, 22.6, 3.4)]))
+    return Icon(body(triangle(10.33, 12, 25.4, 90)))
