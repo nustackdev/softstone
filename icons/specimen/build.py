@@ -108,7 +108,7 @@ def the_curve():
         return f'<circle cx="{x:.1f}" cy="{100 - x:.1f}" r="1.6" fill="{color}"/>'
     lines = ''.join(f'<path d="{super_path(n)}" fill="none" stroke="{c}" stroke-width="{w}"/>' + label(n, '', c)
                     for n, c, w in ((2, 'var(--faint)', .8), (5, 'var(--faint)', .8), (3, BEND, 2.6)))
-    text = ('<text x="64" y="50" text-anchor="end">2, a circle</text><text x="112" y="37" style="fill:var(--bend);font-weight:600">3, ours</text>'
+    text = ('<text x="64" y="50" text-anchor="end">2, a circle</text><text x="112" y="37" style="fill:var(--bend-label);font-weight:600">3, ours</text>'
             '<text x="112" y="14">5, nearly square</text><path d="M110 12L88.5 12.6M110 35L82 22" stroke="var(--dim)" stroke-width=".6"/>')
     return pic('<path d="M0 0V100H100" fill="none" stroke="var(--line)" stroke-width=".8"/>' + lines + text, 'curve', '-3 -4 166 108')
 
@@ -142,7 +142,7 @@ def uses():
         ('End', SMALL_BEND, show(icon_path('plus'), SMALL_BEND, lambda s: size(s) < 1.6 and max(abs(s[0][0] - 12), abs(s[0][1] - 12)) > 5), f'Lines end flat, with corners of {END:g}. A flat end stands, a round one rolls.', 'every line'),
         ('Inside', 'var(--tail)', show(icon_path('house'), 'var(--tail)', lambda s: size(s) < 1.7), f'Inside angles get {INSIDE:g}, so no white ever ends in a raw point.', 'every joint'),
     ]
-    return ''.join(f'<article>{p}<h3 style="color:{c}">{n}</h3><p>{t}</p><p class="uses">{u}</p></article>' for n, c, p, t, u in items)
+    return ''.join(f'<article>{p}<h3 style="color:{c[:-1]}-word)">{n}</h3><p>{t}</p><p class="uses">{u}</p></article>' for n, c, p, t, u in items)
 
 
 def sums():
@@ -229,7 +229,7 @@ def face():
 
 # ---- pictures for the docs
 
-COLOURS = {'bend': '#b65fff', 'firm': '#4b8eff', 'tail': '#f63fc2', 'dim': '#33415a', 'faint': '#8b99b0', 'line': '#25324a'}
+COLOURS = {'bend': '#9464ee', 'firm': '#4680f1', 'tail': '#da4391', 'dim': '#33415a', 'faint': '#8b99b0', 'line': '#25324a'}
 GROUND, PALE, QUIET = '#0f1826', '#eef2f7', '#a9b5c7'
 
 
