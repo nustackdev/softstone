@@ -169,7 +169,6 @@ def main():
         options.error(f'{given.sheet} needs names')
     some = some or names()
     if given.sheet != 'pick':
-        paths.cache_clear()
         every_path(some)
     with Studio() as studio:
         match given.sheet:

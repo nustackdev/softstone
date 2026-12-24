@@ -38,62 +38,58 @@ What is open in a batch: `uv run python -m nuglyph.plan 1`.
 - `people`: message-square, messages-square, inbox, send
 - `life`: briefcase, wallet, coins, scale, coffee
 
-## 5. Directions
+## 5. Directions and media
 
-23 icons
+40 icons
 
 - `arrows`: arrow-down-up, arrow-down-a-z, arrow-up-a-z, arrow-down-to-line, arrow-up-to-line, arrow-right-to-line, arrow-left-to-line, corner-down-left, corner-up-right, corner-up-left, move-horizontal, move-vertical, undo, redo, refresh-ccw, repeat, repeat-1, shuffle, merge, split, trending-down, log-in, log-out
-
-## 6. Signs and media
-
-39 icons
-
-- `signs`: list-todo, text-wrap, funnel, chevrons-right, chevrons-left, chevrons-up, chevrons-down, chevrons-left-right, chevron-first, chevron-last, check-check, equal, percent, grip, list-music, list-ordered, list-plus, list-minus, list-x, list-filter, list-collapse, funnel-x
 - `media`: skip-back, step-forward, step-back, volume-off, mic-off, headphones, music, image-plus, tv, laptop, printer, speaker, battery, cast, screen-share, chart-bar, chart-gantt
 
-## 7. Layout
+## 6. Signs and layout
 
-20 icons
+38 icons
 
-- `layout`: layout-grid, panel-left-open, panel-left-close, panel-right-open, panel-right-close, layout-list, grid-2x2, grid-3x3, table-of-contents, expand, fullscreen, app-window, search-check, scan, eye-closed, focus, mouse-pointer, mouse-pointer-click, pointer, hand-grab
+- `signs`: list-todo, text-wrap, funnel, chevrons-right, chevrons-left, chevrons-up, chevrons-down, chevrons-left-right, chevron-first, chevron-last, check-check, equal, percent, grip, list-music, list-ordered, list-plus, list-minus, list-x, list-filter, list-collapse, funnel-x
+- `layout`: layout-grid, panel-left-open, panel-left-close, panel-right-open, panel-right-close, layout-list, grid-2x2, grid-3x3, table-of-contents, expand, fullscreen, app-window, search-check, scan, eye-closed, focus
 
-## 8. Status
+## 7. Status and pointers
 
-29 icons
+33 icons
 
 - `status`: circle-x, circle-plus, circle-minus, circle-question-mark, circle-dot, circle-stop, circle-play, circle-user, circle-arrow-right, circle-ellipsis, square-x, square-minus, square-dashed, squircle, squircle-dashed, square-code, square-play, square-arrow-out-up-right, octagon-alert, triangle, hexagon, diamond, badge, badge-check, shield-check, shield-alert, shield-x, shield-off, crosshair
+- `layout`: mouse-pointer, mouse-pointer-click, pointer, hand-grab
 
-## 9. Files
+## 8. Files
 
 28 icons
 
 - `files`: file-minus, file-x, file-check, file-up, file-search, file-pen, file-cog, file-input, files, folder-minus, folder-x, folder-check, folder-down, folder-up, folder-search, folder-lock, folder-pen, folder-tree, folder-git-2, folders, archive-restore, clipboard, clipboard-check, clipboard-list, clipboard-copy, clipboard-paste, copy-check, sticky-note
 
-## 10. Writing
+## 9. Writing
 
 24 icons
 
 - `writing`: book, bold, italic, underline, eraser, highlighter, book-open-text, bookmark-plus, bookmark-check, heading, heading-1, heading-2, strikethrough, text-quote, quote, pilcrow, text-align-start, text-align-center, text-align-end, text-cursor-input, languages, signature, paperclip, unlink
 
-## 11. People
+## 10. People
 
 29 icons
 
 - `people`: at-sign, user-minus, user-x, user-check, user-round, users-round, id-card, handshake, smile, thumbs-up, thumbs-down, hand, message-circle-more, message-square-text, message-square-plus, mail-open, mail-plus, reply, forward, bell-plus, bell-ring, megaphone, phone, calendar-days, calendar-plus, calendar-check, calendar-clock, alarm-clock, hourglass
 
-## 12. Code
+## 11. Code
 
 25 icons
 
 - `code`: terminal, code-xml, bug, bug-off, git-commit-horizontal, git-merge, git-pull-request, hard-drive, brain, workflow, share, webhook, plug, power, package-open, blocks, puzzle, key-round, lock-open, fingerprint-pattern, qr-code, globe, cloud-download, wifi, wifi-off
 
-## 13. Things
+## 12. Things
 
 30 icons
 
 - `things`: store, flask-conical, building, factory, map, navigation, tags, gift, crown, star-off, heart-off, sun-moon, cloud-rain, cloud-sun, snowflake, wind, droplet, leaf, mountain, lightbulb, plane, car, truck, bike, anchor, microscope, hammer, paintbrush, ruler, scissors
 
-## 14. Life
+## 13. Life
 
 34 icons
 

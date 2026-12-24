@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'copy'
 CATEGORY = 'files'
 TAGS = 'duplicate, clone, clipboard'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

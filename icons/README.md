@@ -1,6 +1,6 @@
 # nuglyph
 
-The icons of nustack. One curve, a few laws, and every icon composed from them. Warm comes from the curve, reliable from balance: weight, white and size agree, and nothing pulls.
+The icons of nustack. One curve at the core, a few laws, and every icon composed from them. Warm comes from the curve, reliable from balance: weight, white and size agree, and nothing pulls.
 
 ![the approved icons of nuglyph, outlined and filled](proofs/nuglyph.png)
 
@@ -71,9 +71,9 @@ To understand the design, read in this order:
 
 ## Status
 
-63 icons are approved and locked. The first 20 are the measure for all others. Next:
+220 icons are approved and locked. The first 20 are the measure for all others. Next:
 
-- The other icons that the code of nustack uses today, batches 2 to 4
+- The other icons of the list, batches 5 to 13
 - A package for the products
 
 ## License

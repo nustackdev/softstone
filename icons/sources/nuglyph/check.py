@@ -7,6 +7,7 @@
                                                      middle of the ink, long edges between two pixels at 16
 
 RULES says what is held. An icon that breaks one on purpose says so in its own file: ALLOWED = {'thick': 'the reason'}.
+True arcs are free, but the file says why ours does not fit: CURVE = 'the arrow turns, a squircle stops it'.
 The check cannot see whether an icon is beautiful, understood or fits its family."""
 import argparse
 import math
@@ -24,6 +25,8 @@ from nuglyph.pen import HANDLE, LINE, SIGN, contours, path_data, raw
 
 WHITE = 1.5  # the least white: one pixel at 16
 BOX = .95, 23.05  # 1 stays free on every side; .05 is for rounding
+# The icons that may have a circle made of many short bends. The list is closed: an ALLOWED does not open it
+IMITATIONS = {'cog': 'its wheel is many short bends. Approved that way before true arcs were there, and locked'}
 RULES = {
     'draws': 'the file can be drawn, in both states',
     'about': 'lucide name, category, tags and status are there',
@@ -32,8 +35,9 @@ RULES = {
     'thick': 'no outlined line is thicker than 2',
     'white': 'no white is thinner than 1.5',
     'outline': 'no outline crosses itself',
-    'curve': 'every bend is our curve or a piece of it',
-    'circle': 'no true circle, but in the icon that is named after it',
+    'curve': 'every bend is our curve or a true arc, or a piece of one',
+    'reason': 'an icon with true arcs says why in one line: CURVE',
+    'imitation': 'no circle made of many short bends',
     'corner': 'no corner is raw',
     'crumb': 'no piece is too small to see',
     'svg': 'one path of M, L, C and Z',
@@ -93,6 +97,11 @@ def ours(s):
     return abs(1 / t - HANDLE) < .02 and abs(1 / k - HANDLE) < .02 if t and k else False
 
 
+def says_why(text):
+    """is it a reason: one line, and more than a word"""
+    return isinstance(text, str) and len(text.split()) > 1 and len(text.strip().splitlines()) == 1
+
+
 def too_thin(ink, width):
     """what a round brush a little smaller than the line cannot reach. Corners leave a rest too, so its size counts"""
     brush = width * .42
@@ -111,8 +120,30 @@ def heavy_lines(icon):
     return {wide: unary_union(some) for wide, some in out.items()}
 
 
+def imitations(bends):
+    """runs of short bends in the order the pen drew them that together turn like a circle. A form of ours turns 45
+    degrees or more with a bend: cloud does, and stays free"""
+    out, run, last = [], [], None
+    for bend in [*bends, None]:
+        turned = 0
+        if bend and math.dist(bend[0], bend[1]) > 1e-6 and math.dist(bend[2], bend[3]) > 1e-6:
+            a, b = (math.atan2(q[1] - p[1], q[0] - p[0]) for p, q in (bend[:2], bend[2:]))
+            turned = math.degrees((b - a + math.pi) % (2 * math.pi) - math.pi)
+        short = 1 < abs(turned) < 40
+        long = max(math.dist(bend[0], bend[3]), .1) if bend else 0
+        goes_on = run and short and turned * run[-1] > 0 and math.dist(last, bend[0]) < long * .3
+        if not goes_on:
+            if len(run) > 2 and abs(sum(run)) >= 90:
+                out.append(('imitation', f'{len(run)} short bends make an arc near ({last[0]:.1f}, {last[1]:.1f})'))
+            run = []
+        if short:
+            run.append(turned)
+            last = bend[3]
+    return out
+
+
 def foreign(path):
-    """bends that are neither ours nor a piece of a bend of ours. A true circle from the pen has a rule of its own"""
+    """bends that are neither ours nor a true arc of the pen, nor a piece of one"""
     own = [b for b in pen.DRAWN if ours(b)] + pen.CIRCLES
     lines = [LineString([at(b, i / 40) for i in range(41)]) for b in own]
     tree = STRtree(lines) if lines else None
@@ -125,7 +156,7 @@ def foreign(path):
             some = [Point(at(s, t)) for t in (.1, .3, .5, .7, .9)]
             near = tree.query(some[2].buffer(.1)) if tree else []
             if not any(max(lines[i].distance(p) for p in some) < .03 for i in near):
-                out.append(('curve', f'a bend at ({s[0][0]:.1f}, {s[0][1]:.1f}) is not our curve'))
+                out.append(('curve', f'a bend at ({s[0][0]:.1f}, {s[0][1]:.1f}) is neither our curve nor a true arc'))
     return out
 
 
@@ -136,6 +167,7 @@ def state_faults(entry, state):
     pen.DRAWN.clear()
     pen.CIRCLES.clear()
     path = entry.icon.draw(filled)
+    drawn = list(pen.DRAWN)
     if not contours(path):
         return None, [('draws', 'nothing is drawn')]
     ink = shape(path, bad)
@@ -169,8 +201,12 @@ def state_faults(entry, state):
             x, y = contour[i][0]
             bad.append(('corner', f'at ({x:.1f}, {y:.1f}), {math.degrees(turned):.0f} degrees'))
     bad += foreign(path)
-    if pen.CIRCLES:
-        bad.append(('circle', 'a true circle. Round things are round_form'))
+    own_name = entry.name.removeprefix('variants/')
+    own_name = re.sub(r'-\d$', '', own_name) if own_name != entry.name else own_name
+    if pen.CIRCLES and not says_why(entry.curve):
+        bad.append(('reason', 'it has a true arc. Say in one line why our curve does not fit: CURVE = ...'))
+    if own_name not in IMITATIONS:
+        bad += dict.fromkeys(imitations(drawn))     # the same wheel is drawn more than once
     if not re.fullmatch(r'[MLCZ0-9 .\-]+', path_data(path)):
         bad.append(('svg', 'the path has something other than M, L, C and Z'))
     bad += [('crumb', f'{where(p)}, area {p.area:.1f}') for p in pieces(ink) if p.area < 4]
@@ -228,7 +264,8 @@ def faults(name):
             bad += [('both', *b) for b in silhouette_faults(*inks, entry.icon.sign)]
     except Exception as error:  # whatever an icon file may do wrong
         return [('both', 'draws', f'{type(error).__name__}: {error}')]
-    return [b for b in bad if b[1] not in entry.allowed]
+    # two rules no ALLOWED can excuse: one has a line of its own, the other a list here
+    return [b for b in bad if b[1] not in entry.allowed or b[1] in ('reason', 'imitation')]
 
 
 def check(some):

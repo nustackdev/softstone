@@ -1,16 +1,14 @@
-"""An eight sided frame for the lobe, so its side is full; it turns down before the step."""
+"""Two round lobes on a flat bottom, with a step between them."""
 from nuglyph.parts import *
 
 LUCIDE = 'cloud'
 CATEGORY = 'code'
 TAGS = 'online, storage, sync, weather'
 STATUS = 'approved'
+CURVE = 'lobes are round, one bend of ours has to become eight for them'
 
 
 def draw():
     return Icon(body([
-        (5.5, 20.3, (5.6, 2.9)), (1, 15.5, (2.9, 3.5)), (1, 8.6, (3.5, 2.8)),  # the large lobe
-        (5.5, 3.7, (2.8, 3.3)), (12.1, 3.7, (3.3, 3)), (16.6, 8.4, (3, 1.8)),
-        (16.9, 11, .8),  # the step
-        (19.8, 10.4, (2.2, 2.3)), (23, 13.7, (2.3, 1.7)), (23, 17, (1.7, 2.3)), (19.8, 20.3, (2.3, 4.6)),  # the small
+        arc(9.1, 12.1, 8.1, 90, 330), (16.9, 9.4, (1.4, .7)), arc(17.6, 14.8, 5.4, 270, 450),
     ]))

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'download'
 CATEGORY = 'arrows'
 TAGS = 'save, get, import'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

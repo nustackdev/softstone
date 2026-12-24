@@ -13,21 +13,26 @@ from nuglyph.pen import (
     HANDLE,
     LINE,
     REACH,
+    arc,
     blunt,
     box,
+    ellipse,
     grow,
     mirror,
     move,
     round_form,
     turn,
+    wheel,
 )
 
 __all__ = [
     'BIG', 'END', 'FIRM', 'GAP', 'HANDLE', 'LINE', 'REACH', 'Icon', 'math',
     'body', 'clear', 'dot', 'hole', 'line', 'opening', 'over', 'seam',
     'blunt', 'box', 'grow', 'mirror', 'move', 'round_form', 'turn',
+    'arc', 'wheel', 'ellipse',      # natural curves: the file says why, CURVE = '...'
     'page', 'folder', 'circle', 'square', 'lens', 'corners', 'head', 'shoulders', 'feet', 'person',
-    'plus_mark', 'minus_mark', 'x_mark', 'check_mark', 'chevron', 'arrow', 'badge', 'slash',
+    'plus_mark', 'minus_mark', 'x_mark', 'check_mark', 'chevron', 'arrow', 'turning', 'badge',
+    'slash',
     'envelope', 'month', 'bell', 'eye', 'users',
 ]
 
@@ -122,6 +127,16 @@ def arrow(turned=0, x=12, y=12, long=18.4, wing=7.6, bend=2.6):
     shaft = turn([(x - long / 2, y), (t - .6, y)], turned, x, y)
     tip = turn([(t - wing, y - wing), (t, y, bend), (t - wing, y + wing)], turned, x, y)
     return [line(*shaft), line(*tip)]
+
+
+def turning(start, clockwise=False):
+    """an arrow that turns: a true arc from the angle `start` round to a head at the upper left, or clockwise at the
+    upper right. The arc runs on straight into the corner of the head, halfway between its wings. All of it is 2.4 when
+    filled, or the head clots"""
+    r, wing, side = 9.4, 6.6, 1 if clockwise else -1
+    x, y = 12 + side * r, 12 - r * (math.sqrt(2) - 1)       # the tip, on the tangent of the end of the arc
+    return [line(arc(12, 12, r, start, 315 if clockwise else -135), (x - side * .3, y - .3), heavy=2.4),
+            line((x, y - wing), (x, y, .8), (x - side * wing, y), heavy=2.4)]
 
 
 # ---- modifiers

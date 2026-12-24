@@ -1,6 +1,6 @@
 # The laws
 
-The icons of nustack. One curve, a few laws, and every icon composed from them. They draw with the same curve as the typeface [nupen](../../nupen/README.md) and the pattern [nubend](../../nubend/README.md).
+The icons of nustack. One curve at the core, a few laws, and every icon composed from them. They draw with the same curve as the typeface [nupen](../../nupen/README.md) and the pattern [nubend](../../nubend/README.md).
 
 ## Warm and reliable
 
@@ -35,7 +35,7 @@ It has six uses in an icon. Only the size and the angle change:
 
 The curve gives the voice. The laws keep everything in its place.
 
-1. **One curve.** Every bend is the cubic superellipse, large or small, stretched or laid into a slant. No circles, no second curve. One exception: an icon that is nothing but a shape shows that shape. `circle` is a true circle, `square` has four equal corners, dashed or not. Our own form has its own name, `squircle`. Why: one curve makes one family, with nupen and nubend. *Checked by code*
+1. **Our curve, unless the icon breaks with it.** The cubic superellipse draws every corner, every end, every container, every body, also of things that are round in life: a sun, a lens, a wave. Only where an icon falls apart with it does a natural curve take its place: a circle for an arrow that turns all the way, an ellipse for the lid of a database. These are few. Why: our curve makes one family, with nupen and nubend, and each circle takes a little of it away. *Tried by the drawer, chosen by the owner*
 
    ![a circle, and our round form](laws/curve.svg)
 2. **A bend needs firm corners.** A form gets its big bend in one place, or in a matching pair. The other corners stay firm. Only round things, like a head or a clock, bend all the way round. Why: bend all four and the form rolls away. The firm ones keep it in place. *Checked by a reviewer*

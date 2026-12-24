@@ -1,12 +1,31 @@
-"""The pen: one curve, and both states from one drawing."""
+"""The pen: our curve, true arcs, and both states from one drawing."""
 import math
 
 import pytest
 
 from nuglyph import pen
-from nuglyph.check import ours, shape
+from nuglyph.check import at, ours, shape
 from nuglyph.icon import Icon, body, disc, dot, hole, line, opening, over, seam
-from nuglyph.pen import HANDLE, LINE, SIGN, box, contours, outline, path_data, raw, round_form, soften
+from nuglyph.pen import (
+    HANDLE,
+    LINE,
+    SIGN,
+    arc,
+    box,
+    contours,
+    ellipse,
+    grow,
+    mirror,
+    move,
+    outline,
+    path_data,
+    raw,
+    round_form,
+    soften,
+    stroke,
+    turn,
+    wheel,
+)
 
 
 def ink(icon, filled):
@@ -120,3 +139,82 @@ def test_round_forms_reach_as_far_as_the_pen_says():
     far = max(math.dist((0, 0), [sum(k * p[i] for k, p in zip((1, 3, 3, 1), s)) / 8 for i in (0, 1)]) for s in bend)
     assert far == pytest.approx(pen.REACH, abs=1e-6)
     assert HANDLE == .7832
+
+
+def far_from(path, x, y):
+    """the least and the greatest distance of a path from a point"""
+    far = [math.dist((x, y), at(s, k / 20)) for c in contours(path) for s in c if len(s) == 4 for k in range(21)]
+    return min(far), max(far)
+
+
+def test_a_wheel_is_a_true_circle_of_four_pieces():
+    path = outline(wheel(12, 12, 10))
+    assert [len(s) for s in contours(path)[0]] == [4] * 4
+    assert far_from(path, 12, 12) == pytest.approx((10, 10), abs=.004)
+    assert path_data(path).count('C') == 4
+
+
+def test_what_lies_beside_an_arc_is_exact():
+    assert far_from(outline(grow(wheel(12, 12, 10), -LINE)), 12, 12) == pytest.approx((8, 8), abs=.004)
+    line_form = stroke([(3, 14), arc(12, 14, 6, 180, 360), (21, 14)], LINE)
+    rings = [s for c in contours(line_form) for s in c if len(s) == 4 and math.dist(s[0], s[3]) > 3]
+    far = [math.dist((12, 14), at(s, k / 20)) for s in rings for k in range(21)]
+    assert {round(f, 1) for f in far} == {5, 7}
+
+
+@pytest.mark.parametrize('aside', [-1, 1])
+def test_an_ellipse_keeps_its_line_even(aside):
+    middle = ellipse(12, 12, 13, 5.15, 45)
+    beside = contours(outline(grow(middle, aside)))[0]
+    assert len(beside) == 4
+    whole = [middle[0].at(k / 5) for k in range(1800)]
+    for s in beside:
+        for k in range(1, 10):
+            assert min(math.dist(at(s, k / 10), p) for p in whole) == pytest.approx(1, abs=.04)
+
+
+def test_the_same_ellipse_elsewhere_has_the_same_bends():
+    """what is found once for a piece is used again, turned and moved"""
+    first, there = grow(ellipse(12, 12, 9, 4), -LINE)[0], grow(move(ellipse(12, 12, 9, 4, 30), 1, 2), -LINE)[0]
+    for one, two in zip(first.bends(), there.bends()):
+        for p, q in zip(move(turn(list(one), 30), 1, 2), two):
+            assert p == pytest.approx(q, abs=1e-6)
+
+
+def test_a_line_inside_a_body_may_begin_with_an_arc():
+    mouth = Icon(body(wheel(12, 12, 10)), line(arc(12, 12, 5, 150, 30)))
+    outlined, filled = ink(mouth, False), ink(mouth, True)
+    spot = shape(outline(wheel(12, 17, .5)), [])
+    assert outlined.covers(spot) and not filled.intersects(spot)
+
+
+def test_an_arc_has_one_piece_for_ninety_degrees():
+    assert [len(arc(0, 0, 5, 0, end).bends()) for end in (30, 90, 91, 180, 270, -200, 360)] == [1, 1, 2, 2, 3, 3, 4]
+
+
+def test_a_crescent_keeps_its_line_and_gets_soft_tips():
+    tips = [(12 + 10 * math.cos(a), 12 + 10 * math.sin(a)) for a in (0, -math.pi / 2)]
+    moon = Icon(body([arc(12, 12, 10, 0, 270), arc(22, 2, 10, 180, 90)]))
+    assert math.dist(moon.parts[0].points[0].last, tips[1]) < 1e-6
+    outlined, filled = ink(moon, False), ink(moon, True)
+    assert all(raw(c) == [] for state in (False, True) for c in contours(moon.draw(state)))
+    assert outlined.bounds == pytest.approx(filled.bounds, abs=.01)
+    assert far_from(moon.draw(False), 12, 12)[0] < 8
+
+
+def test_points_with_arcs_turn_and_move():
+    shape = [(2, 2, 1), arc(12, 12, 6, 270, 360)]
+    there = move(turn(shape, 90), 1, 2)
+    assert there[1].first == pytest.approx((19, 14)) and there[1].last == pytest.approx((13, 20))
+    assert there[0][:2] == pytest.approx((23, 4))
+
+
+def test_a_bend_beside_an_arc_must_fit():
+    with pytest.raises(ValueError, match='the edge is'):
+        outline([(16, 6, 9), arc(12, 12, 6, 0, 180)])
+
+
+def test_a_list_without_arcs_is_drawn_as_before():
+    plain = box(2, 2, 22, 22)
+    assert grow(plain, -LINE)[0][:2] == [4, 4]
+    assert len(contours(outline(mirror([(2, 22, 2), (2, 2, 2)])))[0]) == 8

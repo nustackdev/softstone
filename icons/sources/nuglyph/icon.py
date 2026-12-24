@@ -10,6 +10,7 @@ from nuglyph.pen import (
     add,
     both,
     cut,
+    ends,
     grow,
     outline,
     pair,
@@ -42,8 +43,8 @@ class body(Part):
 
 
 class disc(body):
-    """a true circle, for the icons `circle` and `circle-dashed` and nothing else: what is round is `round_form`. The
-    check refuses it unless the file of the icon says ALLOWED = {'circle': the reason}. So it is not in parts.py.
+    """a true circle that is the whole shape: `circle`, `circle-dashed`, `shapes`. So it is not in parts.py. For the
+    round part of any other icon take `wheel` or `arc`, and say why in CURVE.
     hollow=True: it stays a ring when filled, 2.8 thick and heavier to the inside, like the lines of a sign"""
 
     def __init__(self, x, y, r, hollow=False):
@@ -185,7 +186,7 @@ class Icon:
             elif p.kind == 'line':
                 if self.inside(i):
                     solid = self._bodies_before(i)
-                    longer = [2 if not p.closed and self._at_edge(q, solid) else 0 for q in (p.points[0], p.points[-1])]
+                    longer = [2 if not p.closed and self._at_edge(q, solid) else 0 for q in ends(p.points)]
                     thick = p.more.get('heavy', LINE) if filled else LINE
                     form = p.form(thick, longer)
                     if filled and 'hinge' in p.more:

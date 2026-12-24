@@ -6,7 +6,7 @@ LUCIDE = 'circle-dashed'
 CATEGORY = 'status'
 TAGS = 'draft, pending, loading, not started'
 STATUS = 'approved'
-ALLOWED = {'circle': 'the icon is the shape it is named after, dashed'}
+CURVE = 'it shows the shape it is named after'
 
 
 def draw():

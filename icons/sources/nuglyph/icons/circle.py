@@ -6,7 +6,7 @@ LUCIDE = 'circle'
 CATEGORY = 'status'
 TAGS = 'round, shape, empty, radio'
 STATUS = 'approved'
-ALLOWED = {'circle': 'the icon is the shape it is named after'}
+CURVE = 'it shows the shape it is named after'
 
 
 def draw():

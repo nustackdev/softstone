@@ -1,4 +1,4 @@
-"""A round body and eight rays, all lines."""
+"""A round body and eight long rays. The slanted ones start further out, where our round form is wider."""
 from nuglyph.parts import *
 
 LUCIDE = 'sun'
@@ -8,5 +8,5 @@ STATUS = 'draft'
 
 
 def draw():
-    rays = [turn([(12, 1.2), (12, 3.8)], 45 * k) for k in range(8)]
-    return Icon(body(round_form(12, 12, 5.2)), [line(*r) for r in rays])
+    rays = [((12, 1), (12, 5.2)), ((12, .8), (12, 4.7))]
+    return Icon(body(round_form(12, 12, 4.8)), [line(*turn(rays[k % 2], 45 * k)) for k in range(8)])

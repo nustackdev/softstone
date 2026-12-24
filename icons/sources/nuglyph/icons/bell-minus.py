@@ -1,11 +1,14 @@
-"""Badge; the clapper is only a dash here, a loop would be cut in half."""
+"""The minus stands at the height of the rim; only the right foot makes room for it, the clapper stays whole."""
 from nuglyph.parts import *
 
 LUCIDE = 'bell-minus'
 CATEGORY = 'people'
 TAGS = 'fewer notifications, unsubscribe'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():
-    return Icon(bell(clapper=False), line((7.4, 21.4), (10.8, 21.4)), badge('minus', top=10.6))
+    return Icon(
+        bell(clapper=False), clear(box(14.9, 14.5, 25, 25, 2, 0, 0, 0)), body(box(9, 16, 15, 22.3, .3, .3, 3, 3)),
+        line((16.5, 17.5), (22.6, 17.5), ink=True, heavy=2.8),
+    )

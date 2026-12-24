@@ -71,9 +71,9 @@ Everything stays inside 1 to 23. Fill the keyline: too small is the most common 
 | inside corners, ends, joints | done by the tools |
 | dot | 2.7 wide, 3.4 when it stands alone |
 
-## One curve
+## Our curve
 
-Every bend is |x|^3 + |y|^3 = r^3, large or small, stretched or laid into a slant. No circles, no second curve, no handles of your own. The pen knows nothing else and the check looks at every bend.
+|x|^3 + |y|^3 = r^3, large or small, stretched or laid into a slant. It is what every point with a bend draws, so you get it without asking. Natural curves come from `arc`, `wheel` and `ellipse`.
 
 **The exception: an icon that is nothing but a shape** and is named after it shows that shape: `circle` and `circle-dashed` are true circles, `square` and `square-dashed` have four equal firm corners, `triangle`, `diamond` and `hexagon` have all corners alike. `squircle` and `squircle-dashed` are our own round form: the plainest thing our curve can draw. As soon as something stands in a shape or breaks it (`circle-check`, `info`, `square-pen`), it is one of ours again, with our curve and our bend.
 
@@ -84,12 +84,32 @@ Every bend is |x|^3 + |y|^3 = r^3, large or small, stretched or laid into a slan
 - **A round inside.** Where the bends meet outside, they meet inside. The pen does it
 - **Size.** A ring inside a body is at least 7.2 wide outside. Smaller than that: a `dot`, or nothing
 
+**Ours or natural?** Ours, unless the icon breaks with it. Round in real life is no reason, and "a circle looks nicer" is none either: a circle nearly always looks nice, and a set full of circles is anyone's. These were all tried both ways, and the owner chose:
+
+| Ours, although round in life | Natural, because ours broke it |
+|---|---|
+| `sun`, `atom`, `map-pin`, `heart`, `settings` | `history`, `rotate-cw`, `refresh-cw`: a full turn, the arrow stopped at every side |
+| waves and dials: `rss`, `volume-2`, `gauge` | `database`, `coins`: a round lid seen from the side became a folded sheet |
+| nodes and links: `git-branch`, `share-2`, `link` | `cloud`, `moon`, `flame`, `palette`: one lobe needed many small bends, or became a tile |
+| lenses, faces, talk: `camera`, `webcam`, `smile-plus`, `message-circle` | `target`, `chart-pie`, `infinity`: read as a camera, lost its middle, stopped on its way |
+| arrows that only swing back: `undo-2`, `redo-2` | |
+
+- Draw it ours, and draw it well: most icons that look squeezed need another proportion, not another curve. Try at least two
+- It is broken when it is named wrong, when a turn stops turning, or when one bend has to become many. Nothing else counts
+- If it is broken, keep your best one with our curve in the file of the icon and put the natural one next to it, `variants/<name>-1.py`. The owner picks between the two. Expect one or two in a batch of forty
+- The natural one is a true arc, `arc`, `wheel` or `ellipse`, with as few pieces as possible, our ends and our corners. Never a circle built of many short bends
+- It says what broke in one line: `CURVE = 'the arrow turns, a squircle stops it'`
+
 **Forms without straight sides** (heart, cloud, eye, leaf, flame): start from the known silhouette and look at the filled one at 16 px first.
 
 - A shoulder (heart, bell, lid) is **one** bend on a leaning edge, a corner of 100 to 125 degrees. Three short ones look like facets
-- A full lobe is the hard one, and `cloud` is the only one so far: an eight sided frame, every bend takes half of each edge beside it. It reads as a cloud at 16 px and shows its sides a little when large. One long bend for each quarter was smoother and made a boot. Ask before you draw another lobed form from it
+- A full lobe (cloud) is a natural arc. Drawn with our curve it was either a box or had eight sides
 - Where two lobes meet, the first one turns down before the step, about 2.5 deep, so the step is seen in the black shape. Lobes are unequal, equal ones are a hat
 - It must be named from the filled silhouette alone
+
+**Letters beside a sign** (sort a to z): they share its top and its foot, and are as dark as it is.
+
+**An arrow in front of a bar** keeps 1.8 of white at its tip when filled.
 
 **Pointed forms.**
 
@@ -120,7 +140,7 @@ Same silhouette, same size, same place. Switching must look like the icon fills 
 1. Every body fills, small ones too
 2. Lines inside a body turn white at the same place and the same 2. If they reach the edge, they run out through it and part the body
 3. A real hole (hub, pin) becomes a white disc. A ring with a middle that matters (iris) stays a ring, in white
-4. Lines outside a body stay lines of 2
+4. Lines outside a body stay lines of 2 when they are joined to it or repeat it (the rails of `settings-2`, the lower sheets of `layers`)
 5. A cut follows a line that outlined has. The folder is the one exception, with its `seam`
 6. **What names the icon must survive filling.** The pupil of an eye, the rings of a calendar, the clapper of a bell. Ask what a stranger needs to name it, then look for it in the solid: a ring drawn as a closed `line` keeps its dark middle, a stub outside goes on as a white slot inside (`seam(..., longer=0)`), a small part under the body is a body and fills too
 7. No piece floats loose and no cut breaks a corner of the outer shape. Let the white stop short: `line(..., hinge=(0, 2.4))` ends it before the edge, so the ear of a page stays on the page. If a cut parts a body in two large pieces, both its ends run out, and both on a straight stretch of the edge
@@ -131,10 +151,17 @@ Same silhouette, same size, same place. Switching must look like the icon fills 
 
 - **Equal parts are equal in both states.** Three columns that are even as white come out as 6, 4, 6 when solid. The cuts of the filled state may move up to .7 to make the parts even. Nobody sees this when the icon switches
 - **A foot to stand on.** Between a cut and the big bend at least 1.5 of straight edge stays. In a narrow strip (the right panel, the last column) the bend gets smaller until it does
-- **On must look on.** If filled is only a slightly thicker outline, the icon has no second state. Look for a part that can fill
+- **On must look on.** If filled is only a slightly thicker outline, the icon has no second state. Look for a part that can fill. This is for icons with a closed form that is not looked through. Real signs, and things you look through (`search`, `key`, `maximize`), only get heavier, see 9
+- **Dots grow** when filled, from 2.7 to 3.6 with the same middles: in icons made only of dots (`ellipsis`, the grips) and beside lines that grow (`list`)
+- **A thing that is on or off by itself** (a toggle) keeps that when filled: off stays hollow with a solid knob, on is solid with a white knob. A solid off looks on
+- **Small arrows** inside or beside something: a head of 5 or more from tip to wing end, one thickness for shaft and head, and 1.5 of white between them. If it clots at 2.8, every line of the icon is 2.4 when filled: still seen as heavier, and open. 2 only inside a body
+- **The outer edge survives.** Cuts for sprockets, slots or straps stop inside the edge, so the outline still holds the thing together (`film`, `save`)
+- **An open thing stays open.** If the opening names it (the arc of a gauge), it does not become a dome when filled
+- **Few pieces.** A filled icon falls into five pieces at most, and between two whites at least 1.5 of black stays. More pieces are chips, not a thing. Grids and dashed forms are made of pieces and may have more
+- **Few cuts.** Two white lines that meet or hook tear a body into shards. One clean cut, or none
 - **An open frame fills** when a sign breaks it, as in `square-pen`: the frame is a body, the sign has white around it
 - **A sign in a ring or lens** stays 2 thick when its arms are shorter than 3.5. A thicker one is a clot
-- **A line beside large solids** (the chevron of `between-...`) is 2.8 when filled. A thin one is lost, and it is the part that says what the icon does
+- **A loose line beside a solid** that carries the meaning is 2.8 when filled: the chevron of `between-...`, the bar of `skip-forward`, the waves of a speaker. A thin one is lost
 
 ## Ends, joints, diagonals, inner detail
 
@@ -144,16 +171,17 @@ Same silhouette, same size, same place. Switching must look like the icon fills 
 - Inside a body: one mark or two or three short lines. If the white between them falls under 1.5, take one away
 - Think in pixels: 1.5 units are one pixel at 16. What is under one pixel will be gone
 - An inner line meets the outline on a straight piece, never on the big bend, and not within 3 of a corner
-- Dashes of a ring: cut square to the ring, all equally heavy, no pinched inside. The frame is drawn whole, then cut
-- Rays, ticks and other short bits: 2 thick, at least 2.6 long, 2 away from the body
+- Dashes of a ring: cut square to the ring, all equally heavy, no pinched inside. The frame is drawn whole, then cut. On a true circle a square cut is narrower inside, that is fine
+- Rays, ticks and other short bits: 2 thick, at least 3.5 long, 2 away from the body
 - Do not run two lines side by side nearly parallel, or at an angle under 30 degrees
 
 ## Modifiers
 
 ![badges, marks and off](guide/modifiers.png)
 
-- **Mark in the middle** when the body has room of 8 x 8: square, circle, page, folder, message, shield. `plus_mark minus_mark x_mark check_mark` with `(x, y, r)`: r 4.6 in square and circle, 3.6 in page and folder. Leave out text lines and seam
+- **Mark in the middle** when the body has room of 8 x 8: square, circle, page, folder, message, shield. `plus_mark minus_mark x_mark check_mark` with `(x, y, r)`: r 4.6 in square and circle, 3.6 in page and folder. Leave out text lines and seam. A calendar has the room: its mark stands in the middle of the lower field
 - **Badge** otherwise: `badge('plus')` last in the list. It clears the lower right corner and sets the mark there. Always that corner, also where lucide uses another. If its edge runs along a line, move `left` or `top` until it cuts lines about square
+- **Badges on a person** have a plus of 6, not 7, and the person is as narrow as in `users`, so both shoulders stay
 - **Off**: `slash()` last. Always upper left to lower right. First leave out small inner parts and `clear` lines that would run along it
 - Other badges (search, clock, heart, pencil) follow the badge rule: the same clear corner, a small simple version of the sign, about 9 wide
 
@@ -164,13 +192,26 @@ Same silhouette, same size, same place. Switching must look like the icon fills 
 - **Arrows**: `arrow(turned)`, 0 right, 90 down, 180 left, 270 up, -45 upper right. The bend is at the tip. Never redraw one direction. An arrow that enters or leaves a thing clears its way
 - **Chevrons**: `chevron(turned)`. Doubles are two smaller ones: `w=5, h=11.4, bend=2.4`
 - **Circle and square**: `circle()`, `square()` and a mark. A shield, a message or an octagon work the same way
+- **Off keeps the part that names the thing**: the lens of a camera, the wedge of a video camera. The slash goes past it or through it, never instead of it. Where a half would be a sliver (`eye-off`), the slash may lean on it and only the other side is white. Lines beside the slash are cut along it, with 1.6 of white
+- **Flat boards** (`monitor`, a tv, a laptop screen, a sign) are no vessels: one small bend lower right or firm corners all round, no pot
+- **Small side parts** (a sound wave, steam, a fin) are at least 4 long and 2 thick, or they go
+- **Crossing lines** (`atom`) stay 2 when filled if the whites between them would fall under 1.5
+- **Letters and figures** are those of nupen: its a with one bowl, its narrow 0, its 1 with a straight flag, flat ends. Lay the font next to it. Filled they are 2.5 thick, not 2.8, so the whites inside stay as open as in nupen Bold
+- **Pen or pencil**: a pencil has a band before its end, the eraser. A pen has none: a plain body and a point. With a line below: `-line`
+- **Faces** (smile, bot): eyes are dots, the mouth a line as wide as both eyes and a little more, above the middle of the lower half. No other features
+- **A mark on a round form** (`smile-plus`) stands at the upper right as in lucide, the ring opens for it. Filled, the clear corner is just the mark and 1.6 around it, no bite into the head
+- **Lines into a round node** end at its middle and meet it without a dent
+- **A hand on a dial** is at least 5 long, also when filled
+- **Marks in a page**: plus, minus, x and check keep their r of 3.6. Drawn marks share one field, 9 wide and 8 high, its middle at (12, 15.6). They fill it: a small mark is a grey spot at 16. A body in a page has at least 2.5 of white inside, both ways, or it is drawn as a line or a solid
+- **Low bodies** (a box, a drawer, a pill less than 10 high): the big bend is at most a third of the height, or the box becomes a pot. A pill is the one form with four equal bends, half its height each, and straight above and below
+- **A round line that ends in an arrow**: the curve runs into the shaft of the head without a flat piece, and the head is as light as the line
 - **Files, folders**: `page()`, `folder(seams=False)` and a mark at (12, 15.4) or (12, 13.6)
 - **People**: `person()`, `head()`, `shoulders()`, `feet()`, `users()`. A bust open below, on two flat feet. The person behind is smaller and lies under the front one
 - **Clouds, bubbles**: steps in an outline get a soft inside corner of 1.6 or more. A message bubble has a short tail, lower left. Without it nobody reads it
-- **Waves, signals**: lines with one long bend, 2 apart or more, flat ends. **Nodes**: round bodies of half width 3.8, joined by lines
+- **Waves, signals**: true arcs round one middle, 2 apart or more, flat ends. Beside a filled speaker 2.4 thick, 2.8 clots. **Nodes** on a way (`git-branch`, `share-2`): true circles of radius 3.6 or more, joined by lines that end in their middle
 - **Media**: play is one body with bends 3.4. Bars are bodies 6.5 wide when alone, lines beside a triangle
 - **Charts**: axes are one line with a bend in the corner, 4. Bars are lines. Three bars, no more. Signs
-- **Devices**: a body, bends on both lower corners, 5. Foot and buttons are lines
+- **Devices** you hold (`smartphone`, a remote): a body, bends on both lower corners, 5. Screens are flat boards. Foot and buttons are lines
 - **Also ready**: `envelope() month() bell() eye() lens() corners()`. If three icons share a thing, say so: it becomes a function in `parts.py`
 
 ## Not so

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'folder-open'
 CATEGORY = 'files'
 TAGS = 'directory, open project, browse'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

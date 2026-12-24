@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'plus'
 CATEGORY = 'signs'
 TAGS = 'add, new, create'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

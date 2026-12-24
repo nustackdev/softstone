@@ -1,11 +1,13 @@
 """The check finds what it should: for every rule a drawing that breaks it."""
+import math
+
 import pytest
 
 from nuglyph import check, library
 from nuglyph.icon import Icon, body, clear, disc, dot, line, opening
 from nuglyph.library import Entry
 from nuglyph.parts import circle
-from nuglyph.pen import box
+from nuglyph.pen import arc, box, ellipse, wheel
 
 GOOD = {'lucide': 'x', 'category': 'signs', 'tags': ['one', 'two'], 'status': 'draft'}
 WRONG = {
@@ -96,18 +98,74 @@ def test_finds_another_curve(monkeypatch):
     assert 'curve' in rules(monkeypatch, Foreign(circular))
 
 
-def test_a_true_circle_is_for_the_icon_that_asks_for_it(monkeypatch):
-    plain, reason = Icon(disc(12, 12, 10)), {'circle': 'a test'}
-    assert rules(monkeypatch, plain) == {'circle'}
-    assert rules(monkeypatch, plain, allowed=reason) == set()
-    assert 'circle' in rules(monkeypatch, Icon(body(box(1.5, 1.5, 22.5, 22.5)), disc(12, 12, 5)))
-    # the permission is for the circle of the pen only, not for any other curve
+WHY = 'the arrow turns, a squircle stops it'
+
+
+def named(monkeypatch, name, icon, **about):
+    monkeypatch.setattr(check, 'load', lambda name: Entry(name, icon, **GOOD | about))
+    return {rule for _, rule, _ in check.faults(name)}
+
+
+@pytest.mark.parametrize('icon', [
+    Icon(disc(12, 12, 10)), Icon(body(wheel(12, 12, 10))), Icon(line(*ellipse(12, 12, 9, 6, 30), closed=True)),
+    Icon(line((3, 14), arc(12, 14, 6, 180, 360), (21, 14)))])
+def test_a_true_arc_is_free_but_needs_a_reason(monkeypatch, icon):
+    for name in ('made-up', 'moon', 'variants/moon-2'):
+        assert named(monkeypatch, name, icon) == {'reason'}
+        assert named(monkeypatch, name, icon, allowed={'reason': 'this has a line of its own'}) == {'reason'}
+        assert named(monkeypatch, name, icon, curve=WHY) == set()
+
+
+@pytest.mark.parametrize('curve', ['', ' ', 'round', 'two lines\nof reason', None, True, 3])
+def test_a_reason_is_one_line_of_words(monkeypatch, curve):
+    assert named(monkeypatch, 'made-up', Icon(body(wheel(12, 12, 10))), curve=curve) == {'reason'}
+
+
+def test_our_curve_needs_no_reason(monkeypatch):
+    assert named(monkeypatch, 'made-up', Icon(circle())) == set()
+
+
+def test_a_reason_opens_nothing_else(monkeypatch):
     circular = broken([(2, 12), (2, 6.48), (6.48, 2), (12, 2)], bends=True)
-    assert 'curve' in rules(monkeypatch, Foreign(circular), allowed=reason)
+    assert 'curve' in named(monkeypatch, 'made-up', Foreign(circular), curve=WHY)
 
 
-def test_only_two_icons_have_a_true_circle():
-    assert [name for name in library.names() if 'circle' in library.load(name).allowed] == ['circle', 'circle-dashed']
+def rim(r, sides):
+    """a wheel of many short bends"""
+    far, half = r / math.cos(math.pi / sides), r * math.tan(math.pi / sides) * .98
+    return [(12 + far * math.cos(a), 12 + far * math.sin(a), half)
+            for a in (2 * math.pi / sides * (k + .5) for k in range(sides))]
+
+
+@pytest.mark.parametrize('sides', [10, 20, 36])
+def test_an_imitation_of_a_circle_is_found(monkeypatch, sides):
+    fake = Icon(body(rim(10, sides)))
+    assert named(monkeypatch, 'made-up', fake) == {'imitation'}
+    assert named(monkeypatch, 'made-up', fake, allowed={'imitation': 'a file can not open the list'}) == {'imitation'}
+    assert named(monkeypatch, 'made-up', fake, curve=WHY) == {'imitation'}, 'a reason is for true arcs'
+    assert named(monkeypatch, 'cog', fake) == set()
+    part = Icon(line(*rim(9, sides)[:sides // 2]))
+    assert named(monkeypatch, 'made-up', part) == {'imitation'}
+
+
+def test_our_own_round_forms_are_no_imitation(monkeypatch):
+    assert named(monkeypatch, 'made-up', Icon(circle())) == set()
+    assert named(monkeypatch, 'made-up', library.load('heart').icon) == set()
+
+
+def test_the_list_of_imitations_is_closed():
+    assert set(check.IMITATIONS) == {'cog'}
+
+
+def test_the_reason_is_read_from_the_file(tmp_path, monkeypatch):
+    monkeypatch.setattr(library, 'ROOT', tmp_path)
+    (tmp_path / 'variants').mkdir()
+    text = 'from nuglyph.parts import *\n{}\n\ndef draw():\n    return Icon(body(wheel(12, 12, 10)))\n'
+    for k, why in ((1, ''), (2, f'CURVE = {WHY!r}')):
+        (tmp_path / f'variants/round-{k}.py').write_text(text.format(why))
+    assert {rule for _, rule, _ in check.faults('variants/round-1')} == {'reason'}
+    assert library.load('variants/round-2').curve == WHY
+    assert check.faults('variants/round-2') == []
 
 
 def test_an_icon_that_cannot_be_read_is_named_not_thrown():
@@ -115,7 +173,7 @@ def test_an_icon_that_cannot_be_read_is_named_not_thrown():
 
 
 def test_every_rule_is_tested():
-    tested = {*WRONG, 'about', 'corner', 'outline', 'curve', 'circle'}
+    tested = {*WRONG, 'about', 'corner', 'outline', 'curve', 'reason', 'imitation'}
     assert set(check.RULES) - tested == {'svg'}, 'svg cannot be broken from here: path_data writes nothing else'
 
 

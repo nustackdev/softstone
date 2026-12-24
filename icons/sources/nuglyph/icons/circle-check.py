@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'circle-check'
 CATEGORY = 'status'
 TAGS = 'done, success, ok, complete'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -7,7 +7,6 @@
 import argparse
 import json
 from concurrent.futures import ProcessPoolExecutor
-from functools import cache
 from pathlib import Path
 
 from nuglyph.library import ROOT, STATES, load, names
@@ -18,18 +17,23 @@ SVG = ('<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="
        '<path d="{}"/></svg>\n')
 
 
-@cache
+DRAWN = {}      # {name: the d of both states}, so nothing is drawn twice in a run
+
+
 def paths(name):
     """the d of both states"""
-    return tuple(path_data(load(name).icon.draw(state == 'filled')) for state in STATES)
+    if name not in DRAWN:
+        DRAWN[name] = tuple(path_data(load(name).icon.draw(state == 'filled')) for state in STATES)
+    return DRAWN[name]
 
 
 def every_path(some):
     """{name: both paths}, drawn at the same time"""
-    if len(some) < 12:
-        return {n: paths(n) for n in some}
-    with ProcessPoolExecutor() as pool:
-        return dict(zip(some, pool.map(paths, some, chunksize=4)))
+    missing = [name for name in some if name not in DRAWN]
+    if len(missing) >= 12:
+        with ProcessPoolExecutor() as pool:
+            DRAWN.update(zip(missing, pool.map(paths, missing, chunksize=4)))
+    return {name: paths(name) for name in some}
 
 
 def write(some, to=OUT):

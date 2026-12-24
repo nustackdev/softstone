@@ -2,6 +2,7 @@
 
 What was decided and why, newest first.
 
+- **Our curve, unless the icon breaks with it.** Tried both ways on 29 icons, the owner chose ours for all but `history`, the rotates, `refresh-cw`, `database` and `cloud`. Why: with a looser rule, "where it helps", 24 icons went natural in one go and the set lost its voice. A circle nearly always looks nicer alone, so that is no reason. Before, the curve was a law without exceptions. Why not: `history` was squeezed, and passed because the rule said so
 - **Pure shapes are pure, and our form is `squircle`.** `circle`, `square` and their dashed versions show exactly what they are called, `squircle` and `squircle-dashed` show our curve. Why: a dashed form of ours next to a true circle looked like a mistake. In a row of states (not started, in progress, done) products use `squircle-dashed`, `squircle` and `circle-check`: they share one outline
 - **`circle` is a true circle and `square` an even square.** The only exception to the one curve. Why: they are named after the shape, and drawn our way the two were hard to tell apart when filled
 - **Square frames stand at 1.5 to 22.5.** Why: at 2 to 22 every side fell between two pixels at 16 and turned into two grey rows
@@ -9,7 +10,7 @@ What was decided and why, newest first.
 - **`target` has an arrow and rounder rings than the other round icons.** Why: rings of our curve inside each other read as a camera
 - **Symmetrical things stay symmetrical.** One big bend on a house door, a bin, a letter, a lock, a person and a bell was tried next to the even ones. Why not: things we know as even look bent
 - **What stands is taller than wide, what turns or looks has equal sides.** Why: with equal sides everywhere, heads became stamps
-- **The cloud keeps its eight sided lobe.** Why: the smoother one with long quarters read as a boot at 16 px, and being understood comes first
+- **The cloud has round lobes.** Why: with our curve a lobe had eight sides or read as a boot at 16 px
 - **The key lies level.** Why: with a slanted shaft its teeth got lost at 16 px
 - **The bubble of `message-circle` is wider than tall, with a firm left side.** Why: a round one was a heavy block when filled, and without a tail nobody named it
 - **The folder has its white line only when filled.** In both states it was tried. Why not: the outlined one gets heavy at 16 px

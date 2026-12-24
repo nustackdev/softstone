@@ -37,6 +37,7 @@ class Entry:
     tags: list = field(default_factory=list)  # words people search with
     status: str = ''    # draft until it went through the whole loop
     allowed: dict = field(default_factory=dict)  # {rule of the check: why this icon may break it}
+    curve: str = ''     # why it has a natural curve, if it has one
 
 
 def names(status=None):
@@ -73,4 +74,5 @@ def load(name):
     spec.loader.exec_module(module)
     tags = [t.strip() for t in getattr(module, 'TAGS', '').split(',') if t.strip()]
     return Entry(name, module.draw(), getattr(module, 'LUCIDE', ''), getattr(module, 'CATEGORY', ''), tags,
-                 getattr(module, 'STATUS', ''), getattr(module, 'ALLOWED', {}))
+                 getattr(module, 'STATUS', ''), getattr(module, 'ALLOWED', {}),
+                 getattr(module, 'CURVE', ''))

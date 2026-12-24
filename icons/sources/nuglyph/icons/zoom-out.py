@@ -1,4 +1,4 @@
-"""The lens of search with a minus in it."""
+"""The lens of search with a minus in it, as thick as the signs of zoom-in and search-x."""
 from nuglyph.parts import *
 
 LUCIDE = 'zoom-out'
@@ -8,4 +8,7 @@ STATUS = 'approved'
 
 
 def draw():
-    return Icon(lens(), minus_mark(10, 10, 3.3), sign=True)
+    mark = minus_mark(10, 10, 3.3)
+    for part in mark:
+        part.more['heavy'] = LINE   # as in zoom-in and search-x
+    return Icon(lens(), mark, sign=True)
