@@ -93,6 +93,8 @@ Everything stays inside 1 to 23. Fill the keyline: too small is the most common 
 | nodes and links: `git-branch`, `share-2`, `link` | `cloud`, `moon`, `flame`, `palette`: one lobe needed many small bends, or became a tile |
 | lenses, faces, talk: `camera`, `webcam`, `smile-plus`, `message-circle` | `target`, `chart-pie`, `infinity`: read as a camera, lost its middle, stopped on its way |
 | arrows that only swing back: `undo-2`, `redo-2` | `hand-grab`: small round knuckles became battlements |
+| `power`, `wifi`, `wind`, `lightbulb`, `brain` | `car`, `truck`, `bike`, `accessibility`: a wheel stopped at every side |
+| | `globe`, `bomb`, `webhook`: a window, a fruit, hooks that held nothing |
 
 - Draw it ours, and draw it well: most icons that look squeezed need another proportion, not another curve. Try at least two
 - It is broken when it is named wrong, when a turn stops turning, or when one bend has to become many. Nothing else counts
@@ -126,6 +128,18 @@ Everything stays inside 1 to 23. Fill the keyline: too small is the most common 
 **People.** Marks beside a person stay 2 when filled. A person behind keeps a head and a shoulder. A bust too small for its notch is solid. Round shoulders are one full bend without a peak.
 
 **Arrows are lines,** also `reply` and `forward`. What differs in lucide between two near twins stays different here.
+
+**Wheels** are true circles, tyre and hub, in both states. When filled, a little white over the wheel parts it from the body.
+
+**Animals** are one full mass with few long bends, blunt ears and tips, and one size of eye. They are named from the silhouette without the eyes. Warm, never cute.
+
+**A partly hidden round thing** shows more than one of its bends, or it is shown whole and smaller (`cloud-sun`, `sun-moon`).
+
+**Glass and vessels** fill up to their level, the rest stays open (`wine`, `flask-conical`).
+
+**The white in a solid** is looked at alone: where white lines meet they make signs, a T, a 7, a theta. White marks stay near the edge they belong to. A line across a body makes no lid.
+
+**Nothing joins our round form at its corner,** where it is fullest. A neck or a stem stands on a side (`apple`).
 
 **Things struck through** leave no crumbs: a piece beside the slash is long enough to read, or it goes. White on one side of the slash is enough (`eye-off`, `shield-off`).
 
@@ -215,7 +229,7 @@ Same silhouette, same size, same place. Switching must look like the icon fills 
 - **Flat boards** (`monitor`, a tv, a laptop screen, a sign) are no vessels: one small bend lower right or firm corners all round, no pot
 - **Small side parts** (a sound wave, steam, a fin) are at least 4 long and 2 thick, or they go
 - **Crossing lines** (`atom`) stay 2 when filled if the whites between them would fall under 1.5
-- **Letters and figures** are those of nupen: its a with one bowl, its narrow 0, its 1 with a straight flag, flat ends. Lay the font next to it. Filled they are 2.5 thick, not 2.8, so the whites inside stay as open as in nupen Bold
+- **Letters and figures** are those of nupen: its a with one bowl, its narrow 0, its 1 with a straight flag, flat ends. Lay the font next to it. Filled, one large letter is 2.8 thick, two letters or small ones 2.5, so the whites inside stay as open as in nupen Bold
 - **Pen or pencil**: a pencil has a band before its end, the eraser. A pen has none: a plain body and a point. With a line below: `-line`
 - **Faces** (smile, bot): eyes are dots, the mouth a line as wide as both eyes and a little more, above the middle of the lower half. No other features
 - **A mark on a round form** (`smile-plus`) stands at the upper right as in lucide, the ring opens for it. Filled, the clear corner is just the mark and 1.6 around it, no bite into the head
@@ -227,7 +241,7 @@ Same silhouette, same size, same place. Switching must look like the icon fills 
 - **Files, folders**: `page()`, `folder(seams=False)` and a mark at (12, 15.4) or (12, 13.6)
 - **People**: `person()`, `head()`, `shoulders()`, `feet()`, `users()`. A bust open below, on two flat feet. The person behind is smaller and lies under the front one
 - **Clouds, bubbles**: steps in an outline get a soft inside corner of 1.6 or more. A message bubble has a short tail, lower left. Without it nobody reads it
-- **Waves, signals**: true arcs round one middle, 2 apart or more, flat ends. Beside a filled speaker 2.4 thick, 2.8 clots. **Nodes** on a way (`git-branch`, `share-2`): true circles of radius 3.6 or more, joined by lines that end in their middle
+- **Waves, signals**: our curve round one middle, as in `rss` and `volume-2`, 2 apart or more, flat ends. Beside a filled speaker 2.4 thick, 2.8 clots. **Nodes** on a way (`git-branch`, `share-2`): our round form of radius 3.6 or more, joined by lines that end in their middle
 - **Media**: play is one body, `triangle`. Bars are bodies 6.5 wide when alone, lines beside a triangle
 - **Charts**: axes are one line with a bend in the corner, 4. Bars are lines. Three bars, no more. Signs
 - **Devices** you hold (`smartphone`, a remote): a body, bends on both lower corners, 5. Screens are flat boards. Foot and buttons are lines

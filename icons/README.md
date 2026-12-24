@@ -71,9 +71,8 @@ To understand the design, read in this order:
 
 ## Status
 
-413 icons are approved and locked. The first 20 are the measure for all others. Next:
+All 502 icons of the list are approved and locked. Next:
 
-- The other icons of the list, batches 11 to 13
 - A package for the products
 
 ## License

@@ -7,7 +7,7 @@ The version stands in `sources/nuglyph/__init__.py`. Raise it for every release.
 The first version.
 
 - One curve at the core, natural curves only where an icon breaks with it, and thirteen laws
-- 413 icons that went through the whole loop, approved and locked
+- 502 icons that went through the whole loop, approved and locked
 - Two states of every icon from one drawing: outlined and filled
 - A check for everything that can be measured, sheets for reviewers and blind readers
 - The list of 502 icons and the batches in which they are drawn

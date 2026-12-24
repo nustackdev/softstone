@@ -2,6 +2,8 @@
 
 What was decided and why, newest first.
 
+- **Wheels are round.** `car`, `truck`, `bike` and `accessibility`, and with them `globe`, `bomb` and `webhook`, have true circles. `wind` and `lightbulb` were compared the same way and keep our curve. The owner chose, icon by icon. Why: a wheel in our curve is a foot, and a whole one takes the car apart
+- **`goal` is a flag on a green, `package-open` a box from the front.** Why: the broken rings and the four flaps of lucide were not readable at 16 px
 - **`reply` and `forward` are lines.** Broad ones that fill were drawn too, and a reader found them a little clearer. Why not: they would be the only hollow arrows of the set
 - **`folder-git-2` shows a commit.** Why: at 16 px the branch of lucide turned into a key
 - **Tools stand at the lower left of files and folders,** also where lucide has them on the right. Why: the ear, the tab and the big bend stay whole

@@ -1,0 +1,15 @@
+"""The body of lock. The shackle still stands on one foot, its other end hangs free."""
+from nuglyph.parts import *
+
+LUCIDE = 'lock-open'
+CATEGORY = 'code'
+TAGS = 'unlocked, public, access, unprotected'
+STATUS = 'approved'
+
+
+def draw():
+    return Icon(
+        body(box(3, 10.5, 21, 22.7, 2.4, 2.4, 5.8, 5.8)),
+        line((8, 11.5), (8, 2.1, (5, 4)), (16, 2.1, (4, 5)), (16, 7), ink=True),
+        line((12, 14.8), (12, 18.6)),
+    )
