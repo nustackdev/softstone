@@ -59,9 +59,9 @@ What is open in a batch: `uv run python -m nuglyph.plan 1`.
 
 ## 8. Status
 
-27 icons
+29 icons
 
-- `status`: circle-x, circle-plus, circle-minus, circle-question-mark, circle-dot, circle-stop, circle-play, circle-user, circle-arrow-right, circle-ellipsis, square-x, square-minus, square-dashed, square-code, square-play, square-arrow-out-up-right, octagon-alert, triangle, hexagon, diamond, badge, badge-check, shield-check, shield-alert, shield-x, shield-off, crosshair
+- `status`: circle-x, circle-plus, circle-minus, circle-question-mark, circle-dot, circle-stop, circle-play, circle-user, circle-arrow-right, circle-ellipsis, square-x, square-minus, square-dashed, squircle, squircle-dashed, square-code, square-play, square-arrow-out-up-right, octagon-alert, triangle, hexagon, diamond, badge, badge-check, shield-check, shield-alert, shield-x, shield-off, crosshair
 
 ## 9. Files
 

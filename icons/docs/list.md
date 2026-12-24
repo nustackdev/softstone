@@ -1,6 +1,6 @@
 # The list
 
-500 icons in 11 categories. The names are those of lucide 0.564. Nobody edits this list to add an icon: whether one is drawn or approved stands in its own file.
+502 icons in 11 categories. The names are those of lucide 0.564. Nobody edits this list to add an icon: whether one is drawn or approved stands in its own file.
 
 - **bold**: in use in the code of nustack, 204 icons. They come first
 - *slanted*: only in tests, stories and examples there, 18 icons
@@ -28,9 +28,9 @@ Category `signs`, 48 icons, 26 in use
 
 ## Circles, squares, status
 
-Category `status`, 44 icons, 16 in use
+Category `status`, 46 icons, 16 in use
 
-**circle**, **circle-check**, **circle-alert**, **circle-dashed**, **circle-slash**, **info**, **ban**, **square**, **square-check**, **square-check-big**, **square-pen**, **square-terminal**, **square-kanban**, **triangle-alert**, **shield**, **target**, circle-x, circle-plus, circle-minus, circle-question-mark, circle-dot, circle-stop, circle-play, circle-user, circle-arrow-right, circle-ellipsis, square-x, square-plus, square-minus, square-dashed, square-code, square-play, square-arrow-out-up-right, octagon-alert, triangle, hexagon, diamond, badge, badge-check, shield-check, shield-alert, shield-x, shield-off, crosshair
+**circle**, **circle-check**, **circle-alert**, **circle-dashed**, squircle, squircle-dashed, **circle-slash**, **info**, **ban**, **square**, **square-check**, **square-check-big**, **square-pen**, **square-terminal**, **square-kanban**, **triangle-alert**, **shield**, **target**, circle-x, circle-plus, circle-minus, circle-question-mark, circle-dot, circle-stop, circle-play, circle-user, circle-arrow-right, circle-ellipsis, square-x, square-plus, square-minus, square-dashed, square-code, square-play, square-arrow-out-up-right, octagon-alert, triangle, hexagon, diamond, badge, badge-check, shield-check, shield-alert, shield-x, shield-off, crosshair
 
 ## Files, folders, documents
 

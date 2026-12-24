@@ -2,6 +2,7 @@
 
 What was decided and why, newest first.
 
+- **Pure shapes are pure, and our form is `squircle`.** `circle`, `square` and their dashed versions show exactly what they are called, `squircle` and `squircle-dashed` show our curve. Why: a dashed form of ours next to a true circle looked like a mistake. In a row of states (not started, in progress, done) products use `squircle-dashed`, `squircle` and `circle-check`: they share one outline
 - **`circle` is a true circle and `square` an even square.** The only exception to the one curve. Why: they are named after the shape, and drawn our way the two were hard to tell apart when filled
 - **Square frames stand at 1.5 to 22.5.** Why: at 2 to 22 every side fell between two pixels at 16 and turned into two grey rows
 - **The logo of github is not part of the set.** Why: it belongs to someone else, products use it as it is

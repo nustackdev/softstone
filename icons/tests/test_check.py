@@ -106,8 +106,8 @@ def test_a_true_circle_is_for_the_icon_that_asks_for_it(monkeypatch):
     assert 'curve' in rules(monkeypatch, Foreign(circular), allowed=reason)
 
 
-def test_only_the_icon_circle_has_a_true_circle():
-    assert [name for name in library.names() if 'circle' in library.load(name).allowed] == ['circle']
+def test_only_two_icons_have_a_true_circle():
+    assert [name for name in library.names() if 'circle' in library.load(name).allowed] == ['circle', 'circle-dashed']
 
 
 def test_an_icon_that_cannot_be_read_is_named_not_thrown():

@@ -75,7 +75,7 @@ Everything stays inside 1 to 23. Fill the keyline: too small is the most common 
 
 Every bend is |x|^3 + |y|^3 = r^3, large or small, stretched or laid into a slant. No circles, no second curve, no handles of your own. The pen knows nothing else and the check looks at every bend.
 
-**The exception: an icon that is nothing but a shape** and is named after it. `circle` is a true circle, `square` has four equal firm corners. It says what it is, so it has to be it. The same goes for `triangle`, `diamond` and `hexagon`: all corners alike. As soon as something stands in it or breaks it (`circle-check`, `square-pen`, `circle-dashed`), it is one of ours again, with our curve and our bend.
+**The exception: an icon that is nothing but a shape** and is named after it shows that shape: `circle` and `circle-dashed` are true circles, `square` and `square-dashed` have four equal firm corners, `triangle`, `diamond` and `hexagon` have all corners alike. `squircle` and `squircle-dashed` are our own round form: the plainest thing our curve can draw. As soon as something stands in a shape or breaks it (`circle-check`, `info`, `square-pen`), it is one of ours again, with our curve and our bend.
 
 **Round forms** are four bends with nothing between them: `round_form(x, y, h, v)`. In a thin line and with equal sides they soon read as a tile, so give them what nupen gives its o, 0 and a:
 

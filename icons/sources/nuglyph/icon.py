@@ -42,19 +42,20 @@ class body(Part):
 
 
 class disc(body):
-    """a true circle, for the icon `circle` and nothing else: what is round is `round_form`. The check refuses it unless
-    the file of the icon says ALLOWED = {'circle': the reason}. That is why it is not in parts.py"""
+    """a true circle, for the icons `circle` and `circle-dashed` and nothing else: what is round is `round_form`. The
+    check refuses it unless the file of the icon says ALLOWED = {'circle': the reason}. So it is not in parts.py.
+    hollow=True: it stays a ring when filled, 2.8 thick and heavier to the inside, like the lines of a sign"""
 
-    def __init__(self, x, y, r):
+    def __init__(self, x, y, r, hollow=False):
         super().__init__(round_form(x, y, r))
-        self.circle = x, y, r
+        self.circle, self.hollow = (x, y, r), hollow
 
     def solid(self):
-        return true_circle(*self.circle)
+        return self.ring(SIGN) if self.hollow else true_circle(*self.circle)
 
-    def ring(self):
+    def ring(self, w=LINE):
         x, y, r = self.circle
-        return cut(self.solid(), true_circle(x, y, r - LINE))
+        return cut(true_circle(x, y, r), true_circle(x, y, r - w))
 
 
 class line(Part):

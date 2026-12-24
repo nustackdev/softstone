@@ -175,7 +175,7 @@ def laws():
     tight = draw(parts.page(), *(line((7.2, y), (16.8, y)) for y in (11.7, 14.3, 16.9, 19.5)))
     rows16 = '<div class="small">' + ''.join(ic(n) for n in ('search', 'house', 'folder', 'file-text', 'calendar', 'bell', 'users', 'lock')) + '</div>'
     r = [
-        ('One curve', 'Every bend is the cubic superellipse, large or small, stretched or laid into a slant. No circles, no second curve. Only an icon that is nothing but a shape shows it plainly: circle is a circle, square is a square.', 'One curve makes one family, with nupen and nubend.', 'code',
+        ('One curve', 'Every bend is the cubic superellipse, large or small, stretched or laid into a slant. No circles, no second curve. Only an icon that is nothing but a shape shows it plainly: circle is a circle, square is a square. Our own form has its own name, squircle.', 'One curve makes one family, with nupen and nubend.', 'code',
          yes_no(pic('<circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/>'), pic(fill(draw(parts.circle())))), ),
         ('A bend needs firm corners', 'A form gets its big bend in one place, or in a matching pair. The other corners stay firm. Only round things, like a head or a clock, bend all the way round.', 'Bend all four and the form rolls away. The firm ones keep it in place.', 'review',
          yes_no(pic(fill(draw(body(box(1.5, 4, 22.5, 22.5, 8)), line((7, 2), (7, 5), ink=True), line((17, 2), (17, 5), ink=True), line((1.5, 9.6), (22.5, 9.6))))), ic('calendar'))),

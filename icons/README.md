@@ -71,7 +71,7 @@ To understand the design, read in this order:
 
 ## Status
 
-60 icons are approved and locked. The first 20 are the measure for all others. Next:
+63 icons are approved and locked. The first 20 are the measure for all others. Next:
 
 - The other icons that the code of nustack uses today, batches 2 to 4
 - A package for the products

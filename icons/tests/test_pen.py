@@ -5,7 +5,7 @@ import pytest
 
 from nuglyph import pen
 from nuglyph.check import ours, shape
-from nuglyph.icon import Icon, body, dot, hole, line, opening, over, seam
+from nuglyph.icon import Icon, body, disc, dot, hole, line, opening, over, seam
 from nuglyph.pen import HANDLE, LINE, SIGN, box, contours, outline, path_data, raw, round_form, soften
 
 
@@ -95,6 +95,13 @@ def test_seam_is_for_filled_and_opening_for_outlined():
     opened = [ink(Icon(SQUARE, opening(box(8, 18, 16, 24, 0))), f).area for f in (False, True)]
     assert seamed[0] == plain[0] and seamed[1] < plain[1]
     assert opened[0] < plain[0] and opened[1] == plain[1]
+
+
+def test_a_hollow_disc_gets_heavier_to_the_inside_only():
+    outlined, filled = (ink(Icon(disc(12, 12, 10, hollow=True), sign=True), f) for f in (False, True))
+    assert outlined.bounds == pytest.approx(filled.bounds, abs=.01)
+    assert outlined.area == pytest.approx(math.pi * (10 ** 2 - (10 - LINE) ** 2), rel=.01)
+    assert filled.area == pytest.approx(math.pi * (10 ** 2 - (10 - SIGN) ** 2), rel=.01)
 
 
 def test_what_lies_on_top_keeps_white_around_it():
