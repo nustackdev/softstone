@@ -26,7 +26,8 @@ FONTS = {name: TTFont(path) for name, path in (FACES | COUNTEREXAMPLES).items()}
 FONT = FONTS[NUPEN]
 CHARACTERS = FONT.getBestCmap()
 
-STEM, BEND, TAIL, SLANT = '#4b8eff', '#b65fff', '#f63fc2', '#8273ff'
+STEM, BEND, TAIL, SLANT = '#4680f1', '#9464ee', '#da4391', '#c24fc3'  # step 5 of cobalt, violet, pink, magenta
+WORDS = {STEM: '#6a9df8', BEND: '#a888f3', TAIL: '#e671a7', SLANT: '#d376d2'}  # step 4, for words on the dark ground
 DOT = TAIL
 GROUND, INK, DIM = '#0f1826', '#eef2f7', '#33415a'
 
