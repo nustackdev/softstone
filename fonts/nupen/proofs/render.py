@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'proofs/out'
 SMALL = 'abcdefghijklmnopqrstuvwxyz'
 CAPITALS = SMALL.upper()
-PLAIN, BLUE, VIOLET, PINK, QUIET = '#eef2f7', '#4b8eff', '#b65fff', '#f63fc2', '#a9b5c7'
+PLAIN, COBALT, VIOLET, PINK, QUIET = '#eef2f7', '#6a9df8', '#a888f3', '#e671a7', '#a9b5c7'
 
 STYLE = f"""
 * {{ margin: 0; box-sizing: border-box }}
@@ -78,7 +78,7 @@ def figures_and_signs():
     """Do figures and signs stay quiet next to letters, and is every dot the same?"""
     rows = [
         (170, PLAIN, ['0123456789']),
-        (104, BLUE, ['. , : ; … · • ! ? ¡ ¿ & @', '( ) [ ] { } / \\ | - – — _ *',
+        (104, COBALT, ['. , : ; … · • ! ? ¡ ¿ & @', '( ) [ ] { } / \\ | - – — _ *',
                      '“ ” ‘ ’ " \' „ ‚ « » ‹ › # %']),
         (104, VIOLET, ['+ − × ÷ = ± ≠ ≈ < > ≤ ≥', '√ ∑ ∞ π µ ¬ ‰ ¹ ² ³ ½ ¼ ¾',
                        '$ € £ ¥ ¢ ₹ ₿ ^ ~ ` ° ′ ″', '§ ¶ † ‡ © ® ™ № ª º']),

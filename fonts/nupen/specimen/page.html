@@ -11,6 +11,7 @@
   --ground: #0f1826; --raise: #162133; --line: #25324a;
   --ink: #eef2f7; --quiet: #a9b5c7; --faint: #8b99b0;
   --stem: {{STEM}}; --bend: {{BEND}}; --tail: {{TAIL}}; --slant: {{SLANT}};
+  --stem-word: {{STEM_WORD}}; --bend-word: {{BEND_WORD}}; --tail-word: {{TAIL_WORD}}; --slant-word: {{SLANT_WORD}};
   --weight: 700;
   --pad: clamp(20px, 5vw, 80px); --gap: clamp(28px, 4vw, 64px); --wide-gap: clamp(28px, 5vw, 90px);
 }
@@ -78,7 +79,7 @@ header .lead { margin-top: 56px; }
 .gaps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; }
 .gaps figure, .kerns figure { max-width: 210px; }
 .gaps svg, .kerns svg { height: auto; }
-.gaps b { font: 700 30px/1 nupen; color: var(--tail); display: block; margin-bottom: 4px; }
+.gaps b { font: 700 30px/1 nupen; color: var(--tail-word); display: block; margin-bottom: 4px; }
 .kerns { display: grid; gap: 34px; }
 .kerns .pair .no path { fill: var(--ink); }
 .sides { list-style: none; padding: 0; display: grid; gap: 16px; }
@@ -100,7 +101,7 @@ header .lead { margin-top: 56px; }
 
 .names { margin-top: 44px; font: var(--weight) clamp(48px, 8.6vw, 132px)/1.22 nupen; display: grid; grid-template-columns: repeat(2, auto); justify-content: start; column-gap: .7em; }
 .headline { font: var(--weight) clamp(40px, 6.6vw, 100px)/1.08 nupen; margin-top: 90px; text-wrap: balance; }
-.headline span { color: var(--slant); display: block; }
+.headline span { color: var(--slant-word); display: block; }
 .sizes { margin-top: 80px; display: grid; gap: 14px; }
 .sizes p { font-family: nupen; font-weight: var(--weight); line-height: 1.35; }
 .try { margin-top: 80px; }
@@ -184,8 +185,8 @@ footer { padding: 120px var(--pad) 60px; color: var(--faint); font-size: 15px; m
 <h2>Warm and reliable</h2>
 <p class="lead">Always both. It should feel like a calm friend who quietly does great work. Get softer everywhere, and the reliable half is gone.</p>
 <div class="voice">
-<div><h3 style="color:var(--bend)">Warm</h3><p>comes from the bend: wide, full, never pointed.</p></div>
-<div><h3 style="color:var(--stem)">Reliable</h3><p>comes from what stands still: straight stems, flat feet, small firm corners, even weight.</p></div>
+<div><h3 style="color:var(--bend-word)">Warm</h3><p>comes from the bend: wide, full, never pointed.</p></div>
+<div><h3 style="color:var(--stem-word)">Reliable</h3><p>comes from what stands still: straight stems, flat feet, small firm corners, even weight.</p></div>
 </div>
 <div class="not">
 <figure class="off"><p style="font-family:pointed">human</p><figcaption>Too pointed. The shoulders slope away.</figcaption></figure>

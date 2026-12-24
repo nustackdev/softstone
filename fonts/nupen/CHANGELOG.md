@@ -10,6 +10,7 @@ Four more weights: Regular 400, Medium 500, SemiBold 600 and Black 900, each wit
 - White and kerning follow the weight. The heights and the line are the same in all five
 - Regular and Bold are linked as one family. The others have a family of their own for older programs, and belong to nupen in those that know more than four styles
 - The specimen shows the family and has a switch for the weight
+- The specimen and the pictures use the marketing colors of nustack
 - Until the release the files of the new weights say 0.100 too
 
 ## 0.100

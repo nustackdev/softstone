@@ -22,6 +22,7 @@ from drawing import (
     STEM,
     TAIL,
     UNIT,
+    WORDS,
     gap,
     letters,
     only,
@@ -282,7 +283,7 @@ def switch():
 
 
 def article(name, colour, text, uses, picture):
-    return (f'<article>{picture}<h3 style="color:{colour}">{name}</h3><p>{text}</p>'
+    return (f'<article>{picture}<h3 style="color:{WORDS.get(colour, colour)}">{name}</h3><p>{text}</p>'
             f'<p class="uses">{uses}</p></article>')
 
 
@@ -292,6 +293,7 @@ def page():
                          for w in WEIGHTS)
         + ''.join(face(name, COUNTEREXAMPLES[name], 'otf') for name in ('pointed', 'soft')),
         'STEM': STEM, 'BEND': BEND, 'TAIL': TAIL, 'SLANT': SLANT,
+        'STEM_WORD': WORDS[STEM], 'BEND_WORD': WORDS[BEND], 'TAIL_WORD': WORDS[TAIL], 'SLANT_WORD': WORDS[SLANT],
         'FAMILY': family(), 'SWITCH': switch(),
         'COUNT': str(len(CHARACTERS)),
         'VERSION': FONT['name'].getDebugName(5).removeprefix('Version '),
