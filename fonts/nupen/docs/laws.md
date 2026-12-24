@@ -28,6 +28,23 @@ Sizes are for Bold, in units of 1/72 of the x-height. The stem is 18.6, in capit
 11. **Strokes thin into a joint, down to about 80%.** Along the rest they keep their weight. Why: without it ink piles up, with too much of it the letter starves
 12. **Slants agree.** k v w x z are about 16 to 18 thick, a little lighter than a stem. Why: in one word they stand next to each other
 
+### In the other weights
+
+Bold is held to these numbers. Lighter and heavier, the reasons stay and the shares move:
+
+| | stem | level stroke | bar in e, of a stem | fattest spot | thinnest joint |
+|---|---|---|---|---|---|
+| Regular | 12.6 | 11.4, or 90% | 76% | 1.43, w | 75%, M |
+| Medium | 14.6 | 13, or 89% | 74% | 1.40, w | 75%, M |
+| SemiBold | 16.6 | 14.6, or 88% | 72% | 1.39, w | 77%, M |
+| Bold | 18.6 | 16.2, or 87% | 71% | 1.38, w | 79%, A 8 M |
+| Black | 24.6 | 20, or 81% | 60% | 1.32, K | 61%, A |
+
+- **Light:** the same joint weighs more against a thin stem. In units it is smaller than in Bold
+- **Black:** level strokes grow less than stems. Why: the x-height stays, and with three full strokes in it the white of e, a, s, B and 8 would close
+
+`tests/test_outlines.py` holds each weight to limits near these numbers.
+
 ## Proportion
 
 13. **Open mouths.** c, e and s stay clearly open. Why: that keeps them readable when small

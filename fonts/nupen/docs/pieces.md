@@ -17,6 +17,16 @@ All sizes are for Bold, in units of 1/72 of the x-height.
 | **Dot** | four bends and nothing else | 19.7 wide; 20.2 in . : ! ? | i j |
 | **Small corner** | rounds every end and inside angle | 8.6 at an end, 4.8 inside | every letter |
 
+The other weights use the same six. The strokes change, and with them the widths, a little:
+
+| | stem | level stroke | corner at an end | corner inside | n wide | o wide |
+|---|---|---|---|---|---|---|
+| Regular | 12.6 | 11.4 | 5.8 | 4.4 | 60.3 | 66 |
+| Medium | 14.6 | 13 | 6.7 | 4.5 | 61.7 | 67.3 |
+| SemiBold | 16.6 | 14.6 | 7.6 | 4.7 | 63.1 | 68.7 |
+| Bold | 18.6 | 16.2 | 8.6 | 4.8 | 64.5 | 70 |
+| Black | 24.6 | 20 | 11.3 | 5.7 | 70.5 | 76.5 |
+
 ## The bend
 
 The curve is |x|³ + |y|³ = 1, stretched to fit. It stays straight longer than a circle does, then turns. This makes the full shoulder.

@@ -14,8 +14,10 @@ from drawing import (
     DIM,
     DOT,
     FONT,
+    GROUND,
     HERE,
     INK,
+    NUPEN,
     SLANT,
     STEM,
     TAIL,
@@ -32,14 +34,14 @@ from drawing import (
 )
 
 from nupen import spacing
-from nupen.measures import BOLD, X_HEIGHT
+from nupen.measures import BOLD, WEIGHTS, X_HEIGHT
 
 SMALL = 'abcdefghijklmnopqrstuvwxyz'
 CAPITALS = SMALL.upper()
 
 
 # ---------- pictures
-def plain(text, font='nupen'):
+def plain(text, font=NUPEN):
     return letters([(c, [], INK, font) for c in text])
 
 
@@ -182,7 +184,7 @@ SIDES = [
     ('Bend', spacing.BEND, 'o, and a d on their left. Rounds away above and below, so it gets less.'),
     ('Open side', spacing.OPEN, 'e and s on their right. White flows out of the letter.'),
     ('Arm', spacing.ARM, 'r on its right, t and f on their left. Mostly white on that side already.'),
-    ('Slant', spacing.SLANT, 'v w x. The most white of all, above or below.'),
+    ('Slant', spacing.SLANT.bold, 'v w x. The most white of all, above or below.'),
 ]
 GAPS = [('nn', 'shoulder next to stem'), ('no', 'shoulder next to bend'), ('oo', 'bend next to bend')]
 
@@ -244,13 +246,12 @@ def character_set():
     for name, characters in SET:
         out += f'<h3>{name}</h3><div class="cells">'
         for c in characters:
-            left, right, advance = sides(c)
+            numbers = ';'.join(' '.join(f'{v * UNIT:.0f}' for v in sides(c, f'nupen-{w.name}')) for w in WEIGHTS)
             title = unicodedata.name(c).capitalize()
             if c in SMALL + CAPITALS:
                 title = title[:-1] + c
             out += (f'<label><input type="radio" name="character" value="{html.escape(c)}" aria-label="{title}" '
-                    f'data-code="U+{ord(c):04X}" data-white="{left * UNIT:.0f} {right * UNIT:.0f}" '
-                    f'data-width="{advance * UNIT:.0f}"'
+                    f'data-code="U+{ord(c):04X}" data-numbers="{numbers}"'
                     f'{" checked" if c == "a" else ""}><span aria-hidden="true">{html.escape(c)}</span></label>')
         out += '</div>'
     return out
@@ -261,8 +262,23 @@ def data(path):
     return b64encode(path.read_bytes()).decode()
 
 
-def face(family, path, kind):
-    return f'@font-face{{font-family:{family};src:url(data:font/{kind};base64,{data(path)})}}\n'
+def face(family, path, kind, weight=''):
+    weight = f'font-weight:{weight};' if weight else ''
+    return f'@font-face{{font-family:{family};{weight}src:url(data:font/{kind};base64,{data(path)})}}\n'
+
+
+def family():
+    """the name in every weight, and under it letters that show how a form changes from step to step"""
+    rows = ''.join(f'<li style="font-weight:{w.number}"><b>nuspace</b><span>{w.name} {w.number}</span></li>'
+                   for w in WEIGHTS)
+    steps = ''.join(f'<span style="font-weight:{w.number}">{html.escape(c)}</span>'
+                    for c in 'aegksR8&' for w in WEIGHTS)
+    return f'<ul class="family">{rows}</ul><div class="steps" aria-hidden="true">{steps}</div>'
+
+
+def switch():
+    return ''.join(f'<label style="font-weight:{w.number}"><input type="radio" name="weight" value="{w.number}"'
+                   f'{" checked" if w is BOLD else ""}><span>{w.name}</span></label>' for w in WEIGHTS)
 
 
 def article(name, colour, text, uses, picture):
@@ -272,9 +288,11 @@ def article(name, colour, text, uses, picture):
 
 def page():
     parts = {
-        'FACES': face('nupen', HERE.parent / 'fonts/woff2/nupen-Bold.woff2', 'woff2')
+        'FACES': ''.join(face('nupen', HERE.parent / f'fonts/woff2/nupen-{w.name}.woff2', 'woff2', w.number)
+                         for w in WEIGHTS)
         + ''.join(face(name, COUNTEREXAMPLES[name], 'otf') for name in ('pointed', 'soft')),
         'STEM': STEM, 'BEND': BEND, 'TAIL': TAIL, 'SLANT': SLANT,
+        'FAMILY': family(), 'SWITCH': switch(),
         'COUNT': str(len(CHARACTERS)),
         'VERSION': FONT['name'].getDebugName(5).removeprefix('Version '),
         'PIECES': ''.join(article(*piece) for piece in PIECES),
@@ -309,6 +327,7 @@ def docs():
     save([coloured(row, space=20, full_height=True) for row in ('abcdefghi', 'jklmnopqr', 'stuvwxyz')],
          folder / 'pieces.svg')
     save([white('nuspace')], folder / 'white.svg')
+    save([white('nuspace', font=f'nupen-{w.name}', colour=GROUND) for w in WEIGHTS], folder / 'family.svg')
 
 
 if __name__ == '__main__':

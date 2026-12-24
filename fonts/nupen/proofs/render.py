@@ -1,7 +1,15 @@
-"""Pictures to judge the font by: uv run python proofs/render.py [sheet ...]
+"""Pictures to judge the font by.
 
-Without names all sheets are made. They are set in Chrome from fonts/woff2, so they show what a reader gets, and land in
-proofs/out. Only the picture of the README is kept in the repo, as proofs/nupen.png. Build the fonts first."""
+    uv run python proofs/render.py [sheet ...]                   Bold, into proofs/out
+    uv run python proofs/render.py --weight Regular [sheet ...]  another weight, into proofs/out/Regular
+    uv run python proofs/render.py family                        all weights under each other, into proofs/out
+    uv run python proofs/render.py family --text "Bag 8&"        the same with a text of your own
+    uv run python proofs/render.py ... --to /tmp/mine            into another folder; not for the specimen
+
+Without names all sheets of one weight are made, for Bold the specimen too. They are set in Chrome from fonts/woff2, so
+they show what a reader gets: build the fonts first. Only the picture of the README is kept in the repo, as
+proofs/nupen.png."""
+import argparse
 import html
 import sys
 from base64 import b64encode
@@ -9,15 +17,15 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
+from nupen.measures import WEIGHTS
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'proofs/out'
-FONT = b64encode((ROOT / 'fonts/woff2/nupen-Bold.woff2').read_bytes()).decode()
 SMALL = 'abcdefghijklmnopqrstuvwxyz'
 CAPITALS = SMALL.upper()
 PLAIN, BLUE, VIOLET, PINK, QUIET = '#eef2f7', '#4b8eff', '#b65fff', '#f63fc2', '#a9b5c7'
 
 STYLE = f"""
-@font-face {{ font-family: nupen; src: url(data:font/woff2;base64,{FONT}) }}
 * {{ margin: 0; box-sizing: border-box }}
 body {{ background: #0f1826; color: {PLAIN}; font-family: nupen; padding: 48px 56px 64px }}
 p {{ line-height: 1.25; white-space: nowrap }}
@@ -118,21 +126,43 @@ def readme():
 SHEETS = {f.__name__: f for f in (letters, words, spacing, figures_and_signs, small_sizes, readme)}
 
 
+def family(text=None):
+    """Do the weights speak with one voice, and are the steps between them even? Large, in words and small, on dark and
+    on light."""
+    def weights(text, size):
+        return ''.join(f'<div style="font-family:nupen-{w.name}">{line(text, size)}</div>' for w in WEIGHTS)
+
+    if text:
+        large, middle, small = [text], text, text
+    else:
+        large = ['noaesgkm', 'HOSR028&']
+        middle, small = 'Make some games & 280 names', 'Some human makes games on a smoke machine & 280 HORSES'
+    sizes = weights(middle, 64) + weights(small, 20)
+    return ''.join(weights(t, 200) for t in large) + sizes + f'<div class="light">{sizes}</div>'
+
+
 # ---------- rendering
 def overflow(page):
     """how far the content runs over the right side: a sheet that cuts letters off proves nothing"""
     return page.evaluate('document.documentElement.scrollWidth - innerWidth')
 
 
-def render(browser, name):
+def face(name, weight):
+    """the woff2 of a weight as css, under this name"""
+    data = b64encode((ROOT / f'fonts/woff2/nupen-{weight}.woff2').read_bytes()).decode()
+    return f'@font-face {{ font-family: {name}; src: url(data:font/woff2;base64,{data}) }}'
+
+
+def render(browser, name, fonts, content, path):
     # Small sizes at one pixel to a point, as on a plain screen. The rest twice as fine.
     page = browser.new_page(viewport={'width': 1440, 'height': 400},
                             device_scale_factor=1 if name == 'small_sizes' else 2)
-    page.set_content(f'<style>{STYLE}</style>{SHEETS[name]()}')
+    page.set_content(f'<style>{fonts}{STYLE}</style>{content}')
     page.evaluate('document.fonts.ready')
-    path = ROOT / 'proofs/nupen.png' if name == 'readme' else OUT / f'{name}.png'
+    if overflow(page) > 0:  # a heavy weight needs a wider sheet
+        page.set_viewport_size({'width': 1440 + overflow(page) + 56, 'height': 400})
     page.screenshot(path=path, full_page=True)
-    print(path.relative_to(ROOT), f'runs over by {overflow(page)} px' if overflow(page) > 0 else '')
+    print(path)
     page.close()
 
 
@@ -143,27 +173,40 @@ def render_specimen(browser):
         page.on('pageerror', lambda error: print('error in the page:', error))
         page.goto(f'file://{ROOT}/specimen/index.html')
         page.evaluate('document.fonts.ready')
-        page.add_style_tag(content='nav, .shown { position: static !important }')
+        page.add_style_tag(content='nav, .shown, .switch { position: static !important }')
         for section in page.query_selector_all('header, section'):
             section.screenshot(path=OUT / f'specimen-{name}-{section.get_attribute("id")}.png')
         print(f'proofs/out/specimen-{name}-*.png', f'runs over by {overflow(page)} px' if overflow(page) > 0 else '')
         page.close()
 
 
-def main(names):
-    unknown = set(names) - {*SHEETS, 'specimen'}
+def main():
+    parser = argparse.ArgumentParser(description='Pictures to judge the font by.')
+    parser.add_argument('sheets', nargs='*', metavar='sheet', help=' '.join([*SHEETS, 'specimen', 'family']))
+    parser.add_argument('--weight', default='Bold', choices=[w.name for w in WEIGHTS])
+    parser.add_argument('--text', help='what the sheet family shows')
+    parser.add_argument('--to', type=Path, metavar='folder', help='where the pictures go instead of proofs/out')
+    chosen = parser.parse_args()
+    names, bold = chosen.sheets, chosen.weight == 'Bold'
+    unknown = set(names) - {*SHEETS, 'specimen', 'family'}
     if unknown:
-        sys.exit(f'no sheet {", ".join(unknown)}. There are: {", ".join([*SHEETS, "specimen"])}')
-    OUT.mkdir(exist_ok=True)
+        sys.exit(f'no sheet {", ".join(unknown)}. There are: {", ".join([*SHEETS, "specimen", "family"])}')
+    out = chosen.to or (OUT if bold else OUT / chosen.weight)
+    out.mkdir(parents=True, exist_ok=True)
+    fonts = face('nupen', chosen.weight)
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(channel='chrome')
         for name in names or SHEETS:
             if name in SHEETS:
-                render(browser, name)
-        if not names or 'specimen' in names:
+                kept = name == 'readme' and bold and not chosen.to
+                render(browser, name, fonts, SHEETS[name](), ROOT / 'proofs/nupen.png' if kept else out / f'{name}.png')
+        if 'family' in names:
+            render(browser, 'family', ''.join(face(f'nupen-{w.name}', w.name) for w in WEIGHTS),
+                   family(chosen.text), (chosen.to or OUT) / 'family.png')
+        if bold and not names and not chosen.to or 'specimen' in names:
             render_specimen(browser)
         browser.close()
 
 
 if __name__ == '__main__':
-    main(sys.argv[1:])
+    main()

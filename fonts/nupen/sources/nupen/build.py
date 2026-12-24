@@ -1,11 +1,13 @@
 """Draws the fonts and writes them to fonts/otf, fonts/ttf and fonts/woff2.
 
-    uv run python -m nupen.build            every weight that is drawn
-    uv run python -m nupen.build Medium     the named weights, drawn or not
+    uv run python -m nupen.build                       all five weights
+    uv run python -m nupen.build Regular Black         only the named ones
+    uv run python -m nupen.build --to /tmp/n Regular   the same into another folder
 
 The otf holds the curves as they were drawn, rounded to font units. The ttf is made from the rounded otf outlines, the
 woff2 is the ttf, compressed. The same sources give the same bytes, so a font only changes when the design or VERSION
 does."""
+import argparse
 import calendar
 import math
 import sys
@@ -43,8 +45,6 @@ EM = 1000
 U = 7.2  # font units in one unit of the drawing
 # One line is 1.18 em. Another value moves every text in its box, so change it only when that is approved.
 ASCENT, DESCENT = 930, -250
-# The line under a text has the height and weight of _. The line through it crosses the middle of the small letters.
-LINE_TOP, LINE = -86, 101
 # Raised and lowered text, for programs that scale it: size and height are those of ² next to 2.
 SMALL, RAISED, LOWERED = 600, 331, 140
 # How far a curve of the ttf may leave the drawn one, in font units. Rounding to whole units comes on top, so the real
@@ -88,11 +88,11 @@ def draw(w):
     """every glyph of a weight in font units: {name: (outline as a RecordingPen, advance)}"""
     white = {glyph_name(ch): both for ch, both in sides().items()}
     drawings = {glyph_name(ch): drawing for ch, drawing in GLYPHS.items()}
-    out = {'space': (RecordingPen(), round(spacing.WORD * w.white * U))}
+    out = {'space': (RecordingPen(), round(spacing.WORD * w.word_white * U))}
     for name, drawing in [('.notdef', notdef), *drawings.items()]:
         outline, width = drawing(w)
         outline.path.simplify(fix_winding=True, clockwise=False)
-        left, right = (v * w.white for v in white.get(name, (spacing.CAP_STEM, spacing.CAP_STEM)))
+        left, right = (w.share_of(w.white, v) for v in white.get(name, (spacing.CAP_STEM, spacing.CAP_STEM)))
         record = RecordingPen()
         outline.path.draw(TransformPen(RoundingPen(record), (U, 0, 0, U, left * U, 0)))
         out[name] = without_crumbs(record), round((left + width + right) * U)
@@ -156,7 +156,7 @@ def pairs(w):
             if unknown:
                 raise ValueError(f'KERN in {module.__name__} names glyphs nobody draws: {" ".join(unknown)}')
             for pair in ((glyph_name(a), glyph_name(b)) for a in lefts.split() for b in rights.split()):
-                out.setdefault(pair, round(value * w.kerning * U))
+                out.setdefault(pair, round(w.share_of(w.kerning, value) * U))
     return {pair: value for pair, value in out.items() if value}
 
 
@@ -232,6 +232,10 @@ def font(w, truetype=False):
     fb.setupHorizontalHeader(ascent=ASCENT, descent=DESCENT, lineGap=0)
     fb.setupNameTable(names(w), mac=False)
 
+    # The line under a text has the height and weight of _. The line through it crosses the middle of the small letters.
+    line_bottom, line_top = (round(y * U) for y in signs.underline(w))
+    line = line_top - line_bottom
+
     bold = w.name == 'Bold'
     panose = Panose()
     panose.bFamilyType, panose.bSerifStyle, panose.bWeight = 2, 11, w.number // 100 + 1  # text, sans serif, weight
@@ -244,10 +248,10 @@ def font(w, truetype=False):
         panose=panose,
         sTypoAscender=ASCENT, sTypoDescender=DESCENT, sTypoLineGap=0, usWinAscent=ASCENT, usWinDescent=-DESCENT,
         sxHeight=round(X_HEIGHT * U), sCapHeight=round(CAP_HEIGHT * U),
-        yStrikeoutSize=LINE, yStrikeoutPosition=round((X_HEIGHT * U + LINE) / 2),
+        yStrikeoutSize=line, yStrikeoutPosition=round((X_HEIGHT * U + line) / 2),
         ySubscriptXSize=SMALL, ySubscriptYSize=SMALL, ySubscriptYOffset=LOWERED,
         ySuperscriptXSize=SMALL, ySuperscriptYSize=SMALL, ySuperscriptYOffset=RAISED)
-    fb.setupPost(underlinePosition=LINE_TOP, underlineThickness=LINE)
+    fb.setupPost(underlinePosition=line_top, underlineThickness=line)
     out = fb.font
     # What the font says it can write. Windows wants a code page to use it for latin text, and π and μ are not greek.
     os2 = out['OS/2']
@@ -292,15 +296,18 @@ def write(w, folder=OUT):
     return files
 
 
-def main(chosen):
-    unknown = set(chosen) - {w.name for w in WEIGHTS}
+def main():
+    parser = argparse.ArgumentParser(description='Draws the fonts.')
+    parser.add_argument('weights', nargs='*', metavar='weight', help=' '.join(w.name for w in WEIGHTS))
+    parser.add_argument('--to', type=Path, help='another folder than fonts/')
+    chosen = parser.parse_args()
+    unknown = set(chosen.weights) - {w.name for w in WEIGHTS}
     if unknown:
         sys.exit(f'no weight {" ".join(sorted(unknown))}, there are {" ".join(w.name for w in WEIGHTS)}')
-    for w in WEIGHTS:
-        if w.name in chosen or not chosen and w.drawn:
-            for file in write(w):
-                print(f'{file.relative_to(OUT.parent)}  {file.stat().st_size / 1000:.1f} kB')
+    for w in [w for w in WEIGHTS if w.name in chosen.weights or not chosen.weights]:
+        for file in write(w, chosen.to or OUT):
+            print(f'{file if chosen.to else file.relative_to(OUT.parent)}  {file.stat().st_size / 1000:.1f} kB')
 
 
 if __name__ == '__main__':
-    main(sys.argv[1:])
+    main()

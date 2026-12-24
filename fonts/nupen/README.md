@@ -4,15 +4,24 @@ The typeface of nustack. A few pieces, a few laws, and every letter composed fro
 
 ![nupen, all letters, the figures and some signs](proofs/nupen.png)
 
+![the word nuspace in the five weights, from Regular to Black](docs/family.svg)
+
 It is made for names and headlines. From about 20 px up it is at home. For long text and small interface labels take another face.
 
 ## Use it
 
-**On a computer:** install [`fonts/otf/nupen-Bold.otf`](fonts/otf/nupen-Bold.otf). If a program does not take otf, use the file in `fonts/ttf`.
+**On a computer:** install the files in [`fonts/otf`](fonts/otf). If a program does not take otf, use those in [`fonts/ttf`](fonts/ttf). Regular and Bold are linked, so the B button of a program turns one into the other. Some programs list Medium, SemiBold and Black as families of their own, like `nupen Medium`.
 
-**On the web:** copy [`fonts/woff2/nupen-Bold.woff2`](fonts/woff2/nupen-Bold.woff2) next to your css.
+**On the web:** copy the weights you use from [`fonts/woff2`](fonts/woff2) next to your css. Each one is about 13 kB and gets its own `@font-face` with its own `font-weight`.
 
 ```css
+@font-face {
+  font-family: nupen;
+  src: url(nupen-Regular.woff2) format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
 @font-face {
   font-family: nupen;
   src: url(nupen-Bold.woff2) format('woff2');
@@ -38,7 +47,17 @@ a {
 
 ## What is in it
 
-One weight, Bold, with 178 characters:
+Five weights with the same 178 characters and the same heights:
+
+| Weight | `font-weight` | File | How it was made |
+|---|---|---|---|
+| Regular | 400 | `nupen-Regular` | drawn |
+| Medium | 500 | `nupen-Medium` | calculated between Regular and Bold |
+| SemiBold | 600 | `nupen-SemiBold` | calculated between Regular and Bold |
+| Bold | 700 | `nupen-Bold` | drawn; the measure for all others |
+| Black | 900 | `nupen-Black` | drawn |
+
+There is no 800. A browser that is asked for it takes Black.
 
 | | |
 |---|---|
@@ -49,20 +68,20 @@ One weight, Bold, with 178 characters:
 | Money | $ € £ ¥ ¢ ₹ ₿ |
 | Interface | ← ↑ → ↓ ↗ ↵ ✓ ✕ ● ○ ■ □ ▲ ★ ⌘ ⌥ ⇧ and more |
 
-The whole list is in [docs/glyphs.md](docs/glyphs.md). To see it, and to type with it, download [specimen/index.html](specimen/index.html) and open it in a browser. It is one file and works offline.
+The whole list is in [docs/glyphs.md](docs/glyphs.md). To see it, and to type with it in every weight, download [specimen/index.html](specimen/index.html) and open it in a browser. It is one file and works offline.
 
 ## Build and test
 
 The letters are drawn in Python. You need [uv](https://docs.astral.sh/uv/). Run the commands in this folder, `nupen/`.
 
 ```sh
-uv run python -m nupen.build           # fonts/otf, fonts/ttf, fonts/woff2
+uv run python -m nupen.build           # all weights: fonts/otf, fonts/ttf, fonts/woff2
 uv run pytest -q tests                 # nothing approved has moved, the files are current
 uv run python specimen/build.py        # specimen/index.html and the pictures of the docs
 uv run python proofs/render.py         # pictures to judge by, in proofs/out; needs Chrome
 ```
 
-The approved glyphs are locked: a test fails when a point, a width or a kerning pair moves. How to change one is in [CONTRIBUTING.md](CONTRIBUTING.md).
+All five weights are approved and locked: a test fails when a point, a width or a kerning pair moves. How to change one is in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Where things are
 
@@ -86,10 +105,9 @@ To understand the design, read in this order:
 
 ## Status
 
-Bold is finished. Next:
+All five weights are complete, approved and locked. Next:
 
-- Lighter and heavier weights, each drawn and judged like Bold
-- A variable font from them
+- A variable font. Many outlines have a different number of points from weight to weight, so they have to be matched first
 - Letters with accents
 - Figures of equal width, for tables
 - A higher hyphen in front of >, so that `->` makes a straight arrow

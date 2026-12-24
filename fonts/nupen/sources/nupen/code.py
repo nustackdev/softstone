@@ -1,7 +1,7 @@
 """Signs for code and text. Everything comes from pieces that are already there: bars and quotes, the bend, the ends of
-v and x. Lines of code are 15.4 thick, signs next to brackets 16.2 to 16.8, the small raised ones 11 to 14."""
+v and x. In Bold, lines of code are 15.4 thick, signs next to brackets 16.2 to 16.8, the small raised ones 11 to 14."""
 from .capitals import N
-from .measures import ASCENDER, CAP_HEIGHT, OVERSHOOT, X_HEIGHT
+from .measures import ASCENDER, CAP_HEIGHT, OVERSHOOT, X_HEIGHT, Ends
 from .pen import Outline, flipped, glyph, mirrored
 from .pieces import arm_end, bowl, box, open_round, ring, stroke
 from .signs import (
@@ -9,8 +9,8 @@ from .signs import (
     BRACKET_TOP,
     MATHS_MIDDLE,
     QUOTE,
-    QUOTE_STEP,
-    QUOTE_WIDTH,
+    by_small_bar,
+    by_small_stem,
     comma_shape,
     crossings,
     edges,
@@ -19,6 +19,8 @@ from .signs import (
     level_bar,
     placed,
     question,
+    quote_step,
+    quote_width,
     slash,
 )
 
@@ -26,7 +28,7 @@ RAISED_TOP = CAP_HEIGHT + OVERSHOOT  # where the raised signs end
 
 
 # ---------- open angles
-def angle(width, height, thickness, corner=6.2):
+def angle(width, height, thickness, corner):
     """An open angle with its point on the left, its middle at y = 0. The ends are cut square, like those of the arrow.
 
     The blunt point and the square ends change the size, so the line is corrected until the angle fits."""
@@ -40,33 +42,35 @@ def angle(width, height, thickness, corner=6.2):
     return outline.shift(-left)
 
 
-def small_angle():
+def small_angle(w):
     """one half of a guillemet, in the middle of the small letters"""
-    return angle(32, 51, 14.4, 5.8).shift(0, X_HEIGHT / 2)
+    return angle(w.by_width(32), 51, w.by_bar(14.4), w.by_bar(5.8)).shift(0, X_HEIGHT / 2)
 
 
 @glyph_pair('<', '>')
 def less(w):
-    return angle(55, 62, 15.4).shift(0, MATHS_MIDDLE), 55
+    width = w.by_width(55)
+    return angle(width, 62, w.by_bar(15.4), w.by_bar(6.2)).shift(0, MATHS_MIDDLE), width
 
 
 @glyph_pair('‹', '›')
 def guilsinglleft(w):
-    return small_angle(), 32
+    return small_angle(w), w.by_width(32)
 
 
 @glyph_pair('«', '»')
 def guillemotleft(w):
-    step = 30.5
-    return small_angle().add(small_angle().shift(step)), step + 32
+    step = w.at(30.5, regular=26.5, black=35)
+    return small_angle(w).add(small_angle(w).shift(step)), step + w.by_width(32)
 
 
 @glyph('^')
 def asciicircum(w):
     """v turned, small, up where the capitals end: level feet, blunt top"""
-    width, foot = 56, 18
-    half = [(foot, 56, 6.4), (0, 56, 6.4), (width / 2 - 6.4, RAISED_TOP, 6)]
-    return Outline([*half, *mirrored(half, width), (width / 2, RAISED_TOP - 16.5, 3.2)]), width
+    width, foot, end = w.at(56, regular=52, black=65), w.at(18, regular=12.4, black=22.6), w.by_stem(6.4)
+    half = [(foot, 56, end), (0, 56, end), (width / 2 - end, RAISED_TOP, w.by_stem(6))]
+    inner = RAISED_TOP - w.at(16.5, regular=11.5, black=20.5)
+    return Outline([*half, *mirrored(half, width), (width / 2, inner, w.by_inner_corner(3.2))]), width
 
 
 # ---------- lines
@@ -78,52 +82,62 @@ def backslash(w):
 
 @glyph('|')
 def bar(w):
-    return Outline(box(0, BRACKET_BOTTOM, 16.2, BRACKET_TOP, 7)), 16.2
+    stem = w.by_stem(16.2)
+    return Outline(box(0, BRACKET_BOTTOM, stem, BRACKET_TOP, w.by_stem(7))), stem
 
 
 @glyph('~')
 def asciitilde(w):
     """One bend up, and the same bend turned. It stays wide, then turns; the arms lean outward, their ends are flat and
     square to the stroke."""
-    width = 69
-    half = [(0, -12.4, 0), (9, 6.6, (13, 13)), (25, 6.6, (8, 16))]
+    width, end = w.by_width(69), w.by_bar(5.6)
+    foot, top = w.at(12.4, regular=12, black=14.6), w.at(6.6, regular=6.6, black=7.6)
+    half = [(0, -foot, 0), (w.by_width(9), top, (13, 13)), (w.by_width(25), top, (8, 16))]
     other_half = [(width - x, -y, flipped(corner)) for x, y, corner in half[::-1]]
-    return placed(Outline(stroke(half + other_half, [15.2] * 5, (5.6, 5.6), (5.6, 5.6))), MATHS_MIDDLE)
+    thickness = w.at(15.2, regular=10.8, black=18)
+    outline = Outline(stroke(half + other_half, [thickness] * 5, (end, end), (end, end)))
+    return placed(outline, MATHS_MIDDLE)
 
 
 @glyph('`')
 def grave(w):
-    return Outline([(0, ASCENDER, 7), (19.5, ASCENDER, 7.2), (32, 77, 5.8), (17.8, 77, 5.8)]), 32
+    lean, end = 17.8, w.by_stem(5.8)
+    width = lean + w.by_stem(14.2)
+    return Outline([(0, ASCENDER, w.by_stem(7)), (w.at(19.5, regular=13.2, black=25), ASCENDER, w.by_stem(7.2)),
+                    (width, 77, end), (lean, 77, end)]), width
 
 
 # ---------- primes: the wedge of the straight quote, leaning
-PRIME_WIDTH = 25.4
+def prime_width(w):
+    return 9.2 + w.by_stem(16.2)
 
 
-def prime(x):
-    return [(x, 70, 5.2), (x + 9.2, ASCENDER, 6.6), (x + PRIME_WIDTH, ASCENDER, 6.6), (x + 11.6, 70, 5.2)]
+def prime(w, x=0):
+    foot, top = w.by_stem(5.2), w.by_stem(6.6)
+    return [(x, 70, foot), (x + 9.2, ASCENDER, top), (x + prime_width(w), ASCENDER, top),
+            (x + w.by_stem(11.6), 70, foot)]
 
 
 @glyph('′')
 def minute(w):
-    return Outline(prime(0)), PRIME_WIDTH
+    return Outline(prime(w)), prime_width(w)
 
 
 @glyph('″')
 def second(w):
-    step = 25.5
-    return Outline(prime(0), prime(step)), step + PRIME_WIDTH
+    step = w.at(25.5, regular=20.5, black=31.5)
+    return Outline(prime(w), prime(w, step)), step + prime_width(w)
 
 
 # ---------- quotes on the line, turned ! and ?
 @glyph('‚')
 def quotesinglbase(w):
-    return Outline(comma_shape(0, 0, QUOTE)), QUOTE_WIDTH
+    return Outline(comma_shape(w, 0, 0, QUOTE)), quote_width(w)
 
 
 @glyph('„')
 def quotedblbase(w):
-    return Outline(comma_shape(0, 0, QUOTE), comma_shape(QUOTE_STEP, 0, QUOTE)), QUOTE_STEP + QUOTE_WIDTH
+    return Outline(comma_shape(w, 0, 0, QUOTE), comma_shape(w, quote_step(w), 0, QUOTE)), quote_step(w) + quote_width(w)
 
 
 @glyph('¡')
@@ -144,7 +158,7 @@ def questiondown(w):
 def section(w):
     """Two s, one in the other: the spine of each closes the round of the other. The lower half is the upper one,
     turned."""
-    width, stem, bar = 58, 16.6, 13.6
+    width, stem, bar = w.by_width(58), by_small_stem(w, 16.6), w.at(13.6, regular=10, black=15.2)
     top, bottom = CAP_HEIGHT + 2 - bar / 2, -21 + bar / 2
     middle, sixth = (top + bottom) / 2, (top - bottom) / 6
     left, right = 2.4 + stem / 2, width - stem / 2
@@ -157,7 +171,8 @@ def section(w):
         return 2 * middle - upper_spine(width - x)
 
     def half():
-        into, out = (20, 16.5), (16.5, 20)
+        across = w.at(20, regular=23, black=20)  # so two bends share one edge of the counter without a step
+        into, out = (across, 16.5), (16.5, across)
         end = .4 * width  # inside the other half
         line = [(width - 5, top, 0), (left, top, into),
                 (left, upper_spine(left), out), (right, upper_spine(right), into),
@@ -166,119 +181,140 @@ def section(w):
         return Outline(stroke(line, [bar, stem, bar, stem, bar], (inner, outer), (12, 0)))
 
     outline = half().add(half().turn(width, 2 * middle))
-    return outline.weld(3, (4, middle + sixth + 6), (width - 4, middle - sixth - 6)), width
+    return outline.weld(w.by_inner_corner(3), (4, middle + sixth + 6), (width - 4, middle - sixth - 6)), width
 
 
 @glyph('¶')
 def paragraph(w):
     """the bowl of q, open like all the others, and two stems"""
-    width, stem, bar = 79, 15.4, 14
+    width, stem, bar = w.at(79, regular=71, black=90), w.by_stem(15.4), w.by_bar(14)
+    end = w.by_stem(6.6)
     bottom, bowl_bottom = -18, 40
     first, second = width - 2 * stem - 15.6, width - stem  # the left sides of the two stems
-    outline = bowl(0, bowl_bottom, first + stem, CAP_HEIGHT, stem, bar, 4.4, 'left', 0)
-    outline.add(box(first, bottom, first + stem, CAP_HEIGHT, [0, 0, 6.6, 6.6]),
-                box(second, bottom, width, CAP_HEIGHT, [0, 6.8, 6.6, 6.6]),
+    outline = bowl(0, bowl_bottom, first + stem, CAP_HEIGHT, stem, bar, w.by_inner_corner(4.4), 'left', 0)
+    outline.add(box(first, bottom, first + stem, CAP_HEIGHT, [0, 0, end, end]),
+                box(second, bottom, width, CAP_HEIGHT, [0, w.by_stem(6.8), end, end]),
                 box(first + stem - 8, CAP_HEIGHT - bar, width - 8, CAP_HEIGHT, 0))
-    return outline.weld(2.6, (first, bowl_bottom), (first + stem, CAP_HEIGHT - bar), (second, CAP_HEIGHT - bar)), width
+    roof = CAP_HEIGHT - bar
+    return outline.weld(w.by_inner_corner(2.6), (first, bowl_bottom), (first + stem, roof), (second, roof)), width
 
 
-def dagger_with(*levels):
+def dagger_with(w, *levels):
     """a stem with a bar at each of these heights"""
-    width, stem, bar = 50, 16.8, 14.6
+    width, stem, bar = w.by_width(50), w.by_stem(16.8), w.by_bar(14.6)
     left, right = edges(width / 2, stem)
-    outline = Outline(box(left, -18, right, CAP_HEIGHT, 7.2), *(level_bar(width, y, bar) for y in levels))
+    outline = Outline(box(left, -18, right, CAP_HEIGHT, w.by_stem(7.2)), *(level_bar(width, y, bar) for y in levels))
     for y in levels:
-        outline.weld(2.4, *crossings((left, right), edges(y, bar)))
+        outline.weld(w.by_inner_corner(2.4), *crossings((left, right), edges(y, bar)))
     return outline, width
 
 
 @glyph('†')
 def dagger(w):
-    return dagger_with(66)
+    return dagger_with(w, 66)
 
 
 @glyph('‡')
 def daggerdbl(w):
-    return dagger_with(66, 13)
+    return dagger_with(w, 66, 13)
 
 
 # ---------- small and raised: drawn again for their size
 @glyph('°')
 def degree(w):
-    return ring(0, RAISED_TOP - 40, 40, RAISED_TOP, 11.2, 10.4), 40
+    size = w.at(40, regular=38, black=43)
+    return ring(0, RAISED_TOP - size, size, RAISED_TOP, by_small_stem(w, 11.2), by_small_bar(w, 10.4)), size
 
 
 # The raised o and a stand on the same bar in º ª №, so none of them is taken for a degree.
-RAISED_WIDTH = 46
 RAISED_BOTTOM = RAISED_TOP - 54
 
 
-def raised_bar(left):
-    return box(left + 1.5, RAISED_BOTTOM - 28.1, left + RAISED_WIDTH - 1.5, RAISED_BOTTOM - 15.3, 5.6)
+def raised_width(w):
+    return w.by_width(46)
 
 
-def raised_o(left):
-    return ring(left, RAISED_BOTTOM, left + RAISED_WIDTH, RAISED_TOP, 14, 12.4).add(raised_bar(left))
+def raised_bar(w, left):
+    top = RAISED_BOTTOM - 15.3
+    return box(left + 1.5, top - by_small_bar(w, 12.8), left + raised_width(w) - 1.5, top, by_small_bar(w, 5.6))
+
+
+def raised_o(w, left=0):
+    outline = ring(left, RAISED_BOTTOM, left + raised_width(w), RAISED_TOP, by_small_stem(w, 14), by_small_bar(w, 12.4))
+    return outline.add(raised_bar(w, left))
 
 
 @glyph('º')
 def ordmasculine(w):
-    return raised_o(0), RAISED_WIDTH
+    return raised_o(w), raised_width(w)
 
 
 @glyph('ª')
 def ordfeminine(w):
-    raised_a = bowl(0, RAISED_BOTTOM, RAISED_WIDTH, RAISED_TOP - 1, 14, 12.4, 3.4, 'left', 6)
-    return raised_a.add(raised_bar(0)), RAISED_WIDTH
+    raised_a = bowl(0, RAISED_BOTTOM, raised_width(w), RAISED_TOP - 1, by_small_stem(w, 14), by_small_bar(w, 12.4),
+                    w.by_inner_corner(3.4), 'left', by_small_stem(w, 6))
+    return raised_a.add(raised_bar(w, 0)), raised_width(w)
 
 
 @glyph('№')
 def numero(w):
     outline, width = N(w)
     left = width + 11
-    return outline.add(raised_o(left)), left + RAISED_WIDTH
+    return outline.add(raised_o(w, left)), left + raised_width(w)
 
 
 @glyph('™')
 def trademark(w):
-    stem, bar, corner = 12, 11, 4.8
+    stem, bar, corner = by_small_stem(w, 12), by_small_bar(w, 11), by_small_stem(w, 4.8)
     bottom, top = CAP_HEIGHT - 47, CAP_HEIGHT
-    t_width, m_width, m_left = 38, 57, 38 + 6.5
+    t_width, m_width = w.at(38, regular=36, black=41), w.at(57, regular=53, black=64)
+    m_left = t_width + 6.5
     left, right = edges(t_width / 2, stem)
-    small_t = [(0, top, corner), (t_width, top, corner), (t_width, top - bar, corner), (right, top - bar, 2.6),
-               (right, bottom, corner), (left, bottom, corner), (left, top - bar, 2.6), (0, top - bar, corner)]
+    inner = w.by_inner_corner(2.6)
+    small_t = [(0, top, corner), (t_width, top, corner), (t_width, top - bar, corner), (right, top - bar, inner),
+               (right, bottom, corner), (left, bottom, corner), (left, top - bar, inner), (0, top - bar, corner)]
     middle = m_left + m_width / 2
     outside = [(m_left + stem, bottom, corner), (m_left, bottom, corner), (m_left, top, corner),
-               (m_left + 7.4, top, 4.4), (middle - .7, top - 23, 2.2)]  # the left leg, then down into the middle
-    inside = [(m_left + m_width - stem, top - 20, 1.4), (middle + 4.6, bottom + 13, 3.8)]  # up the right leg and down
+               (m_left + by_small_stem(w, 7.4), top, 4.4),
+               (middle - .7, top - 23, 2.2)]  # the left leg, then down into the middle
+    inside = [(m_left + m_width - stem, top - w.at(20, regular=17.5, black=22), 1.4),
+              # up the right leg
+              (middle + w.at(4.6, regular=3.8, black=5.2), bottom + w.at(13, regular=15.5, black=11), 3.8)]  # and down
     small_m = [*outside, *mirrored(outside, 2 * middle), *inside, *mirrored(inside, 2 * middle)]
     return Outline(small_t, small_m), m_left + m_width
 
 
 # ---------- signs in a ring
-def circled(outline, width, height):
+def circled(w, outline, width, height):
     """an even ring, a little taller than wide, with a small capital in the middle"""
-    ring_width, ring_height = 111, 113
+    ring_width, ring_height = w.at(111, regular=109, black=115), w.at(113, regular=111, black=117)
     bottom = (CAP_HEIGHT - ring_height) / 2
     outline.shift((ring_width - width) / 2 + .8, (CAP_HEIGHT - height) / 2)
-    return ring(0, bottom, ring_width, bottom + ring_height, 12.6, 12.2).add(outline), ring_width
+    return ring(0, bottom, ring_width, bottom + ring_height, by_small_stem(w, 12.6),
+                by_small_bar(w, 12.2)).add(outline), ring_width
 
 
 @glyph('©')
 def copyright_sign(w):
-    width, height = 50, 58
-    return circled(Outline(open_round(width, 0, height, 14.4, 13)), width, height)
+    width, height = w.at(50, regular=48, black=52), 58
+    outline = Outline(open_round(width, 0, height, by_small_stem(w, 14.4), by_small_bar(w, 13)))
+    return circled(w, outline, width, height)
 
 
 @glyph('®')
 def registered(w):
     """a small R: stem, bowl, leg"""
-    height, stem, bar = 58.5, 14, 11.6
-    bowl_bottom = 19.5
-    small_r = Outline(box(0, 0, stem, height, 5)).add(bowl(0, bowl_bottom, 46, height, stem, bar, 3, 'right'))
-    small_r.add([(23.5, bowl_bottom + 6, 0), (38, bowl_bottom + 6, 0), (50.5, 0, 5.4), (35, 0, 5.4)])
-    small_r.weld(2, (stem, bowl_bottom), (26, bowl_bottom), (38.7, bowl_bottom + 2.6))
-    return circled(small_r, 50, height)
+    width, bowl_width = w.at(50.5, regular=47.5, black=55), w.at(46, regular=44, black=50)
+    height, stem, bar = 58.5, by_small_stem(w, 14), by_small_bar(w, 11.6)
+    bowl_bottom = w.at(19.5, regular=21, black=18.5)
+    small_r = Outline(box(0, 0, stem, height, by_small_stem(w, 5)))
+    small_r.add(bowl(0, bowl_bottom, bowl_width, height, stem, bar, 3, 'right'))
+    leg_top, flat, end = w.at(38, regular=35.5, black=40), by_small_stem(w, 15), by_small_stem(w, 5.4)
+    small_r.add([(leg_top - flat + .5, bowl_bottom + 6, 0), (leg_top, bowl_bottom + 6, 0), (width, 0, end),
+                 (width - flat - .5, 0, end)])
+    small_r.weld(w.by_inner_corner(2), (stem, bowl_bottom), (leg_top - flat + 3, bowl_bottom),
+                 (leg_top + .7, bowl_bottom + 2.6))
+    return circled(w, small_r, width - .5, height)
 
 
 # ---------- spacing
@@ -313,7 +349,9 @@ KERN = [
     ('\\', '/', 3),
     ('\\', '\\', -8),
     ('\\', 'T V W Y', -7),
-    ('\\', 'j g y', 3),
+    ('\\', 'j', Ends(3, regular=3, black=6)),
+    ('\\', 'g y', 3),
+    ('§ ¶', 'j', Ends(0, regular=0, black=4)),
     ('A', '\\', -7),
     ('T V W Y', '\\', 4),
     ('g y j', '\\', 1),
@@ -331,7 +369,9 @@ KERN = [
     ('‚ „', 'j', 7),
     ('T V W Y P', '‚ „', -13),
     ('¿', 'T V W Y', -5),
-    ('¿ ¡', 'j', 7),
+    ('¿', 'j', Ends(7, regular=7, black=10.5)),
+    ('¡', 'j', 7),
+    ('Q', '¿', Ends(0, regular=0, black=4)),
     # raised signs
     ('L', '^ ` ° ™ ′ ″', -12),
     ('A', '^ ` ° ™ ′ ″', -7),

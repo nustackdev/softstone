@@ -10,7 +10,7 @@ from fontTools.pens.basePen import BasePen
 from fontTools.ttLib import TTFont
 
 from nupen.build import U
-from nupen.measures import BOLD
+from nupen.measures import BOLD, WEIGHTS
 
 SMALL = 'abcdefghijklmnopqrstuvwxyz'
 LARGE = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'
@@ -81,6 +81,7 @@ def shares(font, character, w=BOLD):
 if __name__ == '__main__':
     path = sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parents[1] / 'fonts/otf/nupen-Bold.otf'
     font = TTFont(path)
+    weight = next(w for w in WEIGHTS if w.number == font['OS/2'].usWeightClass)
     print('   thin  fat')
     for character in SMALL + LARGE:
-        print(character, ' {:.2f}  {:.2f}'.format(*shares(font, character)))
+        print(character, ' {:.2f}  {:.2f}'.format(*shares(font, character, weight)))

@@ -48,21 +48,23 @@ def shared_bend(w):
     return bend(w.bowl_width, X_HEIGHT, w.stem, w.bar, w.inner_corner)
 
 
-def bowl(left, bottom, right, top, stem, bar, inner_corner, side, corner=None):
+def bowl(left, bottom, right, top, stem, bar, inner_corner, side, corner=None, foot=1):
     """A closed bowl: the wide bend on one side ('left' as in a, 'right' as in b), tight against a stem on the other.
 
     corner: the corners on the stem side. None if the stem is a stroke of its own, as in the capitals: then the bowl
-    starts inside it."""
+    starts inside it.
+    foot: how much of its width the lower outside bend takes, for a stroke that leaves the bowl there."""
     outside, inside = bend(right - left, top - bottom, stem, bar, inner_corner)
     start = 0 if corner is not None else .6 * stem
+    lower = foot * outside[0], outside[1]
     corner = corner or 0
     if side == 'right':
         black = [(left + start, bottom, corner), (left + start, top, corner),
-                 (right, top, outside), (right, bottom, flipped(outside))]
+                 (right, top, outside), (right, bottom, flipped(lower))]
         white = [(left + stem, bottom + bar, inner_corner), (left + stem, top - bar, inner_corner),
                  (right - stem, top - bar, inside), (right - stem, bottom + bar, flipped(inside))]
     else:
-        black = [(left, bottom, outside), (left, top, flipped(outside)),
+        black = [(left, bottom, lower), (left, top, flipped(outside)),
                  (right - start, top, corner), (right - start, bottom, corner)]
         white = [(left + stem, bottom + bar, inside), (left + stem, top - bar, flipped(inside)),
                  (right - stem, top - bar, inner_corner), (right - stem, bottom + bar, inner_corner)]

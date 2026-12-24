@@ -2,6 +2,11 @@
 
 What was decided and why, newest first.
 
+- **Five weights: 400, 500, 600, 700, 900.** Regular, Bold and Black are drawn, Medium and SemiBold lie on a straight line between Regular and Bold. Why: what is right at both ends holds in between too, and there is less to keep in step. There is no 800: it would stand too close to its neighbours
+- **Bold is the measure.** Every number was found for Bold first and follows the weight from there, by a rule or with a value for each end. Why: its voice was right, so the others are held against it
+- **Heights stay, widths change.** Black is wider, Regular narrower. Why: a line keeps its place when its weight changes, and the counters of Black stay open
+- **Level strokes of Black grow less than its stems.** Why: e, a, s, B and 8 would close
+- **● ■ ▲ ★ are the same in every weight.** Why: they have no stroke that could get thinner
 - **The name is nupen.** nu for the family, pen for the tool: the letters are drawn with a small set of strokes.
 - **Interface marks are part of the font.** Arrows, a check, shapes and keys. Why: buttons and labels need no second font
 - **Small figures are drawn again, not shrunk.** Why: a shrunk ² is too thin next to the text

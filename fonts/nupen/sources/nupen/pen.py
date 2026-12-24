@@ -145,6 +145,8 @@ class Outline:
             cross = u[0] * v[1] - u[1] * v[0]
             dx, dy = end[0] - start[0], end[1] - start[1]
             from_start, from_end = (dx * v[1] - dy * v[0]) / cross, (dx * u[1] - dy * u[0]) / cross
+            if from_start <= 0 or from_end <= 0:
+                raise ValueError(f'no weld of {size} at {place}: the outline turns away before it. Take another size')
             behind = tuple(tip[k] * 2 - (start[k] + end[k]) / 2 for k in (0, 1))  # inside the black, so no gap stays
             filling = pathops.Path()
             pen = filling.getPen()

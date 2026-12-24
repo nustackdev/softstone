@@ -7,9 +7,11 @@ from fontTools.pens.areaPen import AreaPen
 from fontTools.pens.recordingPen import RecordingPen
 
 from measure import LARGE, SMALL, Lines, shape, shares
+from nupen.measures import BOLD
 
 # Edges shorter than 3 units that rounding left in approved outlines: nobody can see them, and they are locked.
 CRUMBS = {'R': 1, '¥': 1, '¶': 2, '¾': 2}
+CRUMB = 1  # the shortest edge in the other weights
 
 THIN = .80  # law 11: no stroke gets thinner than this share of the stem
 FAT, FAT_SLANTED = 1.25, 1.35  # law 9: no spot gets thicker, where a curve meets a stem and where slants meet
@@ -51,10 +53,10 @@ def test_no_overlaps(fonts, kind):
 
 
 @pytest.mark.parametrize('kind', ['otf', 'ttf'])
-def test_no_stray_points(fonts, kind):
+def test_no_stray_points(fonts, weight, kind):
     for character, _, contours in drawings(fonts[kind]):
         shortest = min(math.dist(a, b) for c in contours for a, b in zip(c, c[1:] + c[:1]))
-        assert shortest >= CRUMBS.get(character, 3), character
+        assert shortest >= (CRUMBS.get(character, 3) if weight is BOLD else CRUMB), character
 
 
 @pytest.mark.parametrize('kind, black', [('otf', 1), ('ttf', -1)])
@@ -84,12 +86,23 @@ def test_the_ttf_has_the_same_form(fonts):
         assert away < 1, character
 
 
-def test_weight(fonts):
+def limits(w, character):
+    """the least and the most a stroke may have. Bold is held to the laws. In the other weights the joints of a light
+    letter weigh more against its thin stem, and the level strokes of a black one less: their limits are the forms that
+    were judged at both ends, so that no later change leaves them unseen."""
+    if w is BOLD:
+        return (THIN_ALLOWED.get(character, THIN),
+                FAT_ALLOWED.get(character, FAT_SLANTED if character in SLANTED else FAT))
+    slanted = character in SLANTED
+    return (w.at(.70 if character == 'e' else .76, regular=.74, black=.60),
+            w.at(1.39 if slanted else 1.32, regular=1.43 if slanted else 1.40, black=1.32 if slanted else 1.27))
+
+
+def test_weight(fonts, weight):
     outside = {}
     for character in SMALL + LARGE:
-        thin, fat = (round(share, 2) for share in shares(fonts['otf'], character))
-        least = THIN_ALLOWED.get(character, THIN)
-        most = FAT_ALLOWED.get(character, FAT_SLANTED if character in SLANTED else FAT)
+        thin, fat = (round(share, 2) for share in shares(fonts['otf'], character, weight))
+        least, most = limits(weight, character)
         if thin < least or fat > most:
             outside[character] = thin, fat
     assert outside == {}

@@ -59,7 +59,8 @@ def m(w):
     middle = leg + counter  # the left side of the middle leg
     width = middle + leg + counter + leg
     outside, (across, along) = shared_bend(w)
-    first, last = (.72 * across, .72 * along), (.93 * across, along)
+    tight = w.at(.72, regular=.5, black=.72)  # in a light weight the larger bend would fill the joint
+    first, last = (tight * across, tight * along), (.93 * across, along)
     return Outline([
         (0, 0, w.corner),
         (0, X_HEIGHT, w.corner),
@@ -197,9 +198,10 @@ def double_bend(width, height, stem, bar, *, lean, across, back, inset, lift):
 
 @glyph('s')
 def s(w):
-    width = .97 * w.width
-    return Outline(double_bend(width, X_HEIGHT, .96 * w.stem, w.tight_bar,
-                               lean=.09, across=.54, back=4.5, inset=1.4, lift=1.1)), width
+    width, light = .97 * w.width, w.at(1, regular=1, black=.95)  # a heavy s gives some weight back to its two whites
+    return Outline(double_bend(width, X_HEIGHT, light * .96 * w.stem, light * w.tight_bar,
+                               lean=.09, across=.54, back=4.5, inset=1.4,
+                               lift=w.at(1.1, regular=1.1, black=.4))), width
 
 
 # ---------- 4. the hook: i l j t f r g y
@@ -207,12 +209,14 @@ FLOOR = DESCENDER - 3  # where the tails of j g y end: they are level, so they g
 
 
 def reach(w):
-    """how far an arm or a tail runs past its stem"""
-    return .32 * w.width
+    """How far an arm or a tail runs past its stem. A light stem gives less width of its own, so the arm gives more."""
+    return w.at(.32, regular=.375, black=.32) * w.width
 
 
-def hook(w, height, run, stem, bar, inside=(14, 13)):
-    """A stem that turns right at its foot and runs on. Letters too narrow for the whole shared bend take this part."""
+def hook(w, height, run, stem, bar, inside=None):
+    """A stem that turns right at its foot and runs on. Letters too narrow for the whole shared bend take this part.
+
+    inside: the bend on the inside. It is what the stroke leaves of the outside one: larger in a light weight."""
     width = stem + run
     outside, _ = shared_bend(w)
     outer, inner = arm_end(bar)
@@ -220,7 +224,7 @@ def hook(w, height, run, stem, bar, inside=(14, 13)):
         (0, 0, outside),
         (0, height, w.corner),
         (stem, height, w.corner),
-        (stem, bar, inside),
+        (stem, bar, inside or (w.at(14, regular=17, black=11), w.at(13, regular=16, black=11.4))),
         (width, bar, inner),
         (width, 0, outer),
     ]
@@ -232,9 +236,10 @@ def hang(points, right):
 
 
 def spot(w):
-    """The dot of i and j, a little wider than the stem. High enough to stay apart from it in small sizes."""
-    half = .53 * w.stem
-    return dot(w.stem / 2 - half, X_HEIGHT + 11.5, half)
+    """The dot of i and j, a little wider than the stem, in Black as wide. High enough to stay apart in small sizes,
+    but never higher than a round form as tall as the ascender."""
+    half = w.at(.53, regular=.56, black=.5) * w.stem
+    return dot(w.stem / 2 - half, X_HEIGHT + w.at(11.5, regular=12.5, black=8.5), half)
 
 
 @glyph('i')
@@ -263,8 +268,8 @@ def light_hook(w, height):
 
 def crossed(w, body):
     """a light hook with its crossbar, which hangs from the x-height and stands out a little on the left"""
-    left, right = -.13 * w.width, .95 * w.stem + reach(w)
-    body.add(box(left, X_HEIGHT - .84 * w.stem, right - 1, X_HEIGHT, .45 * w.bar))
+    left, right = w.at(-.13, regular=-.13, black=-.15) * w.width, .95 * w.stem + reach(w)
+    body.add(box(left, X_HEIGHT - .84 * w.stem, right - 1, X_HEIGHT, w.at(7.29, regular=4.94, black=8.4)))
     return body.shift(-left), right - left
 
 
@@ -295,9 +300,12 @@ def r(w):
 
 
 def long_tail(w):
-    """the tail of g and y: it runs back under the whole letter, and is lighter because it is long"""
+    """The tail of g and y: it runs back under the whole letter, and is lighter because it is long. A heavy one is
+    lighter still, so there is white between it and the letter."""
+    bar = w.at(.8, regular=.83, black=.7) * w.stem
     run = w.bowl_width - w.stem - 5
-    foot, *rest = hook(w, X_HEIGHT - FLOOR, run, w.stem, .8 * w.stem, inside=(15, 24))
+    foot, *rest = hook(w, X_HEIGHT - FLOOR, run, w.stem, bar,
+                        inside=(w.at(15, regular=18, black=12), w.at(24, regular=28, black=20)))
     # The foot goes last: the pen drops the crumb of an edge between arm and foot, but not where a shape closes.
     return hang([*rest, foot], w.bowl_width)
 
@@ -413,66 +421,76 @@ def zed(width, height, bar, slant, indent, corners):
 
 @glyph('v')
 def v(w):
-    width = 68.5
-    return Outline(vee(width, X_HEIGHT, top=18, foot=14.8, notch=(2.2, 28.4, 3.7), corners=(8, 6.6))), width
+    width = w.at(68.5, regular=63, black=76)
+    notch = w.at(2.2, regular=2, black=2.4), w.at(28.4, regular=18.5, black=35.6), w.by_inner_corner(3.7)
+    return Outline(vee(width, X_HEIGHT, top=w.at(18, regular=12.4, black=23.5), foot=w.at(14.8, regular=10.8, black=19),
+                       notch=notch, corners=(w.by_stem(8), w.by_stem(6.6)))), width
 
 
 @glyph('w')
 def w(w):
-    width = 112.5
-    return Outline(double_vee(width, X_HEIGHT, top=17.5, foot=16.2, gap=1.8, notch_y=28.5, peak_y=43,
-                              corners=(7.4, 6.2, 3.4))), width
+    """Four strokes stand close together, so in a heavy weight they are lighter than those of v."""
+    width = w.at(112.5, regular=105, black=126)
+    return Outline(double_vee(width, X_HEIGHT, top=w.at(17.5, regular=12, black=22.5),
+                              foot=w.at(16.2, regular=11.3, black=20.5), gap=w.at(1.8, regular=1.7, black=2),
+                              notch_y=w.at(28.5, regular=20.1, black=33.6), peak_y=w.at(43, regular=51.2, black=38),
+                              corners=(w.by_stem(7.4), w.by_stem(6.2), w.by_inner_corner(3.4)))), width
 
 
 @glyph('x')
 def x(w):
-    width = 68.5
-    return Outline(cross(width, X_HEIGHT, 18.4, 7.4)), width
+    width = w.at(68.5, regular=62, black=77.5)
+    return Outline(cross(width, X_HEIGHT, w.at(18.4, regular=12.3, black=22), w.by_stem(7.4))), width
 
 
 @glyph('z')
 def z(w):
-    width = 59
-    return Outline(zed(width, X_HEIGHT, 15.8, slant=21.8, indent=(3.4, 2.6), corners=(6.6, 9, 3.7))), width
+    width = w.at(59, regular=53.5, black=66)
+    return Outline(zed(width, X_HEIGHT, w.by_bar(15.8), slant=w.at(21.8, regular=14.1, black=29.4), indent=(3.4, 2.6),
+                       corners=(w.by_stem(6.6), w.by_stem(9), w.by_inner_corner(3.7)))), width
 
 
 @glyph('k')
 def k(w):
     """Arm and leg meet away from the stem and reach it through one short root. So both keep their weight up to the
     end, and no knot sits on the stem."""
-    width, arm_end_x = 66.5, 61.5  # the leg steps out further than the arm
-    meet_x, meet_y = 36, 40
-    root_top, root_bottom = meet_y + 7, meet_y - 7
+    # the leg steps out further than the arm
+    width, arm_end_x = w.at(66.5, regular=60.5, black=76), w.at(61.5, regular=55, black=70.5)
+    meet_x, meet_y = w.at(36, regular=25, black=45.8), 40
+    light = w.at(1, regular=1, black=.92)  # a heavy arm and leg give some weight back, so the white beside them stays
+    root = w.at(7, regular=5.6, black=8.8)  # half of its thickness
+    root_top, root_bottom = meet_y + root, meet_y - root
+    end, joint, root_corner = w.by_stem(7), w.by_inner_corner(3.2), w.by_inner_corner(2.4)
 
     # How far arm and leg move across for one step up, and how wide they are when cut level.
     arm_slope = (arm_end_x - meet_x) / (X_HEIGHT - meet_y)
     leg_slope = (width - meet_x) / meet_y
-    arm = level_cut(16.4, arm_slope, 1)
-    leg = level_cut(17.8, leg_slope, 1)
+    arm = level_cut(light * w.by_stem(16.4), arm_slope, 1)
+    leg = level_cut(light * w.by_stem(17.8), leg_slope, 1)
 
     # Where the left edges of arm and leg run into the root. In a heavy weight that place lies inside the stem: then
     # the edge runs straight into the stem.
     arm_x = meet_x - arm + (root_top - meet_y) * arm_slope
     leg_x = width - leg - root_bottom * leg_slope
     if arm_x > w.stem + 1.5:
-        over = [(w.stem, root_top, 3.2), (arm_x, root_top, 2.4)]
+        over = [(w.stem, root_top, joint), (arm_x, root_top, root_corner)]
     else:
-        over = [(w.stem, meet_y + (w.stem - meet_x + arm) / arm_slope, 3.2)]
+        over = [(w.stem, meet_y + (w.stem - meet_x + arm) / arm_slope, joint)]
     if leg_x > w.stem + 1.5:
-        under = [(leg_x, root_bottom, 2.4), (w.stem, root_bottom, 3.2)]
+        under = [(leg_x, root_bottom, root_corner), (w.stem, root_bottom, joint)]
     else:
-        under = [(w.stem, (width - leg - w.stem) / leg_slope, 3.2)]
+        under = [(w.stem, (width - leg - w.stem) / leg_slope, joint)]
 
     return Outline([
         (0, 0, w.corner),
         (0, ASCENDER, w.corner),
         (w.stem, ASCENDER, w.corner),
         *over,
-        (arm_end_x - arm, X_HEIGHT, 7),
-        (arm_end_x, X_HEIGHT, 7),
-        (meet_x, meet_y, 4),
-        (width, 0, 7),
-        (width - leg, 0, 7),
+        (arm_end_x - arm, X_HEIGHT, end),
+        (arm_end_x, X_HEIGHT, end),
+        (meet_x, meet_y, w.by_inner_corner(4)),
+        (width, 0, end),
+        (width - leg, 0, end),
         *under,
         (w.stem, 0, w.corner),
     ]), width

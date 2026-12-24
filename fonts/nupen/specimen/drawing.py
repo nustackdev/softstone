@@ -5,6 +5,7 @@ All places are given in units of the drawing: 72 to the x-height, x from the lef
 The fonts in specimen/fonts are counterexamples: a few letters each, drawn wrong on purpose to show what a law prevents.
 They are kept as files only. Nothing builds them, and they are not part of nupen."""
 import html
+from functools import cache
 from itertools import count
 from pathlib import Path
 
@@ -15,15 +16,15 @@ from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
 
 from nupen.build import U as UNIT
-from nupen.measures import BOLD, X_HEIGHT
+from nupen.measures import BOLD, WEIGHTS, X_HEIGHT
 
 HERE = Path(__file__).resolve().parent
-NUPEN = HERE.parent / 'fonts/otf/nupen-Bold.otf'
+FACES = {f'nupen-{w.name}': HERE.parent / f'fonts/otf/nupen-{w.name}.otf' for w in WEIGHTS}
+NUPEN = 'nupen-Bold'  # the pictures show Bold where they do not name another font
 COUNTEREXAMPLES = {name: HERE / f'fonts/{name}.otf' for name in ('pointed', 'soft', 'knotted', 'starved', 'flying')}
-FONTS = {name: TTFont(path) for name, path in ({'nupen': NUPEN} | COUNTEREXAMPLES).items()}
-FONT = FONTS['nupen']
+FONTS = {name: TTFont(path) for name, path in (FACES | COUNTEREXAMPLES).items()}
+FONT = FONTS[NUPEN]
 CHARACTERS = FONT.getBestCmap()
-SHAPER = uharfbuzz.Font(uharfbuzz.Face(uharfbuzz.Blob.from_file_path(str(NUPEN))))
 
 STEM, BEND, TAIL, SLANT = '#4b8eff', '#b65fff', '#f63fc2', '#8273ff'
 DOT = TAIL
@@ -31,7 +32,7 @@ GROUND, INK, DIM = '#0f1826', '#eef2f7', '#33415a'
 
 
 # ---------- reading the font
-def outline(character, font='nupen'):
+def outline(character, font=NUPEN):
     """the outline as an svg path that starts at x = 0, and its width, bottom and top"""
     glyphs = FONTS[font].getGlyphSet()
     glyph = glyphs[FONTS[font].getBestCmap()[ord(character)]]
@@ -43,19 +44,24 @@ def outline(character, font='nupen'):
     return path.getCommands(), (right - left) / UNIT, bottom / UNIT, top / UNIT
 
 
-def sides(character):
+def sides(character, font=NUPEN):
     """the white left and right of a letter, and its whole advance"""
-    advance, left = FONT['hmtx'][CHARACTERS[ord(character)]]
-    return left / UNIT, (advance - left) / UNIT - outline(character)[1], advance / UNIT
+    advance, left = FONTS[font]['hmtx'][CHARACTERS[ord(character)]]
+    return left / UNIT, (advance - left) / UNIT - outline(character, font)[1], advance / UNIT
 
 
-def kerning(left, right):
+@cache
+def shaper(font):
+    return uharfbuzz.Font(uharfbuzz.Face(uharfbuzz.Blob.from_file_path(str(FACES[font]))))
+
+
+def kerning(left, right, font=NUPEN):
     """how much closer the font sets this pair. Asked from the shaper, so it is what a reader gets"""
     text = uharfbuzz.Buffer()
     text.add_str(left + right)
     text.guess_segment_properties()
-    uharfbuzz.shape(SHAPER, text)
-    return text.glyph_positions[0].x_advance / UNIT - sides(left)[2]
+    uharfbuzz.shape(shaper(font), text)
+    return text.glyph_positions[0].x_advance / UNIT - sides(left, font)[2]
 
 
 def gap(left, right):
@@ -140,19 +146,19 @@ def letters(items, space=16, label='', extra='', full_height=False):
     return _svg(-2, -top - 2, x - space + 4, top - bottom + 4, body + extra, label or ''.join(i[0] for i in items))
 
 
-def white(word, kerned=True):
+def white(word, kerned=True, font=NUPEN, colour=TAIL):
     """a word as the font sets it, with the white between its letters coloured up to the x-height"""
     x, bottom, top, placed = 0, 0, X_HEIGHT, []
     for before, letter in zip([None, *word], word):
-        path, width, low, high = outline(letter)
-        left, _, advance = sides(letter)
+        path, width, low, high = outline(letter, font)
+        left, _, advance = sides(letter, font)
         if kerned and before:
-            x += kerning(before, letter)
+            x += kerning(before, letter, font)
         placed.append((path, x + left, x + left + width))
         bottom, top, x = min(bottom, low), max(top, high), x + advance
     under = 11  # how far the colour runs under the letters, to fill the white their round sides leave
     body = ''.join(f'<rect x="{end - under:.2f}" y="{-X_HEIGHT}" width="{start - end + 2 * under:.2f}" '
-                   f'height="{X_HEIGHT}" fill="{TAIL}"/>' for (_, _, end), (_, start, _) in zip(placed, placed[1:]))
+                   f'height="{X_HEIGHT}" fill="{colour}"/>' for (_, _, end), (_, start, _) in zip(placed, placed[1:]))
     body += ''.join(f'<path transform="translate({start:.2f} 0)" d="{path}" fill="{INK}"/>'
                     for path, start, _ in placed)
     return _svg(placed[0][1] - 2, -top - 2, placed[-1][2] - placed[0][1] + 4, top - bottom + 4, body, word)

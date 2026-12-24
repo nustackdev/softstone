@@ -1,6 +1,6 @@
 # Contributing
 
-nupen is drawn in Python. The approved glyphs are locked: a test fails when a point, a width or a kerning pair moves.
+nupen is drawn in Python. An approved weight is locked: a test fails when a point, a width or a kerning pair of it moves. So far this is Bold.
 
 ## Files
 
@@ -41,6 +41,26 @@ def r(w):                                      # its glyph name; w is always the
 - The white on both sides is not part of the drawing. Add `left, right` to `SIDES`: for letters in `spacing.py`, for figures and signs in the file that draws them. The build stops with a message if a glyph has none, or two
 - Take a piece before you write points, and another glyph before you take a piece: `₿` starts from `B(w)`
 
+## How a glyph follows the weight
+
+Regular, Bold and Black are drawn. Medium and SemiBold are calculated from Regular and Bold in `measures.py` and have no numbers of their own. A glyph never asks for the name of a weight. A number found by eye for Bold follows the weight in one of two ways, and Bold always gets it unchanged:
+
+```python
+flat = w.by_stem(20.1)                       # it grows as the stem does
+bottom = w.at(38, regular=39.5, black=35)    # both ends have their own value, found by eye
+```
+
+- `by_stem`: upright and slanted strokes, and the corners at their ends
+- `by_bar`, `by_tight_bar`: level strokes
+- `by_width`: widths, and places across a letter
+- `by_inner_corner`: small corners where strokes meet, and the size of a weld
+- `by_small_stem`, `by_small_bar` in `signs.py`: strokes of signs with little white inside, as in `%` and `™`. They change less than a stem
+- `at`: the places no rule reaches. Try the others first
+
+White and kerning follow the weight by themselves: a plain number in `SIDES` or `KERN` is multiplied by `white` or `kerning` of the weight. Where that looks wrong, write `Ends(1.8, regular=3.1, black=.9)` instead of the number. The slants of `v w x` and the tail of `j` need it. `Ends(0, regular=0, black=3)` in `KERN` helps a pair that is too close only in Black.
+
+Keep the outside of a letter and let its strokes grow to the inside. An inside bend is what the stroke leaves of the outside one, so it gets larger in Regular and smaller in Black. The place of a weld must follow the corner it fills. Look at all five weights, not only at the ends.
+
 ## Add a glyph
 
 1. Draw it in the file it belongs to, and give it its white in `SIDES`
@@ -66,9 +86,18 @@ uv run python -m nupen.build     # writes fonts/otf, fonts/ttf and fonts/woff2
 uv run pytest -q tests
 ```
 
-Build after every change to the sources, because the font files are kept in the repo and a test compares them.
+This builds all five weights. Do it after every change to the sources, because the font files are kept in the repo and a test compares them. The tests run for every weight.
 
-Only Bold is drawn. `uv run python -m nupen.build Medium` works, but nobody has judged the result.
+Other ways to look at a weight:
+
+```sh
+uv run python -m nupen.build --to /tmp/nupen Regular   # build one weight into another folder
+uv run python proofs/render.py --weight Regular        # its proofs, in proofs/out/Regular
+uv run python proofs/render.py family --text 'Bag 8&'  # all five under each other; --to /tmp/mine for another folder
+uv run python tests/measure.py fonts/otf/nupen-Regular.otf
+```
+
+The proofs are set from `fonts/woff2`, so build first.
 
 ## How a change gets locked
 
@@ -78,10 +107,12 @@ Only Bold is drawn. `uv run python -m nupen.build Medium` works, but nobody has 
 4. Only after it is approved: `uv run python tests/lock.py fonts/otf/nupen-Bold.otf`. It prints what it changes in the lock
 5. Commit sources, fonts and `tests/locked.json` together
 
+A weight that is not locked yet gets its lock the same way, after it is approved as a whole: `uv run python tests/lock.py fonts/otf/nupen-Regular.otf` writes `tests/locked-Regular.json`. From then on `test_nothing_locked_moves` holds it too. Regular and Bold decide Medium and SemiBold, so lock Regular first.
+
 Never lock to make a test pass.
 
 ## The specimen
 
-`uv run python specimen/build.py` writes `specimen/index.html` and the pictures in `docs/`. The small text of the page is set in the font of the system.
+`uv run python specimen/build.py` writes `specimen/index.html` and the pictures in `docs/`. The pictures of the pieces, the laws and the white show Bold. The switch at the lower edge sets the weight of the letters, the words and the full set. The small text of the page is set in the font of the system.
 
 `specimen/fonts` holds five counterexamples: pointed, soft, knotted, starved and flying. Each has a few letters, drawn wrong on purpose, to show what a law prevents. They are kept as files, have no sources here and cannot be rebuilt.

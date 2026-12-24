@@ -7,7 +7,12 @@ nn, no and oo were set first, the other sides follow them, and what no side can 
 letter need kerning, its sides are wrong.
 
 All numbers are units of the drawing: 72 to the x-height. Figures and signs keep their white next to their drawings.
+
+The numbers are for Bold. In a lighter weight they grow, in Black they shrink, all by the share in measures.py. That
+fits stems and rounds. A slant has so little white of its own that a share of it changes nothing, and two arms side by
+side would soon touch: they say with Ends what they get in Regular and in Black.
 """
+from .measures import Ends
 
 # ---------- the kinds of sides
 STEM = 8.9  # an upright stroke: n on its left, d on its right
@@ -15,12 +20,12 @@ SHOULDER = 8.1  # where the arch of n comes down: its round corner brings a litt
 BEND = 6.3  # a bowl or a round: b on its right, o
 OPEN = 5  # the mouth of e and s
 ARM = 3  # a level stroke that stands out alone, with white under or over it: r on its right, t and f on their left
-SLANT = 1.8  # v w x
+SLANT = Ends(1.8, regular=3.1, black=.9)  # v w x
 
 # Capitals hold more white inside, so they get a little more outside. HH, HO and OO were set first.
 CAP_STEM = 9.8
 CAP_BEND = 7
-CAP_SLANT = 2
+CAP_SLANT = Ends(2, regular=3.3, black=1)
 
 WORD = 31.5  # the space between words: a little more than the white inside n
 
@@ -40,28 +45,28 @@ SIDES = {
     # stems and arms
     'i': (STEM, STEM),
     'l': (STEM, 1.6),  # the foot is low and leaves all the white above it
-    'j': (14.5, STEM),  # more on the left, where the tail hangs under the letter before it
+    'j': (Ends(14.5, regular=17, black=14.2), STEM),  # more left: the tail hangs under the letter before it
     'r': (STEM, ARM),
     't': (ARM, 4.2),
     'f': (ARM, 4),
     # slants
     'v w x': (SLANT, SLANT),
     'z': (4.2, 4.2),  # level strokes close it above and below
-    'k': (STEM, .6),
+    'k': (STEM, Ends(.6, regular=1.7, black=0)),
 
     # capitals: stems and arms
     'H I M N': (CAP_STEM, CAP_STEM),
     'E': (CAP_STEM, 4),
-    'F': (CAP_STEM, 3),
+    'F': (CAP_STEM, Ends(3, regular=3.5, black=3.2)),
     'L': (CAP_STEM, 2.4),
-    'T': (2.8, 2.8),
+    'T': (Ends(2.8, regular=3.3, black=3.2), Ends(2.8, regular=3.3, black=3.2)),
     # bends
     'U': (9, CAP_STEM),
-    'J': (4.4, CAP_STEM),
+    'J': (Ends(4.4, regular=5, black=4.2), CAP_STEM),
     'D': (CAP_STEM, CAP_BEND),
     'B': (CAP_STEM, 6.2),
     'P': (CAP_STEM, 4.6),
-    'R': (CAP_STEM, 1.8),
+    'R': (CAP_STEM, Ends(1.8, regular=2.9, black=1.6)),
     # rounds
     'O': (CAP_BEND, CAP_BEND),
     'Q': (CAP_BEND, 8.6),
@@ -71,7 +76,7 @@ SIDES = {
     # slants
     'A V W X Y': (CAP_SLANT, CAP_SLANT),
     'Z': (4.4, 4.4),
-    'K': (CAP_STEM, 1.2),
+    'K': (CAP_STEM, Ends(1.2, regular=2.3, black=.9)),
 }
 
 # ---------- kerning
@@ -120,7 +125,7 @@ KERN = [
     ('R', 'T V W Y', -2),
     ('R', ROUNDS, -1),
     # round capitals; the tail of Q needs room
-    ('Q', 'j', 8),
+    ('Q', 'j', Ends(8, regular=8, black=14.5)),
     ('Q', '. ,', 4.5),
     ('Q', 'A X', 2),
     ('O D Q', 'T X Y', -3.5),
@@ -147,6 +152,7 @@ KERN = [
     ('a', 'v w', -.8),
     ('c', 'a c d e o q', -1),
     # below the line: two tails must not touch, a point can move in a little over the tail of y
-    ('g j q y', 'j', 6),
+    ('q', 'j', Ends(6, regular=6, black=8.8)),  # q goes straight down into the tail
+    ('g j y', 'j', Ends(6, regular=6, black=6.8)),
     ('y', '. ,', -1.5),
 ]

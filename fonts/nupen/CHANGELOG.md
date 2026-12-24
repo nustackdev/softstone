@@ -2,6 +2,16 @@
 
 The version stands in `sources/nupen/__init__.py` and is written into the fonts. Raise it for every release.
 
+## Next
+
+Four more weights: Regular 400, Medium 500, SemiBold 600 and Black 900, each with the 178 characters of Bold. Bold has not changed.
+
+- Regular and Black are drawn, Medium and SemiBold are calculated between Regular and Bold
+- White and kerning follow the weight. The heights and the line are the same in all five
+- Regular and Bold are linked as one family. The others have a family of their own for older programs, and belong to nupen in those that know more than four styles
+- The specimen shows the family and has a switch for the weight
+- Until the release the files of the new weights say 0.100 too
+
 ## 0.100
 
 The first version: Bold, 178 characters.

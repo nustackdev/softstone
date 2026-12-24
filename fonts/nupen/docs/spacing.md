@@ -70,6 +70,18 @@ Letters hold together closer than words do. Otherwise a line falls apart.
 
 Large, white looks wider: headlines and a logo may stand tighter, about -0.012 em. Small, letters need more air. nupen is spaced for headlines. A cut for text would need its own spacing.
 
+## 6. Weight changes it
+
+A light letter holds more white inside, so it needs more outside. A black one holds less.
+
+| | inside n | between two n | sides, against Bold |
+|---|---|---|---|
+| Regular | 35.1 | 20.7 | 122% |
+| Bold | 27.3 | 17.1 | 100% |
+| Black | 21.3 | 14.3 | 84% |
+
+A share does not work everywhere. A slant has almost no white of its own, so a share of it changes nothing: v w x get 3.1 in Regular and .9 in Black. The arms of T and F are the other way round: they stay as far apart in Black as in Bold, or TT would become one bar. Medium and SemiBold lie between Regular and Bold here too.
+
 ## How to judge it
 
 `uv run python proofs/render.py spacing` sets every letter among n and o, or H and O, then the pairs that lean on kerning. Look for the gap that opens or closes, not at the letters.

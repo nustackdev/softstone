@@ -4,86 +4,95 @@ import math
 from .measures import CAP_HEIGHT
 from .pen import COUNTER_HANDLE, HANDLE, Outline, glyph
 from .pieces import box, stroke
-from .signs import ARROW_BAR, MATHS_MIDDLE, arrow, arrow_head, cross, level_bar, oval, placed
+from .signs import MATHS_MIDDLE, arrow, arrow_bar, arrow_head, cross, level_bar, oval, placed
 
 MARK_MIDDLE = 47.5  # the middle of marks and shapes: half way up a capital, a hair lower
+
+
+def quiet_stroke(w, bold):
+    """An open sign with several strokes gets full, or empty, faster than a letter, so its strokes change less."""
+    return w.at(1, regular=1.06, black=.92) * w.by_stem(bold)
 
 
 # ---------- arrows: → turned
 @glyph('←')
 def arrowleft(w):
-    return placed(arrow().rotate(180), MATHS_MIDDLE)
+    return placed(arrow(w).rotate(180), MATHS_MIDDLE)
 
 
-def upright_arrow(degrees):
+def upright_arrow(w, degrees):
     """upright strokes look thinner and longer than level ones, so the bar is thicker and the arrow shorter"""
-    return placed(arrow(79, 16).rotate(degrees), MATHS_MIDDLE + 1)
+    return placed(arrow(w, 79, 16).rotate(degrees), MATHS_MIDDLE + 1)
 
 
 @glyph('↑')
 def arrowup(w):
-    return upright_arrow(90)
+    return upright_arrow(w, 90)
 
 
 @glyph('↓')
 def arrowdown(w):
-    return upright_arrow(-90)
+    return upright_arrow(w, -90)
 
 
-def diagonal_arrow(degrees, upper, lower):
-    """one arm of the head lies level and is thinner, the other one stands"""
-    return placed(arrow(87, 15.4, upper, lower).rotate(degrees), MATHS_MIDDLE)
+def diagonal_arrow(w, degrees, upper, lower):
+    """One arm of the head lies level and is thinner, the other one stands. In a heavy weight the arms are longer, or
+    the head is a block."""
+    half_height = w.at(28.5, regular=28.5, black=31)
+    return placed(arrow(w, 87, 15.4, upper, lower, half_height).rotate(degrees), MATHS_MIDDLE)
 
 
 @glyph('↗')
 def arrowupright(w):
-    return diagonal_arrow(45, 14.6, 15.8)
+    return diagonal_arrow(w, 45, 14.6, 15.8)
 
 
 @glyph('↘')
 def arrowdownright(w):
-    return diagonal_arrow(-45, 15.8, 14.6)
+    return diagonal_arrow(w, -45, 15.8, 14.6)
 
 
 @glyph('↙')
 def arrowdownleft(w):
-    return diagonal_arrow(-135, 14.6, 15.8)
+    return diagonal_arrow(w, -135, 14.6, 15.8)
 
 
 @glyph('↖')
 def arrowupleft(w):
-    return diagonal_arrow(135, 15.8, 14.6)
+    return diagonal_arrow(w, 135, 15.8, 14.6)
 
 
 @glyph('↔')
 def arrowboth(w):
     width = 108
-    head, places = arrow_head(width, MATHS_MIDDLE, half_height=27)
-    outline = Outline(level_bar(width - 16, MATHS_MIDDLE, ARROW_BAR, left=8), head, Outline(head).mirror(width))
-    return outline.weld(2.4, *places, *((width - x, y) for x, y in places)), width
+    head, places = arrow_head(w, width, MATHS_MIDDLE, half_height=27)
+    outline = Outline(level_bar(width - 16, MATHS_MIDDLE, arrow_bar(w), left=8), head, Outline(head).mirror(width))
+    return outline.weld(w.at(2.4, regular=2, black=2.8), *places, *((width - x, y) for x, y in places)), width
 
 
 @glyph('↵')
 def enter(w):
     """comes down as a stem, turns with the bend of u, leaves as the arrow. Drawn looking right, then mirrored"""
-    width, stem, middle = 86, 16.6, 33
-    head, places = arrow_head(width, middle, half_height=26)
+    width, stem, middle = 86, quiet_stroke(w, 16.6), 33
+    head, places = arrow_head(w, width, middle, half_height=26)
     line = [(stem / 2, 90, 0), (stem / 2, middle, (34, 37)), (width - 9, middle, 0)]
-    outline = Outline(head, stroke(line, [stem, ARROW_BAR], (7.4, 7.4), (6, 6)))
-    return outline.weld(2.4, *places).mirror(width), width
+    outline = Outline(head, stroke(line, [stem, arrow_bar(w)], (w.by_stem(7.4),) * 2, (6, 6)))
+    return outline.weld(w.at(2.4, regular=2, black=2.8), *places).mirror(width), width
 
 
 # ---------- yes and no
 @glyph('✓')
 def check(w):
     line = [(0, 41, 0), (26, 13, -2), (74, 75, 0)]
-    return placed(Outline(stroke(line, [17.46, 18], (7.4, 7.4), (7.4, 7.4))), MARK_MIDDLE)
+    end = (w.by_stem(7.4),) * 2
+    return placed(Outline(stroke(line, [w.by_stem(17.46), w.by_stem(18)], end, end)), MARK_MIDDLE)
 
 
 @glyph('✕')
 def cancel(w):
     """bigger and heavier than the multiply sign: it has the weight of the letters"""
-    return placed(cross(93, 17.6, 17.6, 0, 3, 7.2).rotate(45), MARK_MIDDLE)
+    stem = w.by_stem(17.6)
+    return placed(cross(93, stem, stem, 0, w.by_inner_corner(3), w.by_stem(7.2)).rotate(45), MARK_MIDDLE)
 
 
 # ---------- shapes
@@ -101,7 +110,8 @@ def black_circle(w):
 @glyph('○')
 def white_circle(w):
     """clearly larger than o, so it never reads as a letter"""
-    return Outline(rounded_square(77, 38.5)).cut(rounded_square(77, 23.9, 14.6), handle=HANDLE), 77
+    stem = quiet_stroke(w, 14.6)
+    return Outline(rounded_square(77, 38.5)).cut(rounded_square(77, 38.5 - stem, stem), handle=HANDLE), 77
 
 
 @glyph('■')
@@ -111,7 +121,9 @@ def black_square(w):
 
 @glyph('□')
 def white_square(w):
-    return Outline(rounded_square(68, 8)).cut(rounded_square(68, 4.6, 14.4), handle=COUNTER_HANDLE), 68
+    stem = quiet_stroke(w, 14.4)
+    counter = rounded_square(68, w.by_inner_corner(4.6), stem)
+    return Outline(rounded_square(68, 8)).cut(counter, handle=COUNTER_HANDLE), 68
 
 
 def triangle(degrees, middle):
@@ -156,14 +168,16 @@ def star(w):
 @glyph('⌘')
 def command(w):
     """four round loops on the corners of a small square"""
-    thickness, white = 13.4, 15.6  # white: inside a loop
+    # The loops hold the smallest whites of all marks, so in Black the white grows and the stroke hardly does.
+    thickness = w.at(13.4, regular=9.6, black=14.7)
+    white = w.at(15.6, regular=19, black=16.6)  # inside a loop
     near = 2 * thickness + white  # the size of a loop, and the near side of the square in the middle
-    far = near + 16.8
+    far = near + 1.2 + white  # a square looks smaller than its side, a loop larger
     size = near + far
     outside, inside = .48 * near, white / 2
     loop = [(0, 0, (outside, outside)), (0, near, (outside, outside)), (near, near, 0), (near, 0, (outside, outside))]
     start, end = thickness, thickness + white
-    hole = [(start, start, (inside, inside)), (start, end, (inside, inside)), (end, end, 2.2),
+    hole = [(start, start, (inside, inside)), (start, end, (inside, inside)), (end, end, w.by_inner_corner(2.2)),
             (end, start, (inside, inside))]
 
     def moved(points, right, top):
@@ -176,20 +190,21 @@ def command(w):
     for right in (False, True):
         for top in (False, True):
             outline.add(moved(loop, right, top)).cut(moved(hole, right, top), handle=HANDLE)
-    outline.cut(box(near, near, far, far, 2.2))
+    outline.cut(box(near, near, far, far, w.by_inner_corner(2.2)))
     outer_sides = near - thickness, far + thickness
-    outline.weld(2, *((x, y) for x in (near, far) for y in outer_sides),
+    outline.weld(w.by_inner_corner(2), *((x, y) for x in (near, far) for y in outer_sides),
                  *((x, y) for x in outer_sides for y in (near, far)))
     return outline.shift(0, (CAP_HEIGHT - size) / 2), size
 
 
 @glyph('⌥')
 def option(w):
-    width, stem, bar = 94, 16.4, 14.8
+    width, stem, bar = 94, quiet_stroke(w, 16.4), w.by_bar(14.8)
     top, bottom = 89.2, 7.6
     line = [(0, top, 0), (30, top, 7), (62, bottom, 7), (width, bottom, 0)]
-    return Outline(stroke(line, [bar, stem, bar], (6.4, 6.4), (6.4, 6.4)),
-                   box(57, top - bar / 2, width, top + bar / 2, 6.4)), width
+    end = w.by_bar(6.4)
+    return Outline(stroke(line, [bar, stem, bar], (end, end), (end, end)),
+                   box(57, top - bar / 2, width, top + bar / 2, end)), width
 
 
 def inset(points, distance):
@@ -208,7 +223,10 @@ def inset(points, distance):
 @glyph('⇧')
 def shift(w):
     """an arrow drawn as a line of one thickness round an open middle"""
-    width, wings, stem = 102, 41, 45.6  # wings: how high the head starts
+    width = w.at(102, regular=102, black=106)
+    wings = w.at(41, regular=41, black=38.4)  # how high the head starts
+    stem = w.at(45.6, regular=42.6, black=46.6)
+    thickness = w.at(13.4, regular=9.8, black=15)
     left, right = width / 2 - stem / 2, width / 2 + stem / 2
     points = [(0, wings), (width / 2, 100.5), (width, wings), (right, wings), (right, 0), (left, 0), (left, wings)]
     wing, tip = (11, 11, .56), (10, 10, .6)
@@ -216,7 +234,8 @@ def shift(w):
     wing, tip = (5.4, 5.4, .5), (5, 5, .6)
     inside = [wing, tip, wing, 2, 3.4, 3.4, 2]
     outline = Outline([(*point, corner) for point, corner in zip(points, outside)])
-    return outline.cut([(*point, corner) for point, corner in zip(inset(points, 13.4), inside)], handle=HANDLE), width
+    counter = [(*point, corner) for point, corner in zip(inset(points, thickness), inside)]
+    return outline.cut(counter, handle=HANDLE), width
 
 
 # ---------- spacing

@@ -1,6 +1,6 @@
 # The characters
 
-178 in all: 52 letters, 10 figures, 114 signs and two spaces. Characters that share a form were drawn together, so one correction reaches all of them. a, p, c and e set the standard for the rest.
+The same 178 in every weight: 52 letters, 10 figures, 114 signs and two spaces. Characters that share a form were drawn together, so one correction reaches all of them. a, p, c and e set the standard for the rest.
 
 ## Small letters
 
