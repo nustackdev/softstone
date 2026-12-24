@@ -1,0 +1,11 @@
+"""Two bodies."""
+from nuglyph.parts import *
+
+LUCIDE = 'pause'
+CATEGORY = 'media'
+TAGS = 'stop, wait, break'
+STATUS = 'draft'
+
+
+def draw():
+    return Icon(body(box(3.5, 2, 10, 22, 2)), body(box(14, 2, 20.5, 22, 2)))

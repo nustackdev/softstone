@@ -1,0 +1,20 @@
+# Decisions
+
+What was decided and why, newest first.
+
+- **Symmetrical things stay symmetrical.** One big bend on a house door, a bin, a letter, a lock, a person and a bell was tried next to the even ones. Why not: things we know as even look bent
+- **What stands is taller than wide, what turns or looks has equal sides.** Why: with equal sides everywhere, heads became stamps
+- **The cloud keeps its eight sided lobe.** Why: the smoother one with long quarters read as a boot at 16 px, and being understood comes first
+- **The key lies level.** Why: with a slanted shaft its teeth got lost at 16 px
+- **The bubble of `message-circle` is wider than tall, with a firm left side.** Why: a round one was a heavy block when filled, and without a tail nobody named it
+- **The folder has its white line only when filled.** In both states it was tried. Why not: the outlined one gets heavy at 16 px
+- **What names an icon survives filling.** Why: filled, the eye had lost its pupil, the calendar its rings and the bell its clapper, and readers drifted to other things
+- **One curve.** A rounder one for heads, lenses and clocks was used at first. Why not: two curves are two families. Proportion, and what stands next to a round form, do the work instead
+- **Lucide is the reference, not the base.** What an icon shows and how it is laid out comes from there, the form is drawn new. Why: people already know these pictures
+- **Reliable means balance.** It does not mean straight. Why: a form that only stands still is cold
+- **Signs are heavier when filled,** 2.8 instead of 2. Why: a thin plus gets lost between solids
+- **Outlined is outlined everywhere.** A version with solid small parts was tried. Why not: half line and half solid looks undecided
+- **Two states, no weights.** Bold and regular were tried. Why not: next to interface text one weight is right, and outlined and filled say more: off and on
+- **Outlined is the default.** Why: in a dense list, solid icons form a dark column beside the text
+- **Solid bodies with even gaps are the starting point,** as in nubend. Thin lines like handwriting and bodies with one bend each were tried too
+- **The name is nuglyph.** nu for the family, glyph for a sign that is read

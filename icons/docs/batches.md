@@ -1,0 +1,109 @@
+# Batches
+
+The order in which the icons of [list.md](list.md) are drawn: 40 at most in a batch, one or two categories each, so that one hand keeps a family together. A batch goes through [the loop](loop.md) as a whole. Batches 1 to 6 are what the code of nustack uses today.
+
+Batch 1 is the pilot. Its icons are boxes, grids, frames and round containers: they lean on each other and on what is there, and still ask for judgement. It shows whether the guide is enough for someone new, before many draw at the same time.
+
+What is open in a batch: `uv run python -m nuglyph.plan 1`.
+
+## 1. Frames and tools
+
+40 icons
+
+- `layout`: panel-left, panel-right, panels-top-left, layout-dashboard, columns-2, columns-3, rows-2, rows-3, table, between-horizontal-start, between-horizontal-end, between-vertical-start, between-vertical-end, maximize, maximize-2, minimize, picture-in-picture-2, kanban, layers, search-x, scan-search, zoom-in, zoom-out, cog, sliders-horizontal, settings-2
+- `status`: circle, circle-dashed, circle-slash, info, ban, square, square-check, square-check-big, square-pen, square-terminal, square-kanban, triangle-alert, shield, target
+
+## 2. Directions and signs
+
+30 icons
+
+- `arrows`: arrow-left, arrow-down, arrow-right-left, arrow-up-down, arrow-down-wide-narrow, arrow-up-narrow-wide, move, undo-2, redo-2, rotate-cw, rotate-ccw, trending-up, upload
+- `signs`: chevron-left, chevron-up, chevrons-down-up, minus, slash, asterisk, hash, infinity, ellipsis-vertical, grip-vertical, grip-horizontal, list-checks, list-tree, list-end, list-video, toggle-left, toggle-right
+
+## 3. Words and people
+
+26 icons
+
+- `writing`: pencil-line, pen, pen-line, pen-tool, feather, notebook, notebook-pen, book-open, library, newspaper, bookmark, type, case-sensitive, whole-word, regex, replace, replace-all, link, link-2
+- `people`: smile-plus, message-square, messages-square, inbox, send, timer, history
+
+## 4. Files and things
+
+24 icons
+
+- `files`: file, file-image, file-play, file-headphone, file-archive, file-spreadsheet, file-down, archive, scroll-text
+- `things`: compass, flag, tag, trophy, sparkles, moon, flame, zap, sprout, pin, rocket, atom, wrench, palette, save
+
+## 5. Code and work
+
+23 icons
+
+- `code`: code, braces, brackets, binary, github, server, cpu, bot, network, waypoints, share-2, package, box, boxes, component, shapes, keyboard, rss
+- `life`: briefcase, wallet, coins, scale, coffee
+
+## 6. Media
+
+16 icons
+
+- `media`: volume-1, volume-x, mic, audio-lines, images, camera, camera-off, switch-camera, video, video-off, webcam, film, presentation, chart-pie, gauge, activity
+
+## 7. Directions
+
+23 icons
+
+- `arrows`: arrow-down-up, arrow-down-a-z, arrow-up-a-z, arrow-down-to-line, arrow-up-to-line, arrow-right-to-line, arrow-left-to-line, corner-down-left, corner-up-right, corner-up-left, move-horizontal, move-vertical, undo, redo, refresh-ccw, repeat, repeat-1, shuffle, merge, split, trending-down, log-in, log-out
+
+## 8. Signs and media
+
+39 icons
+
+- `signs`: list-todo, text-wrap, funnel, chevrons-right, chevrons-left, chevrons-up, chevrons-down, chevrons-left-right, chevron-first, chevron-last, check-check, equal, percent, grip, list-music, list-ordered, list-plus, list-minus, list-x, list-filter, list-collapse, funnel-x
+- `media`: skip-back, step-forward, step-back, volume-off, mic-off, headphones, music, image-plus, tv, laptop, printer, speaker, battery, cast, screen-share, chart-bar, chart-gantt
+
+## 9. Layout
+
+20 icons
+
+- `layout`: layout-grid, panel-left-open, panel-left-close, panel-right-open, panel-right-close, layout-list, grid-2x2, grid-3x3, table-of-contents, expand, fullscreen, app-window, search-check, scan, eye-closed, focus, mouse-pointer, mouse-pointer-click, pointer, hand-grab
+
+## 10. Status
+
+27 icons
+
+- `status`: circle-x, circle-plus, circle-minus, circle-question-mark, circle-dot, circle-stop, circle-play, circle-user, circle-arrow-right, circle-ellipsis, square-x, square-minus, square-dashed, square-code, square-play, square-arrow-out-up-right, octagon-alert, triangle, hexagon, diamond, badge, badge-check, shield-check, shield-alert, shield-x, shield-off, crosshair
+
+## 11. Files
+
+28 icons
+
+- `files`: file-minus, file-x, file-check, file-up, file-search, file-pen, file-cog, file-input, files, folder-minus, folder-x, folder-check, folder-down, folder-up, folder-search, folder-lock, folder-pen, folder-tree, folder-git-2, folders, archive-restore, clipboard, clipboard-check, clipboard-list, clipboard-copy, clipboard-paste, copy-check, sticky-note
+
+## 12. Writing
+
+24 icons
+
+- `writing`: book, bold, italic, underline, eraser, highlighter, book-open-text, bookmark-plus, bookmark-check, heading, heading-1, heading-2, strikethrough, text-quote, quote, pilcrow, text-align-start, text-align-center, text-align-end, text-cursor-input, languages, signature, paperclip, unlink
+
+## 13. People
+
+29 icons
+
+- `people`: at-sign, user-minus, user-x, user-check, user-round, users-round, id-card, handshake, smile, thumbs-up, thumbs-down, hand, message-circle-more, message-square-text, message-square-plus, mail-open, mail-plus, reply, forward, bell-plus, bell-ring, megaphone, phone, calendar-days, calendar-plus, calendar-check, calendar-clock, alarm-clock, hourglass
+
+## 14. Code
+
+25 icons
+
+- `code`: terminal, code-xml, bug, bug-off, git-commit-horizontal, git-merge, git-pull-request, hard-drive, brain, workflow, share, webhook, plug, power, package-open, blocks, puzzle, key-round, lock-open, fingerprint-pattern, qr-code, globe, cloud-download, wifi, wifi-off
+
+## 15. Things
+
+30 icons
+
+- `things`: store, flask-conical, building, factory, map, navigation, tags, gift, crown, star-off, heart-off, sun-moon, cloud-rain, cloud-sun, snowflake, wind, droplet, leaf, mountain, lightbulb, plane, car, truck, bike, anchor, microscope, hammer, paintbrush, ruler, scissors
+
+## 16. Life
+
+34 icons
+
+- `life`: calculator, gamepad-2, credit-card, banknote, receipt, shopping-cart, shopping-bag, piggy-bank, dollar-sign, euro, goal, graduation-cap, utensils, apple, cake, wine, bed, door-open, glasses, umbrella, dumbbell, heart-pulse, stethoscope, pill, accessibility, cat, dog, bird, fish, paw-print, dices, ghost, skull, bomb
