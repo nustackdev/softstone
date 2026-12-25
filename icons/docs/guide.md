@@ -141,6 +141,14 @@ Everything stays inside 1 to 23. Fill the keyline: too small is the most common 
 
 **Nothing joins our round form at its corner,** where it is fullest. A neck or a stem stands on a side (`apple`).
 
+**Two bodies struck through** (`server-off`) are white on one side of the slash only, and each keeps its own mark. If the usual slash would lie along the form, it runs the other way (`phone-off`). A dial keeps its hand, coming out from under the slash (`timer-off`).
+
+**A tool beside a person** ends in a shoulder that comes down round it. **A box with a tool** keeps a short left wall, else it falls into slabs when filled (`package-search`).
+
+**Small parts.** Windows in a small body are at least 2.5 deep. Wicks and pins stay 2 when filled. Tiles stand 3 apart. A small bolt is 2 wide to 3 high, squarer it is a sparkle. A single square light in a solid is the sun of a photo, a short bar is not. A white bar alone in a solid is a minus: cut from edge to edge (`gem`).
+
+**Pairs** show the same things in both, only the difference differs.
+
 **Things struck through** leave no crumbs: a piece beside the slash is long enough to read, or it goes. White on one side of the slash is enough (`eye-off`, `shield-off`).
 
 **Hands** have fingers of equal width when filled, their white is a whole pixel at 16, and the thumb joins without a lump.

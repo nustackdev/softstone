@@ -94,3 +94,28 @@ What is open in a batch: `uv run python -m nuglyph.plan 1`.
 34 icons
 
 - `life`: calculator, gamepad-2, credit-card, banknote, receipt, shopping-cart, shopping-bag, piggy-bank, dollar-sign, euro, goal, graduation-cap, utensils, apple, cake, wine, bed, door-open, glasses, umbrella, dumbbell, heart-pulse, stethoscope, pill, accessibility, cat, dog, bird, fish, paw-print, dices, ghost, skull, bomb
+
+## 14. Data and systems
+
+40 icons
+
+- `code`: loader, loader-circle, cable, container, cloud-upload, cloud-off, cloud-check, git-compare, git-fork, git-pull-request-closed, git-graph, hard-drive-download, database-zap, database-backup, server-off, server-cog, router, ethernet-port, radio-tower, satellite-dish, radio, signal, sigma, variable, square-function, parentheses, circuit-board, microchip, package-check, package-plus, package-search, unplug
+- `media`: chart-area, chart-scatter, chart-candlestick, chart-network, monitor-play, tablet, radar, disc-3
+
+## 15. Panels, editing, files
+
+40 icons
+
+- `layout`: panel-top, panel-bottom, panel-bottom-open, panel-bottom-close, minimize-2, columns-4, rows-4, layout-template, layout-panel-left, layout-panel-top, gallery-vertical, gallery-horizontal, picture-in-picture, crop, group, ungroup, bring-to-front, send-to-back, move-diagonal, lasso, square-mouse-pointer, scan-line, scan-text, align-start-vertical, align-center-vertical, align-horizontal-space-between
+- `files`: file-lock, file-question-mark, file-stack, folder-cog, folder-sync, clipboard-plus, copy-plus
+- `writing`: heading-3, subscript, superscript, spell-check, remove-formatting
+- `signs`: list-indent-increase, list-indent-decrease
+
+## 16. Talk, places, life
+
+40 icons
+
+- `people`: user-cog, user-search, contact, headset, phone-call, phone-off, mail-x, mails, message-circle-question-mark, message-square-quote, reply-all, calendar-range, calendar-search, timer-off, laugh, frown, meh
+- `status`: circle-pause, circle-arrow-up
+- `things`: wand-sparkles, paint-bucket, pipette, magnet, telescope, thermometer, sunrise, tree-pine, flower, landmark, ship, train-front, bus, locate, signpost
+- `life`: ticket, medal, gem, pizza, beer, rabbit

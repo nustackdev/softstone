@@ -1,0 +1,11 @@
+"""Eight equal spokes round an open middle."""
+from nuglyph.parts import *
+
+LUCIDE = 'loader'
+CATEGORY = 'code'
+TAGS = 'loading, wait, busy, progress, spinner'
+STATUS = 'draft'
+
+
+def draw():
+    return Icon([line(*turn([(12, 1.2), (12, 6)], 45 * k)) for k in range(8)], sign=True)

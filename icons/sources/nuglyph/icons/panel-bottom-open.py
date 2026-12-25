@@ -1,0 +1,11 @@
+"""The sheet of panel-bottom, and a chevron that points away from the bar."""
+from nuglyph.parts import *
+
+LUCIDE = 'panel-bottom-open'
+CATEGORY = 'layout'
+TAGS = 'show terminal, expand, unfold, console'
+STATUS = 'draft'
+
+
+def draw():
+    return Icon(square((4.4, 5)), line((2.5, 15.5), (21.5, 15.5)), chevron(270, 12, 8.6, 3.8, 7.6, 1.8))
