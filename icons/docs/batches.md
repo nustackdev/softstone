@@ -199,3 +199,38 @@ What is open in a batch: `uv run python -m nuglyph.plan 1`.
 
 - `code`: git-branch-minus, git-branch-plus, git-commit-vertical, git-compare-arrows, git-pull-request-arrow, git-pull-request-create, git-pull-request-create-arrow, git-pull-request-draft, package-2, package-minus, package-x, database-search, hard-drive-upload, server-crash, wifi-cog, wifi-high, wifi-low, wifi-pen, wifi-sync, wifi-zero, signal-high, signal-low, signal-medium, signal-zero, bot-off, bot-message-square, bug-play
 - `signs`: list-check, list-chevrons-down-up, list-chevrons-up-down, list-filter-plus, list-restart, list-start, funnel-plus, divide, diff, equal-approximately, equal-not, check-line, chevrons-left-right-ellipsis
+
+## 29. Letters, notes, books
+
+40 icons
+
+- `writing`: a-arrow-down, a-arrow-up, a-large-small, ampersand, ampersands, baseline, case-lower, case-upper, heading-4, heading-5, heading-6, ligature, omega, pi, pilcrow-left, pilcrow-right, radical, section, spell-check-2, text-align-justify, text-cursor, text-initial, text-search, text-select, type-outline, link-2-off, unlink-2, notebook-tabs, notebook-text, notepad-text, notepad-text-dashed, book-audio, book-headphones, book-up-2, book-user, bookmark-minus, bookmark-x, pen-off, pencil-off, pencil-ruler
+
+## 30. Shapes and signs
+
+40 icons
+
+- `status`: circle-dot-dashed, circle-fading-arrow-up, circle-fading-plus, circle-gauge, circle-parking-off, circle-pile, circle-pound-sterling, circle-slash-2, diamond-minus, diamond-percent, diamond-plus, square-dashed-bottom-code, square-dashed-kanban, square-dashed-mouse-pointer, square-dashed-top-solid, squares-exclude, squares-intersect, squares-subtract, squares-unite, triangle-dashed, triangle-right, rectangle-circle, rectangle-ellipsis, rectangle-goggles, rectangle-horizontal, rectangle-vertical, dot, copyleft, copyright, creative-commons, closed-caption
+- `signs`: tally-1, tally-2, tally-3, tally-4, tally-5, delete, chevrons-right-left, decimals-arrow-left, decimals-arrow-right
+
+## 31. Turns and connections
+
+40 icons
+
+- `arrows`: iteration-ccw, iteration-cw, redo-dot, undo-dot, refresh-ccw-dot, refresh-cw-off, repeat-2, rotate-3d, rotate-ccw-key, rotate-ccw-square, rotate-cw-square, trending-up-down, import, move-3d, milestone, route, route-off, shrink, scaling
+- `code`: command, option, bluetooth, bluetooth-connected, bluetooth-off, bluetooth-searching, brain-circuit, brain-cog, webhook-off, usb, nfc, hdmi-port, memory-stick, gpu, pc-case, key-square, logs, power-off, plug-2, plug-zap
+- `people`: send-horizontal
+
+## 32. Devices
+
+40 icons
+
+- `media`: battery-charging, battery-full, battery-low, battery-medium, battery-plus, battery-warning, captions, captions-off, cassette-tape, clapperboard, boom-box, computer, headphone-off, hd, keyboard-music, laptop-minimal, laptop-minimal-check, mic-vocal, podcast, projector, radio-receiver, screen-share-off, smartphone-charging, smartphone-nfc, tablet-smartphone, tv-minimal, tv-minimal-play, turntable, videotape, voicemail, volume, watch, touchpad, touchpad-off, airplay, album, audio-waveform, printer-check, printer-x
+- `code`: keyboard-off
+
+## 33. Pointing, scanning, drawing
+
+40 icons
+
+- `layout`: lasso-select, layers-2, layers-plus, mouse, mouse-off, mouse-pointer-2, mouse-pointer-2-off, mouse-pointer-ban, pointer-off, pin-off, scan-barcode, scan-eye, scan-face, scan-heart, scan-qr-code, search-alert, search-code, search-slash, blend, combine, contrast, radius, ratio, vector-square, spline, spline-pointer, tangent, line-squiggle, axis-3d, scale-3d, scissors-line-dashed, sheet, sliders-vertical, save-all, save-off, view, ruler-dimension-line, swatch-book, form
+- `things`: star-half
