@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'redo-dot'
 CATEGORY = 'arrows'
 TAGS = 'step over, debug, again, next'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the swing and both lines of the head meet in one corner'}
 
 

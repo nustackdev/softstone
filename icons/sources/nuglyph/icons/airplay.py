@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'airplay'
 CATEGORY = 'media'
 TAGS = 'stream, cast, mirror, tv, wireless'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

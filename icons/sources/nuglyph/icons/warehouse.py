@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'warehouse'
 CATEGORY = 'things'
 TAGS = 'storage, depot, logistics, garage'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class white(seam):

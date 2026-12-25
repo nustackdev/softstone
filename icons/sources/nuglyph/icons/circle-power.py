@@ -5,7 +5,7 @@ from nuglyph.pen import cut, outline
 LUCIDE = 'circle-power'
 CATEGORY = 'status'
 TAGS = 'on, off, switch, shutdown'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class OpenRing(line):

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'book-image'
 CATEGORY = 'writing'
 TAGS = 'photo album, picture book, comic'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

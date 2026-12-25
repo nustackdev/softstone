@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'picture-in-picture'
 CATEGORY = 'layout'
 TAGS = 'video, float, minimise, small window'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'wifi-high'
 CATEGORY = 'code'
 TAGS = 'wireless, network, good signal, connection'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

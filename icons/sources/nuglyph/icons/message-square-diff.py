@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'message-square-diff'
 CATEGORY = 'people'
 TAGS = 'changes, review, compare, suggestion'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

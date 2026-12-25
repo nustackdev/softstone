@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'gem'
 CATEGORY = 'life'
 TAGS = 'diamond, jewel, premium, precious'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

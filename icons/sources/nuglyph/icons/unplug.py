@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'unplug'
 CATEGORY = 'code'
 TAGS = 'disconnect, no connection, offline, power off'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

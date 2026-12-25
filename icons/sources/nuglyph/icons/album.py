@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'album'
 CATEGORY = 'media'
 TAGS = 'collection, cover, photos, record, book'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class White(seam):

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'message-square-quote'
 CATEGORY = 'people'
 TAGS = 'cite, testimonial, reply with quote'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

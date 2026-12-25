@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'rewind'
 CATEGORY = 'media'
 TAGS = 'back, speed, media, video, audio'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

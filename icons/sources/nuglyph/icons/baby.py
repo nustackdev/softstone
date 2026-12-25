@@ -5,7 +5,7 @@ from nuglyph.pen import add, cut, outline
 LUCIDE = 'baby'
 CATEGORY = 'people'
 TAGS = 'child, infant, kid, newborn'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Grown(body):

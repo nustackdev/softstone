@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'train-track'
 CATEGORY = 'things'
 TAGS = 'railway, rails, tracks, route'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

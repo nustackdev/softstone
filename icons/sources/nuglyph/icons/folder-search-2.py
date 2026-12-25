@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'folder-search-2'
 CATEGORY = 'files'
 TAGS = 'find in folder, look up, browse project'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

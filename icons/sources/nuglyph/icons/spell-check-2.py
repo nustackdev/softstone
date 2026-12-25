@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'spell-check-2'
 CATEGORY = 'writing'
 TAGS = 'spelling, typo, proofread, wavy line'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the narrow flat crown of the A, as in nupen'}
 
 

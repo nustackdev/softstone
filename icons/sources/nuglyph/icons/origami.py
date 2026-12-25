@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'origami'
 CATEGORY = 'things'
 TAGS = 'paper, fold, crane, bird, art'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'neck and tail run into the fold between wing and body', 'white': 'the wing is narrow in its point'}
 
 

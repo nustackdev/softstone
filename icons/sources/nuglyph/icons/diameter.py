@@ -1,15 +1,17 @@
-"""A round form and the line across it, from node to node."""
+"""A line across a true circle, with a node at each end."""
 from nuglyph.parts import *
 
 LUCIDE = 'diameter'
 CATEGORY = 'things'
 TAGS = 'circle, width, size, geometry, measure'
-STATUS = 'draft'
+STATUS = 'approved'
+CURVE = 'a diameter belongs to a circle, with our curve the line is a diagonal between two corners'
 
 
 def draw():
-    nodes = [round_form(at, at, 3.6) for at in (4.65, 19.35)]
+    a, b = 4.9, 19.1
+    nodes = [wheel(at, at, 3.4) for at in (a, b)]
     return Icon(
-        line(*round_form(12, 12, 9.3), closed=True), line((4.65, 4.65), (19.35, 19.35)),
+        line(*wheel(12, 12, 9.6), closed=True), line((a, a), (b, b)),
         [[clear(n), body(n)] for n in nodes],
     )

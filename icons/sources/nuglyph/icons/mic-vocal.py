@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'mic-vocal'
 CATEGORY = 'media'
 TAGS = 'sing, karaoke, voice, record, speak'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

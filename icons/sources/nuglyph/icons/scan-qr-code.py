@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'scan-qr-code'
 CATEGORY = 'layout'
 TAGS = 'code, link, camera, matrix'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

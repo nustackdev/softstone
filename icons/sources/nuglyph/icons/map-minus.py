@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'map-minus'
 CATEGORY = 'things'
 TAGS = 'remove map, delete map, atlas'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

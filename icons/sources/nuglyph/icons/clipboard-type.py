@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'clipboard-type'
 CATEGORY = 'files'
 TAGS = 'paste as text, plain text, font'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

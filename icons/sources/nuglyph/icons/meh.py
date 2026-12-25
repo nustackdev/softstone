@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'meh'
 CATEGORY = 'people'
 TAGS = 'emoji, neutral, indifferent, face, reaction'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

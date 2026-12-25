@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'megaphone-off'
 CATEGORY = 'things'
 TAGS = 'no news, quiet, mute, no announcements'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

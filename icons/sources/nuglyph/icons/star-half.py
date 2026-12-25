@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'star-half'
 CATEGORY = 'things'
 TAGS = 'rating, half, review, favourite'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def ray(k, far):

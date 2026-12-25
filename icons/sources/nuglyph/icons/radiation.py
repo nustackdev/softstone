@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'radiation'
 CATEGORY = 'things'
 TAGS = 'radioactive, nuclear, danger, warning, hazard'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'a safety sign: its blades and its middle are pieces of circles'
 
 

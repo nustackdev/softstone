@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'badge-japanese-yen'
 CATEGORY = 'status'
 TAGS = 'jpy, yuan, cny, money, price, offer, seal'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

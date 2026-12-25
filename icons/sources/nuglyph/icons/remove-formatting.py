@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'remove-formatting'
 CATEGORY = 'writing'
 TAGS = 'clear styles, plain text, unformat, reset'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

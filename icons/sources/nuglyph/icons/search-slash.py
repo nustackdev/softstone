@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'search-slash'
 CATEGORY = 'layout'
 TAGS = 'empty, nothing found, none'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

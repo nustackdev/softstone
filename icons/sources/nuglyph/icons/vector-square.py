@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'vector-square'
 CATEGORY = 'layout'
 TAGS = 'path, bezier, edit shape, transform'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

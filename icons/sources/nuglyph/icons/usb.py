@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'usb'
 CATEGORY = 'code'
 TAGS = 'port, connector, stick, cable, device'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

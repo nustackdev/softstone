@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'repeat-2'
 CATEGORY = 'arrows'
 TAGS = 'loop, again, cycle, retweet, repost'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

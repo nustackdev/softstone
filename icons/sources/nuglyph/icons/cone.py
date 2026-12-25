@@ -5,7 +5,7 @@ from nuglyph.pen import Arc
 LUCIDE = 'cone'
 CATEGORY = 'things'
 TAGS = 'shape, geometry, 3d, solid'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'a round base seen from the side is an ellipse, with our curve it is a folded sheet'
 
 

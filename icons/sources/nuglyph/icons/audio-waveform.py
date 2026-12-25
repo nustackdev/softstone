@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'audio-waveform'
 CATEGORY = 'media'
 TAGS = 'sound, voice, signal, recording, music'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

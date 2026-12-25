@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'route-off'
 CATEGORY = 'arrows'
 TAGS = 'no way, no directions, blocked, lost'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

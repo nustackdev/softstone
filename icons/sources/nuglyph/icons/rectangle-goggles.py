@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'rectangle-goggles'
 CATEGORY = 'status'
 TAGS = 'vr, headset, virtual reality, mask, ski'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

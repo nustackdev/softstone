@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'circle-chevron-down'
 CATEGORY = 'status'
 TAGS = 'expand, open, dropdown, more'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

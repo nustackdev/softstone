@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'shrimp'
 CATEGORY = 'life'
 TAGS = 'food, prawn, seafood, sushi, sea'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'subscript'
 CATEGORY = 'writing'
 TAGS = 'index, below, small, formula'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

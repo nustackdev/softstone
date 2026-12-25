@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'bluetooth-searching'
 CATEGORY = 'code'
 TAGS = 'wireless, pairing, scan, discover, device'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'both slants cross the stem in one point'}
 
 

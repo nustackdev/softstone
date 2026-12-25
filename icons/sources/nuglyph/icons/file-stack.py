@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-stack'
 CATEGORY = 'files'
 TAGS = 'documents, pages, pile, versions'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'import'
 CATEGORY = 'arrows'
 TAGS = 'load, bring in, insert, download'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

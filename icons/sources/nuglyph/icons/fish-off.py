@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'fish-off'
 CATEGORY = 'life'
 TAGS = 'no fish, allergy, vegan, sea, food'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

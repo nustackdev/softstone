@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'monitor-pause'
 CATEGORY = 'media'
 TAGS = 'screen, desktop, video, break, hold'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

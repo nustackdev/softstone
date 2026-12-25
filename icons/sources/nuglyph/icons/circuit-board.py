@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'circuit-board'
 CATEGORY = 'code'
 TAGS = 'pcb, electronics, hardware, traces'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

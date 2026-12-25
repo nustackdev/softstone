@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'clapperboard'
 CATEGORY = 'media'
 TAGS = 'movie, film, scene, video, cinema'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'arm and board meet in the hinge'}
 
 

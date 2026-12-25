@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'git-fork'
 CATEGORY = 'code'
 TAGS = 'copy, split, repository, source control'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

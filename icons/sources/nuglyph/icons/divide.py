@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'divide'
 CATEGORY = 'signs'
 TAGS = 'division, ratio, math, calculate'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Growing(body):

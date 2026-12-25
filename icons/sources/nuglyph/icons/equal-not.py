@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'equal-not'
 CATEGORY = 'signs'
 TAGS = 'not equal, unequal, different, math'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'gamepad'
 CATEGORY = 'life'
 TAGS = 'game, controller, play, console, retro'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

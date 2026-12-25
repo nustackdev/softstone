@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'ungroup'
 CATEGORY = 'layout'
 TAGS = 'separate, apart, split, objects'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

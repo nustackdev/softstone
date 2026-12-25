@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'omega'
 CATEGORY = 'writing'
 TAGS = 'ohm, resistance, greek, last'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

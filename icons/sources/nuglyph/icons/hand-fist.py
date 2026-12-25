@@ -5,7 +5,7 @@ from nuglyph.pen import add, cut, outline
 LUCIDE = 'hand-fist'
 CATEGORY = 'people'
 TAGS = 'power, strength, punch, solidarity, protest'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Hand(body):

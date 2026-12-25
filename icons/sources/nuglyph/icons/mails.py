@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'mails'
 CATEGORY = 'people'
 TAGS = 'emails, letters, threads, newsletter'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

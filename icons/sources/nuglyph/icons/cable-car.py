@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'cable-car'
 CATEGORY = 'things'
 TAGS = 'gondola, ski lift, ropeway, mountain'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class white(seam):

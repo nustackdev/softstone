@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'book-down'
 CATEGORY = 'writing'
 TAGS = 'download book, save, borrow'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

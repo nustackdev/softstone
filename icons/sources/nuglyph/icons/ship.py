@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'ship'
 CATEGORY = 'things'
 TAGS = 'boat, cargo, sea, deploy, cruise'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class White(seam):

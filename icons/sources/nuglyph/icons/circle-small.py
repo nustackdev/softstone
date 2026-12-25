@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'circle-small'
 CATEGORY = 'status'
 TAGS = 'dot, bullet, point, radio'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the icon is the shape itself'
 
 

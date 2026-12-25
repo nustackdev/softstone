@@ -6,7 +6,7 @@ from nuglyph.pen import Arc
 LUCIDE = 'database-zap'
 CATEGORY = 'code'
 TAGS = 'fast, trigger, query, live, power'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'a round lid seen from the side is an ellipse, with our curve it is a folded sheet'
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'chart-spline'
 CATEGORY = 'media'
 TAGS = 'curve, smooth, statistics, trend, wave'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

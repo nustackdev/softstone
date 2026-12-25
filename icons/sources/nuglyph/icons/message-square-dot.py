@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'message-square-dot'
 CATEGORY = 'people'
 TAGS = 'unread, notification, new message'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

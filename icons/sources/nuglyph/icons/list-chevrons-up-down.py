@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'list-chevrons-up-down'
 CATEGORY = 'signs'
 TAGS = 'expand, unfold, open, more'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

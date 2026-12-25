@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'clipboard-minus'
 CATEGORY = 'files'
 TAGS = 'remove, delete task, less'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

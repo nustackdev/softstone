@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-type'
 CATEGORY = 'files'
 TAGS = 'font, text, letter, typography'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

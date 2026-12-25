@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'cloud-cog'
 CATEGORY = 'things'
 TAGS = 'cloud settings, configuration, service'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'lobes are round, one bend of ours has to become eight for them'
 
 

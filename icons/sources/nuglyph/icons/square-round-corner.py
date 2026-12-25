@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'square-round-corner'
 CATEGORY = 'status'
 TAGS = 'radius, border, rounded, corner'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

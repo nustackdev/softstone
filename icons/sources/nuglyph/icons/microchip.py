@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'microchip'
 CATEGORY = 'code'
 TAGS = 'processor, chip, ic, hardware, semiconductor'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

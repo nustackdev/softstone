@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-badge'
 CATEGORY = 'files'
 TAGS = 'certificate, award, seal, licence'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

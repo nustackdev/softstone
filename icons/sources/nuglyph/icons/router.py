@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'router'
 CATEGORY = 'code'
 TAGS = 'wireless, network, modem, internet, access point'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

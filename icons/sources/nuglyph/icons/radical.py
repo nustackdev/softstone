@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'radical'
 CATEGORY = 'writing'
 TAGS = 'square root, math, formula, calculate'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

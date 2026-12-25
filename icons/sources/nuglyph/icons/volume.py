@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'volume'
 CATEGORY = 'media'
 TAGS = 'sound, speaker, audio, silent'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'unfold-horizontal'
 CATEGORY = 'layout'
 TAGS = 'expand, widen, open, stretch'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

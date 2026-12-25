@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'gallery-thumbnails'
 CATEGORY = 'layout'
 TAGS = 'carousel, slides, preview, filmstrip'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

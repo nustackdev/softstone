@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'voicemail'
 CATEGORY = 'media'
 TAGS = 'message, phone, answering machine, recording'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'rose'
 CATEGORY = 'things'
 TAGS = 'flower, love, valentine, plant, romance'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'white': 'the rolled petal ends narrow where it leaves the edge, and so does the leaf at the stem'}
 
 

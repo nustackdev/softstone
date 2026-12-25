@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'clipboard-plus'
 CATEGORY = 'files'
 TAGS = 'paste, add, new form, create task'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-search-corner'
 CATEGORY = 'files'
 TAGS = 'find in page, look up, inspect document'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

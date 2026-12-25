@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'align-horizontal-space-around'
 CATEGORY = 'layout'
 TAGS = 'distribute, justify, padding, arrange'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

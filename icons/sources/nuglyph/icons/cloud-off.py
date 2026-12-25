@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'cloud-off'
 CATEGORY = 'code'
 TAGS = 'offline, no sync, disconnected, not saved'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'lobes are round, one bend of ours has to become eight for them'
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'badge-swiss-franc'
 CATEGORY = 'status'
 TAGS = 'chf, switzerland, money, price, offer, seal'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

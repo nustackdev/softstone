@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'circle-gauge'
 CATEGORY = 'status'
 TAGS = 'speed, dashboard, meter, performance, dial'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

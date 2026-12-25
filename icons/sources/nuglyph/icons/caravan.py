@@ -5,7 +5,7 @@ from nuglyph.pen import outline, stroke, true_circle
 LUCIDE = 'caravan'
 CATEGORY = 'things'
 TAGS = 'camper, trailer, camping, holiday, mobile home'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'half a wheel of ours is a flat foot, it stands where it should roll'
 
 

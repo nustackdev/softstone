@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'badge-russian-ruble'
 CATEGORY = 'status'
 TAGS = 'rub, russia, money, price, offer, seal'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

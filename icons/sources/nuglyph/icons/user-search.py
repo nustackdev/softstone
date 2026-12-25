@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'user-search'
 CATEGORY = 'people'
 TAGS = 'find person, look up member, people search'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def bust():

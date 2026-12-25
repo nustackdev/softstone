@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'chess-rook'
 CATEGORY = 'life'
 TAGS = 'game, piece, board, strategy, castle, tower'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the merlons are solid, too small for a white inside'}
 
 

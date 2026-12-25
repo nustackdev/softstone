@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'tent'
 CATEGORY = 'things'
 TAGS = 'camping, outdoor, tipi, camp'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class white(seam):

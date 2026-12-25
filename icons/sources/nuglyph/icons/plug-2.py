@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'plug-2'
 CATEGORY = 'code'
 TAGS = 'power, electricity, connect, socket'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'align-vertical-space-between'
 CATEGORY = 'layout'
 TAGS = 'distribute, spread, justify, arrange'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

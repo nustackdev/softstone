@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'earth-lock'
 CATEGORY = 'things'
 TAGS = 'private network, secure world, vpn, global security'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the earth is a ball, with our curve it is a window or a screen'
 
 

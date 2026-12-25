@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'circle-fading-plus'
 CATEGORY = 'status'
 TAGS = 'story, add, new status, temporary'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'arrows-up-from-line'
 CATEGORY = 'arrows'
 TAGS = 'this side up, package, upright, lift'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

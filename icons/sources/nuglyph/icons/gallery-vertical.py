@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'gallery-vertical'
 CATEGORY = 'layout'
 TAGS = 'carousel, slides, feed, scroll'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

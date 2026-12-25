@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'ev-charger'
 CATEGORY = 'things'
 TAGS = 'electric vehicle, charging station, power, plug'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

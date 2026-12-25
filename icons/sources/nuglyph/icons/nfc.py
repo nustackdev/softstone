@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'nfc'
 CATEGORY = 'code'
 TAGS = 'contactless, tap, pay, near field, wireless'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

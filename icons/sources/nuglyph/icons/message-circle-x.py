@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'message-circle-x'
 CATEGORY = 'people'
 TAGS = 'delete, close chat, reject, failed'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

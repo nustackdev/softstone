@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'folder-input'
 CATEGORY = 'files'
 TAGS = 'import, move into, put in folder'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

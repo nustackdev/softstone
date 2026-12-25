@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'cassette-tape'
 CATEGORY = 'media'
 TAGS = 'music, audio, recording, retro, tape'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

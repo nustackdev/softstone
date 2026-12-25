@@ -5,7 +5,7 @@ from nuglyph.pen import stroke, true_circle
 LUCIDE = 'truck-electric'
 CATEGORY = 'things'
 TAGS = 'ev, delivery, electric vehicle, transport, green'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'half a wheel of ours is a flat foot, it stands where it should roll'
 
 

@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'lightbulb-off'
 CATEGORY = 'things'
 TAGS = 'no idea, no tips, hint off, light off'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-pen-line'
 CATEGORY = 'files'
 TAGS = 'edit document, write, sign, fill in'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

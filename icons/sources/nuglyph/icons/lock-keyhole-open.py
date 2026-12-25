@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'lock-keyhole-open'
 CATEGORY = 'things'
 TAGS = 'unlocked, public, access, key'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

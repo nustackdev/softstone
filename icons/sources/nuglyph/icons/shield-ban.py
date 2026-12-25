@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'shield-ban'
 CATEGORY = 'status'
 TAGS = 'blocked, forbidden, firewall, deny'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-music'
 CATEGORY = 'files'
 TAGS = 'song, note, audio, sheet music'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

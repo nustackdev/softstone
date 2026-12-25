@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'shrub'
 CATEGORY = 'things'
 TAGS = 'bush, plant, tree, garden, nature'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'two round lobes, with our curve it is a jar'
 
 

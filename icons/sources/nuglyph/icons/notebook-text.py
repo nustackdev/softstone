@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'notebook-text'
 CATEGORY = 'writing'
 TAGS = 'journal, notes, diary, log'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

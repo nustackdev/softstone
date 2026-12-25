@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'list-restart'
 CATEGORY = 'signs'
 TAGS = 'reset list, start over, replay, queue'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the arrow turns, a squircle stops it'
 ALLOWED = {'thick': 'the arc and both lines of the head meet in one corner, as in rotate-ccw'}
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'hd'
 CATEGORY = 'media'
 TAGS = 'high definition, resolution, video, quality'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

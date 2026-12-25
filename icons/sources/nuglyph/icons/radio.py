@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'radio'
 CATEGORY = 'code'
 TAGS = 'live, broadcast, signal, stream, on air'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

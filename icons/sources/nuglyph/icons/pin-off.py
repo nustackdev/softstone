@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'pin-off'
 CATEGORY = 'layout'
 TAGS = 'unpin, detach, release, thumbtack'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

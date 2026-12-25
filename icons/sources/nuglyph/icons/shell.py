@@ -1,16 +1,17 @@
-"""A coiled shell with its lip at the upper left. The coil gets narrower to the middle."""
+"""A coil of half circles, each one smaller than the one before."""
 from nuglyph.parts import *
 
 LUCIDE = 'shell'
 CATEGORY = 'things'
 TAGS = 'spiral, snail, sea, beach, ocean'
-STATUS = 'draft'
+STATUS = 'approved'
+CURVE = 'a coil turns all the way, with our curve it is a maze'
 
 
 def draw():
     return Icon(
-        body([(1.2, 1.4, 2), (5.8, 1.4, 1.8), (7.8, 4, 1), (11, 2, (2, 5)), (22.8, 2, (6.8, 10.2)),
-              (22.8, 22.8, (10.4, 10.8)), (1.2, 22.8, (10.8, 10.8))]),
-        line((7.6, 4.6), (6.6, 10, 4), (6.6, 18, 5), (17.6, 18, 5), (17.6, 7.4, 4.6), (10.8, 7.4, 3), (10.8, 13.6, 2),
-             (14, 13.6), ink=False),
+        body([(1.5, 2, 1.8), (5.6, 2, 1.6), (7.6, 4.4, 1), arc(12.3, 12.3, 10.5, -106, 90),
+              arc(12.3, 12, 10.8, 90, 180)]),
+        line((6.9, 5), arc(12.6, 12.4, 5.7, 180, 0), arc(14.5, 12.4, 3.8, 0, -180), arc(12.6, 12.4, 1.9, 180, 20),
+             ink=False),
     )

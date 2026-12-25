@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'martini'
 CATEGORY = 'life'
 TAGS = 'cocktail, drink, bar, alcohol, party'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Space(seam):

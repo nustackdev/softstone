@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'tablet'
 CATEGORY = 'media'
 TAGS = 'ipad, device, mobile, screen'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

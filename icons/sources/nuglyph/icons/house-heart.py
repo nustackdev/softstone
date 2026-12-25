@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'house-heart'
 CATEGORY = 'things'
 TAGS = 'home, love, family, favourite place, care'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'pyramid'
 CATEGORY = 'things'
 TAGS = 'shape, geometry, 3d, egypt'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'both sides and the front edge meet in the point', 'white': 'the two sides end narrow in the point'}
 
 

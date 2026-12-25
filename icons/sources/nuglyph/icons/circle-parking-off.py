@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'circle-parking-off'
 CATEGORY = 'status'
 TAGS = 'no parking, car, forbidden, sign'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

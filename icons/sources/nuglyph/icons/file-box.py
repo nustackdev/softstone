@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-box'
 CATEGORY = 'files'
 TAGS = '3d model, package, module, object'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

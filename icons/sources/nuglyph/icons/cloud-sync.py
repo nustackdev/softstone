@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'cloud-sync'
 CATEGORY = 'things'
 TAGS = 'synchronise, refresh, update, storage'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'lobes are round, one bend of ours has to become eight for them'
 ALLOWED = {'thick': 'the arc and both lines of the head meet in one corner'}
 

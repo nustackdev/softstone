@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'folder-clock'
 CATEGORY = 'files'
 TAGS = 'recent folder, history, scheduled, later'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

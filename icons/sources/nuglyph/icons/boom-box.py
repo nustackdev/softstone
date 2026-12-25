@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'boom-box'
 CATEGORY = 'media'
 TAGS = 'radio, stereo, music, audio, speakers'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

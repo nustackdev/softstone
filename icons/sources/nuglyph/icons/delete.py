@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'delete'
 CATEGORY = 'signs'
 TAGS = 'backspace, erase, remove, clear, key'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

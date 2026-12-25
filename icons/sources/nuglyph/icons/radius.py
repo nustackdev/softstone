@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'radius'
 CATEGORY = 'layout'
 TAGS = 'circle, distance, corner, round'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

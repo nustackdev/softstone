@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'copyright'
 CATEGORY = 'status'
 TAGS = 'rights, license, legal, protected'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

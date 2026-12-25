@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-lock'
 CATEGORY = 'files'
 TAGS = 'private document, secure, protected'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

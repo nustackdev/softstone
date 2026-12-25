@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'sun-snow'
 CATEGORY = 'things'
 TAGS = 'air conditioning, heating, seasons, climate'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the arms of the flake cross in one point'}
 
 

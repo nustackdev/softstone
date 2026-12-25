@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-video-camera'
 CATEGORY = 'files'
 TAGS = 'movie, film, clip, recording'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

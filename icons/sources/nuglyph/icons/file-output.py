@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-output'
 CATEGORY = 'files'
 TAGS = 'export, save as, send out, from document'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

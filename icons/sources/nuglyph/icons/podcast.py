@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'podcast'
 CATEGORY = 'media'
 TAGS = 'broadcast, audio, show, episode, listen'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

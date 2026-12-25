@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-clock'
 CATEGORY = 'files'
 TAGS = 'history, recent document, version, time'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'book-marked'
 CATEGORY = 'writing'
 TAGS = 'bookmark, saved place, reading, favourite'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class White(seam):

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'mail-minus'
 CATEGORY = 'people'
 TAGS = 'remove email, delete, unsubscribe'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

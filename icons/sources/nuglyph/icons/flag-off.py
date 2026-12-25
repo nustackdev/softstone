@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'flag-off'
 CATEGORY = 'things'
 TAGS = 'unmark, no report, remove flag'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'gamepad-directional'
 CATEGORY = 'life'
 TAGS = 'game, controller, d-pad, direction, cross'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

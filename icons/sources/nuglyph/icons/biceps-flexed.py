@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'biceps-flexed'
 CATEGORY = 'people'
 TAGS = 'strong, muscle, gym, power, fitness'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'brain-circuit'
 CATEGORY = 'code'
 TAGS = 'ai, machine learning, neural, artificial intelligence'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'loader-circle'
 CATEGORY = 'code'
 TAGS = 'loading, wait, busy, progress, spinner'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'it turns, a squircle wobbles'
 
 

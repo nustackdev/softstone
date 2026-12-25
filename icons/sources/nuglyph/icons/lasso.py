@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'lasso'
 CATEGORY = 'layout'
 TAGS = 'select, free form, rope, catch'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

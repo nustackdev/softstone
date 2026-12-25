@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'battery-warning'
 CATEGORY = 'media'
 TAGS = 'power, alert, problem, energy'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'car-taxi-front'
 CATEGORY = 'things'
 TAGS = 'cab, taxi, ride, hire'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class white(seam):

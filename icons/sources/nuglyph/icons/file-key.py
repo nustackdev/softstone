@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-key'
 CATEGORY = 'files'
 TAGS = 'password, access, secret, encrypted document'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

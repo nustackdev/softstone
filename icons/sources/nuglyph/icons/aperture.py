@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'aperture'
 CATEGORY = 'things'
 TAGS = 'camera, photo, shutter, lens, iris'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'white': 'two blades end narrow where they meet the rim'}
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-signal'
 CATEGORY = 'files'
 TAGS = 'sound, broadcast, wireless, audio document'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

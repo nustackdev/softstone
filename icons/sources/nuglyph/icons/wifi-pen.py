@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'wifi-pen'
 CATEGORY = 'code'
 TAGS = 'edit network, rename, wireless, change'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

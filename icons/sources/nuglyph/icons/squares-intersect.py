@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'squares-intersect'
 CATEGORY = 'status'
 TAGS = 'and, boolean, path, shape, overlap, common'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

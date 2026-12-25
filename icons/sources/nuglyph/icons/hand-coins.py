@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'hand-coins'
 CATEGORY = 'people'
 TAGS = 'pay, donate, money, give, salary'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'coins are round, with our curve they are tiles'
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'rainbow'
 CATEGORY = 'things'
 TAGS = 'weather, colours, pride, arch, hope'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

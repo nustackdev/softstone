@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'frame'
 CATEGORY = 'layout'
 TAGS = 'artboard, canvas, crop, design'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

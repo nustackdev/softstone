@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'gallery-horizontal-end'
 CATEGORY = 'layout'
 TAGS = 'stack, history, versions, slides'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -5,7 +5,7 @@ from nuglyph.pen import true_circle
 LUCIDE = 'motorbike'
 CATEGORY = 'things'
 TAGS = 'motorcycle, bike, ride, vehicle'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'half a wheel of ours is a flat foot, it stands where it should roll'
 
 

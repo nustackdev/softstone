@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'zap-off'
 CATEGORY = 'things'
 TAGS = 'no flash, power off, lightning off, no energy'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

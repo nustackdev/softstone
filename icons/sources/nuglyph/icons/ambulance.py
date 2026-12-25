@@ -5,7 +5,7 @@ from nuglyph.pen import stroke, true_circle
 LUCIDE = 'ambulance'
 CATEGORY = 'things'
 TAGS = 'emergency, hospital, rescue, medical, vehicle'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'half a wheel of ours is a flat foot, it stands where it should roll'
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'flame-kindling'
 CATEGORY = 'things'
 TAGS = 'campfire, bonfire, camping, fire'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the round belly makes it a flame, with our curve it is a bag'
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'grid-3x2'
 CATEGORY = 'layout'
 TAGS = 'table, cells, tiles, six'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

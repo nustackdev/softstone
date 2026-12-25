@@ -5,7 +5,7 @@ from nuglyph.pen import add, cut, outline
 LUCIDE = 'chef-hat'
 CATEGORY = 'life'
 TAGS = 'cook, kitchen, restaurant, recipe, chef'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Grown(body):

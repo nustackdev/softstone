@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-sliders'
 CATEGORY = 'files'
 TAGS = 'document settings, options, adjust, configuration'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'captions-off'
 CATEGORY = 'media'
 TAGS = 'no subtitles, cc off, text, video'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

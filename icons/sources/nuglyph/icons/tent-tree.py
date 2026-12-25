@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'tent-tree'
 CATEGORY = 'things'
 TAGS = 'camping, campsite, outdoors, nature'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'white': 'the fir ends narrow in its point'}
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'text-cursor'
 CATEGORY = 'writing'
 TAGS = 'caret, insert, i-beam, type'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

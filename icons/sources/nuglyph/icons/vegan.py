@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'vegan'
 CATEGORY = 'things'
 TAGS = 'plant based, vegetarian, food, diet, leaf'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'funnel-plus'
 CATEGORY = 'signs'
 TAGS = 'add filter, new condition, refine'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def funnel(x=12, half=10.5, foot=22.5):

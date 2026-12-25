@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'headphone-off'
 CATEGORY = 'media'
 TAGS = 'mute, no sound, audio, silent'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

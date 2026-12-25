@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'traffic-cone'
 CATEGORY = 'things'
 TAGS = 'construction, roadwork, warning, under maintenance'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

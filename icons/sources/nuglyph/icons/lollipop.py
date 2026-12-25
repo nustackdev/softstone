@@ -1,15 +1,18 @@
-"""A round candy with a swirl on a stick."""
+"""A round candy with its swirl on a stick."""
 from nuglyph.parts import *
 
 LUCIDE = 'lollipop'
 CATEGORY = 'life'
 TAGS = 'candy, sweet, sugar, treat'
-STATUS = 'draft'
+STATUS = 'approved'
+CURVE = 'the swirl turns all the way, with our curve it stops at every side'
 
 
 def draw():
+    x, y = 10.2, 10.2
+    swirl = [arc(x + 2.1, y, 2.1, 180, 0), arc(x, y, 4.2, 0, -180), (x - 4.2, y + 2.4)]
     return Icon(
-        body(round_form(10.2, 10.2, 9.2)),
-        line((10.2, 9.8), (10.2, 13.6, 2), (14.4, 13.6, 2.1), (14.4, 6, (4, 4.2)), (6, 6, (4.2, 4)), (6, 13.8)),
-        line((16.6, 16.6), (22, 22), ink=True),
+        body(wheel(x, y, 9.2)),
+        line(*swirl),
+        line((16, 16), (22, 22), ink=True),
     )

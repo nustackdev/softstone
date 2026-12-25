@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'fast-forward'
 CATEGORY = 'media'
 TAGS = 'skip, speed, media, video, audio'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

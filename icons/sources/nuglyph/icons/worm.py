@@ -5,7 +5,7 @@ from nuglyph.pen import cut, stroke
 LUCIDE = 'worm'
 CATEGORY = 'life'
 TAGS = 'animal, earth, garden, bait, malware'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Tube(body):

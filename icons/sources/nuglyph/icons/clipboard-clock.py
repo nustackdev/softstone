@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'clipboard-clock'
 CATEGORY = 'files'
 TAGS = 'history, pending task, time sheet, later'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'ampersands'
 CATEGORY = 'writing'
 TAGS = 'and, logical and, operator, condition'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

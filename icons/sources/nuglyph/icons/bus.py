@@ -5,7 +5,7 @@ from nuglyph.pen import outline, stroke, true_circle
 LUCIDE = 'bus'
 CATEGORY = 'things'
 TAGS = 'public transport, coach, commute, vehicle'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'half a wheel of ours is a flat foot, it stands where it should roll'
 
 

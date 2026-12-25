@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'earth'
 CATEGORY = 'things'
 TAGS = 'world, planet, global, map, continent'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the earth is a ball, with our curve it is a window or a screen'
 
 

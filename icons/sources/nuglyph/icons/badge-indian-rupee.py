@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'badge-indian-rupee'
 CATEGORY = 'status'
 TAGS = 'inr, india, money, price, offer, seal'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thin': 'filled, 1.6 of dark stands between the three white strokes; at 2 the leg becomes a stub'}
 
 

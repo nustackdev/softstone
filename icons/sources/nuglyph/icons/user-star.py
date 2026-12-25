@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'user-star'
 CATEGORY = 'people'
 TAGS = 'favourite person, vip, best, featured'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def bust():

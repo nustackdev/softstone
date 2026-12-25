@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'laptop-minimal-check'
 CATEGORY = 'media'
 TAGS = 'computer, notebook, done, ready, device'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

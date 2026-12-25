@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'heading-6'
 CATEGORY = 'writing'
 TAGS = 'h6, subtitle, subheading, sixth level'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

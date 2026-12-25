@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'indian-rupee'
 CATEGORY = 'life'
 TAGS = 'inr, india, money, currency, price'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

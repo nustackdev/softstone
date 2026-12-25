@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'house-wifi'
 CATEGORY = 'things'
 TAGS = 'smart home, network, internet, wireless'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

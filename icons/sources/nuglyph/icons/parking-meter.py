@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'parking-meter'
 CATEGORY = 'things'
 TAGS = 'street parking, coin, pay, time'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class white(seam):

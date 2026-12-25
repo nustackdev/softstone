@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'rail-symbol'
 CATEGORY = 'things'
 TAGS = 'train, railway, station, british rail'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the arrow turns on the track, three lines meet there'}
 
 

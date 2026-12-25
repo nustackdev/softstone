@@ -1,31 +1,12 @@
-"""A tube on a wide bulb beside its scale. Filled, it is full up to its level."""
+"""A tube on a true round bulb beside its scale. Filled, it is full up to its level."""
 from nuglyph.parts import *
-from nuglyph.pen import add, cut, outline
+from nuglyph.pen import outline
 
 LUCIDE = 'thermometer'
 CATEGORY = 'things'
 TAGS = 'temperature, heat, weather, fever'
-STATUS = 'draft'
-
-
-class Grown(body):
-    """a body and what grows out of it as one form, with one white inside"""
-
-    def __init__(self, whole, *limbs):
-        super().__init__(whole)
-        self.limbs = limbs
-
-    def together(self, by=0):
-        out = outline(grow(self.points, by) if by else self.points)
-        for limb in self.limbs:
-            out = add(out, outline(grow(limb, by) if by else limb))
-        return out
-
-    def solid(self):
-        return self.together()
-
-    def ring(self):
-        return cut(self.solid(), self.together(-LINE))
+STATUS = 'approved'
+CURVE = 'a bulb of ours has flat shoulders, the thermometer became a bottle'
 
 
 class Space(seam):
@@ -36,9 +17,10 @@ class Space(seam):
 
 
 def draw():
-    x, y = 9.4, 17
+    x, y, r = 9.4, 17, 5.9
+    at = math.degrees(math.asin(3 / r))
     return Icon(
-        Grown(round_form(x, y, 5.9), box(x - 3, 1, x + 3, y, 3, 3, 0, 0)),
+        body([(x - 3, 1, 3), (x + 3, 1, 3), arc(x, y, r, at - 90, 270 - at)]),
         Space(*box(x - 1, 3, x + 1, 9, 1, 1, .7, .7)),
         dot(x, y, 1.7, ink=True),
         line((15.4, 3.8), (20, 3.8)), line((15.4, 8.3), (20, 8.3)),

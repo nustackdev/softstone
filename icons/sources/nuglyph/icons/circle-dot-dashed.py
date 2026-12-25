@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'circle-dot-dashed'
 CATEGORY = 'status'
 TAGS = 'draft issue, pending, record, radio'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

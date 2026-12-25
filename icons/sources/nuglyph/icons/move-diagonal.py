@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'move-diagonal'
 CATEGORY = 'layout'
 TAGS = 'resize, drag, stretch, corner'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

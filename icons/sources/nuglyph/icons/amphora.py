@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'amphora'
 CATEGORY = 'life'
 TAGS = 'vase, jar, ancient, greek, pottery, history'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

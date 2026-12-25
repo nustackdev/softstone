@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'bitcoin'
 CATEGORY = 'life'
 TAGS = 'btc, crypto, coin, money, currency'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

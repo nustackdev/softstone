@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'paint-bucket'
 CATEGORY = 'things'
 TAGS = 'fill, colour, background, pour'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Space(seam):

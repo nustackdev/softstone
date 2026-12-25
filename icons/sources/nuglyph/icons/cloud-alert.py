@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'cloud-alert'
 CATEGORY = 'things'
 TAGS = 'sync error, warning, storage problem'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'lobes are round, one bend of ours has to become eight for them'
 
 

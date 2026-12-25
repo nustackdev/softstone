@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'scale-3d'
 CATEGORY = 'layout'
 TAGS = 'resize, space, transform, axes'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the three axes meet in one corner'}
 
 

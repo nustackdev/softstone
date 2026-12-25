@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'list-filter-plus'
 CATEGORY = 'signs'
 TAGS = 'add filter, new condition, sort, refine'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'calendar-arrow-down'
 CATEGORY = 'people'
 TAGS = 'sort dates, newest first, download calendar'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

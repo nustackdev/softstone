@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'rectangle-vertical'
 CATEGORY = 'status'
 TAGS = 'shape, portrait, aspect ratio, tall'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

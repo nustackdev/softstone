@@ -5,7 +5,7 @@ from nuglyph.pen import cut, stroke
 LUCIDE = 'candy-cane'
 CATEGORY = 'life'
 TAGS = 'christmas, sweet, sugar, holiday, peppermint'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Tube(body):

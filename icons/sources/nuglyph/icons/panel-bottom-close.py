@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'panel-bottom-close'
 CATEGORY = 'layout'
 TAGS = 'hide terminal, collapse, fold, console'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

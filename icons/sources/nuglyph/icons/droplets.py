@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'droplets'
 CATEGORY = 'things'
 TAGS = 'humidity, water, rain, liquid, moisture'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def drop(x, y, size):

@@ -1,11 +1,12 @@
-"""A record with an open hub, as wide as the hub of settings."""
+"""A record with an open hub."""
 from nuglyph.parts import *
 
 LUCIDE = 'disc'
 CATEGORY = 'media'
 TAGS = 'record, vinyl, cd, dvd, album, music'
-STATUS = 'draft'
+STATUS = 'approved'
+CURVE = 'a record turns, with our curve it is a button or a camera'
 
 
 def draw():
-    return Icon(circle(), hole(round_form(12, 12, 3.6)))
+    return Icon(body(wheel(12, 12, 10.5)), hole(wheel(12, 12, 3.2)))

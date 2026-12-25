@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'list-start'
 CATEGORY = 'signs'
 TAGS = 'prepend, add first, play next, queue'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

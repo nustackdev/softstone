@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'layers-2'
 CATEGORY = 'layout'
 TAGS = 'stack, levels, two sheets, overlay'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

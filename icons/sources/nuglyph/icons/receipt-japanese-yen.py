@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'receipt-japanese-yen'
 CATEGORY = 'life'
 TAGS = 'jpy, yuan, cny, money, price, bill, invoice, payment'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

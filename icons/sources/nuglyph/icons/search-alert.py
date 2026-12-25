@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'search-alert'
 CATEGORY = 'layout'
 TAGS = 'warning, problem, attention, no results'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

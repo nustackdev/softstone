@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'rotate-ccw-key'
 CATEGORY = 'arrows'
 TAGS = 'reset password, renew key, rotate secret, credentials'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the arrow turns, a squircle stops it'
 ALLOWED = {'thick': 'the arc and both lines of the head meet in one corner'}
 

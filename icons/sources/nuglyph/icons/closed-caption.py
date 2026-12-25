@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'closed-caption'
 CATEGORY = 'status'
 TAGS = 'cc, subtitles, video, accessibility, text'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

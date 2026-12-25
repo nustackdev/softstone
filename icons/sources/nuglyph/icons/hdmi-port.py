@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'hdmi-port'
 CATEGORY = 'code'
 TAGS = 'socket, display, video, monitor, connector'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'mouse-off'
 CATEGORY = 'layout'
 TAGS = 'no mouse, disabled, device, disconnected'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

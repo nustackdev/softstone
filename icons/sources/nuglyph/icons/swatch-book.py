@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'swatch-book'
 CATEGORY = 'layout'
 TAGS = 'colour, samples, palette, theme'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

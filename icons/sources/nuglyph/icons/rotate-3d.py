@@ -5,7 +5,7 @@ from nuglyph.pen import Arc
 LUCIDE = 'rotate-3d'
 CATEGORY = 'arrows'
 TAGS = 'orbit, turn, spin, three dimensions'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the arrow turns round an orbit, a squircle stops it'
 
 

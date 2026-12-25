@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'georgian-lari'
 CATEGORY = 'life'
 TAGS = 'gel, georgia, money, currency, price'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

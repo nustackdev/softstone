@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'printer-check'
 CATEGORY = 'media'
 TAGS = 'print, done, ready, paper, output'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

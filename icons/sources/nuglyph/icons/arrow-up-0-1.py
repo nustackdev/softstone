@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'arrow-up-0-1'
 CATEGORY = 'arrows'
 TAGS = 'sort descending, numerical, order, numbers'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

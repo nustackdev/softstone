@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'alarm-clock-minus'
 CATEGORY = 'people'
 TAGS = 'remove alarm, delete reminder, less time'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'folder-sync'
 CATEGORY = 'files'
 TAGS = 'refresh folder, synchronise, update, backup'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the arrows turn, a squircle stops them'
 ALLOWED = {'thick': 'the arc and both lines of the head meet in one corner, as in refresh-cw'}
 

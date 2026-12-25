@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'folder-archive'
 CATEGORY = 'files'
 TAGS = 'zip, compressed, packed, backup'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

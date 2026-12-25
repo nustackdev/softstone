@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'server-cog'
 CATEGORY = 'code'
 TAGS = 'settings, configure, host, manage'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

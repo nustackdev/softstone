@@ -6,7 +6,7 @@ from nuglyph.pen import outline
 LUCIDE = 'glass-water'
 CATEGORY = 'life'
 TAGS = 'drink, water, cup, thirst, hydration'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Space(seam):

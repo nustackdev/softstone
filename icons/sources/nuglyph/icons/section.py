@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'section'
 CATEGORY = 'writing'
 TAGS = 'paragraph, law, clause, legal'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

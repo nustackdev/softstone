@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'app-window-mac'
 CATEGORY = 'layout'
 TAGS = 'browser, program, desktop, traffic lights'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

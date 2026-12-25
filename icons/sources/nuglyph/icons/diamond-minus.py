@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'diamond-minus'
 CATEGORY = 'status'
 TAGS = 'remove, subtract, keyframe'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

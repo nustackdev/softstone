@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'clock-alert'
 CATEGORY = 'people'
 TAGS = 'late, overdue, deadline, warning'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'speech'
 CATEGORY = 'people'
 TAGS = 'talk, speak, voice, say, accessibility'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

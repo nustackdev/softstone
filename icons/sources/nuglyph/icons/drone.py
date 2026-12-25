@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'drone'
 CATEGORY = 'things'
 TAGS = 'quadcopter, camera, aerial, flight, robot'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'turntable'
 CATEGORY = 'media'
 TAGS = 'vinyl, dj, record player, music'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

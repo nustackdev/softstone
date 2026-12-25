@@ -5,7 +5,7 @@ from nuglyph.pen import add, cut, outline
 LUCIDE = 'ice-cream-cone'
 CATEGORY = 'life'
 TAGS = 'dessert, sweet, summer, gelato, scoop'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Grown(body):

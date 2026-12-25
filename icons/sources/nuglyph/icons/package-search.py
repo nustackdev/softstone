@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'package-search'
 CATEGORY = 'code'
 TAGS = 'find, track, look up, parcel, library'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'silhouette': 'the side is cut along the front edge, which is ink when outlined, white when filled'}
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'square-dashed-kanban'
 CATEGORY = 'status'
 TAGS = 'board, backlog, draft, columns, tasks'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

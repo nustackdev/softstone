@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'pilcrow-right'
 CATEGORY = 'writing'
 TAGS = 'text direction, left to right, ltr, paragraph'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'mail-warning'
 CATEGORY = 'people'
 TAGS = 'alert, spam, problem, important'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def under(x, strip=2):

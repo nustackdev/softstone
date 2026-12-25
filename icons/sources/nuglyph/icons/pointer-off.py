@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'pointer-off'
 CATEGORY = 'layout'
 TAGS = 'no click, no touch, disabled, hand'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

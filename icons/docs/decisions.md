@@ -2,12 +2,13 @@
 
 What was decided and why, newest first.
 
+- **More things that turn or roll are round.** `disc`, `disc-2`, `disc-3`, `orbit`, `donut`, `lollipop`, `shell`, `diameter`, `grape` and `cherry`, the bulbs of the thermometers, the signs `mars`, `mars-stroke` and `venus`, `bell-electric` and `roller-coaster`. `lasso`, `disc-album`, `snail`, `drone` and `chess-pawn` were compared the same way and keep our curve. The owner chose, icon by icon
 - **The small arrow of `database-backup` keeps its right angle,** like `rotate-ccw`. A wider head let more white in and looked like a hammer
 - **`timer-off` keeps a piece of its hand.** Without it, it is `ban` with a bar on top
 - **Wheels are round.** `car`, `truck`, `bike` and `accessibility`, and with them `globe`, `bomb` and `webhook`, have true circles. `wind` and `lightbulb` were compared the same way and keep our curve. The owner chose, icon by icon. Why: a wheel in our curve is a foot, and a whole one takes the car apart
 - **`goal` is a flag on a green, `package-open` a box from the front.** Why: the broken rings and the four flaps of lucide were not readable at 16 px
 - **`reply` and `forward` are lines.** Broad ones that fill were drawn too, and a reader found them a little clearer. Why not: they would be the only hollow arrows of the set
-- **`folder-git-2` shows a commit.** Why: at 16 px the branch of lucide turned into a key
+- **`folder-git` shows a commit and `folder-git-2` a branch, as in lucide.** For a while it was the other way round. Why: a product that switches by name would show the wrong one
 - **Tools stand at the lower left of files and folders,** also where lucide has them on the right. Why: the ear, the tab and the big bend stay whole
 - **The firm corner of a body is 4.** 2.7 stood for a long time, 5.2 was compared. Why: at 2.7 nobody saw our curve in it, and rectangles looked sharp beside the round icons. At 5.2 the big bend no longer stood out
 - **Some icons look nearly the same, as in lucide.** `chevrons-left-right` and `code`, `scan` and `maximize`, `square-arrow-out-up-right` and `external-link`. Why: products know them by these names, and nobody shows both in one menu

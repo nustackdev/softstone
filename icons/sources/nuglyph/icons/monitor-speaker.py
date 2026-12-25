@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'monitor-speaker'
 CATEGORY = 'media'
 TAGS = 'screen, devices, audio, sound, desktop'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

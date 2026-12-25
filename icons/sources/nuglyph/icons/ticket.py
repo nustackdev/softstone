@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'ticket'
 CATEGORY = 'life'
 TAGS = 'event, admission, coupon, pass, entry'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

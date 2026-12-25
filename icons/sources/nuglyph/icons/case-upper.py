@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'case-upper'
 CATEGORY = 'writing'
 TAGS = 'uppercase, capitals, text, font'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the narrow flat crown of the A, as in nupen'}
 
 

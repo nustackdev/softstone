@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'container'
 CATEGORY = 'code'
 TAGS = 'docker, shipping, cargo, freight, deploy'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

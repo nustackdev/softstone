@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'square-percent'
 CATEGORY = 'status'
 TAGS = 'rate, discount, sale, share'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'school'
 CATEGORY = 'things'
 TAGS = 'education, class, learning, campus'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

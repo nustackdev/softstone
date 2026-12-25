@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'umbrella-off'
 CATEGORY = 'things'
 TAGS = 'no rain, uninsured, unprotected, no cover'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'rim, stick and slash meet in one point'}
 
 

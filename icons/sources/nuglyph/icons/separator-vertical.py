@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'separator-vertical'
 CATEGORY = 'layout'
 TAGS = 'divider, split, resize columns, rule'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

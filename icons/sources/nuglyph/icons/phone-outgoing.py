@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'phone-outgoing'
 CATEGORY = 'people'
 TAGS = 'outgoing call, dial, calling, telephone'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'tally-2'
 CATEGORY = 'signs'
 TAGS = 'count, score, two, prison, marks'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

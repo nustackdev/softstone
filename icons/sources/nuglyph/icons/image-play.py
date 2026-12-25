@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'image-play'
 CATEGORY = 'media'
 TAGS = 'picture, photo, video, gif, slideshow'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

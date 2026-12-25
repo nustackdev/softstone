@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'spline'
 CATEGORY = 'layout'
 TAGS = 'path, curve, bezier, vector'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

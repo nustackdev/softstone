@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'square-dashed-bottom-code'
 CATEGORY = 'status'
 TAGS = 'snippet, source, partial, program'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

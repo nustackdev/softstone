@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'cloud-moon-rain'
 CATEGORY = 'things'
 TAGS = 'night rain, weather, shower, forecast'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'lobes and moon are round, ours made eight sides of a lobe and a tile of the moon'
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'bot-message-square'
 CATEGORY = 'code'
 TAGS = 'chatbot, agent, assistant, ai, chat'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

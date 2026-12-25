@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'rectangle-ellipsis'
 CATEGORY = 'status'
 TAGS = 'password, pin, code, more, input, field'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-check-corner'
 CATEGORY = 'files'
 TAGS = 'done, approved, accepted, reviewed document'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

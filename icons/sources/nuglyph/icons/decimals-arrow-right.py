@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'decimals-arrow-right'
 CATEGORY = 'signs'
 TAGS = 'more decimals, precision, number format'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

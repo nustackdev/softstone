@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'text-align-justify'
 CATEGORY = 'writing'
 TAGS = 'justified, paragraph, block text, align both'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-chart-pie'
 CATEGORY = 'files'
 TAGS = 'report, statistics, share, analytics'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'a pie is cut out of a circle, its slices need one middle'
 
 

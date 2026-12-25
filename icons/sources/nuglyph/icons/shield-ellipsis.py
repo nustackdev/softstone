@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'shield-ellipsis'
 CATEGORY = 'status'
 TAGS = 'security, pending, more, checking'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

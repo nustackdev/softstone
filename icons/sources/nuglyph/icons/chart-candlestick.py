@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'chart-candlestick'
 CATEGORY = 'media'
 TAGS = 'stocks, trading, finance, market, graph'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

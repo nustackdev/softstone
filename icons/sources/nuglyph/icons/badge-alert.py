@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'badge-alert'
 CATEGORY = 'status'
 TAGS = 'warning, attention, problem, notice'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

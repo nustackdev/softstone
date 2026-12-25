@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'radar'
 CATEGORY = 'media'
 TAGS = 'scan, detect, sonar, monitoring, range'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'bean-off'
 CATEGORY = 'things'
 TAGS = 'no legumes, no soy, allergy, coffee free'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def bean():

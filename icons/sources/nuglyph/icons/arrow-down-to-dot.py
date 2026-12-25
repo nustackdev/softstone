@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'arrow-down-to-dot'
 CATEGORY = 'arrows'
 TAGS = 'step into, debug, target, point'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

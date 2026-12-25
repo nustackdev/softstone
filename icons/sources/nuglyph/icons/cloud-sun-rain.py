@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'cloud-sun-rain'
 CATEGORY = 'things'
 TAGS = 'sun shower, weather, april, forecast'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'lobes are round, one bend of ours has to become eight for them'
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'lasso-select'
 CATEGORY = 'layout'
 TAGS = 'free select, cursor, area, crop'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

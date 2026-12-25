@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'ethernet-port'
 CATEGORY = 'code'
 TAGS = 'lan, network, socket, wired, rj45'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'sun-medium'
 CATEGORY = 'things'
 TAGS = 'brightness, medium light, day'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

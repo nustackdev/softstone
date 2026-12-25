@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'refresh-cw-off'
 CATEGORY = 'arrows'
 TAGS = 'no sync, stop reload, no update, disabled'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the arrows turn, a squircle stops them'
 ALLOWED = {'thick': 'the arc and both lines of the head meet in one corner'}
 

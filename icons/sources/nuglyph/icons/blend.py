@@ -5,7 +5,7 @@ from nuglyph.pen import both, cut, outline
 LUCIDE = 'blend'
 CATEGORY = 'layout'
 TAGS = 'mix, overlap, opacity, transparency, mode'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Shared(seam):

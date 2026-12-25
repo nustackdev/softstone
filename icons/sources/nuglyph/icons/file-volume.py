@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-volume'
 CATEGORY = 'files'
 TAGS = 'sound, audio, voice, recording'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

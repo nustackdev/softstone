@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'cloud-upload'
 CATEGORY = 'code'
 TAGS = 'send, sync, backup, storage, publish'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'lobes are round, one bend of ours has to become eight for them'
 
 

@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'dot'
 CATEGORY = 'status'
 TAGS = 'point, bullet, unread, marker, period'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'a dot that stands alone is no line'}
 
 

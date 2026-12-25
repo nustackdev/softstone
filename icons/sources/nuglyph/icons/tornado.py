@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'tornado'
 CATEGORY = 'things'
 TAGS = 'storm, hurricane, twister, weather, whirlwind'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

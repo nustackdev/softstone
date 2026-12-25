@@ -5,7 +5,7 @@ from nuglyph.pen import true_circle
 LUCIDE = 'forklift'
 CATEGORY = 'things'
 TAGS = 'warehouse, lift, pallet, logistics'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'half a wheel of ours is a flat foot, it stands where it should roll'
 
 

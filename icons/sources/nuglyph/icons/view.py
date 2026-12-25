@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'view'
 CATEGORY = 'layout'
 TAGS = 'look, show, preview, see'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

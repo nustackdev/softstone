@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'plane-landing'
 CATEGORY = 'things'
 TAGS = 'arrival, airport, flight, travel'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

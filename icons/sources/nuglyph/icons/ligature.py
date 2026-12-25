@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'ligature'
 CATEGORY = 'writing'
 TAGS = 'fi, joined letters, typography, font feature'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

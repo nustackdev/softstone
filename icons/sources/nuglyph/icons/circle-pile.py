@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'circle-pile'
 CATEGORY = 'status'
 TAGS = 'stack, balls, heap, pyramid, amount'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'touchpad-off'
 CATEGORY = 'media'
 TAGS = 'trackpad, disabled, mouse, input'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

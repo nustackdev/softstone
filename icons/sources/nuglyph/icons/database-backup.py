@@ -5,7 +5,7 @@ from nuglyph.pen import Arc
 LUCIDE = 'database-backup'
 CATEGORY = 'code'
 TAGS = 'restore, history, recovery, snapshot'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'a round lid is an ellipse, and the way back turns: a squircle folds one and stops the other'
 ALLOWED = {'thick': 'the arc and both lines of the head meet in one corner',
            'silhouette': 'a short wall hangs from the lid when outlined, filled it would be a splinter'}

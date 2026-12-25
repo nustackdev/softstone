@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'chart-scatter'
 CATEGORY = 'media'
 TAGS = 'graph, statistics, points, distribution, plot'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Growing(body):

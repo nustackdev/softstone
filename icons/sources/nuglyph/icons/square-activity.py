@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'square-activity'
 CATEGORY = 'status'
 TAGS = 'pulse, health, monitor, heartbeat'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'command'
 CATEGORY = 'code'
 TAGS = 'cmd, key, shortcut, keyboard, mac'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

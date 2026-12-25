@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'type-outline'
 CATEGORY = 'writing'
 TAGS = 'outlined text, font, letter, stroke'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

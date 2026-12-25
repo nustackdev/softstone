@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'git-commit-vertical'
 CATEGORY = 'code'
 TAGS = 'version, save, history, source control'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

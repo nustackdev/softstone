@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'message-circle-question-mark'
 CATEGORY = 'people'
 TAGS = 'help, ask, support, faq'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

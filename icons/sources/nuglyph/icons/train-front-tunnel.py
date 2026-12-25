@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'train-front-tunnel'
 CATEGORY = 'things'
 TAGS = 'subway, metro, underground, railway'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class white(seam):

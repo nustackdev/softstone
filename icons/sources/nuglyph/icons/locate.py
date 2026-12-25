@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'locate'
 CATEGORY = 'things'
 TAGS = 'my position, gps, find me, target'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

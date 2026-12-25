@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'pizza'
 CATEGORY = 'life'
 TAGS = 'food, slice, lunch, italian'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def laid(points):

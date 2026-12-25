@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'mountain-snow'
 CATEGORY = 'things'
 TAGS = 'alps, winter, ski, peak, summit, cold'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

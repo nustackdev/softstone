@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'wifi-cog'
 CATEGORY = 'code'
 TAGS = 'wireless settings, network, configure'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

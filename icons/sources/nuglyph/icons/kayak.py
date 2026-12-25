@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'kayak'
 CATEGORY = 'things'
 TAGS = 'canoe, paddle, river, water sport'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'contrast'
 CATEGORY = 'layout'
 TAGS = 'brightness, dark and light, display, theme'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

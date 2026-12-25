@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'search-code'
 CATEGORY = 'layout'
 TAGS = 'find in code, source, inspect, grep'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

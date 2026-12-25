@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'cooking-pot'
 CATEGORY = 'life'
 TAGS = 'kitchen, cook, stew, stove, recipe'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

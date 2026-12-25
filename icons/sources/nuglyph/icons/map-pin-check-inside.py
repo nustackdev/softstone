@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'map-pin-check-inside'
 CATEGORY = 'things'
 TAGS = 'arrived, visited, address confirmed'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

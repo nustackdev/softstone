@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'phone-forwarded'
 CATEGORY = 'people'
 TAGS = 'forward call, transfer, redirect'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

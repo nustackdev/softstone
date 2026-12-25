@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'message-circle-reply'
 CATEGORY = 'people'
 TAGS = 'answer, respond, thread, comment'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

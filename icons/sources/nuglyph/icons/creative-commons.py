@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'creative-commons'
 CATEGORY = 'status'
 TAGS = 'cc, license, rights, share, legal'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

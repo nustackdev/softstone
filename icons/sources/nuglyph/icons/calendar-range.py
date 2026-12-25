@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'calendar-range'
 CATEGORY = 'people'
 TAGS = 'from to, period, dates, event, booking'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

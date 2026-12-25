@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'panels-right-bottom'
 CATEGORY = 'layout'
 TAGS = 'inspector, terminal, editor, app'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

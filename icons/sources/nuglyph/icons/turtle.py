@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'turtle'
 CATEGORY = 'life'
 TAGS = 'tortoise, slow, animal, shell'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

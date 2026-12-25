@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'bot-off'
 CATEGORY = 'code'
 TAGS = 'no robot, agent disabled, assistant, ai'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'memory-stick'
 CATEGORY = 'code'
 TAGS = 'ram, memory, module, dimm, hardware'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'ferris-wheel'
 CATEGORY = 'things'
 TAGS = 'amusement park, fair, ride, carnival'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the wheel turns, with our curve it is a tile on legs'
 
 

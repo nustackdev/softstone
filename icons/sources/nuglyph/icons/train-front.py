@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'train-front'
 CATEGORY = 'things'
 TAGS = 'railway, metro, subway, commute, transport'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Space(seam):

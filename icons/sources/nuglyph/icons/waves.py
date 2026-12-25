@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'waves'
 CATEGORY = 'things'
 TAGS = 'water, sea, ocean, swim, pool'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def wave(y):

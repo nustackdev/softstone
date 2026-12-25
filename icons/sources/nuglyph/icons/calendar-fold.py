@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'calendar-fold'
 CATEGORY = 'people'
 TAGS = 'page, sheet, date, month, schedule'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

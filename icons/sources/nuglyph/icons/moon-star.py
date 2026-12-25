@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'moon-star'
 CATEGORY = 'things'
 TAGS = 'night, sleep, do not disturb, clear sky'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the moon is round, a squircle with a bite is a tile'
 
 

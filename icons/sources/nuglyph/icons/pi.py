@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'pi'
 CATEGORY = 'writing'
 TAGS = 'math, constant, number, greek'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

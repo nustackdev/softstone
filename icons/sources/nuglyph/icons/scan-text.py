@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'scan-text'
 CATEGORY = 'layout'
 TAGS = 'read text, recognise, ocr, copy from picture'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

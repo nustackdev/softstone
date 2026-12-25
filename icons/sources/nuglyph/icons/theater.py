@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'theater'
 CATEGORY = 'things'
 TAGS = 'stage, curtain, show, performance, drama'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

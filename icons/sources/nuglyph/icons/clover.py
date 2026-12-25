@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'clover'
 CATEGORY = 'things'
 TAGS = 'luck, lucky, four leaf, shamrock, plant'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'eight round lobes, with our curve it is a maltese cross'
 ALLOWED = {'thick': 'the stem runs into the notch between two leaves'}
 

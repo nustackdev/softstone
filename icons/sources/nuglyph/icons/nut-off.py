@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'nut-off'
 CATEGORY = 'things'
 TAGS = 'nut free, allergy, acorn, no nuts'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def nut():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'bolt'
 CATEGORY = 'things'
 TAGS = 'nut, screw, hardware, hexagon, metal'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

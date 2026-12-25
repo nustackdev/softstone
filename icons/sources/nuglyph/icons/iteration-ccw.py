@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'iteration-ccw'
 CATEGORY = 'arrows'
 TAGS = 'loop, sprint, cycle, repeat, agile'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the arrow turns, a squircle stops it'
 
 

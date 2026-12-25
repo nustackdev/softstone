@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'flip-vertical-2'
 CATEGORY = 'layout'
 TAGS = 'mirror, reflect, upside down, axis'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

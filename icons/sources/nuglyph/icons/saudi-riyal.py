@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'saudi-riyal'
 CATEGORY = 'life'
 TAGS = 'sar, saudi arabia, money, currency, price'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

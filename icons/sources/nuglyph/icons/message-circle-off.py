@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'message-circle-off'
 CATEGORY = 'people'
 TAGS = 'mute, disabled, no comments, silent'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

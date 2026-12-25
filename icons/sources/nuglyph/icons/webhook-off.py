@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'webhook-off'
 CATEGORY = 'code'
 TAGS = 'no callback, disconnected, disabled, integration'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'a hook turns nearly all the way round its node'
 
 

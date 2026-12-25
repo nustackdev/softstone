@@ -5,7 +5,7 @@ from nuglyph.pen import add, cut, outline
 LUCIDE = 'pipette'
 CATEGORY = 'things'
 TAGS = 'color picker, eyedropper, sample'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def laid(points):

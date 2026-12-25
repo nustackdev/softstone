@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'monitor-play'
 CATEGORY = 'media'
 TAGS = 'video, watch, stream, screen, demo'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

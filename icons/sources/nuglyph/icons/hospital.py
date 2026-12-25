@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'hospital'
 CATEGORY = 'things'
 TAGS = 'clinic, medical, emergency, health'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

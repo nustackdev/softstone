@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'birdhouse'
 CATEGORY = 'life'
 TAGS = 'nest, bird, garden, home'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

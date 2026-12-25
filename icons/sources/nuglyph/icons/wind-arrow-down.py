@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'wind-arrow-down'
 CATEGORY = 'things'
 TAGS = 'downdraft, weather, air pressure, breeze'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

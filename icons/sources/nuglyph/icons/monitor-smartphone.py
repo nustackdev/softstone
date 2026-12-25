@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'monitor-smartphone'
 CATEGORY = 'media'
 TAGS = 'screen, devices, responsive, mobile, desktop'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

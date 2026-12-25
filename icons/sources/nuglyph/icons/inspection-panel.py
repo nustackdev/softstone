@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'inspection-panel'
 CATEGORY = 'layout'
 TAGS = 'cover, access, hatch, screws'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

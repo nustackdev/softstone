@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'mail-question-mark'
 CATEGORY = 'people'
 TAGS = 'unknown sender, help, support, unsure'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'silhouette': 'under the flap a strip of the filled letter would be a sliver beside the question mark'}
 
 

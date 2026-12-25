@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'eclipse'
 CATEGORY = 'things'
 TAGS = 'sun, moon, astronomy, dark, shadow'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'sun and moon are round, a squircle with a bite is a tile'
 
 

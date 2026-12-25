@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-plus-corner'
 CATEGORY = 'files'
 TAGS = 'new file, add page, create document'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

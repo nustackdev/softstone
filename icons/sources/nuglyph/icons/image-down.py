@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'image-down'
 CATEGORY = 'media'
 TAGS = 'picture, photo, download, save, export'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

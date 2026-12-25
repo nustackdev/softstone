@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'chart-network'
 CATEGORY = 'media'
 TAGS = 'graph, nodes, relations, links, topology'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

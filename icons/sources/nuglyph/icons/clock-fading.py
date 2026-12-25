@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'clock-fading'
 CATEGORY = 'people'
 TAGS = 'time running out, expiring, temporary, disappearing'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'milestone'
 CATEGORY = 'arrows'
 TAGS = 'signpost, goal, direction, stage, roadmap'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

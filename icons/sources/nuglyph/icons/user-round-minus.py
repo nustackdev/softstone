@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'user-round-minus'
 CATEGORY = 'people'
 TAGS = 'remove person, leave, delete member'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

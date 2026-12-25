@@ -5,7 +5,7 @@ from nuglyph.pen import both, cut, outline
 LUCIDE = 'ratio'
 CATEGORY = 'layout'
 TAGS = 'aspect, format, crop, portrait, landscape'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Shared(seam):

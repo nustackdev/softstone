@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'user-key'
 CATEGORY = 'people'
 TAGS = 'access, permission, credentials, login'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def bust():

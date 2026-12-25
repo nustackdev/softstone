@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'text-select'
 CATEGORY = 'writing'
 TAGS = 'select all, highlight, mark text, selection'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

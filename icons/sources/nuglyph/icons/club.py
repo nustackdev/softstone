@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'club'
 CATEGORY = 'things'
 TAGS = 'cards, suit, poker, game'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'three round leaves, with our curve they are boxes'
 
 

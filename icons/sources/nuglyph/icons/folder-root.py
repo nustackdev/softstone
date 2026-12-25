@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'folder-root'
 CATEGORY = 'files'
 TAGS = 'top folder, base, start, main directory'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

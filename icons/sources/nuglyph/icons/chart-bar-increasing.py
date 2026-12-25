@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'chart-bar-increasing'
 CATEGORY = 'media'
 TAGS = 'bars, statistics, ranking, growth, rising'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

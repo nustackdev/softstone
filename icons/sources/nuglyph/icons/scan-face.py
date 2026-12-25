@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'scan-face'
 CATEGORY = 'layout'
 TAGS = 'face id, recognise, unlock, identity'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

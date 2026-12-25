@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'grid-2x2-check'
 CATEGORY = 'layout'
 TAGS = 'table, done, cells, verified'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'silhouette': 'the line round the empty cell is white when filled, or the three cells are not equal'}
 
 

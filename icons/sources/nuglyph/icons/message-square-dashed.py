@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'message-square-dashed'
 CATEGORY = 'people'
 TAGS = 'draft, pending, empty comment, placeholder'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'scan-line'
 CATEGORY = 'layout'
 TAGS = 'scanner, read code, barcode, level'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

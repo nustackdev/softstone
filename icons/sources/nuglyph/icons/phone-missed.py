@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'phone-missed'
 CATEGORY = 'people'
 TAGS = 'missed call, declined, not answered'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'user-round-key'
 CATEGORY = 'people'
 TAGS = 'access, permission, credentials, login'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def bust():

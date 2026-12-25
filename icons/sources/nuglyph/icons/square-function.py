@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'square-function'
 CATEGORY = 'code'
 TAGS = 'fx, formula, math, method, code'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

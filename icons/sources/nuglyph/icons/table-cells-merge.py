@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'table-cells-merge'
 CATEGORY = 'layout'
 TAGS = 'join, combine, span, spreadsheet'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

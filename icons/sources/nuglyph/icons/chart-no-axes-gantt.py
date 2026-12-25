@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'chart-no-axes-gantt'
 CATEGORY = 'media'
 TAGS = 'timeline, plan, schedule, project, roadmap'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

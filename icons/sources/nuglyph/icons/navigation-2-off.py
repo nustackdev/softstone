@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'navigation-2-off'
 CATEGORY = 'things'
 TAGS = 'no direction, gps off, no location'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'white': 'the notch runs into the slash at a flat angle, the white of the foot ends in a wedge'}
 
 

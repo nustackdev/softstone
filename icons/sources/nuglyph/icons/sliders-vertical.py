@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'sliders-vertical'
 CATEGORY = 'layout'
 TAGS = 'filter, settings, controls, adjust, mixer'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

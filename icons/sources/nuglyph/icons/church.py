@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'church'
 CATEGORY = 'things'
 TAGS = 'chapel, religion, worship, wedding, faith'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

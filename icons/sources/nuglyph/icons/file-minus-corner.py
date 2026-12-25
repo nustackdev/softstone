@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-minus-corner'
 CATEGORY = 'files'
 TAGS = 'remove page, delete document, less'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

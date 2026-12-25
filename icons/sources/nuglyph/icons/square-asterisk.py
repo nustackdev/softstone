@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'square-asterisk'
 CATEGORY = 'status'
 TAGS = 'required, wildcard, password, any'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'three lines cross in one point'}
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'badge-minus'
 CATEGORY = 'status'
 TAGS = 'remove, less, revoke, seal'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

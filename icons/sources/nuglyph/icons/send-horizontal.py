@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'send-horizontal'
 CATEGORY = 'people'
 TAGS = 'paper plane, submit, message, share'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

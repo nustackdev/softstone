@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'projector'
 CATEGORY = 'media'
 TAGS = 'beamer, slides, movie, present, film'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class White(seam):

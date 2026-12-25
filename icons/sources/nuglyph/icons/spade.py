@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'spade'
 CATEGORY = 'things'
 TAGS = 'cards, suit, poker, game'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

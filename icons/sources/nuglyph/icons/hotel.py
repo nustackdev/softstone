@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'hotel'
 CATEGORY = 'things'
 TAGS = 'accommodation, bed, stay, travel, room'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

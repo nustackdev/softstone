@@ -4,12 +4,14 @@ from nuglyph.parts import *
 LUCIDE = 'roller-coaster'
 CATEGORY = 'things'
 TAGS = 'amusement park, ride, fun, thrill'
-STATUS = 'draft'
+STATUS = 'approved'
+CURVE = 'the loop has to run round, with our curve the train would stop at every side'
 
 
 def draw():
+    r, ax, ay, bx, by = 4.5, 6.8, 6.8, 17.2, 7.6      # the hill turns round a, the loop round b
+    lean = math.degrees(math.atan2(by - ay, bx - ax) - math.acos(2 * r / math.hypot(bx - ax, by - ay)))
     return Icon(
-        line((2.3, 22.4), (2.3, 2.3, (6, 4.4)), (10.4, 2.3, (3.6, 3)), (13, 12.3, (3.4, 3)), (21.7, 12.3, (4.6, 5)),
-             (21.7, 2.8, (4.4, 4.4)), (15.4, 2.8), heavy=2.4),
-        [line((x, y), (x, 22.4), heavy=2) for x, y in ((6.8, 2.6), (13.4, 12.3), (18, 12.3))], sign=True,
+        line((2.3, 22.4), arc(ax, ay, r, 180, 360 + lean), arc(bx, by, r, 180 + lean, -105), heavy=2.4),
+        [line((x, y), (x, 22.4), heavy=2) for x, y in ((6.9, 2.6), (12.1, 8.4), (17.2, 12.1))], sign=True,
     )

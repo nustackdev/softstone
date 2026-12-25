@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'sigma'
 CATEGORY = 'code'
 TAGS = 'sum, total, math, formula'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

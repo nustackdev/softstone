@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'screen-share-off'
 CATEGORY = 'media'
 TAGS = 'stop sharing, present, broadcast, screen'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

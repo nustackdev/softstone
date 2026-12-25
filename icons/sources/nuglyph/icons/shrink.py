@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'shrink'
 CATEGORY = 'arrows'
 TAGS = 'smaller, collapse, reduce, exit full screen'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

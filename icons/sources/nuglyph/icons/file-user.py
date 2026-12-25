@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'file-user'
 CATEGORY = 'files'
 TAGS = 'profile, contact, resume, personal document'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class White(seam):

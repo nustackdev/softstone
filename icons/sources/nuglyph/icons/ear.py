@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'ear'
 CATEGORY = 'people'
 TAGS = 'hear, listen, sound, audio'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

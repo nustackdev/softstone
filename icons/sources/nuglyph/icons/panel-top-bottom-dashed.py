@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'panel-top-bottom-dashed'
 CATEGORY = 'layout'
 TAGS = 'header, footer, rows, preview'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

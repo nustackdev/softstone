@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'mouse-pointer-2-off'
 CATEGORY = 'layout'
 TAGS = 'no cursor, no select, disabled'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

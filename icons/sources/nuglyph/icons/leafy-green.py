@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'leafy-green'
 CATEGORY = 'things'
 TAGS = 'lettuce, salad, vegetable, kale, spinach, leaf'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'a ruffled edge is round lobes, with our curve it is a crumpled sheet'
 
 

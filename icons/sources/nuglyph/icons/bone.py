@@ -5,7 +5,7 @@ from nuglyph.pen import add, cut, outline
 LUCIDE = 'bone'
 CATEGORY = 'life'
 TAGS = 'dog, food, skeleton, pet, joint'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'corner': 'inside, the thin wall of the shaft ends blunt where the white of a lobe starts'}
 
 

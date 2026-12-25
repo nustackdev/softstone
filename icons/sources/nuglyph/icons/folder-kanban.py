@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'folder-kanban'
 CATEGORY = 'files'
 TAGS = 'board, tasks, project, columns'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

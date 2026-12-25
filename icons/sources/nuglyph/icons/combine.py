@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'combine'
 CATEGORY = 'layout'
 TAGS = 'merge, join, unite, group'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

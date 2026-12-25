@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'bug-play'
 CATEGORY = 'code'
 TAGS = 'debug, run, start debugging, test'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def pair(*points):

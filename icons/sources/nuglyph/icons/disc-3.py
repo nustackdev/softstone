@@ -1,16 +1,13 @@
-"""A record: a hub, and light on its grooves at two sides, each one bend laid into a slant."""
+"""A true round record with light on two sides."""
 from nuglyph.parts import *
 
 LUCIDE = 'disc-3'
 CATEGORY = 'media'
 TAGS = 'music, vinyl, album, record, dj'
-STATUS = 'draft'
+STATUS = 'approved'
+CURVE = 'a record turns, with our curve it is a button or a camera'
 
 
 def draw():
-    light = turn([(8.4, 7.4), (12, 4.8, 4.2), (15.6, 7.4)], -45)
     return Icon(
-        body(round_form(12, 12, 10.5)),
-        line(*light), line(*turn(light, 180)),
-        dot(12, 12, 2.4),
-    )
+        body(wheel(12, 12, 10.5)), line(arc(12, 12, 6, 190, 260)), line(arc(12, 12, 6, 10, 80)), dot(12, 12, 2.2))

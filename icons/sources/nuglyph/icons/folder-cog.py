@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'folder-cog'
 CATEGORY = 'files'
 TAGS = 'folder settings, configuration, options'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

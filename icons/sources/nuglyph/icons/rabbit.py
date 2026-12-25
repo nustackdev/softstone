@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'rabbit'
 CATEGORY = 'life'
 TAGS = 'bunny, animal, fast, pet'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

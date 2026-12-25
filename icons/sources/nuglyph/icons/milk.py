@@ -6,7 +6,7 @@ from nuglyph.pen import outline
 LUCIDE = 'milk'
 CATEGORY = 'life'
 TAGS = 'drink, bottle, dairy, breakfast'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Space(seam):

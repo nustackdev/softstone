@@ -1,20 +1,19 @@
-"""Off: the arrow head of navigation, struck through. Outlined, two barbs are left below the slash."""
+"""Off: the arrow head of navigation, struck through. Its notch is flatter, so both barbs stay whole."""
 from nuglyph.parts import *
 
 LUCIDE = 'navigation-off'
 CATEGORY = 'things'
 TAGS = 'no direction, gps off, no location'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():
-    shape = [(24, 0, 3), (17, 23.8, 3), (11.8, 12.2, 1.4), (.2, 7, 3)]
+    shape = [(24, 0, 3), (14.4, 24, 3), (8.7, 15.3, 1.4), (0, 9.6, 3)]
     white = grow(shape, -LINE)
     for k in (3, 1, 0):
-        shape = blunt(shape, k, 2.6, 2.4)
+        shape = blunt(shape, k, 2.2, 2)
     return Icon(
         body(shape, white=white),
-        opening(grow([(24, 0), (14.2, 33.3), (-9.3, 9.8)], -LINE)),      # the notch would clot beside the slash
         clear([(0, 0), (24, 24), (25.9, 22.1), (1.9, -1.9)]),
         line((2.6, 2.6), (21.4, 21.4), ink=True),
     )

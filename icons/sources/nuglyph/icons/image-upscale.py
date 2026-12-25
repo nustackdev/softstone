@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'image-upscale'
 CATEGORY = 'media'
 TAGS = 'picture, photo, enlarge, resolution, enhance, resize'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

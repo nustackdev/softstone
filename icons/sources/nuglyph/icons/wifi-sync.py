@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'wifi-sync'
 CATEGORY = 'code'
 TAGS = 'refresh network, reconnect, wireless, update'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the arrows turn, a squircle stops them'
 ALLOWED = {'thick': 'the arc and both lines of the head meet in one corner, as in refresh-cw',
            'thin': 'the arrow is 2, the check holds it to the 2.4 of the wave whose cleared end lay there'}

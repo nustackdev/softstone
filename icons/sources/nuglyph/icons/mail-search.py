@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'mail-search'
 CATEGORY = 'people'
 TAGS = 'find email, look up, search inbox'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def under(x, strip=2):

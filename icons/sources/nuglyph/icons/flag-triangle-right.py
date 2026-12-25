@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'flag-triangle-right'
 CATEGORY = 'things'
 TAGS = 'pennant, golf, mark, start'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

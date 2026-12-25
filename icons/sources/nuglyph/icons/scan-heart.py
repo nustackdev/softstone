@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'scan-heart'
 CATEGORY = 'layout'
 TAGS = 'health, pulse, measure, favourite'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

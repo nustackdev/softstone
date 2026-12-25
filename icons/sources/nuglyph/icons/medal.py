@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'medal'
 CATEGORY = 'life'
 TAGS = 'award, prize, winner, rank, best'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Space(seam):

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'cuboid'
 CATEGORY = 'things'
 TAGS = 'shape, geometry, 3d, brick, block'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

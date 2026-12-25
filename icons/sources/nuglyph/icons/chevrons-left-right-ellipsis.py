@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'chevrons-left-right-ellipsis'
 CATEGORY = 'signs'
 TAGS = 'more, code, width, connection, network'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

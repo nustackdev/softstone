@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'telescope'
 CATEGORY = 'things'
 TAGS = 'explore, discover, look far, astronomy'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def tilted(points):

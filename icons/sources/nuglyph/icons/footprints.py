@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'footprints'
 CATEGORY = 'life'
 TAGS = 'steps, walk, track, feet, shoes'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

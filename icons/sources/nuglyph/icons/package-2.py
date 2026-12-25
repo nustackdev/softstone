@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'package-2'
 CATEGORY = 'code'
 TAGS = 'parcel, box, delivery, shipping, stock'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'server-off'
 CATEGORY = 'code'
 TAGS = 'down, offline, host, disconnected'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

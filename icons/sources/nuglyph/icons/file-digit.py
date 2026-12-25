@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-digit'
 CATEGORY = 'files'
 TAGS = 'number, binary, data, count'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

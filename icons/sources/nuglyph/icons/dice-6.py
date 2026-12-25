@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'dice-6'
 CATEGORY = 'life'
 TAGS = 'die, six, game, random, chance, luck, roll'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

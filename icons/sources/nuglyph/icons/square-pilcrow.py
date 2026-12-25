@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'square-pilcrow'
 CATEGORY = 'status'
 TAGS = 'paragraph, text, formatting marks, writing'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class White(seam):

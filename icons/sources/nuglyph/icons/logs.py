@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'logs'
 CATEGORY = 'code'
 TAGS = 'log, events, history, records, output'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

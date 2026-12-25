@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'check-line'
 CATEGORY = 'signs'
 TAGS = 'done, signed off, complete, confirm'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

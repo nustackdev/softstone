@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'hard-drive-upload'
 CATEGORY = 'code'
 TAGS = 'send, disk, backup, store'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

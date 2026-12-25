@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'land-plot'
 CATEGORY = 'things'
 TAGS = 'property, real estate, field, terrain, site'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'folder-code'
 CATEGORY = 'files'
 TAGS = 'source folder, repository, program, developer'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

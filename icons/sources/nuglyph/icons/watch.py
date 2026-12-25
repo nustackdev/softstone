@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'watch'
 CATEGORY = 'media'
 TAGS = 'time, wrist, clock, wearable'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

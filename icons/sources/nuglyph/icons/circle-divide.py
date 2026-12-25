@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'circle-divide'
 CATEGORY = 'status'
 TAGS = 'division, split, math, calculate'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

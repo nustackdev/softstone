@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'sheet'
 CATEGORY = 'layout'
 TAGS = 'spreadsheet, grid, cells, excel, data'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

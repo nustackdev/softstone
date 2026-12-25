@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'ruler-dimension-line'
 CATEGORY = 'layout'
 TAGS = 'measure, width, size, length'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'notepad-text-dashed'
 CATEGORY = 'writing'
 TAGS = 'draft, missing notes, placeholder, template'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

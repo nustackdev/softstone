@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'timer-off'
 CATEGORY = 'people'
 TAGS = 'no limit, stop countdown, disabled'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

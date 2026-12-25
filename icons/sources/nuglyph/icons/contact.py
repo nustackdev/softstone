@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'contact'
 CATEGORY = 'people'
 TAGS = 'address book, person, profile, card'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class White(seam):

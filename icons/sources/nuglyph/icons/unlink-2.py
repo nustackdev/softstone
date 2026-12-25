@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'unlink-2'
 CATEGORY = 'writing'
 TAGS = 'broken link, disconnect, detach, remove url'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

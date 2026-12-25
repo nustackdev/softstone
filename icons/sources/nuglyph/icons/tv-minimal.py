@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'tv-minimal'
 CATEGORY = 'media'
 TAGS = 'television, screen, display, watch'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

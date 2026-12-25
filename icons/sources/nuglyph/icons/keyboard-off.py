@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'keyboard-off'
 CATEGORY = 'code'
 TAGS = 'no typing, disabled, keys, input'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'circle-arrow-down'
 CATEGORY = 'status'
 TAGS = 'download, bottom, get, scroll down'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

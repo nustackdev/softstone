@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'map-pin-minus-inside'
 CATEGORY = 'things'
 TAGS = 'remove place, delete location'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

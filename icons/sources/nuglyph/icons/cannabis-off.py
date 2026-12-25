@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'cannabis-off'
 CATEGORY = 'things'
 TAGS = 'no weed, drug free, hemp, prohibited'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the fingers are solid', 'white': 'narrow in each finger', 'thin': 'a finger beside the slash'}
 
 

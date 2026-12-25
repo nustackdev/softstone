@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-symlink'
 CATEGORY = 'files'
 TAGS = 'shortcut, link, alias, points to document'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

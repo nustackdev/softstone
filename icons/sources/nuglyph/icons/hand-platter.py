@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'hand-platter'
 CATEGORY = 'people'
 TAGS = 'serve, waiter, restaurant, food, dinner'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

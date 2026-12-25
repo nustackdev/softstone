@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-exclamation-point'
 CATEGORY = 'files'
 TAGS = 'warning, alert, error, important document'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

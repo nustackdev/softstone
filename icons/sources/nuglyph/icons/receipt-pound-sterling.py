@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'receipt-pound-sterling'
 CATEGORY = 'life'
 TAGS = 'gbp, britain, money, price, bill, invoice, payment'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

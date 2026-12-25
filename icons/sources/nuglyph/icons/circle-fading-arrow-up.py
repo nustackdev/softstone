@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'circle-fading-arrow-up'
 CATEGORY = 'status'
 TAGS = 'story, status update, upload, temporary'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

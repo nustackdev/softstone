@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'clock-arrow-up'
 CATEGORY = 'people'
 TAGS = 'sort by time, oldest first, later'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

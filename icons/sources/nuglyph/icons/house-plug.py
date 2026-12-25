@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'house-plug'
 CATEGORY = 'things'
 TAGS = 'smart home, energy, power, electricity'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

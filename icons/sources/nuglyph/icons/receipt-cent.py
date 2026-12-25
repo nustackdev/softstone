@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'receipt-cent'
 CATEGORY = 'life'
 TAGS = 'coin, change, money, price, bill, invoice, payment'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

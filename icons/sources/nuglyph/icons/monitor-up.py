@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'monitor-up'
 CATEGORY = 'media'
 TAGS = 'screen, desktop, upload, share, cast'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

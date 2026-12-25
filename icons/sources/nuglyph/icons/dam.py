@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'dam'
 CATEGORY = 'things'
 TAGS = 'water, reservoir, hydropower, energy'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

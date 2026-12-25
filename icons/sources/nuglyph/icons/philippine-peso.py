@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'philippine-peso'
 CATEGORY = 'life'
 TAGS = 'php, philippines, money, currency, price'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

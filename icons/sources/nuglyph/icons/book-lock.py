@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'book-lock'
 CATEGORY = 'writing'
 TAGS = 'private book, diary, locked, secret'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'torus'
 CATEGORY = 'things'
 TAGS = 'shape, geometry, 3d, ring, donut'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'a ring seen from the side is an ellipse, with our curve it is a cushion'
 
 

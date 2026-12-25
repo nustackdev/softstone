@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'package-check'
 CATEGORY = 'code'
 TAGS = 'delivered, received, verified, parcel, done'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'silhouette': 'the corner is cut along the front edge, which is ink when outlined, white when filled'}
 
 

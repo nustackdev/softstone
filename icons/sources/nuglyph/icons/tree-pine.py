@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'tree-pine'
 CATEGORY = 'things'
 TAGS = 'forest, nature, christmas, fir'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

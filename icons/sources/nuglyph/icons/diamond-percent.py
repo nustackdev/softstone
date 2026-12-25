@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'diamond-percent'
 CATEGORY = 'status'
 TAGS = 'discount, sale, offer, deal'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'git-compare-arrows'
 CATEGORY = 'code'
 TAGS = 'diff, changes, swap, versions, source control'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

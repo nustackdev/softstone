@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'heart-minus'
 CATEGORY = 'things'
 TAGS = 'remove favourite, unlike'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

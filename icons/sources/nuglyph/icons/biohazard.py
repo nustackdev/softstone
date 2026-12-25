@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'biohazard'
 CATEGORY = 'things'
 TAGS = 'danger, virus, toxic, warning, infection'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'a safety sign: its horns are pieces of circles'
 ALLOWED = {'thick': 'two horns leave each spoke side by side'}
 

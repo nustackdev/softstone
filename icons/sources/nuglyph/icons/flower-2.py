@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'flower-2'
 CATEGORY = 'things'
 TAGS = 'plant, nature, bloom, garden, spring'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'white': 'the leaves end narrow at the stem', 'thick': 'both leaves meet in the foot of the stem'}
 
 

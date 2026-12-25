@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'table-properties'
 CATEGORY = 'layout'
 TAGS = 'fields, key value, attributes, settings'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

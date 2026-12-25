@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'ship-wheel'
 CATEGORY = 'things'
 TAGS = 'helm, steering, captain, boat, rudder'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'a helm turns, with our curve it is a tile with legs'
 
 

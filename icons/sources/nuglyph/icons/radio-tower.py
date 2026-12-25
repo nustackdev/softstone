@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'radio-tower'
 CATEGORY = 'code'
 TAGS = 'antenna, broadcast, signal, mast, station'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'white': 'two legs that meet at the head end in a wedge'}
 
 

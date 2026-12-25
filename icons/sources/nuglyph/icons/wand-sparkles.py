@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'wand-sparkles'
 CATEGORY = 'things'
 TAGS = 'magic, ai, generate, auto'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def laid(points):

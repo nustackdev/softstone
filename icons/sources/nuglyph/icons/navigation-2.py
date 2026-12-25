@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'navigation-2'
 CATEGORY = 'things'
 TAGS = 'direction, north, heading, gps, compass'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

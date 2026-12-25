@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'folder-output'
 CATEGORY = 'files'
 TAGS = 'export, move out, take from folder'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
 
 

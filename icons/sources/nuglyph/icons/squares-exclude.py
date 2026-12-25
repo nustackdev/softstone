@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'squares-exclude'
 CATEGORY = 'status'
 TAGS = 'xor, boolean, path, shape, difference'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

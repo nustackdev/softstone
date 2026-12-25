@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'equal-approximately'
 CATEGORY = 'signs'
 TAGS = 'almost equal, about, similar, roughly, math'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

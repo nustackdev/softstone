@@ -5,7 +5,7 @@ from nuglyph.pen import Arc
 LUCIDE = 'database-search'
 CATEGORY = 'code'
 TAGS = 'find, query, look up, data, sql'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'a round lid seen from the side is an ellipse, with our curve it is a folded sheet'
 
 

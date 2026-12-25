@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'form'
 CATEGORY = 'layout'
 TAGS = 'input, fields, survey, fill in'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

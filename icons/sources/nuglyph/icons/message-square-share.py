@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'message-square-share'
 CATEGORY = 'people'
 TAGS = 'forward, send, export, link'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

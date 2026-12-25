@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'map-plus'
 CATEGORY = 'things'
 TAGS = 'add map, new map, add place, atlas'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

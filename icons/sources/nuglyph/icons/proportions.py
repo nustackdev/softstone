@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'proportions'
 CATEGORY = 'layout'
 TAGS = 'aspect ratio, screen size, resize, format'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

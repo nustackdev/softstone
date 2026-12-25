@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'square-user'
 CATEGORY = 'status'
 TAGS = 'avatar, account, profile, person'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class White(seam):

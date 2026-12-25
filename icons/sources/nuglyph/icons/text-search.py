@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'text-search'
 CATEGORY = 'writing'
 TAGS = 'find in text, look up, search document'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

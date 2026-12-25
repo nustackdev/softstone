@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'save-all'
 CATEGORY = 'layout'
 TAGS = 'disk, floppy, store everything, keep'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

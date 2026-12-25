@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'octagon-x'
 CATEGORY = 'status'
 TAGS = 'error, stop, failed, cancel'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

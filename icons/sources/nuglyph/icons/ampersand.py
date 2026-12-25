@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'ampersand'
 CATEGORY = 'writing'
 TAGS = 'and, symbol, character, join'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

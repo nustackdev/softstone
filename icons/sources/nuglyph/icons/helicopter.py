@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'helicopter'
 CATEGORY = 'things'
 TAGS = 'chopper, flight, aircraft, rescue'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class white(seam):

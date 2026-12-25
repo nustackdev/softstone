@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'keyboard-music'
 CATEGORY = 'media'
 TAGS = 'piano, midi, synth, instrument, keys'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

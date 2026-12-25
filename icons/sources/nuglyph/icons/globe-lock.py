@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'globe-lock'
 CATEGORY = 'things'
 TAGS = 'private network, vpn, secure web, https'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'a globe is a ball, with our curve it is a window or a screen'
 ALLOWED = {'white': 'round lines that meet the rim near the pole end in a wedge, as on every globe'}
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-terminal'
 CATEGORY = 'files'
 TAGS = 'shell, console, command line, script'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

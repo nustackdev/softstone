@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'droplet-off'
 CATEGORY = 'things'
 TAGS = 'no water, dry, waterproof, no ink'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'milk-off'
 CATEGORY = 'life'
 TAGS = 'dairy free, lactose free, no milk, allergy'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'folder-heart'
 CATEGORY = 'files'
 TAGS = 'favourite folder, liked, loved'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'clock-3'
 CATEGORY = 'people'
 TAGS = 'time, hour, three o\'clock, schedule'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

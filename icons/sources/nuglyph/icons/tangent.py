@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'tangent'
 CATEGORY = 'layout'
 TAGS = 'line, curve, geometry, touch'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the bend lies on the line where it touches it', 'white': 'it leaves the line in two narrow wedges'}
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'route'
 CATEGORY = 'arrows'
 TAGS = 'way, path, journey, directions, navigation'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

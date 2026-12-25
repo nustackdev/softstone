@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'undo-dot'
 CATEGORY = 'arrows'
 TAGS = 'step back, debug, revert'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the swing and both lines of the head meet in one corner'}
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'columns-4'
 CATEGORY = 'layout'
 TAGS = 'split, four, side by side, board'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

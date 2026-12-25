@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'user-lock'
 CATEGORY = 'people'
 TAGS = 'private account, locked, secure, blocked'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def bust():

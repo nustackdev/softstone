@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-braces'
 CATEGORY = 'files'
 TAGS = 'json, object, curly brackets, code'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

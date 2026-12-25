@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'git-pull-request-create'
 CATEGORY = 'code'
 TAGS = 'new pr, open, merge request, source control'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

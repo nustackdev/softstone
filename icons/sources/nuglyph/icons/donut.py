@@ -1,11 +1,12 @@
-"""A thick ring with a bite at the upper right."""
+"""A true ring with bites out of its edge."""
 from nuglyph.parts import *
 from nuglyph.pen import cut, outline
 
 LUCIDE = 'donut'
 CATEGORY = 'life'
 TAGS = 'food, doughnut, dessert, sweet, snack, bakery'
-STATUS = 'draft'
+STATUS = 'approved'
+CURVE = 'a ring of dough is round all the way, with our curve it is a tile with a square hole'
 
 
 class Bitten(body):
@@ -30,6 +31,6 @@ class Bitten(body):
 
 def draw():
     return Icon(
-        Bitten(round_form(12, 12, 10.9), round_form(17, 1.4, 3.6), round_form(22.6, 6.8, 3.6), round_form(22, 2.4, 3)),
-        hole(round_form(11.6, 12.4, 3.6)),
+        Bitten(wheel(12, 12, 10.9), wheel(17.4, 1.8, 3.6), wheel(22.4, 6.8, 3.6), wheel(21.6, 2.6, 3)),
+        hole(wheel(11.6, 12.4, 3.6)),
     )

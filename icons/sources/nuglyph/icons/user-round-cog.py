@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'user-round-cog'
 CATEGORY = 'people'
 TAGS = 'account settings, manage user, role'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def bust():

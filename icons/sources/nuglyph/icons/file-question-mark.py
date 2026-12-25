@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-question-mark'
 CATEGORY = 'files'
 TAGS = 'unknown file, help, missing document'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

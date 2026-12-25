@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'message-square-lock'
 CATEGORY = 'people'
 TAGS = 'private, encrypted, secure chat'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

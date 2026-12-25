@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'book-headphones'
 CATEGORY = 'writing'
 TAGS = 'audiobook, listen, sound, story'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

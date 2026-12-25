@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'case-lower'
 CATEGORY = 'writing'
 TAGS = 'lowercase, small letters, text, font'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

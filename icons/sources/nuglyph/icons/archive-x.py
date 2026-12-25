@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'archive-x'
 CATEGORY = 'files'
 TAGS = 'delete archive, remove, discard, box'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'computer'
 CATEGORY = 'media'
 TAGS = 'pc, desktop, hardware, machine'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

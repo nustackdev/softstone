@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'book-alert'
 CATEGORY = 'writing'
 TAGS = 'warning, important, overdue'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

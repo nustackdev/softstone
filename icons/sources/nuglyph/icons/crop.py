@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'crop'
 CATEGORY = 'layout'
 TAGS = 'cut, trim, frame, resize picture'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

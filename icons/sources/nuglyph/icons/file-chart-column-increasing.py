@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-chart-column-increasing'
 CATEGORY = 'files'
 TAGS = 'report, growth, statistics, analytics'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

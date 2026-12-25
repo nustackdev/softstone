@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'square-scissors'
 CATEGORY = 'status'
 TAGS = 'cut, trim, clip, snip'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

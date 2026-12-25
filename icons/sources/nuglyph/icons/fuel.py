@@ -5,7 +5,7 @@ from nuglyph.pen import outline
 LUCIDE = 'fuel'
 CATEGORY = 'things'
 TAGS = 'gas, petrol, station, pump, diesel'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class white(seam):

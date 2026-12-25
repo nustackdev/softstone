@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'table-cells-split'
 CATEGORY = 'layout'
 TAGS = 'divide, separate, cut, spreadsheet'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'list-indent-decrease'
 CATEGORY = 'signs'
 TAGS = 'outdent, unnest, move left, back'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

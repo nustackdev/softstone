@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'smartphone-charging'
 CATEGORY = 'media'
 TAGS = 'power, plugged in, mobile, battery'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'move-3d'
 CATEGORY = 'arrows'
 TAGS = 'axes, position, translate, space, gizmo'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the three axes meet in one corner'}
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-axis-3d'
 CATEGORY = 'files'
 TAGS = '3d, space, coordinates, model'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the three axes meet in one corner'}
 
 

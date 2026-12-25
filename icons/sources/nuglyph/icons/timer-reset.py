@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'timer-reset'
 CATEGORY = 'people'
 TAGS = 'restart timer, stopwatch, start over'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the arrow turns, a squircle stops it'
 ALLOWED = {'thick': 'the arc and both lines of the head meet in one corner'}
 

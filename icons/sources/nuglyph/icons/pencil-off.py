@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'pencil-off'
 CATEGORY = 'writing'
 TAGS = 'no editing, read only, locked, cannot write'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def slanted(points):

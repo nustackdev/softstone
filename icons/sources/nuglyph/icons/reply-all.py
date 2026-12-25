@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'reply-all'
 CATEGORY = 'people'
 TAGS = 'answer everyone, respond, email back'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

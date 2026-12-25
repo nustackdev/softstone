@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'satellite'
 CATEGORY = 'things'
 TAGS = 'space, gps, orbit, communication, signal'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

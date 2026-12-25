@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'circle-equal'
 CATEGORY = 'status'
 TAGS = 'same, equals, result, math'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

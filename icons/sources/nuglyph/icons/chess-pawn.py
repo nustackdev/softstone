@@ -5,7 +5,7 @@ from nuglyph.parts import *
 LUCIDE = 'chess-pawn'
 CATEGORY = 'life'
 TAGS = 'game, piece, board, strategy, small, soldier'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

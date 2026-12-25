@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'image-minus'
 CATEGORY = 'media'
 TAGS = 'picture, photo, remove, delete, gallery'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

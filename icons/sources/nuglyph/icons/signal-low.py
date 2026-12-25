@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'signal-low'
 CATEGORY = 'code'
 TAGS = 'weak reception, strength, mobile, network, bars'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

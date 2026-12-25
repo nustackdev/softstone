@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'scan-barcode'
 CATEGORY = 'layout'
 TAGS = 'product, price, checkout, reader'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'recycle'
 CATEGORY = 'things'
 TAGS = 'reuse, green, sustainable, waste, environment'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the shaft and both lines of the head meet in one corner'}
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'chart-no-axes-column-decreasing'
 CATEGORY = 'media'
 TAGS = 'bars, statistics, falling, signal'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

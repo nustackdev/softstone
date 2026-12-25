@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'user-pen'
 CATEGORY = 'people'
 TAGS = 'edit profile, rename, change account'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def bust():

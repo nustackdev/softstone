@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'sparkle'
 CATEGORY = 'things'
 TAGS = 'ai, magic, new, star, shine'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

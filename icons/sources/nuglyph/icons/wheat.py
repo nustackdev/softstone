@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'wheat'
 CATEGORY = 'things'
 TAGS = 'grain, gluten, bread, cereal, farm, harvest'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'two grains and the stalk meet in one node'}
 
 

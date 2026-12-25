@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'align-end-horizontal'
 CATEGORY = 'layout'
 TAGS = 'align bottom, objects, edge, arrange'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

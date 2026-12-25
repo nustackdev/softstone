@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'git-graph'
 CATEGORY = 'code'
 TAGS = 'history, branches, network, log, source control'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

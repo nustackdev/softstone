@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'superscript'
 CATEGORY = 'writing'
 TAGS = 'power, exponent, above, squared'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

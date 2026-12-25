@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'book-heart'
 CATEGORY = 'writing'
 TAGS = 'favourite book, love, romance, diary'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

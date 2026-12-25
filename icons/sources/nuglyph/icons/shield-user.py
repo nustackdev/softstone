@@ -6,7 +6,7 @@ from nuglyph.pen import both, outline
 LUCIDE = 'shield-user'
 CATEGORY = 'status'
 TAGS = 'admin, moderator, account security, privacy'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 SHIELD = mirror([(12, 23.4, 2.4), (3, 17.8, (8.2, 8.6)), (3, 4.6, 2), (7.6, 4.4, 3), (12, 1, 2.4)])

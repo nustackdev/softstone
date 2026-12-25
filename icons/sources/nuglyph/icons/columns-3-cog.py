@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'columns-3-cog'
 CATEGORY = 'layout'
 TAGS = 'options, configure, board, view'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'silhouette': 'the line beside the empty corner is white when filled, as between all columns'}
 
 

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'gpu'
 CATEGORY = 'code'
 TAGS = 'graphics card, video card, hardware, compute'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

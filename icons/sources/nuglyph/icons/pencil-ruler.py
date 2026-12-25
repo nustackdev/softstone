@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'pencil-ruler'
 CATEGORY = 'writing'
 TAGS = 'design, drafting, tools, measure'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def slanted(points):

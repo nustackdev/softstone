@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'tree-deciduous'
 CATEGORY = 'things'
 TAGS = 'forest, nature, oak, park, leaf'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'lobes are round, with our curve they are boxes'
 
 

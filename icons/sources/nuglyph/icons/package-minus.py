@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'package-minus'
 CATEGORY = 'code'
 TAGS = 'remove, uninstall, parcel, library'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'silhouette': 'the corner is cut along the front edge, which is ink when outlined, white when filled'}
 
 

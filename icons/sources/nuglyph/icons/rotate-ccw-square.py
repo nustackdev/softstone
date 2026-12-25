@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'rotate-ccw-square'
 CATEGORY = 'arrows'
 TAGS = 'turn left, orientation, screen'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

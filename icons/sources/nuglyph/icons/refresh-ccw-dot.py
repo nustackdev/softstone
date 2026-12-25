@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'refresh-ccw-dot'
 CATEGORY = 'arrows'
 TAGS = 'reload, sync, update, live'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'the arrows turn, a squircle stops them'
 ALLOWED = {'thick': 'the arc and both lines of the head meet in one corner'}
 

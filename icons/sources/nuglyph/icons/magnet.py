@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'magnet'
 CATEGORY = 'things'
 TAGS = 'attract, snap, pull, physics'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def laid(points):

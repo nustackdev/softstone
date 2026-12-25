@@ -5,7 +5,7 @@ from nuglyph.pen import add, cut, outline
 LUCIDE = 'hand-metal'
 CATEGORY = 'people'
 TAGS = 'rock, horns, music, concert, gesture'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 class Hand(body):

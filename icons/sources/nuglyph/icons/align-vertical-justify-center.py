@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'align-vertical-justify-center'
 CATEGORY = 'layout'
 TAGS = 'pack middle, flex center, distribute, arrange'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

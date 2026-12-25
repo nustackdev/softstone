@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'signpost-big'
 CATEGORY = 'things'
 TAGS = 'direction, crossroads, choice, guide, fork'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

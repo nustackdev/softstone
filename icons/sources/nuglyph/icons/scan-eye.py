@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'scan-eye'
 CATEGORY = 'layout'
 TAGS = 'iris, look, detect, vision, recognise'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

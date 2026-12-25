@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'heart-crack'
 CATEGORY = 'things'
 TAGS = 'broken heart, breakup, sad, dislike'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

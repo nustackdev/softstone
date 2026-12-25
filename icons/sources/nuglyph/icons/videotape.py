@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'videotape'
 CATEGORY = 'media'
 TAGS = 'vhs, movie, recording, retro, film'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

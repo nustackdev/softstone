@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'file-diff'
 CATEGORY = 'files'
 TAGS = 'changes, compare, patch, added and removed'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

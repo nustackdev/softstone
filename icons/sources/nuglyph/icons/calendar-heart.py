@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'calendar-heart'
 CATEGORY = 'people'
 TAGS = 'date, anniversary, wedding, favourite day'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'hop-off'
 CATEGORY = 'things'
 TAGS = 'no beer, alcohol free, hops, brewing'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():

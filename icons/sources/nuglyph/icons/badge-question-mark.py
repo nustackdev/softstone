@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'badge-question-mark'
 CATEGORY = 'status'
 TAGS = 'help, unknown, unverified, support'
-STATUS = 'draft'
+STATUS = 'approved'
 
 
 def draw():
