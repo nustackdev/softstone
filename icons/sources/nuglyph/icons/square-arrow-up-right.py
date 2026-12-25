@@ -1,0 +1,12 @@
+"""A small slanted arrow in a plain sheet, as large as its x."""
+from nuglyph.parts import *
+
+LUCIDE = 'square-arrow-up-right'
+CATEGORY = 'status'
+TAGS = 'open, external, link, visit'
+STATUS = 'draft'
+ALLOWED = {'thick': 'the shaft and both wings of a small head meet in one tip'}
+
+
+def draw():
+    return Icon(square(), arrow(-45, 12, 12, 10.8, 4.6, 1.5))

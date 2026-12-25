@@ -1,0 +1,11 @@
+"""One chevron in a round body."""
+from nuglyph.parts import *
+
+LUCIDE = 'circle-chevron-right'
+CATEGORY = 'status'
+TAGS = 'next, forward, open, more'
+STATUS = 'draft'
+
+
+def draw():
+    return Icon(circle(), chevron(0, w=4.4, h=8.8, bend=1.5))

@@ -119,3 +119,23 @@ What is open in a batch: `uv run python -m nuglyph.plan 1`.
 - `status`: circle-pause, circle-arrow-up
 - `things`: wand-sparkles, paint-bucket, pipette, magnet, telescope, thermometer, sunrise, tree-pine, flower, landmark, ship, train-front, bus, locate, signpost
 - `life`: ticket, medal, gem, pizza, beer, rabbit
+
+## 17. More arrows
+
+40 icons
+
+- `arrows`: arrow-down-left, arrow-down-right, arrow-up-left, arrow-left-right, arrow-down-from-line, arrow-up-from-line, arrow-left-from-line, arrow-right-from-line, arrow-down-to-dot, arrow-up-from-dot, arrows-up-from-line, arrow-down-narrow-wide, arrow-up-wide-narrow, arrow-down-z-a, arrow-up-z-a, arrow-down-0-1, arrow-down-1-0, arrow-up-0-1, arrow-up-1-0, arrow-big-down, arrow-big-left, arrow-big-right, arrow-big-up, arrow-big-down-dash, arrow-big-left-dash, arrow-big-right-dash, arrow-big-up-dash, corner-left-down, corner-left-up, corner-right-down, corner-right-up, move-down, move-up, move-left, move-right, move-down-left, move-down-right, move-up-left, move-up-right
+- `layout`: move-diagonal-2
+
+## 18. Signs in circles and squares
+
+40 icons
+
+- `status`: circle-arrow-down, circle-arrow-left, circle-arrow-out-down-left, circle-arrow-out-down-right, circle-arrow-out-up-left, circle-arrow-out-up-right, circle-chevron-down, circle-chevron-left, circle-chevron-right, circle-chevron-up, circle-divide, circle-equal, circle-percent, circle-dollar-sign, circle-power, circle-star, circle-small, circle-off, circle-parking, circle-check-big, circle-user-round, square-arrow-down, square-arrow-left, square-arrow-right, square-arrow-up, square-arrow-down-left, square-arrow-down-right, square-arrow-up-left, square-arrow-up-right, square-chevron-down, square-chevron-left, square-chevron-right, square-chevron-up, square-divide, square-equal, square-dot, square-percent, square-power, square-star, square-user
+
+## 19. Badges, shields, messages
+
+40 icons
+
+- `status`: badge-alert, badge-info, badge-minus, badge-plus, badge-x, badge-percent, badge-question-mark, badge-dollar-sign, shield-ban, shield-minus, shield-plus, shield-question-mark, shield-user, shield-half, shield-ellipsis, octagon, octagon-minus, octagon-pause, octagon-x, pentagon
+- `people`: message-circle-plus, message-circle-x, message-circle-reply, message-circle-warning, message-circle-off, message-circle-heart, message-circle-code, message-circle-dashed, message-square-more, message-square-x, message-square-reply, message-square-warning, message-square-off, message-square-heart, message-square-code, message-square-dot, message-square-dashed, message-square-lock, message-square-share, message-square-diff

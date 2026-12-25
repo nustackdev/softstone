@@ -1,6 +1,6 @@
 # The list
 
-622 icons in 11 categories. The names are those of lucide 0.564. Nobody edits this list to add an icon: whether one is drawn or approved stands in its own file.
+742 icons in 11 categories. The names are those of lucide 0.564. Nobody edits this list to add an icon: whether one is drawn or approved stands in its own file.
 
 - **bold**: in use in the code of nustack, 204 icons. They come first
 - *slanted*: only in tests, stories and examples there, 18 icons
@@ -16,9 +16,9 @@ What is drawn and what is open: `uv run python -m nuglyph.plan`. The order of wo
 
 ## Arrows and motion
 
-Category `arrows`, 43 icons, 20 in use
+Category `arrows`, 82 icons, 20 in use
 
-**arrow-right**, **arrow-left**, **arrow-up**, **arrow-down**, **arrow-up-right**, **arrow-right-left**, **arrow-up-down**, **arrow-down-wide-narrow**, **arrow-up-narrow-wide**, **corner-down-right**, **move**, **undo-2**, **redo-2**, **rotate-cw**, **rotate-ccw**, **refresh-cw**, **trending-up**, **download**, **upload**, **external-link**, arrow-down-up, arrow-down-a-z, arrow-up-a-z, arrow-down-to-line, arrow-up-to-line, arrow-right-to-line, arrow-left-to-line, corner-down-left, corner-up-right, corner-up-left, move-horizontal, move-vertical, undo, redo, refresh-ccw, repeat, repeat-1, shuffle, merge, split, trending-down, log-in, log-out
+**arrow-right**, **arrow-left**, **arrow-up**, **arrow-down**, **arrow-up-right**, **arrow-right-left**, **arrow-up-down**, **arrow-down-wide-narrow**, **arrow-up-narrow-wide**, **corner-down-right**, **move**, **undo-2**, **redo-2**, **rotate-cw**, **rotate-ccw**, **refresh-cw**, **trending-up**, **download**, **upload**, **external-link**, arrow-down-up, arrow-down-a-z, arrow-up-a-z, arrow-down-to-line, arrow-up-to-line, arrow-right-to-line, arrow-left-to-line, corner-down-left, corner-up-right, corner-up-left, move-horizontal, move-vertical, undo, redo, refresh-ccw, repeat, repeat-1, shuffle, merge, split, trending-down, log-in, log-out, arrow-down-left, arrow-down-right, arrow-up-left, arrow-left-right, arrow-down-from-line, arrow-up-from-line, arrow-left-from-line, arrow-right-from-line, arrow-down-to-dot, arrow-up-from-dot, arrows-up-from-line, arrow-down-narrow-wide, arrow-up-wide-narrow, arrow-down-z-a, arrow-up-z-a, arrow-down-0-1, arrow-down-1-0, arrow-up-0-1, arrow-up-1-0, arrow-big-down, arrow-big-left, arrow-big-right, arrow-big-up, arrow-big-down-dash, arrow-big-left-dash, arrow-big-right-dash, arrow-big-up-dash, corner-left-down, corner-left-up, corner-right-down, corner-right-up, move-down, move-up, move-left, move-right, move-down-left, move-down-right, move-up-left, move-up-right
 
 ## Chevrons, signs, menus, lists
 
@@ -28,9 +28,9 @@ Category `signs`, 50 icons, 26 in use
 
 ## Circles, squares, status
 
-Category `status`, 48 icons, 16 in use
+Category `status`, 108 icons, 16 in use
 
-**circle**, **circle-check**, **circle-alert**, **circle-dashed**, squircle, squircle-dashed, **circle-slash**, **info**, **ban**, **square**, **square-check**, **square-check-big**, **square-pen**, **square-terminal**, **square-kanban**, **triangle-alert**, **shield**, **target**, circle-x, circle-plus, circle-minus, circle-question-mark, circle-dot, circle-stop, circle-play, circle-user, circle-arrow-right, circle-ellipsis, square-x, square-plus, square-minus, square-dashed, square-code, square-play, square-arrow-out-up-right, octagon-alert, triangle, hexagon, diamond, badge, badge-check, shield-check, shield-alert, shield-x, shield-off, crosshair, circle-pause, circle-arrow-up
+**circle**, **circle-check**, **circle-alert**, **circle-dashed**, squircle, squircle-dashed, **circle-slash**, **info**, **ban**, **square**, **square-check**, **square-check-big**, **square-pen**, **square-terminal**, **square-kanban**, **triangle-alert**, **shield**, **target**, circle-x, circle-plus, circle-minus, circle-question-mark, circle-dot, circle-stop, circle-play, circle-user, circle-arrow-right, circle-ellipsis, square-x, square-plus, square-minus, square-dashed, square-code, square-play, square-arrow-out-up-right, octagon-alert, triangle, hexagon, diamond, badge, badge-check, shield-check, shield-alert, shield-x, shield-off, crosshair, circle-pause, circle-arrow-up, circle-arrow-down, circle-arrow-left, circle-arrow-out-down-left, circle-arrow-out-down-right, circle-arrow-out-up-left, circle-arrow-out-up-right, circle-chevron-down, circle-chevron-left, circle-chevron-right, circle-chevron-up, circle-divide, circle-equal, circle-percent, circle-dollar-sign, circle-power, circle-star, circle-small, circle-off, circle-parking, circle-check-big, circle-user-round, square-arrow-down, square-arrow-left, square-arrow-right, square-arrow-up, square-arrow-down-left, square-arrow-down-right, square-arrow-up-left, square-arrow-up-right, square-chevron-down, square-chevron-left, square-chevron-right, square-chevron-up, square-divide, square-equal, square-dot, square-percent, square-power, square-star, square-user, badge-alert, badge-info, badge-minus, badge-plus, badge-x, badge-percent, badge-question-mark, badge-dollar-sign, shield-ban, shield-minus, shield-plus, shield-question-mark, shield-user, shield-half, shield-ellipsis, octagon, octagon-minus, octagon-pause, octagon-x, pentagon
 
 ## Files, folders, documents
 
@@ -46,15 +46,15 @@ Category `writing`, 49 icons, 20 in use
 
 ## People, talk, mail, time
 
-Category `people`, 65 icons, 13 in use
+Category `people`, 85 icons, 13 in use
 
-**user**, **users**, **smile-plus**, **message-circle**, **message-square**, **messages-square**, **inbox**, **send**, **bell**, **calendar**, **clock**, **timer**, **history**, *at-sign*, user-plus, user-minus, user-x, user-check, user-round, users-round, id-card, handshake, smile, thumbs-up, thumbs-down, hand, message-circle-more, message-square-text, message-square-plus, mail, mail-open, mail-plus, mail-check, reply, forward, bell-plus, bell-minus, bell-off, bell-ring, megaphone, phone, calendar-days, calendar-plus, calendar-check, calendar-x, calendar-clock, alarm-clock, hourglass, user-cog, user-search, contact, headset, phone-call, phone-off, mail-x, mails, message-circle-question-mark, message-square-quote, reply-all, calendar-range, calendar-search, timer-off, laugh, frown, meh
+**user**, **users**, **smile-plus**, **message-circle**, **message-square**, **messages-square**, **inbox**, **send**, **bell**, **calendar**, **clock**, **timer**, **history**, *at-sign*, user-plus, user-minus, user-x, user-check, user-round, users-round, id-card, handshake, smile, thumbs-up, thumbs-down, hand, message-circle-more, message-square-text, message-square-plus, mail, mail-open, mail-plus, mail-check, reply, forward, bell-plus, bell-minus, bell-off, bell-ring, megaphone, phone, calendar-days, calendar-plus, calendar-check, calendar-x, calendar-clock, alarm-clock, hourglass, user-cog, user-search, contact, headset, phone-call, phone-off, mail-x, mails, message-circle-question-mark, message-square-quote, reply-all, calendar-range, calendar-search, timer-off, laugh, frown, meh, message-circle-plus, message-circle-x, message-circle-reply, message-circle-warning, message-circle-off, message-circle-heart, message-circle-code, message-circle-dashed, message-square-more, message-square-x, message-square-reply, message-square-warning, message-square-off, message-square-heart, message-square-code, message-square-dot, message-square-dashed, message-square-lock, message-square-share, message-square-diff
 
 ## Layout, tables, view, tools
 
-Category `layout`, 76 icons, 30 in use
+Category `layout`, 77 icons, 30 in use
 
-**panel-left**, **panel-right**, **panels-top-left**, **layout-dashboard**, **columns-2**, **columns-3**, **rows-2**, **rows-3**, **table**, **between-horizontal-start**, **between-horizontal-end**, **between-vertical-start**, **between-vertical-end**, **maximize**, **maximize-2**, **minimize**, **picture-in-picture-2**, **kanban**, **layers**, **search**, **search-x**, **scan-search**, **zoom-in**, **zoom-out**, **eye**, **eye-off**, **settings**, **cog**, *layout-grid*, panel-left-open, panel-left-close, panel-right-open, panel-right-close, layout-list, grid-2x2, grid-3x3, table-of-contents, expand, fullscreen, app-window, search-check, scan, eye-closed, focus, mouse-pointer, mouse-pointer-click, pointer, hand-grab, **sliders-horizontal**, **settings-2**, panel-top, panel-bottom, panel-bottom-open, panel-bottom-close, minimize-2, columns-4, rows-4, layout-template, layout-panel-left, layout-panel-top, gallery-vertical, gallery-horizontal, picture-in-picture, crop, group, ungroup, bring-to-front, send-to-back, move-diagonal, lasso, square-mouse-pointer, scan-line, scan-text, align-start-vertical, align-center-vertical, align-horizontal-space-between
+**panel-left**, **panel-right**, **panels-top-left**, **layout-dashboard**, **columns-2**, **columns-3**, **rows-2**, **rows-3**, **table**, **between-horizontal-start**, **between-horizontal-end**, **between-vertical-start**, **between-vertical-end**, **maximize**, **maximize-2**, **minimize**, **picture-in-picture-2**, **kanban**, **layers**, **search**, **search-x**, **scan-search**, **zoom-in**, **zoom-out**, **eye**, **eye-off**, **settings**, **cog**, *layout-grid*, panel-left-open, panel-left-close, panel-right-open, panel-right-close, layout-list, grid-2x2, grid-3x3, table-of-contents, expand, fullscreen, app-window, search-check, scan, eye-closed, focus, mouse-pointer, mouse-pointer-click, pointer, hand-grab, **sliders-horizontal**, **settings-2**, panel-top, panel-bottom, panel-bottom-open, panel-bottom-close, minimize-2, columns-4, rows-4, layout-template, layout-panel-left, layout-panel-top, gallery-vertical, gallery-horizontal, picture-in-picture, crop, group, ungroup, bring-to-front, send-to-back, move-diagonal, lasso, square-mouse-pointer, scan-line, scan-text, align-start-vertical, align-center-vertical, align-horizontal-space-between, move-diagonal-2
 
 ## Code, data, systems
 

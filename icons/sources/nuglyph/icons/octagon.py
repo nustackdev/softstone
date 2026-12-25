@@ -1,0 +1,13 @@
+"""A stop sign: eight equal corners."""
+from nuglyph.parts import *
+
+LUCIDE = 'octagon'
+CATEGORY = 'status'
+TAGS = 'shape, stop, sign, polygon'
+STATUS = 'draft'
+
+
+def draw():
+    k, b = 7.65, 1.8        # where a side ends, and the bend of all corners
+    corner = [(k, 1.5, b), (24 - k, 1.5, b)]
+    return Icon(body([p for turned in range(0, 360, 90) for p in turn(corner, turned)]))
