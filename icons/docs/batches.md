@@ -234,3 +234,35 @@ What is open in a batch: `uv run python -m nuglyph.plan 1`.
 
 - `layout`: lasso-select, layers-2, layers-plus, mouse, mouse-off, mouse-pointer-2, mouse-pointer-2-off, mouse-pointer-ban, pointer-off, pin-off, scan-barcode, scan-eye, scan-face, scan-heart, scan-qr-code, search-alert, search-code, search-slash, blend, combine, contrast, radius, ratio, vector-square, spline, spline-pointer, tangent, line-squiggle, axis-3d, scale-3d, scissors-line-dashed, sheet, sliders-vertical, save-all, save-off, view, ruler-dimension-line, swatch-book, form
 - `things`: star-half
+
+## 34. Sky, water, home
+
+40 icons
+
+- `things`: lightbulb-off, zap-off, umbrella-off, bell-dot, bell-electric, flag-off, flag-triangle-left, flag-triangle-right, navigation-2, navigation-2-off, navigation-off, lock-keyhole, lock-keyhole-open, megaphone-off, globe-lock, globe-x, earth, earth-lock, eclipse, orbit, rainbow, tornado, waves, waves-arrow-down, waves-arrow-up, wind-arrow-down, thermometer-snowflake, thermometer-sun, droplet-off, droplets, mountain-snow, sparkle, stone, flame-kindling, satellite, signpost-big, house-heart, house-plug, house-plus, house-wifi
+
+## 35. Plants, bodies, symbols
+
+40 icons
+
+- `things`: flower-2, rose, clover, leafy-green, shrub, tree-deciduous, tree-palm, trees, tent-tree, wheat, wheat-off, cannabis, cannabis-off, hop, hop-off, bean, bean-off, nut, nut-off, vegan, shell, cone, cuboid, cylinder, pyramid, torus, origami, diameter, aperture, bolt, biohazard, radiation, recycle, rail-symbol, club, spade, cross
+- `people`: mars, mars-stroke, venus
+
+## 36. Food
+
+40 icons
+
+- `life`: amphora, banana, beef, beer-off, bottle-wine, cake-slice, candy, candy-cane, candy-off, carrot, chef-hat, cherry, citrus, concierge-bell, cookie, cooking-pot, croissant, cup-soda, dessert, donut, drumstick, egg, egg-fried, egg-off, glass-water, grape, ham, hamburger, ice-cream-bowl, ice-cream-cone, lollipop, martini, milk, milk-off, popcorn, popsicle, salad, sandwich, shrimp, soup
+
+## 37. Animals, hands, games
+
+39 icons
+
+- `life`: panda, rat, snail, squirrel, turtle, worm, fish-off, fish-symbol, birdhouse, bone, footprints, chess-bishop, chess-king, chess-knight, chess-pawn, chess-queen, chess-rook, dice-1, dice-2, dice-3, dice-4, dice-5, dice-6, gamepad, gamepad-directional
+- `people`: hand-coins, hand-fist, hand-heart, hand-helping, hand-metal, hand-platter, biceps-flexed, ear, ear-off, baby, person-standing, angry, annoyed, speech
+
+## 38. Vehicles and buildings
+
+40 icons
+
+- `things`: ambulance, bus-front, cable-car, car-front, car-taxi-front, caravan, forklift, fuel, ev-charger, helicopter, kayak, motorbike, plane-landing, plane-takeoff, sailboat, scooter, tractor, train-front-tunnel, train-track, tram-front, truck-electric, van, ship-wheel, drone, traffic-cone, parking-meter, building-2, castle, church, hospital, hotel, school, university, warehouse, theater, tent, ferris-wheel, roller-coaster, dam, land-plot
