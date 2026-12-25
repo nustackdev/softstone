@@ -93,7 +93,7 @@ Everything stays inside 1 to 23. Fill the keyline: too small is the most common 
 | nodes and links: `git-branch`, `share-2`, `link` | `cloud`, `moon`, `flame`, `palette`: one lobe needed many small bends, or became a tile |
 | lenses, faces, talk: `camera`, `webcam`, `smile-plus`, `message-circle` | `target`, `chart-pie`, `infinity`: read as a camera, lost its middle, stopped on its way |
 | arrows that only swing back: `undo-2`, `redo-2` | `hand-grab`: small round knuckles became battlements |
-| `power`, `wifi`, `wind`, `lightbulb`, `brain` | `car`, `truck`, `bike`, `accessibility`: a wheel stopped at every side |
+| `wifi`, `wind`, `lightbulb`, `brain` | `car`, `truck`, `bike`, `accessibility`: a wheel stopped at every side |
 | | `globe`, `bomb`, `webhook`: a window, a fruit, hooks that held nothing |
 
 - Draw it ours, and draw it well: most icons that look squeezed need another proportion, not another curve. Try at least two

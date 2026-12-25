@@ -4,7 +4,7 @@ from nuglyph.parts import *
 LUCIDE = 'rectangle-circle'
 CATEGORY = 'status'
 TAGS = 'shapes, overlap, figma, mask'
-STATUS = 'draft'
+STATUS = 'approved'
 ALLOWED = {'thick': 'the edge of the board runs into the ring, as in lucide'}
 CURVE = 'the icon is named after a circle, with our curve it is a tile on a board'
 

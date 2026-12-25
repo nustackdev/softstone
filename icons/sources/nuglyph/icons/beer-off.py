@@ -5,7 +5,7 @@ from nuglyph.pen import add, cut, outline
 LUCIDE = 'beer-off'
 CATEGORY = 'life'
 TAGS = 'no alcohol, sober, dry, bar, pub'
-STATUS = 'draft'
+STATUS = 'approved'
 CURVE = 'foam is made of round bubbles, with our curve it is a lid'
 
 
