@@ -1,0 +1,11 @@
+"""The two play marks of fast-forward, turned back."""
+from nuglyph.parts import *
+
+LUCIDE = 'rewind'
+CATEGORY = 'media'
+TAGS = 'back, speed, media, video, audio'
+STATUS = 'draft'
+
+
+def draw():
+    return Icon([body(triangle(x, 12, 14, -90)) for x in (18.9, 7.1)])

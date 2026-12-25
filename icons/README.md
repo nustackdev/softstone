@@ -71,9 +71,9 @@ To understand the design, read in this order:
 
 ## Status
 
-502 of the 901 icons of the list are approved and locked. Next:
+502 of the 1101 icons of the list are approved and locked. Next:
 
-- Batches 14 to 23 are drawn, 399 drafts, and wait for the owner
+- Batches 14 to 28 are drawn, 599 drafts, and wait for the owner
 - A package for the products
 
 ## License

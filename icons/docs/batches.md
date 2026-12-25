@@ -167,3 +167,35 @@ What is open in a batch: `uv run python -m nuglyph.plan 1`.
 - `people`: clock-1, clock-2, clock-3, clock-4, clock-5, clock-6, clock-7, clock-8, clock-9, clock-10, clock-11, clock-12, alarm-clock-check, alarm-clock-minus, alarm-clock-off, alarm-clock-plus, timer-reset
 - `life`: indian-rupee, japanese-yen, pound-sterling, philippine-peso, russian-ruble, saudi-riyal, swiss-franc, turkish-lira, georgian-lari, bitcoin, receipt-cent, receipt-euro, receipt-pound-sterling, receipt-indian-rupee, receipt-japanese-yen
 - `status`: badge-cent, badge-euro, badge-indian-rupee, badge-japanese-yen, badge-pound-sterling, badge-russian-ruble, badge-swiss-franc, badge-turkish-lira
+
+## 24. Panels and tables
+
+40 icons
+
+- `layout`: panel-bottom-dashed, panel-left-dashed, panel-left-right-dashed, panel-right-dashed, panel-top-bottom-dashed, panel-top-close, panel-top-dashed, panel-top-open, panels-left-bottom, panels-right-bottom, gallery-horizontal-end, gallery-thumbnails, gallery-vertical-end, grid-2x2-check, grid-2x2-plus, grid-2x2-x, grid-3x2, table-2, table-cells-merge, table-cells-split, table-columns-split, table-properties, table-rows-split, columns-3-cog, separator-horizontal, separator-vertical, fold-horizontal, fold-vertical, unfold-horizontal, unfold-vertical, stretch-horizontal, stretch-vertical, flip-horizontal, flip-horizontal-2, flip-vertical, flip-vertical-2, app-window-mac, inspection-panel, frame, proportions
+
+## 25. Aligning, more squares
+
+40 icons
+
+- `layout`: align-center-horizontal, align-end-horizontal, align-end-vertical, align-horizontal-justify-end, align-horizontal-justify-start, align-horizontal-space-around, align-start-horizontal, align-vertical-distribute-end, align-vertical-justify-center, align-vertical-justify-end, align-vertical-justify-start, align-vertical-space-around, align-vertical-space-between
+- `status`: square-activity, square-arrow-out-down-left, square-arrow-out-down-right, square-arrow-out-up-left, square-asterisk, square-m, square-menu, square-parking, square-parking-off, square-pause, square-pi, square-pilcrow, square-radical, square-round-corner, square-scissors, square-sigma, square-slash, square-split-horizontal, square-split-vertical, square-square, square-stack, square-stop, square-user-round, square-library, square-chart-gantt, square-bottom-dashed-scissors, square-dashed-bottom
+
+## 26. Charts, screens, sound
+
+40 icons
+
+- `media`: chart-bar-big, chart-bar-decreasing, chart-bar-increasing, chart-bar-stacked, chart-column-big, chart-column-decreasing, chart-column-increasing, chart-column-stacked, chart-no-axes-column, chart-no-axes-column-decreasing, chart-no-axes-column-increasing, chart-no-axes-combined, chart-no-axes-gantt, chart-spline, monitor-check, monitor-cloud, monitor-cog, monitor-dot, monitor-down, monitor-off, monitor-pause, monitor-smartphone, monitor-speaker, monitor-stop, monitor-up, monitor-x, disc, disc-2, disc-album, music-2, music-3, music-4, fast-forward, rewind, image-down, image-minus, image-off, image-play, image-up, image-upscale
+
+## 27. Places and weather
+
+40 icons
+
+- `things`: map-minus, map-pin-check, map-pin-check-inside, map-pin-house, map-pin-minus, map-pin-minus-inside, map-pin-off, map-pin-pen, map-pin-plus, map-pin-plus-inside, map-pin-x, map-pin-x-inside, map-pinned, map-plus, cloud-alert, cloud-backup, cloud-cog, cloud-drizzle, cloud-fog, cloud-hail, cloud-lightning, cloud-moon, cloud-moon-rain, cloud-rain-wind, cloud-snow, cloud-sun-rain, cloud-sync, cloudy, sun-dim, sun-medium, sun-snow, sunset, moon-star, heart-crack, heart-minus, heart-plus, heart-handshake, locate-fixed, locate-off, haze
+
+## 28. Git, networks, lists
+
+40 icons
+
+- `code`: git-branch-minus, git-branch-plus, git-commit-vertical, git-compare-arrows, git-pull-request-arrow, git-pull-request-create, git-pull-request-create-arrow, git-pull-request-draft, package-2, package-minus, package-x, database-search, hard-drive-upload, server-crash, wifi-cog, wifi-high, wifi-low, wifi-pen, wifi-sync, wifi-zero, signal-high, signal-low, signal-medium, signal-zero, bot-off, bot-message-square, bug-play
+- `signs`: list-check, list-chevrons-down-up, list-chevrons-up-down, list-filter-plus, list-restart, list-start, funnel-plus, divide, diff, equal-approximately, equal-not, check-line, chevrons-left-right-ellipsis

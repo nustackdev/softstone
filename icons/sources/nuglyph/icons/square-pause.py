@@ -1,0 +1,11 @@
+"""The two bars of `circle-pause` in a plain sheet."""
+from nuglyph.parts import *
+
+LUCIDE = 'square-pause'
+CATEGORY = 'status'
+TAGS = 'hold, wait, media, stop'
+STATUS = 'draft'
+
+
+def draw():
+    return Icon(square(), line((9, 7.8), (9, 16.2)), line((15, 7.8), (15, 16.2)))
