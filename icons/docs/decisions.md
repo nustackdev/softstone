@@ -2,7 +2,7 @@
 
 What was decided and why, newest first.
 
-- **More things that turn or roll are round.** `disc`, `disc-2`, `disc-3`, `orbit`, `donut`, `lollipop`, `shell`, `diameter`, `grape` and `cherry`, the bulbs of the thermometers, the signs `mars`, `mars-stroke` and `venus`, `bell-electric` and `roller-coaster`. `lasso`, `disc-album`, `snail`, `drone` and `chess-pawn` were compared the same way and keep our curve. The owner chose, icon by icon
+- **More things that turn or roll are round.** `disc`, `disc-2`, `disc-3`, `orbit`, `donut`, `lollipop`, `shell`, `diameter`, `grape` and `cherry`, the bulbs of the thermometers, the signs `mars`, `mars-stroke` and `venus`, `bell-electric` and `roller-coaster`, and `egg`, `cookie`, `citrus` and `power-off`. `lasso`, `disc-album`, `snail`, `drone` and `chess-pawn` were compared the same way and keep our curve. The owner chose, icon by icon
 - **The small arrow of `database-backup` keeps its right angle,** like `rotate-ccw`. A wider head let more white in and looked like a hammer
 - **`timer-off` keeps a piece of its hand.** Without it, it is `ban` with a bar on top
 - **Wheels are round.** `car`, `truck`, `bike` and `accessibility`, and with them `globe`, `bomb` and `webhook`, have true circles. `wind` and `lightbulb` were compared the same way and keep our curve. The owner chose, icon by icon. Why: a wheel in our curve is a foot, and a whole one takes the car apart

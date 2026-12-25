@@ -71,9 +71,9 @@ To understand the design, read in this order:
 
 ## Status
 
-1492 of the 1500 icons of the list are approved and locked. Next:
+1497 of the 1500 icons of the list are approved and locked. Next:
 
-- Eight drafts are drawn again: `rectangle-circle`, `power-off`, `beer-off`, `citrus`, `cookie`, `croissant`, `egg`, `egg-off`
+- Three drafts are drawn again: `rectangle-circle`, `beer-off`, `croissant`
 - A package for the products
 
 ## License

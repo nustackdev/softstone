@@ -1,17 +1,21 @@
-"""Half a slice with its peel and three wedges, laid at a slant."""
+"""Half a slice of a true round fruit with its peel and three wedges, laid at a slant."""
 from nuglyph.parts import *
 
 LUCIDE = 'citrus'
 CATEGORY = 'life'
 TAGS = 'fruit, orange, lemon, lime, vitamin, juice'
-STATUS = 'draft'
+STATUS = 'approved'
+CURVE = 'a slice is cut from a round fruit, with our curve it is a melon'
 
 
 def draw():
-    def laid(points):
-        return turn(points, 45, 12, 12)
+    x, y = 13.8, 10.2
+
+    def ray(angle, far):
+        return x + far * math.cos(math.radians(angle)), y + far * math.sin(math.radians(angle))
+
     return Icon(
-        body(laid([(-.5, 8.4, 1.4), (24.5, 8.4, 1.4), (23.3, 20.6, (11.2, 11.2)), (.7, 20.6, (11.6, 11.2))])),
-        line(*laid([(4.2, 9.2), (4.7, 16, (6.2, 7.2)), (19.3, 16, (7.2, 6.4)), (19.8, 9.2)])),
-        line(*laid([(10, 9.2), (9, 15.8)])), line(*laid([(14, 9.2), (15, 15.8)])),
+        body([(*ray(225, 12.43), 1.3), (*ray(45, 12.43), 1.3), arc(x, y, 12.2, 56, 214)]),
+        line(arc(x, y, 7.7, 45, 225)),
+        [line(ray(a, 1.6), ray(a, 7.7)) for a in (107, 163)],
     )

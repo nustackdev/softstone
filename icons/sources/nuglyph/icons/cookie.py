@@ -5,7 +5,8 @@ from nuglyph.pen import cut, outline
 LUCIDE = 'cookie'
 CATEGORY = 'life'
 TAGS = 'food, biscuit, chocolate, snack, privacy, consent'
-STATUS = 'draft'
+STATUS = 'approved'
+CURVE = 'a cookie is round all the way, with our curve it is a tile with a corner off'
 
 
 class Bitten(body):
@@ -30,7 +31,6 @@ class Bitten(body):
 
 def draw():
     return Icon(
-        Bitten(round_form(12, 12, 10.9), round_form(16.6, 2.2, 4.2), round_form(22.2, 7.6, 4.2),
-               round_form(22, 2.6, 3)),
-        [dot(*p) for p in ((8, 8.2), (13, 11.8), (7, 14.8), (15.8, 17), (10.8, 17.7))],
+        Bitten(wheel(12, 12, 10.9), wheel(17, 2, 4.4), wheel(22.2, 7.2, 4.4), wheel(22, 2, 3)),
+        [dot(*p) for p in ((8.2, 8.2), (12.8, 12), (6.8, 13.8), (16.2, 15.8), (11, 17.3))],
     )

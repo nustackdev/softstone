@@ -1,11 +1,13 @@
-"""One round form, full below and narrower above."""
+"""A half circle below and a taller half ellipse above."""
 from nuglyph.parts import *
+from nuglyph.pen import Arc
 
 LUCIDE = 'egg'
 CATEGORY = 'life'
 TAGS = 'food, breakfast, easter, protein, chicken'
-STATUS = 'draft'
+STATUS = 'approved'
+CURVE = 'an egg has no sides, with our curve it is a weight'
 
 
 def draw():
-    return Icon(body(mirror([(5.2, 22.9, (6.8, 4.4)), (3, 13.6, (4.9, 7)), (7.2, 1.1, (5.9, 4.8))])))
+    return Icon(body([arc(12, 14, 8.7, 0, 180), Arc(12, 14, 8.7, 12.9, 180, 360)]))

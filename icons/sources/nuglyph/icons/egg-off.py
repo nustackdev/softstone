@@ -1,14 +1,16 @@
-"""Off: the egg under the slash."""
+"""Off: `egg` under the slash."""
 from nuglyph.parts import *
+from nuglyph.pen import Arc
 
 LUCIDE = 'egg-off'
 CATEGORY = 'life'
 TAGS = 'egg free, vegan, allergy, no eggs'
-STATUS = 'draft'
+STATUS = 'approved'
+CURVE = 'an egg has no sides, with our curve it is a weight'
 
 
 def draw():
     return Icon(
-        body(mirror([(5.2, 22.9, (6.8, 4.4)), (3, 13.6, (4.9, 7)), (7.2, 1.1, (5.9, 4.8))])),
-        clear(box(17, 13.4, 24, 18, 0)), slash(),
+        body([arc(12, 14, 8.7, 0, 180), Arc(12, 14, 8.7, 12.9, 180, 360)]),
+        slash(),
     )
