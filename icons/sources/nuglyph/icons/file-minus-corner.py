@@ -1,0 +1,11 @@
+"""A page with a minus in its lower right corner."""
+from nuglyph.parts import *
+
+LUCIDE = 'file-minus-corner'
+CATEGORY = 'files'
+TAGS = 'remove page, delete document, less'
+STATUS = 'draft'
+
+
+def draw():
+    return Icon(page(), badge('minus'))

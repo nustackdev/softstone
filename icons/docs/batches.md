@@ -139,3 +139,31 @@ What is open in a batch: `uv run python -m nuglyph.plan 1`.
 
 - `status`: badge-alert, badge-info, badge-minus, badge-plus, badge-x, badge-percent, badge-question-mark, badge-dollar-sign, shield-ban, shield-minus, shield-plus, shield-question-mark, shield-user, shield-half, shield-ellipsis, octagon, octagon-minus, octagon-pause, octagon-x, pentagon
 - `people`: message-circle-plus, message-circle-x, message-circle-reply, message-circle-warning, message-circle-off, message-circle-heart, message-circle-code, message-circle-dashed, message-square-more, message-square-x, message-square-reply, message-square-warning, message-square-off, message-square-heart, message-square-code, message-square-dot, message-square-dashed, message-square-lock, message-square-share, message-square-diff
+
+## 20. More files
+
+40 icons
+
+- `files`: file-badge, file-box, file-braces, file-braces-corner, file-chart-column, file-chart-column-increasing, file-chart-line, file-chart-pie, file-check-corner, file-clock, file-code-corner, file-diff, file-digit, file-exclamation-point, file-heart, file-key, file-minus-corner, file-music, file-output, file-pen-line, file-plus-corner, file-scan, file-search-corner, file-signal, file-sliders, file-symlink, file-terminal, file-type, file-type-corner, file-user, file-video-camera, file-volume, file-x-corner, file-axis-3d, archive-x, clipboard-clock, clipboard-minus, clipboard-pen, clipboard-pen-line, clipboard-x
+
+## 21. Folders and days
+
+39 icons
+
+- `files`: folder-archive, folder-clock, folder-closed, folder-code, folder-dot, folder-git, folder-heart, folder-input, folder-kanban, folder-key, folder-open-dot, folder-output, folder-root, folder-search-2, folder-symlink, copy-minus, copy-slash, copy-x, clipboard-type
+- `people`: calendar-1, calendar-arrow-down, calendar-arrow-up, calendar-check-2, calendar-cog, calendar-fold, calendar-heart, calendar-minus, calendar-minus-2, calendar-off, calendar-plus-2, calendar-sync, calendar-x-2, calendars, clock-alert, clock-arrow-down, clock-arrow-up, clock-check, clock-fading, clock-plus
+
+## 22. People, calls, books
+
+40 icons
+
+- `people`: user-key, user-lock, user-pen, user-star, user-round-check, user-round-cog, user-round-key, user-round-minus, user-round-pen, user-round-plus, user-round-search, user-round-x, contact-round, mail-minus, mail-question-mark, mail-search, mail-warning, phone-forwarded, phone-incoming, phone-missed, phone-outgoing
+- `writing`: book-a, book-alert, book-check, book-copy, book-dashed, book-down, book-heart, book-image, book-key, book-lock, book-marked, book-minus, book-open-check, book-plus, book-search, book-text, book-type, book-up, book-x
+
+## 23. Clocks and currencies
+
+40 icons
+
+- `people`: clock-1, clock-2, clock-3, clock-4, clock-5, clock-6, clock-7, clock-8, clock-9, clock-10, clock-11, clock-12, alarm-clock-check, alarm-clock-minus, alarm-clock-off, alarm-clock-plus, timer-reset
+- `life`: indian-rupee, japanese-yen, pound-sterling, philippine-peso, russian-ruble, saudi-riyal, swiss-franc, turkish-lira, georgian-lari, bitcoin, receipt-cent, receipt-euro, receipt-pound-sterling, receipt-indian-rupee, receipt-japanese-yen
+- `status`: badge-cent, badge-euro, badge-indian-rupee, badge-japanese-yen, badge-pound-sterling, badge-russian-ruble, badge-swiss-franc, badge-turkish-lira

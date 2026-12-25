@@ -1,0 +1,16 @@
+"""The closed book with a check on its cover."""
+from nuglyph.parts import *
+
+LUCIDE = 'book-check'
+CATEGORY = 'writing'
+TAGS = 'read, finished, done, approved'
+STATUS = 'draft'
+
+
+def draw():
+    return Icon(
+        body(box(3.5, 1.5, 20.5, 22.5, 6, FIRM, 1.4, 6)),
+        line((20.5, 17), (4.5, 17, 3), (4.5, 20), filled=((20.5, 17), (7, 17))),
+        opening(box(17.6, 18, 23, 20.5, 0)),
+        check_mark(12, 9, 3.6),
+    )
