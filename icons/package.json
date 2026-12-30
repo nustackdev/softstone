@@ -1,0 +1,60 @@
+{
+	"name": "@softstone/icons",
+	"version": "0.1.0",
+	"private": true,
+	"description": "The icons of the softstone design system: 1500 icons, outlined and filled, as React components and svg files.",
+	"keywords": [
+		"icons",
+		"svg",
+		"react",
+		"design-system",
+		"softstone"
+	],
+	"homepage": "https://github.com/nustackdev/softstone/tree/main/icons#readme",
+	"bugs": "https://github.com/nustackdev/softstone/issues",
+	"license": "SEE LICENSE IN LICENSE",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/nustackdev/softstone.git",
+		"directory": "icons"
+	},
+	"type": "module",
+	"sideEffects": false,
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"default": "./dist/index.js"
+		},
+		"./svg/*": "./svg/*",
+		"./catalogue.json": "./catalogue.json",
+		"./package.json": "./package.json"
+	},
+	"files": [
+		"dist",
+		"svg",
+		"catalogue.json"
+	],
+	"scripts": {
+		"generate": "node react/generate.ts",
+		"build": "npm run generate && tsdown",
+		"prepack": "npm run build",
+		"typecheck": "npm run generate && tsc --noEmit",
+		"check": "biome check .",
+		"test": "npm run generate && vitest run"
+	},
+	"peerDependencies": {
+		"react": "^18.0.0 || ^19.0.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.3.15",
+		"@types/node": "^22.10.0",
+		"@types/react": "^19.2.7",
+		"@types/react-dom": "^19.2.3",
+		"jsdom": "^27.0.1",
+		"react": "^19.2.0",
+		"react-dom": "^19.2.0",
+		"tsdown": "^0.22.14",
+		"typescript": "~5.9.3",
+		"vitest": "^3.2.7"
+	}
+}

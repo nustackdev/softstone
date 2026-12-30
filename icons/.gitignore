@@ -1,2 +1,5 @@
 proofs/out/
 variants/
+
+# the React components, written from svg/ by react/generate.ts
+react/icons/

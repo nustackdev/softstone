@@ -41,11 +41,15 @@
 			"*/*.ts",
 			"*/*.json",
 			"*.json",
+			"!icons/catalogue.json",
+			"icons/react/**",
+			"icons/tests/*.ts",
+			"fonts/**/*.css",
 			"tokens/scripts/**",
 			"tokens/test/**",
-			"!tokens/test/fixtures/**",
-			"!tokens/generated/**",
-			"!tokens/src/generated/**"
+			"!tokens/test/fixtures",
+			"!tokens/generated",
+			"!tokens/src/generated"
 		]
 	}
 }
