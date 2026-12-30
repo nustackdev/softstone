@@ -7,7 +7,7 @@ What was decided and why, newest first.
 - **Heights stay, widths change.** Black is wider, Regular narrower. Why: a line keeps its place when its weight changes, and the counters of Black stay open
 - **Level strokes of Black grow less than its stems.** Why: e, a, s, B and 8 would close
 - **● ■ ▲ ★ are the same in every weight.** Why: they have no stroke that could get thinner
-- **The name is nupen.** nu for the family, pen for the tool: the letters are drawn with a small set of strokes.
+- **The name is softstone display.** Why: the typeface belongs to the design system, and says so. Until then it was called nupen, nu for nustack and pen for the tool
 - **Interface marks are part of the font.** Arrows, a check, shapes and keys. Why: buttons and labels need no second font
 - **Small figures are drawn again, not shrunk.** Why: a shrunk ² is too thin next to the text
 - **Dots are the dot of i.** The points of . : ; ! ? have the same form, a touch larger. Comma and curly quotes grow out of it

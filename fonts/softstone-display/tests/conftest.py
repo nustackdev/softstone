@@ -1,8 +1,8 @@
 import pytest
 from fontTools.ttLib import TTFont
 
-from nupen import build
-from nupen.measures import WEIGHTS
+from softstone_display import build
+from softstone_display.measures import WEIGHTS
 
 
 @pytest.fixture(scope='session', params=WEIGHTS, ids=lambda w: w.name)

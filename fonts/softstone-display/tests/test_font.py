@@ -5,8 +5,8 @@ import pytest
 import uharfbuzz as hb
 
 from lock import kerning, lock_file, locked_weights, refusal, state
-from nupen import VERSION, build
-from nupen.measures import BOLD, WEIGHTS
+from softstone_display import VERSION, build
+from softstone_display.measures import BOLD, WEIGHTS
 
 LETTERS = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'
 SIGNS = '''.,:;!?'"()[]{}/\\|-_+=<>^~`&@#$%*‘’“”‚„‹›«»–—…•·¡¿§¶†‡′″©®™°ªº№''' \
@@ -24,7 +24,7 @@ def test_nothing_locked_moves(tmp_path):
         assert {p: both for p, both in moved.items() if both[0] != both[1]} == {}, w.name
 
 
-def test_only_an_otf_of_nupen_can_be_locked(fresh, weight):
+def test_only_an_otf_of_softstone_display_can_be_locked(fresh, weight):
     assert refusal([fresh['otf']]) is None
     assert 'ttf' in refusal([fresh['ttf']]) and refusal([]) and refusal([fresh['otf'], fresh['otf']])
     assert lock_file(weight.name).name == ('locked.json' if weight is BOLD else f'locked-{weight.name}.json')
@@ -34,12 +34,12 @@ def test_the_files_are_current(fresh):
     kept = {kind: build.OUT / kind / file.name for kind, file in fresh.items()}
     old = [kind for kind, file in fresh.items()
            if not kept[kind].exists() or kept[kind].read_bytes() != file.read_bytes()]
-    assert old == [], 'run python -m nupen.build'
+    assert old == [], 'run python -m softstone_display.build'
 
 
 def test_fonts_holds_the_weights_and_nothing_else():
     have = {str(file.relative_to(build.OUT)) for file in build.OUT.rglob('*.*')}
-    assert have == {f'{kind}/nupen-{w.name}.{kind}' for w in WEIGHTS for kind in ('otf', 'ttf', 'woff2')}
+    assert have == {f'{kind}/softstone-display-{w.name}.{kind}' for w in WEIGHTS for kind in ('otf', 'ttf', 'woff2')}
 
 
 def test_every_character_is_there(fonts):
@@ -85,29 +85,29 @@ def test_glyphs_state_their_real_left_side(fonts):
 
 # family, style, family and style again for programs that know more than four styles, weight class, panose weight, bold
 STYLES = {
-    'Regular': ('nupen', 'Regular', None, None, 400, 5, False),
-    'Medium': ('nupen Medium', 'Regular', 'nupen', 'Medium', 500, 6, False),
-    'SemiBold': ('nupen SemiBold', 'Regular', 'nupen', 'SemiBold', 600, 7, False),
-    'Bold': ('nupen', 'Bold', None, None, 700, 8, True),
-    'Black': ('nupen Black', 'Regular', 'nupen', 'Black', 900, 10, False),
+    'Regular': ('softstone display', 'Regular', None, None, 400, 5, False),
+    'Medium': ('softstone display Medium', 'Regular', 'softstone display', 'Medium', 500, 6, False),
+    'SemiBold': ('softstone display SemiBold', 'Regular', 'softstone display', 'SemiBold', 600, 7, False),
+    'Bold': ('softstone display', 'Bold', None, None, 700, 8, True),
+    'Black': ('softstone display Black', 'Regular', 'softstone display', 'Black', 900, 10, False),
 }
 
 
 def test_names_and_style(fonts, weight):
-    """Regular and Bold are linked: a program that makes nupen bold finds Bold. The others stand for themselves."""
+    """Regular and Bold are linked: a program that makes softstone display bold finds Bold. The others stand for themselves."""
     *family, number, panose, bold = STYLES[weight.name]
     for font in fonts.values():
         names, os2 = {record.nameID: str(record) for record in font['name'].names}, font['OS/2']
         assert [names.get(i) for i in (1, 2, 16, 17)] == family
-        assert (names[4], names[6]) == (f'nupen {weight.name}', f'nupen-{weight.name}')
-        assert names[3] == f'{VERSION};nupen-{weight.name}'
+        assert (names[4], names[6]) == (f'softstone display {weight.name}', f'softstone-display-{weight.name}')
+        assert names[3] == f'{VERSION};softstone-display-{weight.name}'
         assert names[0] == build.COPYRIGHT and names[13] == build.LICENSE
         assert names[5] == f'Version {VERSION}' and round(font['head'].fontRevision, 3) == float(VERSION)
         assert (os2.usWeightClass, os2.panose.bWeight) == (number, panose)
         assert os2.fsSelection == (1 << 5 if bold else 1 << 6) | 1 << 7 and font['head'].macStyle == int(bold)
     cff = fonts['otf']['CFF '].cff
     top = cff.topDictIndex[0]
-    assert (cff.fontNames[0], top.FamilyName, top.FullName, top.Weight) == (names[6], 'nupen', names[4], weight.name)
+    assert (cff.fontNames[0], top.FamilyName, top.FullName, top.Weight) == (names[6], 'softstone display', names[4], weight.name)
 
 
 def shaped(file, text, script):

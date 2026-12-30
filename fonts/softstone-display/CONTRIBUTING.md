@@ -1,17 +1,17 @@
 # Contributing
 
-nupen is drawn in Python. An approved weight is locked: a test fails when a point, a width or a kerning pair of it moves. So far this is Bold.
+softstone display is drawn in Python. An approved weight is locked: a test fails when a point, a width or a kerning pair of it moves. All five are.
 
 ## Files
 
 | File | Holds |
 |---|---|
-| `sources/nupen/measures.py` | heights and weights |
-| `sources/nupen/pen.py` | the curve, the corners, the outline, the register of glyphs |
-| `sources/nupen/pieces.py` | stem, bend, bowl, ring, arm end, stroke, dot |
-| `sources/nupen/lowercase.py`, `capitals.py`, `figures.py`, `signs.py`, `code.py`, `maths.py`, `marks.py` | the glyphs |
-| `sources/nupen/spacing.py` | white and kerning of the letters; figures and signs keep theirs next to the drawings |
-| `sources/nupen/build.py` | makes the font files |
+| `sources/softstone_display/measures.py` | heights and weights |
+| `sources/softstone_display/pen.py` | the curve, the corners, the outline, the register of glyphs |
+| `sources/softstone_display/pieces.py` | stem, bend, bowl, ring, arm end, stroke, dot |
+| `sources/softstone_display/lowercase.py`, `capitals.py`, `figures.py`, `signs.py`, `code.py`, `maths.py`, `marks.py` | the glyphs |
+| `sources/softstone_display/spacing.py` | white and kerning of the letters; figures and signs keep theirs next to the drawings |
+| `sources/softstone_display/build.py` | makes the font files |
 
 `measures`, `pen` and `pieces` do not know any glyph. The glyph files import from them, never the other way round.
 
@@ -82,7 +82,7 @@ Keep the outside of a letter and let its strokes grow to the inside. An inside b
 ## Build and test
 
 ```sh
-uv run python -m nupen.build     # writes fonts/otf, fonts/ttf and fonts/woff2
+uv run python -m softstone_display.build     # writes fonts/otf, fonts/ttf and fonts/woff2
 uv run pytest -q tests
 ```
 
@@ -91,10 +91,10 @@ This builds all five weights. Do it after every change to the sources, because t
 Other ways to look at a weight:
 
 ```sh
-uv run python -m nupen.build --to /tmp/nupen Regular   # build one weight into another folder
+uv run python -m softstone_display.build --to /tmp/mine Regular   # build one weight into another folder
 uv run python proofs/render.py --weight Regular        # its proofs, in proofs/out/Regular
 uv run python proofs/render.py family --text 'Bag 8&'  # all five under each other; --to /tmp/mine for another folder
-uv run python tests/measure.py fonts/otf/nupen-Regular.otf
+uv run python tests/measure.py fonts/otf/softstone-display-Regular.otf
 ```
 
 The proofs are set from `fonts/woff2`, so build first.
@@ -104,10 +104,10 @@ The proofs are set from `fonts/woff2`, so build first.
 1. Draw, build, look at the proofs. `test_nothing_locked_moves` now fails and lists what moved. A new glyph without kerning does not show there
 2. Check that the list holds only what you wanted to change
 3. Show it, before and after, large and in words
-4. Only after it is approved: `uv run python tests/lock.py fonts/otf/nupen-Bold.otf`. It prints what it changes in the lock
+4. Only after it is approved: `uv run python tests/lock.py fonts/otf/softstone-display-Bold.otf`. It prints what it changes in the lock
 5. Commit sources, fonts and `tests/locked.json` together
 
-A weight that is not locked yet gets its lock the same way, after it is approved as a whole: `uv run python tests/lock.py fonts/otf/nupen-Regular.otf` writes `tests/locked-Regular.json`. From then on `test_nothing_locked_moves` holds it too. Regular and Bold decide Medium and SemiBold, so lock Regular first.
+A weight that is not locked yet gets its lock the same way, after it is approved as a whole: `uv run python tests/lock.py fonts/otf/softstone-display-Regular.otf` writes `tests/locked-Regular.json`. From then on `test_nothing_locked_moves` holds it too. Regular and Bold decide Medium and SemiBold, so lock Regular first.
 
 Never lock to make a test pass.
 

@@ -1,10 +1,10 @@
 # Type design in ten minutes
 
-On the letters of nupen, so you can judge a drawing and say what is off.
+On the letters of softstone display, so you can judge a drawing and say what is off.
 
 ## Parts
 
-| Word | What | In nupen |
+| Word | What | Here |
 |---|---|---|
 | stem | an upright stroke | the left leg of n |
 | arch | the curve that leaves a stem | the top of n, m, h |
@@ -37,6 +37,6 @@ A font stores a curve as a few points. They belong where the curve is at its hig
 
 1. Squint. Dark spots show at once
 2. Turn it upside down. You see shapes instead of words
-3. Read a word, not a letter: `nuspace`, `hamburgevons`, `minimum`
+3. Read a word, not a letter: `softstone`, `hamburgevons`, `minimum`
 4. Look small, then very large
 5. Say what you feel first: "fat", "sharp", "falls over", "sleepy". Finding the cause comes after

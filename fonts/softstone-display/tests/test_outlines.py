@@ -7,7 +7,7 @@ from fontTools.pens.areaPen import AreaPen
 from fontTools.pens.recordingPen import RecordingPen
 
 from measure import LARGE, SMALL, Lines, shape, shares
-from nupen.measures import BOLD
+from softstone_display.measures import BOLD
 
 # Edges shorter than 3 units that rounding left in approved outlines: nobody can see them, and they are locked.
 CRUMBS = {'R': 1, '¥': 1, '¶': 2, '¾': 2}

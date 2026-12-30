@@ -3,7 +3,7 @@
 All places are given in units of the drawing: 72 to the x-height, x from the left edge of the letter, y up.
 
 The fonts in specimen/fonts are counterexamples: a few letters each, drawn wrong on purpose to show what a law prevents.
-They are kept as files only. Nothing builds them, and they are not part of nupen."""
+They are kept as files only. Nothing builds them, and they are not part of softstone display."""
 import html
 from functools import cache
 from itertools import count
@@ -15,15 +15,15 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
 
-from nupen.build import U as UNIT
-from nupen.measures import BOLD, WEIGHTS, X_HEIGHT
+from softstone_display.build import U as UNIT
+from softstone_display.measures import BOLD, WEIGHTS, X_HEIGHT
 
 HERE = Path(__file__).resolve().parent
-FACES = {f'nupen-{w.name}': HERE.parent / f'fonts/otf/nupen-{w.name}.otf' for w in WEIGHTS}
-NUPEN = 'nupen-Bold'  # the pictures show Bold where they do not name another font
+FACES = {f'softstone-display-{w.name}': HERE.parent / f'fonts/otf/softstone-display-{w.name}.otf' for w in WEIGHTS}
+DISPLAY = 'softstone-display-Bold'  # the pictures show Bold where they do not name another font
 COUNTEREXAMPLES = {name: HERE / f'fonts/{name}.otf' for name in ('pointed', 'soft', 'knotted', 'starved', 'flying')}
 FONTS = {name: TTFont(path) for name, path in (FACES | COUNTEREXAMPLES).items()}
-FONT = FONTS[NUPEN]
+FONT = FONTS[DISPLAY]
 CHARACTERS = FONT.getBestCmap()
 
 STEM, BEND, TAIL, SLANT = '#4680f1', '#9464ee', '#da4391', '#c24fc3'  # step 5 of cobalt, violet, pink, magenta
@@ -33,7 +33,7 @@ GROUND, INK, DIM = '#0f1826', '#eef2f7', '#33415a'
 
 
 # ---------- reading the font
-def outline(character, font=NUPEN):
+def outline(character, font=DISPLAY):
     """the outline as an svg path that starts at x = 0, and its width, bottom and top"""
     glyphs = FONTS[font].getGlyphSet()
     glyph = glyphs[FONTS[font].getBestCmap()[ord(character)]]
@@ -45,7 +45,7 @@ def outline(character, font=NUPEN):
     return path.getCommands(), (right - left) / UNIT, bottom / UNIT, top / UNIT
 
 
-def sides(character, font=NUPEN):
+def sides(character, font=DISPLAY):
     """the white left and right of a letter, and its whole advance"""
     advance, left = FONTS[font]['hmtx'][CHARACTERS[ord(character)]]
     return left / UNIT, (advance - left) / UNIT - outline(character, font)[1], advance / UNIT
@@ -56,7 +56,7 @@ def shaper(font):
     return uharfbuzz.Font(uharfbuzz.Face(uharfbuzz.Blob.from_file_path(str(FACES[font]))))
 
 
-def kerning(left, right, font=NUPEN):
+def kerning(left, right, font=DISPLAY):
     """how much closer the font sets this pair. Asked from the shaper, so it is what a reader gets"""
     text = uharfbuzz.Buffer()
     text.add_str(left + right)
@@ -147,7 +147,7 @@ def letters(items, space=16, label='', extra='', full_height=False):
     return _svg(-2, -top - 2, x - space + 4, top - bottom + 4, body + extra, label or ''.join(i[0] for i in items))
 
 
-def white(word, kerned=True, font=NUPEN, colour=TAIL):
+def white(word, kerned=True, font=DISPLAY, colour=TAIL):
     """a word as the font sets it, with the white between its letters coloured up to the x-height"""
     x, bottom, top, placed = 0, 0, X_HEIGHT, []
     for before, letter in zip([None, *word], word):

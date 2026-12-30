@@ -17,7 +17,7 @@ from drawing import (
     GROUND,
     HERE,
     INK,
-    NUPEN,
+    DISPLAY,
     SLANT,
     STEM,
     TAIL,
@@ -34,15 +34,15 @@ from drawing import (
     white,
 )
 
-from nupen import spacing
-from nupen.measures import BOLD, WEIGHTS, X_HEIGHT
+from softstone_display import spacing
+from softstone_display.measures import BOLD, WEIGHTS, X_HEIGHT
 
 SMALL = 'abcdefghijklmnopqrstuvwxyz'
 CAPITALS = SMALL.upper()
 
 
 # ---------- pictures
-def plain(text, font=NUPEN):
+def plain(text, font=DISPLAY):
     return letters([(c, [], INK, font) for c in text])
 
 
@@ -154,7 +154,7 @@ LAWS = [
     ('Flat ends, small corners',
      'Strokes end flat, with softened corners. Never a full round end.',
      'A flat end stands. A round one rolls.',
-     pair(plain('nu', 'soft'), plain('nu'))),
+     pair(plain('un', 'soft'), plain('un'))),
     ('No knots',
      'Where strokes meet, ink piles up. They get lighter just before they meet, and open up inside.',
      'A fat spot is what the eye calls wrong. No spot should be much thicker than a stem.',
@@ -213,7 +213,7 @@ GROUPS = [
      'Quiet helpers from the same pieces. Every dot has the form of the dot of i, and @ holds a real a.',
      'Why not? “Q&A” → (yes!)'),
     ('Code and text', '< > \\ ^ ` ~ | « » § ¶ © ® ™ °',
-     'The angles share weight and centre with + and =. © holds a C, ® an R.', 'a | b, ~/nu, <T>, `run`'),
+     'The angles share weight and centre with + and =. © holds a C, ® an R.', 'a | b, ~/src, <T>, `run`'),
     ('Maths and money', '− ± ÷ ≠ ≈ ≤ ≥ ∞ √ ∑ π µ £ ¥ ¢ ₹ ₿ ½',
      'Small figures are drawn again, not shrunk, so they stay as heavy as the text around them.',
      'x² + y² = r², £49, ¥1,048'),
@@ -247,7 +247,7 @@ def character_set():
     for name, characters in SET:
         out += f'<h3>{name}</h3><div class="cells">'
         for c in characters:
-            numbers = ';'.join(' '.join(f'{v * UNIT:.0f}' for v in sides(c, f'nupen-{w.name}')) for w in WEIGHTS)
+            numbers = ';'.join(' '.join(f'{v * UNIT:.0f}' for v in sides(c, f'softstone-display-{w.name}')) for w in WEIGHTS)
             title = unicodedata.name(c).capitalize()
             if c in SMALL + CAPITALS:
                 title = title[:-1] + c
@@ -269,8 +269,8 @@ def face(family, path, kind, weight=''):
 
 
 def family():
-    """the name in every weight, and under it letters that show how a form changes from step to step"""
-    rows = ''.join(f'<li style="font-weight:{w.number}"><b>nuspace</b><span>{w.name} {w.number}</span></li>'
+    """a word in every weight, and under it letters that show how a form changes from step to step"""
+    rows = ''.join(f'<li style="font-weight:{w.number}"><b>softstone</b><span>{w.name} {w.number}</span></li>'
                    for w in WEIGHTS)
     steps = ''.join(f'<span style="font-weight:{w.number}">{html.escape(c)}</span>'
                     for c in 'aegksR8&' for w in WEIGHTS)
@@ -289,7 +289,8 @@ def article(name, colour, text, uses, picture):
 
 def page():
     parts = {
-        'FACES': ''.join(face('nupen', HERE.parent / f'fonts/woff2/nupen-{w.name}.woff2', 'woff2', w.number)
+        'FACES': ''.join(face('"softstone display"', HERE.parent / f'fonts/woff2/softstone-display-{w.name}.woff2',
+                              'woff2', w.number)
                          for w in WEIGHTS)
         + ''.join(face(name, COUNTEREXAMPLES[name], 'otf') for name in ('pointed', 'soft')),
         'STEM': STEM, 'BEND': BEND, 'TAIL': TAIL, 'SLANT': SLANT,
@@ -302,7 +303,7 @@ def page():
         'SHEET': ''.join(coloured(c, full_height=True) for c in SMALL),
         'LAWS': ''.join(f'<article><div><h3>{name}</h3><p>{what}</p><p class="why">{why}</p></div>{picture}</article>'
                         for name, what, why, picture in LAWS),
-        'WORD': white('nuspace'),
+        'WORD': white('softstone'),
         'GAPS': ''.join(figure(svg, f'<b>{gap(*p):.1f}</b> {text}')
                         for svg, (p, text) in zip(to_scale(*(white(p) for p, _ in GAPS)), GAPS)),
         'SIDES': ''.join(f'<li><b>{name}</b><i style="width:{value / spacing.STEM:.0%}"></i><em>{value}</em>'
@@ -328,8 +329,8 @@ def docs():
     save([shared_bend('aunhm'), shared_bend('ypbdq')], folder / 'bend.svg')
     save([coloured(row, space=20, full_height=True) for row in ('abcdefghi', 'jklmnopqr', 'stuvwxyz')],
          folder / 'pieces.svg')
-    save([white('nuspace')], folder / 'white.svg')
-    save([white('nuspace', font=f'nupen-{w.name}', colour=GROUND) for w in WEIGHTS], folder / 'family.svg')
+    save([white('softstone')], folder / 'white.svg')
+    save([white('softstone', font=f'softstone-display-{w.name}', colour=GROUND) for w in WEIGHTS], folder / 'family.svg')
 
 
 if __name__ == '__main__':

@@ -1,8 +1,8 @@
 """Draws the fonts and writes them to fonts/otf, fonts/ttf and fonts/woff2.
 
-    uv run python -m nupen.build                       all five weights
-    uv run python -m nupen.build Regular Black         only the named ones
-    uv run python -m nupen.build --to /tmp/n Regular   the same into another folder
+    uv run python -m softstone_display.build                          all five weights
+    uv run python -m softstone_display.build Regular Black            only the named ones
+    uv run python -m softstone_display.build --to /tmp/mine Regular   the same into another folder
 
 The otf holds the curves as they were drawn, rounded to font units. The ttf is made from the rounded otf outlines, the
 woff2 is the ttf, compressed. The same sources give the same bytes, so a font only changes when the design or VERSION
@@ -34,7 +34,8 @@ from .measures import CAP_HEIGHT, WEIGHTS, X_HEIGHT
 from .pen import GLYPHS, Outline
 from .pieces import box
 
-FAMILY = 'nupen'
+FAMILY = 'softstone display'
+FILE = FAMILY.replace(' ', '-')  # for files and PostScript names, which cannot hold a space
 COPYRIGHT = 'Copyright 2026 Gor Arakelyan. All rights reserved.'
 LICENSE = 'Proprietary. No use, copying, change or sharing without written permission from the copyright holder.'
 DATE = 2026, 12, 24  # of the release, for the date fields of the files; the clock would make every build different
@@ -197,10 +198,10 @@ def names(w):
         'copyright': COPYRIGHT,
         'familyName': FAMILY if linked else f'{FAMILY} {w.name}',
         'styleName': w.name if linked else 'Regular',
-        'uniqueFontIdentifier': f'{VERSION};{FAMILY}-{w.name}',
+        'uniqueFontIdentifier': f'{VERSION};{FILE}-{w.name}',
         'fullName': f'{FAMILY} {w.name}',
         'version': f'Version {VERSION}',
-        'psName': f'{FAMILY}-{w.name}',
+        'psName': f'{FILE}-{w.name}',
         'licenseDescription': LICENSE,
     }
     return out if linked else out | {'typographicFamily': FAMILY, 'typographicSubfamily': w.name}
@@ -226,7 +227,7 @@ def font(w, truetype=False):
             pen = BoundsPen(None)
             record.replay(pen)
             starts[name] = round(pen.bounds[0]) if pen.bounds else 0
-        fb.setupCFF(f'{FAMILY}-{w.name}', {'FullName': f'{FAMILY} {w.name}', 'FamilyName': FAMILY, 'Weight': w.name,
+        fb.setupCFF(f'{FILE}-{w.name}', {'FullName': f'{FAMILY} {w.name}', 'FamilyName': FAMILY, 'Weight': w.name,
                                            'version': VERSION, 'Notice': COPYRIGHT}, shapes, {})
     fb.setupHorizontalMetrics({name: (advance, starts[name]) for name, (_, advance) in drawn.items()})
     fb.setupHorizontalHeader(ascent=ASCENT, descent=DESCENT, lineGap=0)
@@ -284,7 +285,7 @@ def smooth(ttf):
 
 def write(w, folder=OUT):
     """the three files of a weight"""
-    files = [folder / kind / f'{FAMILY}-{w.name}.{kind}' for kind in ('otf', 'ttf', 'woff2')]
+    files = [folder / kind / f'{FILE}-{w.name}.{kind}' for kind in ('otf', 'ttf', 'woff2')]
     for file in files:
         file.parent.mkdir(parents=True, exist_ok=True)
     otf, ttf, woff2 = files

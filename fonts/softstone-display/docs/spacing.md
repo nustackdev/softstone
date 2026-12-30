@@ -2,9 +2,9 @@
 
 We read the white as much as the black. The goal is not equal distance but equal white: every gap should look as if it held the same amount.
 
-![nuspace with the white between its letters in colour](white.svg)
+![softstone with the white between its letters in colour](white.svg)
 
-Numbers are for Bold, in units of 1/72 of the x-height. They live in `SIDES` and `KERN`, in [spacing.py](../sources/nupen/spacing.py) for the letters and next to the drawings for figures and signs.
+Numbers are for Bold, in units of 1/72 of the x-height. They live in `SIDES` and `KERN`, in [spacing.py](../sources/softstone_display/spacing.py) for the letters and next to the drawings for figures and signs.
 
 ## 1. Two letters set the rhythm
 
@@ -68,7 +68,7 @@ Letters hold together closer than words do. Otherwise a line falls apart.
 
 ## 5. Size changes it
 
-Large, white looks wider: headlines and a logo may stand tighter, about -0.012 em. Small, letters need more air. nupen is spaced for headlines. A cut for text would need its own spacing.
+Large, white looks wider: headlines and a logo may stand tighter, about -0.012 em. Small, letters need more air. softstone display is spaced for headlines. A cut for text would need its own spacing.
 
 ## 6. Weight changes it
 

@@ -1,7 +1,7 @@
 [project]
-name = "nupen"
+name = "softstone-display"
 dynamic = ["version"]
-description = "nupen, the typeface of nustack"
+description = "softstone display, the typeface of softstone"
 license = "LicenseRef-Proprietary"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
@@ -15,10 +15,10 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.version]
-path = "sources/nupen/__init__.py"
+path = "sources/softstone_display/__init__.py"
 
 [tool.hatch.build.targets.wheel]
-packages = ["sources/nupen"]
+packages = ["sources/softstone_display"]
 
 [tool.ruff]
 line-length = 120

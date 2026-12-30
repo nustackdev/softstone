@@ -8,7 +8,7 @@
 
 Without names all sheets of one weight are made, for Bold the specimen too. They are set in Chrome from fonts/woff2, so
 they show what a reader gets: build the fonts first. Only the picture of the README is kept in the repo, as
-proofs/nupen.png."""
+proofs/softstone-display.png."""
 import argparse
 import html
 import sys
@@ -17,7 +17,7 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-from nupen.measures import WEIGHTS
+from softstone_display.measures import WEIGHTS
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'proofs/out'
@@ -27,7 +27,7 @@ PLAIN, COBALT, VIOLET, PINK, QUIET = '#eef2f7', '#6a9df8', '#a888f3', '#e671a7',
 
 STYLE = f"""
 * {{ margin: 0; box-sizing: border-box }}
-body {{ background: #0f1826; color: {PLAIN}; font-family: nupen; padding: 48px 56px 64px }}
+body {{ background: #0f1826; color: {PLAIN}; font-family: "softstone display"; padding: 48px 56px 64px }}
 p {{ line-height: 1.25; white-space: nowrap }}
 .light {{ background: #fff; color: #0f1826; margin: 40px -56px -64px; padding: 40px 56px 64px }}
 """
@@ -53,12 +53,12 @@ def letters():
 
 def words():
     """Do the letters hold together, and does a word stand on its line?"""
-    return (line('nuspace nustack', 170) + line('nudle nuverse nupen', 130)
+    return (line('softstone display', 170) + line('limestone pebble river', 130)
             + line('hamburgevons minimum', 104) + line('human number many happy', 84)
             + line('Make New Waves, York', 104) + line('Quick Docs Bridge, Hill Title', 84)
             + line('The quick brown fox jumps over the lazy dog', 56)
             + line('Sphinx of black quartz, judge my vow', 56)
-            + line('Your computational space. Human-first. Agent-native.', 48)
+            + line('A calm place to work. Warm and reliable, every day.', 48)
             + line('STILL FILLING MY JAZZ KIT WITH AVOCADO TOAST', 48))
 
 
@@ -83,30 +83,30 @@ def figures_and_signs():
         (104, VIOLET, ['+ − × ÷ = ± ≠ ≈ < > ≤ ≥', '√ ∑ ∞ π µ ¬ ‰ ¹ ² ³ ½ ¼ ¾',
                        '$ € £ ¥ ¢ ₹ ₿ ^ ~ ` ° ′ ″', '§ ¶ † ‡ © ® ™ № ª º']),
         (104, PINK, ['← ↑ → ↓ ↔ ↖ ↗ ↘ ↙ ↵ ✓ ✕', '● ○ ■ □ ▲ ▼ ◀ ▶ ★ ⌘ ⌥ ⇧']),
-        (76, PLAIN, ['Why not? Q&A, (yes!) “It’s nuspace”', 'v0.1.14 → $49.99, 24 of 100, 99%',
-                     'a | b || c, ~/nu <T> `nu run` C:\\nu',
+        (76, PLAIN, ['Why not? Q&A, (yes!) “It’s softstone”', 'v0.1.14 → $49.99, 24 of 100, 99%',
+                     'a | b || c, ~/src <T> `npm run` C:\\src',
                      'x² + y² = r², 24° ± 1, £49 ¥1,048 ½', 'Docs ↗ ★ 4.9 ● Live ✓ Done ⌘K', 'O0 l1I S5 B8 Z2 G6']),
     ]
     return ''.join(line(text, size, colour) for size, colour, texts in rows for text in texts)
 
 
 def small_sizes():
-    """Where does it stop being comfortable? nupen is a face for headlines, so the smallest lines are a limit test."""
-    text = 'Humans and agents work in one place: 24 rooms, v0.1.14, $49.99 (yes!) @nustack'
+    """Where does it stop being comfortable? This is a face for headlines, so the smallest lines are a limit test."""
+    text = 'People and tools work in one place: 24 rooms, v0.1.14, $49.99 (yes!) @softstone'
     sizes = ''.join(line(f'{size}  {text}', size) for size in (32, 24, 20, 18, 16, 14, 12))
     return sizes + f'<div class="light">{sizes}</div>'
 
 
 README = """
 <style>
-body { padding: 0 0 54px }
-p:first-of-type { line-height: 1.16; margin-top: -62px }
+body { padding: 28px 0 12px }
+p:first-of-type { line-height: 1.16 }
 </style>
 <script>
 // Every line gets the size at which its black, without the white on both sides, is 1240 wide.
-document.fonts.load('100px nupen').then(() => {
+document.fonts.load('100px "softstone display"').then(() => {
   const pen = document.createElement('canvas').getContext('2d')
-  pen.font = '100px nupen'
+  pen.font = '100px "softstone display"'
   for (const line of document.querySelectorAll('p')) {
     const { actualBoundingBoxLeft: left, actualBoundingBoxRight: right } = pen.measureText(line.textContent)
     const scale = 1240 / (left + right)
@@ -119,7 +119,7 @@ document.fonts.load('100px nupen').then(() => {
 
 def readme():
     """The picture of the README: the name, and under it lines that end where it ends."""
-    lines = 'nupen', 'abcdefghijklmnopqrstuvwxyz', 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', '0123456789 &@#%?! “”() →✓★⌘'
+    lines = 'softstone display', 'abcdefghijklmnopqrstuvwxyz', 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', '0123456789 &@#%?! “”() →✓★⌘'
     return ''.join(f'<p>{html.escape(text)}</p>' for text in lines) + README
 
 
@@ -130,7 +130,7 @@ def family(text=None):
     """Do the weights speak with one voice, and are the steps between them even? Large, in words and small, on dark and
     on light."""
     def weights(text, size):
-        return ''.join(f'<div style="font-family:nupen-{w.name}">{line(text, size)}</div>' for w in WEIGHTS)
+        return ''.join(f'<div style="font-family:softstone-display-{w.name}">{line(text, size)}</div>' for w in WEIGHTS)
 
     if text:
         large, middle, small = [text], text, text
@@ -149,7 +149,7 @@ def overflow(page):
 
 def face(name, weight):
     """the woff2 of a weight as css, under this name"""
-    data = b64encode((ROOT / f'fonts/woff2/nupen-{weight}.woff2').read_bytes()).decode()
+    data = b64encode((ROOT / f'fonts/woff2/softstone-display-{weight}.woff2').read_bytes()).decode()
     return f'@font-face {{ font-family: {name}; src: url(data:font/woff2;base64,{data}) }}'
 
 
@@ -193,15 +193,16 @@ def main():
         sys.exit(f'no sheet {", ".join(unknown)}. There are: {", ".join([*SHEETS, "specimen", "family"])}')
     out = chosen.to or (OUT if bold else OUT / chosen.weight)
     out.mkdir(parents=True, exist_ok=True)
-    fonts = face('nupen', chosen.weight)
+    fonts = face('"softstone display"', chosen.weight)
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(channel='chrome')
         for name in names or SHEETS:
             if name in SHEETS:
                 kept = name == 'readme' and bold and not chosen.to
-                render(browser, name, fonts, SHEETS[name](), ROOT / 'proofs/nupen.png' if kept else out / f'{name}.png')
+                path = ROOT / 'proofs/softstone-display.png' if kept else out / f'{name}.png'
+                render(browser, name, fonts, SHEETS[name](), path)
         if 'family' in names:
-            render(browser, 'family', ''.join(face(f'nupen-{w.name}', w.name) for w in WEIGHTS),
+            render(browser, 'family', ''.join(face(f'softstone-display-{w.name}', w.name) for w in WEIGHTS),
                    family(chosen.text), (chosen.to or OUT) / 'family.png')
         if bold and not names and not chosen.to or 'specimen' in names:
             render_specimen(browser)

@@ -1,8 +1,8 @@
 """What is locked: outline, width and kerning of every approved glyph, in a file for each approved weight.
 
-uv run python tests/lock.py fonts/otf/nupen-Bold.otf writes tests/locked.json from the font and prints what changed.
+uv run python tests/lock.py fonts/otf/softstone-display-Bold.otf writes tests/locked.json from the font and prints what changed.
 Another weight gets a file of its own, tests/locked-Regular.json, and is held by the tests from then on. Lock only after
-the weight or the change was approved. Anything but an otf of nupen is refused."""
+the weight or the change was approved. Anything but an otf of softstone display is refused."""
 import hashlib
 import json
 import sys
@@ -11,7 +11,7 @@ from pathlib import Path
 from fontTools.pens.recordingPen import RecordingPen
 from fontTools.ttLib import TTFont
 
-from nupen.measures import WEIGHTS
+from softstone_display.measures import WEIGHTS
 
 
 def lock_file(weight):
@@ -79,18 +79,18 @@ def changes(old, new):
 
 
 def weight_of(font):
-    """the name of the weight, as in nupen-Bold; None if this is another font"""
-    return next((w.name for w in WEIGHTS if font['name'].getDebugName(6) == f'nupen-{w.name}'), None)
+    """the name of the weight, as in softstone-display-Bold; None if this is another font"""
+    return next((w.name for w in WEIGHTS if font['name'].getDebugName(6) == f'softstone-display-{w.name}'), None)
 
 
 def refusal(arguments):
     """why these arguments must not be locked, or None"""
     if len(arguments) != 1 or not Path(arguments[0]).is_file():
-        return 'name one font: uv run python tests/lock.py fonts/otf/nupen-Bold.otf'
+        return 'name one font: uv run python tests/lock.py fonts/otf/softstone-display-Bold.otf'
     font = TTFont(arguments[0])
     if not weight_of(font) or 'CFF ' not in font:
         kind = 'otf' if 'CFF ' in font else 'ttf or woff2'
-        return f'only an otf of nupen is locked, this is {font["name"].getDebugName(6)}, {kind}'
+        return f'only an otf of softstone display is locked, this is {font["name"].getDebugName(6)}, {kind}'
 
 
 def main(arguments):

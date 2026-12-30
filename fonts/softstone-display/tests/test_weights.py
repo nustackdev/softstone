@@ -1,8 +1,8 @@
 """The weights: Bold gets its numbers unchanged, the calculated ones lie between the two they come from."""
 import pytest
 
-from nupen import build
-from nupen.measures import BLACK, BOLD, MEDIUM, REGULAR, SEMIBOLD, WEIGHTS, Ends
+from softstone_display import build
+from softstone_display.measures import BLACK, BOLD, MEDIUM, REGULAR, SEMIBOLD, WEIGHTS, Ends
 
 RULES = 'by_stem', 'by_bar', 'by_tight_bar', 'by_width', 'by_inner_corner'
 
@@ -39,5 +39,5 @@ def test_the_weights_are_one_family():
 
 
 def test_words_grow_with_the_weight():
-    widths = [sum(build.draw(w)[c][1] for c in 'nuspace') for w in WEIGHTS]
+    widths = [sum(build.draw(w)[c][1] for c in 'softstone') for w in WEIGHTS]
     assert widths == sorted(set(widths))

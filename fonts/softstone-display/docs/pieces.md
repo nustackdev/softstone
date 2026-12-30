@@ -1,6 +1,6 @@
 # The pieces
 
-A calligrapher learns strokes before letters. nupen has six pieces, made from one curve and one straight line. Every letter is composed from them.
+A calligrapher learns strokes before letters. This typeface has six pieces, made from one curve and one straight line. Every letter is composed from them.
 
 ![the alphabet with its pieces in colour](pieces.svg)
 
@@ -37,7 +37,7 @@ The lower left of a is the lower left of u, y, d and q. Turned upside down, it i
 
 Letters that are too narrow to take it whole borrow its manner: they stay wide, then turn. These are r, t, f, j and l.
 
-In the code: `bend` and `shared_bend` in [pieces.py](../sources/nupen/pieces.py).
+In the code: `bend` and `shared_bend` in [pieces.py](../sources/softstone_display/pieces.py).
 
 ## How letters grow from each other
 

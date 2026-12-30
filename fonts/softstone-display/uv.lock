@@ -752,7 +752,7 @@ wheels = [
 ]
 
 [[package]]
-name = "nupen"
+name = "softstone-display"
 source = { editable = "." }
 dependencies = [
     { name = "fonttools", version = "4.65.0", source = { registry = "https://pypi.org/simple" }, extra = ["woff"], marker = "python_full_version < '3.11'" },
