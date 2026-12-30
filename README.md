@@ -1,6 +1,6 @@
 # softstone
 
-softstone is a warm and reliable design system. nustack makes it and is its first user.
+softstone is a warm and reliable design system.
 
 | Folder | Holds |
 | --- | --- |
