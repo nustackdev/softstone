@@ -1,12 +1,13 @@
-/* Build entry for dist/styles.css (`npm run build:css`).
+/* The tokens and every class the components use, compiled by Tailwind into
+ * dist/components.css (`npm run build:css`). ./styles.css brings it to an app.
  *
  * Theme and utilities only, no preflight: an app's own `@import
  * "tailwindcss"` brings the reset, and a second copy in the bundle would
  * re-reset whatever base styles the app layered before it. The layer names
- * are Tailwind's own, so kit and host utilities share one `utilities` layer
+ * are Tailwind's own, so our utilities and those of the app share one `utilities` layer
  * and specificity still settles variants (hover:, data-[state]:) across both.
  *
- * Scans kit sources only, never stories or tests. */
+ * Scans our sources only, never stories or tests. */
 
 @layer theme, base, components, utilities;
 @import "tailwindcss/theme.css" layer(theme);

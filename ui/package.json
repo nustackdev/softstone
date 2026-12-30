@@ -12,6 +12,8 @@
 		"radix-ui",
 		"dashboard"
 	],
+	"homepage": "https://github.com/nustackdev/softstone/tree/main/ui#readme",
+	"bugs": "https://github.com/nustackdev/softstone/issues",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/nustackdev/softstone.git",
@@ -53,7 +55,7 @@
 	],
 	"scripts": {
 		"build": "tsdown && npm run build:css",
-		"build:css": "tailwindcss -i src/styles.entry.css -o dist/styles.css && tailwindcss -i src/reset.css -o dist/reset.css",
+		"build:css": "tailwindcss -i src/components.css -o dist/components.css && tailwindcss -i src/reset.css -o dist/reset.css",
 		"prepack": "npm run build",
 		"storybook": "storybook dev -p 6006",
 		"storybook:build": "storybook build",
@@ -83,6 +85,7 @@
 		"@codemirror/state": "^6.7.6",
 		"@codemirror/view": "^6.43.13",
 		"@lezer/highlight": "^1.2.5",
+		"@softstone/fonts": "^0.1.0",
 		"@uiw/react-json-view": "^2.0.0-alpha.43",
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",

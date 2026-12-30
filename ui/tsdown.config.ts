@@ -15,7 +15,7 @@ export default defineConfig({
 	dts: true,
 	sourcemap: true,
 	deps: { onlyBundle: [] },
-	copy: ["src/theme.css"],
+	copy: ["src/styles.css", "src/theme.css"],
 	outputOptions: {
 		// Node wants the extension, lucide types the path without it.
 		paths: { "lucide-react/dynamicIconImports": "lucide-react/dynamicIconImports.mjs" },

@@ -1,0 +1,12 @@
+/* Published as @softstone/ui/styles.css: the fonts, the tokens and every class
+ * the components use.
+ *
+ * It stays a list of imports and is not compiled into one file. The fonts keep
+ * the address of their own package that way, so an app that imports them
+ * elsewhere too still ships each file once.
+ *
+ * ./components.css next to it is built by Tailwind, see src/components.css. */
+
+@import "@softstone/fonts/inter.css";
+@import "@softstone/fonts/jetbrains-mono.css";
+@import "./components.css";

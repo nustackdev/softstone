@@ -1,5 +1,7 @@
-/* Storybook plays the host: it brings Tailwind and scans kit sources itself,
+/* Storybook plays the app: it brings Tailwind and scans the sources itself,
  * so stories pick up class edits live without a build:css. */
+@import "@softstone/fonts/inter.css";
+@import "@softstone/fonts/jetbrains-mono.css";
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "../src/index.css";

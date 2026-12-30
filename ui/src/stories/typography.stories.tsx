@@ -113,8 +113,8 @@ export const Families: StoryObj = {
 				Font families
 			</Heading>
 			<Text size="sm" tone="secondary" className="mb-10">
-				Both families self-hosted as WOFF2 under fonts/. Consumers get them for free by importing
-				the kit styles.
+				Both families are self-hosted woff2 files of @softstone/fonts. An app gets them with the
+				styles.
 			</Text>
 
 			<div className="grid grid-cols-1 gap-8 md:grid-cols-2">
