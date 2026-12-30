@@ -2,7 +2,7 @@
 
 One changelog for `@softstone/ui`, `@softstone/tokens`, `@softstone/icons` and `@softstone/fonts`, which share one version. Newest first.
 
-## Unreleased
+## 0.1.0 - 2026-12-30
 
 - License the code, tokens and icons under Apache 2.0, and softstone display under the SIL Open Font License
 - Add the check and publish workflows

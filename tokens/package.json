@@ -1,7 +1,6 @@
 {
 	"name": "@softstone/tokens",
 	"version": "0.1.0",
-	"private": true,
 	"description": "The values of the softstone design system: color, type, space, shape, elevation and motion, for css, Tailwind, TypeScript and design tools.",
 	"keywords": [
 		"design-tokens",

@@ -26,7 +26,3 @@ The tag starts [publish.yml](../.github/workflows/publish.yml):
 If npm fails halfway, run the workflow again. It leaves out what is already there.
 
 There is no npm token. npm trusts this one workflow of this repo, and signs where each package was built. That has to be set once for each package, on npmjs.com under Settings, Trusted publishing: the repo `nustackdev/softstone` and the workflow `publish.yml`.
-
-## Not yet
-
-All packages are marked `private: true`, so the gate stops every release. Before the first one: remove `private` and set up the trust on npm.

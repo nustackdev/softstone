@@ -1,7 +1,6 @@
 {
 	"name": "@softstone/icons",
 	"version": "0.1.0",
-	"private": true,
 	"description": "The icons of the softstone design system: 1500 icons, outlined and filled, as React components and svg files.",
 	"keywords": [
 		"icons",

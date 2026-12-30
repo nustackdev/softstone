@@ -1,7 +1,6 @@
 {
 	"name": "@softstone/ui",
 	"version": "0.1.0",
-	"private": true,
 	"description": "React components of the softstone design system: dense, warm and keyboard first, for tools and dashboards, on desktop and phone.",
 	"keywords": [
 		"design-system",

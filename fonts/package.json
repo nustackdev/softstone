@@ -1,7 +1,6 @@
 {
 	"name": "@softstone/fonts",
 	"version": "0.1.0",
-	"private": true,
 	"description": "The fonts of the softstone design system, self-hosted: softstone display, Inter and JetBrains Mono, as woff2 with the css that loads them.",
 	"keywords": [
 		"fonts",

@@ -17,8 +17,6 @@ It has a typeface of its own, 1500 icons, the values for color, type, space and 
 
 ## Start
 
-> The packages are not on npm yet. They come out as 0.1.0.
-
 ```sh
 npm install @softstone/ui @softstone/icons
 ```

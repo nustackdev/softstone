@@ -1,7 +1,5 @@
 # Getting started
 
-> The packages are not on npm yet. Until 0.1.0 is out you can look at everything in this repo, as the [README](../README.md#see-it-here) says.
-
 | You want | Go to |
 | --- | --- |
 | an app with ready components | [ui, step by step](../ui/README.md#start) |
