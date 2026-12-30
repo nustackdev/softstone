@@ -1,5 +1,5 @@
 """A box from the front: a lid that leans back, and a tape down its middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'package-2'
 CATEGORY = 'code'

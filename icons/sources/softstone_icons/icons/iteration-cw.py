@@ -1,5 +1,5 @@
 """A round turn to the right that runs out into an arrow to the left. It is 2.4 when filled, or the head clots."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'iteration-cw'
 CATEGORY = 'arrows'

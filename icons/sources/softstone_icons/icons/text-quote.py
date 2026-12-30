@@ -1,5 +1,5 @@
 """Two rows set in behind a bar, below a full one."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'text-quote'
 CATEGORY = 'writing'

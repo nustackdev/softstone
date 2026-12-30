@@ -1,5 +1,5 @@
 """Three gusts, each ends in a curl."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'wind'
 CATEGORY = 'things'

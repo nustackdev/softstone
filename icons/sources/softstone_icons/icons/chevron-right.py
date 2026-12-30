@@ -1,5 +1,5 @@
 """Two arms and a bend."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chevron-right'
 CATEGORY = 'signs'

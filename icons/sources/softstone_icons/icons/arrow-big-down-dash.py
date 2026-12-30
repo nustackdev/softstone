@@ -1,5 +1,5 @@
 """A broad arrow down, its shaft cut short, and a dash behind it. One body, its tip as soft as our triangles."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'arrow-big-down-dash'
 CATEGORY = 'arrows'

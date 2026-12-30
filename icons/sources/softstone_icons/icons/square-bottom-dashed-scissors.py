@@ -1,5 +1,5 @@
 """The scissors of `square-scissors` in the sheet of `square-dashed-bottom`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-bottom-dashed-scissors'
 CATEGORY = 'status'

@@ -1,5 +1,5 @@
 """A long shaft with one small head, left. The shaft and head of move-horizontal."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'move-left'
 CATEGORY = 'arrows'

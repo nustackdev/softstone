@@ -1,5 +1,5 @@
 """A prompt and a cursor."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'terminal'
 CATEGORY = 'code'

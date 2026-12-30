@@ -1,5 +1,5 @@
 """Three points, the middle one highest, and a band below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'crown'
 CATEGORY = 'things'

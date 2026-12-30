@@ -1,5 +1,5 @@
 """A short and a long bar, each stands on its own guide."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'align-vertical-distribute-end'
 CATEGORY = 'layout'

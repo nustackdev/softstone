@@ -1,5 +1,5 @@
 """A wide brush: a handle, a band and bristles, to the lower left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'paintbrush'
 CATEGORY = 'things'

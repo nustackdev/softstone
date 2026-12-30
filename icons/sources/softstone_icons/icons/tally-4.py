@@ -1,5 +1,5 @@
 """Four strokes of a tally. All five tallies share their places, so a count grows without a jump."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tally-4'
 CATEGORY = 'signs'

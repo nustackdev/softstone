@@ -1,5 +1,5 @@
 """Three columns that hang from one height, solid when filled: middle, short, long."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'kanban'
 CATEGORY = 'layout'

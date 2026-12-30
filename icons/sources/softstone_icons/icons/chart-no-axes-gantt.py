@@ -1,5 +1,5 @@
 """Three bars, each with its own start and end."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-no-axes-gantt'
 CATEGORY = 'media'

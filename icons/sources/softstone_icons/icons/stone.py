@@ -1,5 +1,5 @@
 """An uneven rock, three edges meet on its face."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'stone'
 CATEGORY = 'things'

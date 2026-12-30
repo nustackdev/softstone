@@ -1,6 +1,6 @@
 """A round front with a wide windscreen and two lamps, on splayed rails."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'train-front'
 CATEGORY = 'things'

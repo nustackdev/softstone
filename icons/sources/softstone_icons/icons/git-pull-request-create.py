@@ -1,5 +1,5 @@
 """The stem and the second way of git-pull-request. A plus stands where the second node will be."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-pull-request-create'
 CATEGORY = 'code'

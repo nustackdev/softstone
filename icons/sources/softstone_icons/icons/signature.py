@@ -1,5 +1,5 @@
 """A stroke that swings down from its hook, loops at the foot and runs on in a wave, over a line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'signature'
 CATEGORY = 'writing'

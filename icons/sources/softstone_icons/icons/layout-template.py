@@ -1,5 +1,5 @@
 """The wide tile of layout-panel-top, and below it a broad tile and a narrow one."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'layout-template'
 CATEGORY = 'layout'

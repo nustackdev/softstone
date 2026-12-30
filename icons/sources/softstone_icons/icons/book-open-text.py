@@ -1,5 +1,5 @@
 """The open book with two short lines on each page."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-open-text'
 CATEGORY = 'writing'

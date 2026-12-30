@@ -1,5 +1,5 @@
 """The three tracks of sliders-horizontal, standing."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sliders-vertical'
 CATEGORY = 'layout'

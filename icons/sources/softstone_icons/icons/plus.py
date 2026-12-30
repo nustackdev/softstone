@@ -1,5 +1,5 @@
 """Two lines that cross."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'plus'
 CATEGORY = 'signs'

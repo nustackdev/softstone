@@ -1,5 +1,5 @@
 """The first three bars of signal. Nothing moves."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'signal-medium'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """One person in front of another."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'users'
 CATEGORY = 'people'

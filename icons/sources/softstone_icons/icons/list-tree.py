@@ -1,5 +1,5 @@
 """One row, and two that hang from it on a trunk."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-tree'
 CATEGORY = 'signs'

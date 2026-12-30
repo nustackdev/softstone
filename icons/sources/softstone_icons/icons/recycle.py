@@ -1,5 +1,5 @@
 """Three arrows that follow each other round a triangle. Each one bends at a corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'recycle'
 CATEGORY = 'things'

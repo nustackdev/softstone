@@ -1,5 +1,5 @@
 """The large star of sparkles, alone in the middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sparkle'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """The two units of server, and the gear of file-cog over the lower left corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'server-cog'
 CATEGORY = 'code'

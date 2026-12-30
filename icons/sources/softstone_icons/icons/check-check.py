@@ -1,5 +1,5 @@
 """Two checks, the second one half behind the first. Both are 2.4 when filled, so the arms stay apart."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'check-check'
 CATEGORY = 'signs'

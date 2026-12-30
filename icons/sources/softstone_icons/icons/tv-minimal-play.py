@@ -1,5 +1,5 @@
 """The board of tv-minimal with the triangle of monitor-play."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tv-minimal-play'
 CATEGORY = 'media'

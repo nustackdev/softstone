@@ -1,5 +1,5 @@
 """A true round body, two lines of longitude that meet at the poles, and the equator."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'globe'
 CATEGORY = 'code'

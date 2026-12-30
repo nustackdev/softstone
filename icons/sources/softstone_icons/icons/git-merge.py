@@ -1,5 +1,5 @@
 """Two nodes. The arm leaves the stem at a clear angle and turns once into the other node."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-merge'
 CATEGORY = 'code'

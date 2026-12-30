@@ -1,5 +1,5 @@
 """A cursor: an arrow head cut at its points, and a tail."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mouse-pointer'
 CATEGORY = 'layout'

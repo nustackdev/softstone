@@ -1,5 +1,5 @@
 """A clock whose right side is open for the line and the dot of an alert."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clock-alert'
 CATEGORY = 'people'

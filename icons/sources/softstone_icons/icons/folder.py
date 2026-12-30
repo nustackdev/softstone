@@ -1,5 +1,5 @@
 """A tab, one big bend, and a white line under the tab when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder'
 CATEGORY = 'files'

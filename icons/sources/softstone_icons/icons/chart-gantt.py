@@ -1,5 +1,5 @@
 """The axes of the other charts and three bars, each starts later."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-gantt'
 CATEGORY = 'media'

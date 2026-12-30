@@ -1,5 +1,5 @@
 """A slim neck on round shoulders, and a label that runs round the side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bottle-wine'
 CATEGORY = 'life'

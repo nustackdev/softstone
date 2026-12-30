@@ -1,5 +1,5 @@
 """A flat screen with an antenna."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tv'
 CATEGORY = 'media'

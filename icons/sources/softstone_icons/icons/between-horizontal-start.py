@@ -1,5 +1,5 @@
 """Two rows, and a chevron from the left that points between them. All four are this drawing, turned."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'between-horizontal-start'
 CATEGORY = 'layout'

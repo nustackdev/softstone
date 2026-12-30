@@ -1,6 +1,6 @@
 """A true circle: the one icon that shows the shape it is named after. All others are round with our curve."""
-from nuglyph.icon import disc
-from nuglyph.parts import *
+from softstone_icons.icon import disc
+from softstone_icons.parts import *
 
 LUCIDE = 'circle'
 CATEGORY = 'status'

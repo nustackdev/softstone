@@ -1,5 +1,5 @@
-"""The x of nupen, and a small 2 below its foot."""
-from nuglyph.parts import *
+"""The x of softstone display, and a small 2 below its foot."""
+from softstone_icons.parts import *
 
 LUCIDE = 'subscript'
 CATEGORY = 'writing'

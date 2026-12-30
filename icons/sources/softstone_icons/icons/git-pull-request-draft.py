@@ -1,5 +1,5 @@
 """The stem and the nodes of git-pull-request. The second way is not there yet, only two dashes of it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-pull-request-draft'
 CATEGORY = 'code'

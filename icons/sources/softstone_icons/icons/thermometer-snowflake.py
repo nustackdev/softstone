@@ -1,6 +1,6 @@
 """The tube of thermometer beside the left half of a snowflake."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'thermometer-snowflake'
 CATEGORY = 'things'

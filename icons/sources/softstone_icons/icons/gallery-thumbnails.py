@@ -1,5 +1,5 @@
 """A picture, and a row of four small ones below it, 3 wide and 3 apart."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'gallery-thumbnails'
 CATEGORY = 'layout'

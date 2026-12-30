@@ -1,5 +1,5 @@
 """A short bar over a guide and a long one under it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'align-vertical-justify-center'
 CATEGORY = 'layout'

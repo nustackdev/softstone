@@ -1,5 +1,5 @@
 """The calendar as a sheet whose lower right corner turns up, as in `sticky-note`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-fold'
 CATEGORY = 'people'

@@ -1,7 +1,7 @@
 """Writes the specimen: uv run python specimen/build.py
 
 page.html is the page, the words with pictures live here. The result is specimen/index.html, one file that works
-offline: every icon is drawn from the sources, the titles are set in nupen. The pictures of docs/laws.md come from the
+offline: every icon is drawn from the sources, the titles are set in softstone display. The pictures of docs/laws.md come from the
 same drawings, so they are written here too."""
 import json
 import math
@@ -9,14 +9,14 @@ import re
 from base64 import b64encode
 from pathlib import Path
 
-from nuglyph import parts, pen
-from nuglyph.build import every_path
-from nuglyph.icon import Icon, body, line
-from nuglyph.library import ROOT, load, names
-from nuglyph.pen import BIG, END, FIRM, INSIDE, SIGN, box, outline, path_data
+from softstone_icons import parts, pen
+from softstone_icons.build import every_path
+from softstone_icons.icon import Icon, body, line
+from softstone_icons.library import ROOT, load, names
+from softstone_icons.pen import BIG, END, FIRM, INSIDE, SIGN, box, outline, path_data
 
 HERE = Path(__file__).resolve().parent
-NUPEN = ROOT.parent / 'fonts/nupen/fonts/woff2/nupen-Bold.woff2'
+DISPLAY = ROOT.parent / 'fonts/softstone-display/fonts/woff2/softstone-display-Bold.woff2'
 BEND, SMALL_BEND = 'var(--bend)', 'var(--firm)'
 ORDER = ('search house settings user bell heart eye lock folder file-text trash-2 calendar mail clock star '
          'message-circle cloud image key map-pin').split()
@@ -114,11 +114,9 @@ def the_curve():
 
 
 def same_curve():
-    pattern = outline([(2, 2, 4), (22, 2, 8), (22, 22, 4), (14, 22, 4), (14, 14, 4), (14, 10, 4), (2, 10, 4)][:4] + [(14, 10, 4), (2, 10, 4)])
     return ''.join([
-        figure('<p class="glyph" aria-hidden="true">n</p>', '<b>nupen.</b> The shoulder of n.'),
-        figure(pic(fill(path_data(pattern), BEND)), '<b>nubend.</b> The turn of a figure.'),
-        figure(ic('folder'), '<b>nuglyph.</b> The corner of a folder.')])
+        figure('<p class="glyph" aria-hidden="true">n</p>', '<b>The typeface.</b> The shoulder of n.'),
+        figure(ic('folder'), '<b>The icons.</b> The corner of a folder.')])
 
 
 def uses():
@@ -137,7 +135,7 @@ def uses():
     items = [
         ('Big bend', BEND, show(icon_path('copy'), BEND, lambda s: size(s) > 4), f'The warm one, {BIG:g} on a full size form. A sheet has it lower right, a thing that holds something on both lower corners, a thing that stands on its shoulders.', 'folder file calendar mail trash bell'),
         ('Firm corner', SMALL_BEND, show(icon_path('square-plus'), SMALL_BEND, lambda s: 1.2 < size(s) < 4 and max(abs(s[0][0] - 12), abs(s[0][1] - 12)) > 7), f'The same curve, small: {FIRM:g}. It holds the big bend in place.', 'every sheet and box'),
-        ('Round', BEND, show(icon_path('user'), BEND, lambda s: max(p[1] for p in s) < 12.4), 'Four bends and nothing between them, like the o of nupen.', 'user search clock sun'),
+        ('Round', BEND, show(icon_path('user'), BEND, lambda s: max(p[1] for p in s) < 12.4), 'Four bends and nothing between them, like the o of softstone display.', 'user search clock sun'),
         ('Elbow', BEND, show(icon_path('arrow-right'), BEND, lambda s: s[0][0] > 16 and 5 < s[0][1] < 19 and size(s) > 2), 'The curve laid into a slant. It turns the tip of an arrow.', 'arrows chevrons check'),
         ('End', SMALL_BEND, show(icon_path('plus'), SMALL_BEND, lambda s: size(s) < 1.6 and max(abs(s[0][0] - 12), abs(s[0][1] - 12)) > 5), f'Lines end flat, with corners of {END:g}. A flat end stands, a round one rolls.', 'every line'),
         ('Inside', 'var(--tail)', show(icon_path('house'), 'var(--tail)', lambda s: size(s) < 1.7), f'Inside angles get {INSIDE:g}, so no white ever ends in a raw point.', 'every joint'),
@@ -195,7 +193,7 @@ def laws():
          one(*(pic(fill(ICONS[n][f])) for n in ('folder', 'star', 'bell') for f in (0, 1)))),
         ('What names it survives filling', 'The pupil of an eye, the rings of a calendar, the clapper of a bell: whatever tells you what it is stays visible in the solid.', 'Fill the pupil, and the eye becomes a nut.', 'reader',
          one(*(pic(fill(ICONS[n][f])) for n in ('eye', 'calendar', 'bell') for f in (0, 1)))),
-        ('Round things need proportion', 'What turns or looks, like a lens or a clock, has equal sides. What stands, like a head, is a little taller. And something always holds it: a handle, shoulders, hands.', 'Alone in a square, our curve looks like a tile. nupen gives its o and a the same help.', 'review',
+        ('Round things need proportion', 'What turns or looks, like a lens or a clock, has equal sides. What stands, like a head, is a little taller. And something always holds it: a handle, shoulders, hands.', 'Alone in a square, our curve looks like a tile. the typeface gives its o and a the same help.', 'review',
          one(ic('search'), ic('clock'), ic('user'), ic('key'))),
         ('It reads at 16', 'Someone who has never seen the icon names it at 16 px, without a label.', 'A beautiful icon that nobody understands has failed.', 'reader', rows16),
         ('The eye has the last word', 'The laws bring an icon close. Then it is corrected until it looks right. If laws pull against each other: first that it is understood, then that it matches its family, then the pixels.', 'Balance is something you see, not something you calculate.', 'you', None),
@@ -223,8 +221,9 @@ def menu(dark):
 
 
 def face():
-    data = b64encode(NUPEN.read_bytes()).decode()
-    return f"@font-face{{font-family:nupen;font-weight:700;src:url(data:font/woff2;base64,{data}) format('woff2')}}"
+    data = b64encode(DISPLAY.read_bytes()).decode()
+    return (f"@font-face{{font-family:'softstone display';font-weight:700;"
+            f"src:url(data:font/woff2;base64,{data}) format('woff2')}}")
 
 
 # ---- pictures for the docs

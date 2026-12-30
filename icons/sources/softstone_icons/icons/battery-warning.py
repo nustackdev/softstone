@@ -1,5 +1,5 @@
 """The cell of battery with a line and a dot. When outlined the cell opens for them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'battery-warning'
 CATEGORY = 'media'

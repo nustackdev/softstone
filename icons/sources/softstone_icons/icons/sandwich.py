@@ -1,5 +1,5 @@
 """Two slices of bread cut to a point, and cheese that hangs out between them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sandwich'
 CATEGORY = 'life'

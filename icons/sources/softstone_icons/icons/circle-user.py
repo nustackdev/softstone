@@ -1,6 +1,6 @@
 """A head on open shoulders that stand free in a round body. When filled the bust is one white form."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'circle-user'
 CATEGORY = 'status'

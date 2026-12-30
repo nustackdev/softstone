@@ -1,5 +1,5 @@
 """A card on its bracket, with two fans and the connector below. When filled a fan is a white ring with a dark hub."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'gpu'
 CATEGORY = 'code'

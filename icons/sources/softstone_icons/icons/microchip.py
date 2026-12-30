@@ -1,5 +1,5 @@
 """A tall chip with three pins on each side and three lines on its face."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'microchip'
 CATEGORY = 'code'

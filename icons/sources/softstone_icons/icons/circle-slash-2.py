@@ -1,5 +1,5 @@
 """The sign for a diameter: a ring, and a slash that runs out on both sides. Inside the ring it is `circle-slash`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-slash-2'
 CATEGORY = 'status'

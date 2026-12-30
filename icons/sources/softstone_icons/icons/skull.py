@@ -1,5 +1,5 @@
 """A tall dome on a jaw, with two large eyes and a nose."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'skull'
 CATEGORY = 'life'

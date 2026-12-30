@@ -1,5 +1,5 @@
 """The eye of scan-eye between two long brackets."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'view'
 CATEGORY = 'layout'

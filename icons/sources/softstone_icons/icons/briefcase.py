@@ -1,5 +1,5 @@
 """A case with a handle and two straps. When filled they stop before the edge, cut open below it is a pair of shorts."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'briefcase'
 CATEGORY = 'life'

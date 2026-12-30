@@ -1,5 +1,5 @@
 """The T of `type` as a hollow form. Filled it is a very bold T."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'type-outline'
 CATEGORY = 'writing'

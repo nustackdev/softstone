@@ -1,5 +1,5 @@
 """The B of `bold` with two short ticks above and below, leaning as in lucide."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bitcoin'
 CATEGORY = 'life'

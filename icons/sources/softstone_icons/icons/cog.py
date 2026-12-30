@@ -1,5 +1,5 @@
 """A thin wheel with ten fine teeth and a small hub. When filled the hub stays dark in a white ring, a little larger."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cog'
 CATEGORY = 'layout'

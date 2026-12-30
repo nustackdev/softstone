@@ -1,5 +1,5 @@
 """One note with a flag. Its head is as wide to its height as those of music."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'music-2'
 CATEGORY = 'media'

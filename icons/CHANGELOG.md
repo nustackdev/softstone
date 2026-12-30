@@ -1,10 +1,10 @@
 # Changelog
 
-The version stands in `sources/nuglyph/__init__.py`. Raise it for every release.
+The version stands in `sources/softstone_icons/__init__.py`. Raise it for every release.
 
 ## 0.1.0
 
-The first version.
+The first version. The set was called nuglyph while it was drawn, now it is the icons of softstone. The drawings are the same.
 
 - One curve at the core, natural curves only where an icon breaks with it, and thirteen laws
 - 1500 icons, approved and locked. 502 went through the whole loop, the others were approved after a shorter one

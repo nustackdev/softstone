@@ -1,5 +1,5 @@
 """The axes of the other charts and two candles at different heights. Their wicks stay thin when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-candlestick'
 CATEGORY = 'media'

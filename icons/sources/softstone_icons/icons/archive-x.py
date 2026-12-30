@@ -1,5 +1,5 @@
 """The box of archive with an x in place of the slot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'archive-x'
 CATEGORY = 'files'

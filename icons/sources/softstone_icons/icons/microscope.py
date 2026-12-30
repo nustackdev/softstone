@@ -1,5 +1,5 @@
 """A stepped tube that leans over its stage, and an arm that swings from it down to the foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'microscope'
 CATEGORY = 'things'

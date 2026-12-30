@@ -1,5 +1,5 @@
-"""A slip with a torn lower edge and the dollar sign of nupen."""
-from nuglyph.parts import *
+"""A slip with a torn lower edge and the dollar sign of softstone display."""
+from softstone_icons.parts import *
 
 LUCIDE = 'receipt'
 CATEGORY = 'life'

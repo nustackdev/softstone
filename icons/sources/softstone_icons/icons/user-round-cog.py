@@ -1,5 +1,5 @@
 """A round head, and an arch that comes down round the gear of `user-cog`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'user-round-cog'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """The table with its middle row in one cell."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'table-cells-merge'
 CATEGORY = 'layout'

@@ -1,5 +1,5 @@
 """A horseshoe open to the lower left, a line parts each tip from its arm."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'magnet'
 CATEGORY = 'things'

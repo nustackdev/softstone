@@ -1,5 +1,5 @@
 """The ring of `message-circle` in seven dashes and a whole tail. Every end is square to its dash."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'message-circle-dashed'
 CATEGORY = 'people'

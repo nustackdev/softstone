@@ -1,5 +1,5 @@
-"""The B of nupen: two bowls on one stem, the upper one smaller."""
-from nuglyph.parts import *
+"""The B of softstone display: two bowls on one stem, the upper one smaller."""
+from softstone_icons.parts import *
 
 LUCIDE = 'bold'
 CATEGORY = 'writing'

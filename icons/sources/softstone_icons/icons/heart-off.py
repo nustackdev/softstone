@@ -1,6 +1,6 @@
 """Off: the heart, struck through. As in shield-off the lower part leans on the slash, the white runs along its upper
 side only. It stands a little higher than heart, so its cleft stays whole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'heart-off'
 CATEGORY = 'things'

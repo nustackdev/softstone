@@ -1,5 +1,5 @@
 """A bed from the side: headboard, pillow, blanket and two feet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bed'
 CATEGORY = 'life'

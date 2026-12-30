@@ -1,6 +1,6 @@
 """A round head on a stem that widens to the foot. All six pieces stand on
 one foot, which white parts from the piece when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chess-pawn'
 CATEGORY = 'life'

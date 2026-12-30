@@ -1,5 +1,5 @@
 """The sign of `square-pi` on its own: a bar on two legs, the right one ends in a small foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pi'
 CATEGORY = 'writing'

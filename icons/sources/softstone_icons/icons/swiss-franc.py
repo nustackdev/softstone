@@ -1,5 +1,5 @@
 """An F with a bar across its foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'swiss-franc'
 CATEGORY = 'life'

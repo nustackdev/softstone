@@ -1,6 +1,6 @@
 """Four equal tiles, 4 apart, so they are not the cut sheet of grid-2x2. Together they have its corners.
 The tiles are small, so their corners are smaller than FIRM."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'layout-grid'
 CATEGORY = 'layout'

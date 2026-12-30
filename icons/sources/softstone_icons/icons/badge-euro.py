@@ -1,5 +1,5 @@
 """The sign of the euro, with one bar, as there is no room for two, in the seal of badge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'badge-euro'
 CATEGORY = 'status'

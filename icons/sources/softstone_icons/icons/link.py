@@ -1,5 +1,5 @@
 """Two links of a chain that hook into each other."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'link'
 CATEGORY = 'writing'

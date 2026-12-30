@@ -1,5 +1,5 @@
 """A plot in two parts seen from above, a flag stands in it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'land-plot'
 CATEGORY = 'things'

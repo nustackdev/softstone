@@ -1,6 +1,6 @@
 """The front of a car, a sign on its roof."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'car-taxi-front'
 CATEGORY = 'things'

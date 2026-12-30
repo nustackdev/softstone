@@ -1,5 +1,5 @@
 """The lens of search with the two chevrons of code in it, steep, so both have room."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'search-code'
 CATEGORY = 'layout'

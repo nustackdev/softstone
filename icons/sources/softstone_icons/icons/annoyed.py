@@ -1,5 +1,5 @@
 """The face of `meh` with its eyes half shut."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'annoyed'
 CATEGORY = 'people'

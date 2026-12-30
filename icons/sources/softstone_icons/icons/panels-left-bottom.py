@@ -1,5 +1,5 @@
 """A plain sheet with a narrow column on the left and a low bar beside it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'panels-left-bottom'
 CATEGORY = 'layout'

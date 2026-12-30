@@ -1,5 +1,5 @@
 """A tube that widens to its lens, tilted up on two legs."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'telescope'
 CATEGORY = 'things'

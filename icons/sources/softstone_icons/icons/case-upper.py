@@ -1,11 +1,11 @@
 """The A of `case-sensitive` and the B of `bold` on one line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'case-upper'
 CATEGORY = 'writing'
 TAGS = 'uppercase, capitals, text, font'
 STATUS = 'approved'
-ALLOWED = {'thick': 'the narrow flat crown of the A, as in nupen'}
+ALLOWED = {'thick': 'the narrow flat crown of the A, as in softstone display'}
 
 
 def draw():

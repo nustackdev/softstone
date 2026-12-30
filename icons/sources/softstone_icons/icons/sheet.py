@@ -1,5 +1,5 @@
 """The table with a whole head row and three columns below it. The cuts move when filled, so the cells stay equal."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sheet'
 CATEGORY = 'layout'

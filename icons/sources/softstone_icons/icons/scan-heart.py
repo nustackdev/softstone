@@ -1,5 +1,5 @@
 """The corners of scan around the heart, drawn smaller."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scan-heart'
 CATEGORY = 'layout'

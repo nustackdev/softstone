@@ -1,5 +1,5 @@
 """A page, and the speaker of volume-1 over its lower left corner. It is solid: it is too small for a white."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-volume'
 CATEGORY = 'files'

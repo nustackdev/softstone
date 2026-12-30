@@ -1,5 +1,5 @@
 """A wand from corner to corner with a band before its tip, and two sparks."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'wand-sparkles'
 CATEGORY = 'things'

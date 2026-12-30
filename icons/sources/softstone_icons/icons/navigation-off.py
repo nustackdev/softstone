@@ -1,5 +1,5 @@
 """Off: the arrow head of navigation, struck through. Its notch is flatter, so both barbs stay whole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'navigation-off'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """The sign of the franc, in the seal of badge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'badge-swiss-franc'
 CATEGORY = 'status'

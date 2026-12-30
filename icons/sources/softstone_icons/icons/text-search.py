@@ -1,5 +1,5 @@
 """Three rows of text, and a lens where the lower two end."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'text-search'
 CATEGORY = 'writing'

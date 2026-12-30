@@ -1,6 +1,6 @@
 """Off: the lower half leans on the slash. Behind it, with white between, the head, the side of the back and one leg go
 on. No feelers, they would be crumbs."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bug-off'
 CATEGORY = 'code'

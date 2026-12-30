@@ -1,5 +1,5 @@
 """The house with a small heart in it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'house-heart'
 CATEGORY = 'things'

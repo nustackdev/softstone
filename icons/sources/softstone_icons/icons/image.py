@@ -1,5 +1,5 @@
 """A sheet with a sun and a hill; both ends of the hill meet a straight edge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'image'
 CATEGORY = 'media'

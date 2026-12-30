@@ -1,5 +1,5 @@
 """The person stands to the left, so the plus has its place and no shoulder is cut."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'user-plus'
 CATEGORY = 'people'

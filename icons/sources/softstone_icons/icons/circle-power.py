@@ -1,6 +1,6 @@
 """The sign of `power` in a round body: a ring, open above, and a line in the gap."""
-from nuglyph.parts import *
-from nuglyph.pen import cut, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import cut, outline
 
 LUCIDE = 'circle-power'
 CATEGORY = 'status'

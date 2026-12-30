@@ -1,5 +1,5 @@
 """Off: power struck through, on a true ring, with white on both sides of the slash."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'power-off'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """A ring, open at the upper right, and the hand of `gauge` that points out of it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-gauge'
 CATEGORY = 'status'

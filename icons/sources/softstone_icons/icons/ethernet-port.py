@@ -1,5 +1,5 @@
 """A socket with its notch below and four contacts."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ethernet-port'
 CATEGORY = 'code'

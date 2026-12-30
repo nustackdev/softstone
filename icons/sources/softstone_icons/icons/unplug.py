@@ -1,5 +1,5 @@
 """A plug and its socket, pulled apart along the diagonal."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'unplug'
 CATEGORY = 'code'

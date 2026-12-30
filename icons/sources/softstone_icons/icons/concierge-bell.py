@@ -1,5 +1,5 @@
 """A dome on its plate with a button to press."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'concierge-bell'
 CATEGORY = 'life'

@@ -1,5 +1,5 @@
 """A page, and the question mark of circle-question-mark over its lower left corner: under the ear it has no room."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-question-mark'
 CATEGORY = 'files'

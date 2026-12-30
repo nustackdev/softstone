@@ -1,5 +1,5 @@
 """A level line, and a small chevron on each side that points away from it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'separator-horizontal'
 CATEGORY = 'layout'

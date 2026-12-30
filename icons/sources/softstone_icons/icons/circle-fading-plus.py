@@ -1,5 +1,5 @@
 """The ring of `clock-fading`, which breaks up on its left side, and a plus."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-fading-plus'
 CATEGORY = 'status'

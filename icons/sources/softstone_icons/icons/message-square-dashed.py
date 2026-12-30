@@ -1,6 +1,6 @@
 """The frame of `message-square` in dashes, laid out as in square-dashed: whole corners, a whole tail and a dash between
 them. Its corners are smaller than FIRM: every piece ends straight."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'message-square-dashed'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """The closed book with an exclamation mark on its cover."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-alert'
 CATEGORY = 'writing'

@@ -1,5 +1,5 @@
 """A clock with a plus in the clear corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clock-plus'
 CATEGORY = 'people'

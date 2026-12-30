@@ -1,5 +1,5 @@
 """The left half of brain, and three wires that leave it, each to a dot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'brain-circuit'
 CATEGORY = 'code'

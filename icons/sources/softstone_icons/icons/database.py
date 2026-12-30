@@ -1,7 +1,7 @@
 """A can: the front edge of its lid and one band, both the same half ellipse. Filled, the cuts are flatter at the sides,
 so they run out of the body, and moved a little, so the three parts look equal."""
-from nuglyph.parts import *
-from nuglyph.pen import Arc
+from softstone_icons.parts import *
+from softstone_icons.pen import Arc
 
 LUCIDE = 'database'
 CATEGORY = 'code'

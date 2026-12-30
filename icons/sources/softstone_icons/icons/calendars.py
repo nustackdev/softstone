@@ -1,5 +1,5 @@
 """A calendar in front, and the edge of one behind it, as in `folders`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendars'
 CATEGORY = 'people'

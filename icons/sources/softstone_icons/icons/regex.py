@@ -1,5 +1,5 @@
 """A dot and a star, the two signs everyone knows from a pattern."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'regex'
 CATEGORY = 'writing'

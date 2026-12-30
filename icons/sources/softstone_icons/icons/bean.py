@@ -1,5 +1,5 @@
 """A kidney bean with the mark where it hung in its pod."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bean'
 CATEGORY = 'things'

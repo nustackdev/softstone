@@ -1,5 +1,5 @@
 """The two ends of `link-2`, struck through. The bar between them goes: the slash would leave two crumbs."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'link-2-off'
 CATEGORY = 'writing'

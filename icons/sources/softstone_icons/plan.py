@@ -1,11 +1,11 @@
 """What is drawn, what is approved and what is open.
 
-    uv run python -m nuglyph.plan        every category and every batch, in numbers
-    uv run python -m nuglyph.plan 1      the icons of a batch and where each of them stands"""
+    uv run python -m softstone_icons.plan        every category and every batch, in numbers
+    uv run python -m softstone_icons.plan 1      the icons of a batch and where each of them stands"""
 import re
 import sys
 
-from nuglyph.library import CATEGORIES, ROOT, listed, load, names
+from softstone_icons.library import CATEGORIES, ROOT, listed, load, names
 
 
 def batches():

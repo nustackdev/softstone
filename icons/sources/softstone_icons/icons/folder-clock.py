@@ -1,5 +1,5 @@
 """A folder, and the small clock of `calendar-clock` over its lower left corner. The clock stays a ring when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-clock'
 CATEGORY = 'files'

@@ -1,5 +1,5 @@
 """A small arrow in a round body, `circle-arrow-right` turned."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-arrow-up'
 CATEGORY = 'status'

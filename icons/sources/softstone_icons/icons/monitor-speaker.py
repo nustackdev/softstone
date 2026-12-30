@@ -1,5 +1,5 @@
 """A speaker in front of a monitor, on one ground."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'monitor-speaker'
 CATEGORY = 'media'

@@ -1,5 +1,5 @@
 """A high and a low bar, each at its own guide, with all the room between them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'align-horizontal-space-between'
 CATEGORY = 'layout'

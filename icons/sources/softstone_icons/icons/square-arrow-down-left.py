@@ -1,5 +1,5 @@
 """A small slanted arrow in a plain sheet, as large as its x."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-arrow-down-left'
 CATEGORY = 'status'

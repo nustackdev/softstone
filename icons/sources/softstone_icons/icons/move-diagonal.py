@@ -1,5 +1,5 @@
 """One shaft from corner to corner with a head at each end."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'move-diagonal'
 CATEGORY = 'layout'

@@ -1,6 +1,6 @@
 """Two glasses that meet in a narrow neck, between two level caps. When filled the sand is in the lower one."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'hourglass'
 CATEGORY = 'people'

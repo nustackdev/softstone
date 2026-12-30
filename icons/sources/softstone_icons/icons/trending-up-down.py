@@ -1,5 +1,5 @@
 """The zigzag of trending-up, and a second arrow that leaves it downwards. All of it is 2.4 when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'trending-up-down'
 CATEGORY = 'arrows'

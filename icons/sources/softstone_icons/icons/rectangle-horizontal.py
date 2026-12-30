@@ -1,5 +1,5 @@
 """A wide rectangle, all four corners alike."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rectangle-horizontal'
 CATEGORY = 'status'

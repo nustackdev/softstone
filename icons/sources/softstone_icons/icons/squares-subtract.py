@@ -1,5 +1,5 @@
 """One square loses the part under the other one. What is taken away is dashed."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'squares-subtract'
 CATEGORY = 'status'

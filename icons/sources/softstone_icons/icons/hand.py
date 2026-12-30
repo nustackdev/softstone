@@ -1,6 +1,6 @@
 """An open hand: four fingers with soft tips and a thumb that leans away."""
-from nuglyph.parts import *
-from nuglyph.pen import add, cut, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import add, cut, outline
 
 LUCIDE = 'hand'
 CATEGORY = 'people'

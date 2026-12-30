@@ -1,5 +1,5 @@
 """The speaker of volume-2 and a cross."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'volume-x'
 CATEGORY = 'media'

@@ -1,5 +1,5 @@
 """A folder with the large dot of `square-dot`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-dot'
 CATEGORY = 'files'

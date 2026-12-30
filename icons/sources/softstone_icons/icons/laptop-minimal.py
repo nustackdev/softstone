@@ -1,5 +1,5 @@
 """A flat screen and the line of its base."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'laptop-minimal'
 CATEGORY = 'media'

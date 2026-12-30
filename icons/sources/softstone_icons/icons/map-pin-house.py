@@ -1,5 +1,5 @@
 """The pin of map-pin-plus and a small house in front of it, with its door."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'map-pin-house'
 CATEGORY = 'things'

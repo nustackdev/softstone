@@ -1,5 +1,5 @@
 """The cube of box, with a tape across its lid."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'package'
 CATEGORY = 'code'

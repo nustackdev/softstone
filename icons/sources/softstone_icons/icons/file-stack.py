@@ -1,6 +1,6 @@
 """A page in front, and the edges of two behind it. The page is small: its slanted corner is enough,
 a fold would clot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-stack'
 CATEGORY = 'files'

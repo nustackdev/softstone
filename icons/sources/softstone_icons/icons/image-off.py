@@ -1,5 +1,5 @@
 """Off: the sun stands above the slash, or it would lie under it. One side of the hill goes with it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'image-off'
 CATEGORY = 'media'

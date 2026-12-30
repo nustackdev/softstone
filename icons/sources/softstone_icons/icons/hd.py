@@ -1,5 +1,5 @@
 """A screen with the letters H and D."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hd'
 CATEGORY = 'media'

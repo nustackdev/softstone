@@ -1,6 +1,6 @@
 """A deck between two small wheels, a tall stem and its grip."""
-from nuglyph.parts import *
-from nuglyph.pen import true_circle
+from softstone_icons.parts import *
+from softstone_icons.pen import true_circle
 
 LUCIDE = 'scooter'
 CATEGORY = 'things'

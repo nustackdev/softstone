@@ -1,5 +1,5 @@
 """One arrow into a row of three. The boxes share their sides, so each keeps an open middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'replace-all'
 CATEGORY = 'writing'

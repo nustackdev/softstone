@@ -1,5 +1,5 @@
 """A true ring, open above, and a line in the gap."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'power'
 CATEGORY = 'code'

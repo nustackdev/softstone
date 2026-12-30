@@ -1,5 +1,5 @@
 """A bird from the side: one line from the head to the tail, a full belly, a wing on the back, two legs."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bird'
 CATEGORY = 'life'

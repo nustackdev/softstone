@@ -1,5 +1,5 @@
 """The box of archive, open below for an arrow that comes out of it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'archive-restore'
 CATEGORY = 'files'

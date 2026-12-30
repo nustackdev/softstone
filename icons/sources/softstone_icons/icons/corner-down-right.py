@@ -1,5 +1,5 @@
 """One big bend that ends in an arrow."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'corner-down-right'
 CATEGORY = 'arrows'

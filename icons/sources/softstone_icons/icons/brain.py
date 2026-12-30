@@ -1,6 +1,6 @@
 """Two halves, seen from above, with four lobes each. The folds are steps in the outer edge, so the solid has them too,
 and one runs in as a groove. The line between the halves is 3 wide when filled, two whole pixels at 16."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'brain'
 CATEGORY = 'code'

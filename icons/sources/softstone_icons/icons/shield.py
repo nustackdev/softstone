@@ -1,5 +1,5 @@
 """A crest: firm corners above, one long bend on each side into the point."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shield'
 CATEGORY = 'status'

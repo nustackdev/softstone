@@ -1,5 +1,5 @@
 """The bars of chart-column-big, each made of two parts."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-column-stacked'
 CATEGORY = 'media'

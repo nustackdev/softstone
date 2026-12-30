@@ -1,5 +1,5 @@
 """The cloud of cloud-rain and in front of it the arrow of rotate-ccw, small."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud-backup'
 CATEGORY = 'things'

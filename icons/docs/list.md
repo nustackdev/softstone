@@ -2,7 +2,7 @@
 
 1500 icons in 11 categories. The names are those of lucide 0.564. Nobody edits this list to add an icon: whether one is drawn or approved stands in its own file.
 
-- **bold**: in use in the code of nustack, 204 icons. They come first
+- **bold**: in use in the products of nustack, 204 icons. They come first
 - *slanted*: only in tests, stories and examples there, 18 icons
 - plain: useful next, chosen by hand
 
@@ -12,7 +12,7 @@ The icon picker of the ui-kit offers all of lucide, and people may already have 
 
 `github` is the logo of someone else and not part of the set. Products use it as it is.
 
-What is drawn and what is open: `uv run python -m nuglyph.plan`. The order of work is in [batches.md](batches.md).
+What is drawn and what is open: `uv run python -m softstone_icons.plan`. The order of work is in [batches.md](batches.md).
 
 ## Arrows and motion
 

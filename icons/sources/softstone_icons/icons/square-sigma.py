@@ -1,5 +1,5 @@
 """The line of `sigma` in a plain sheet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-sigma'
 CATEGORY = 'status'

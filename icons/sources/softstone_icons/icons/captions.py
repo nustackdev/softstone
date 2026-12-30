@@ -1,5 +1,5 @@
 """A screen with two rows of words, long and short in turn."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'captions'
 CATEGORY = 'media'

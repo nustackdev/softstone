@@ -1,5 +1,5 @@
 """Three cubes that share their edges. Filled, the edges part them, and each shows the front edge of its lid."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'boxes'
 CATEGORY = 'code'

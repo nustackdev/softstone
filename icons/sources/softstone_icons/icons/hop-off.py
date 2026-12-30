@@ -1,5 +1,5 @@
 """Off: the hop cone, struck through. The lower half leans on the slash, the white runs along its upper side only."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hop-off'
 CATEGORY = 'things'

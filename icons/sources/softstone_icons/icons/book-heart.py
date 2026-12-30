@@ -1,5 +1,5 @@
 """The closed book with a small `heart` on its cover."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-heart'
 CATEGORY = 'writing'

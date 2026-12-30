@@ -1,5 +1,5 @@
 """The frame of `triangle`: three whole corners and a dash on every side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'triangle-dashed'
 CATEGORY = 'status'

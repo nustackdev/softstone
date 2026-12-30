@@ -1,5 +1,5 @@
 """Three lines that cross in one point, in a plain sheet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-asterisk'
 CATEGORY = 'status'

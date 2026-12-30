@@ -1,5 +1,5 @@
 """The arrow of rotate-ccw round a small key that points up."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rotate-ccw-key'
 CATEGORY = 'arrows'

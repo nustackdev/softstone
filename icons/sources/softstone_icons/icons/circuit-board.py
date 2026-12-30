@@ -1,6 +1,6 @@
 """A board with two contacts, each with a trace that bends once. Filled, only the upper trace runs out at the edge: two
 would cut the board to an S."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circuit-board'
 CATEGORY = 'code'

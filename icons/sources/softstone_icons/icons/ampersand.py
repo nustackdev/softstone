@@ -1,5 +1,5 @@
-"""The & of nupen, one line: from the foot up the long slant, round the loop and through the bowl."""
-from nuglyph.parts import *
+"""The & of softstone display, one line: from the foot up the long slant, round the loop and through the bowl."""
+from softstone_icons.parts import *
 
 LUCIDE = 'ampersand'
 CATEGORY = 'writing'

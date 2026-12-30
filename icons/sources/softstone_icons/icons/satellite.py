@@ -1,5 +1,5 @@
 """A body between two panels on a slant, its feed at the upper right and one wave at the lower left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'satellite'
 CATEGORY = 'things'

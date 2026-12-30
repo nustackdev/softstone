@@ -1,5 +1,5 @@
 """A round candy with its swirl on a stick."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'lollipop'
 CATEGORY = 'life'

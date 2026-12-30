@@ -1,5 +1,5 @@
 """A handset that lies across: two firm ends, and one big bend for its back."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'phone'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """A true round belly, a tall tongue and a small one at its left. Both flanks leave the round straight on."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'flame'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """A flat note with a round seal and a spot at each side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'banknote'
 CATEGORY = 'life'

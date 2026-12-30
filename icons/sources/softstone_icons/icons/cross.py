@@ -1,5 +1,5 @@
 """A cross with four broad arms, all corners alike."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cross'
 CATEGORY = 'things'

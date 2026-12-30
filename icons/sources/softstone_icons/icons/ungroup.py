@@ -1,5 +1,5 @@
 """Two tiles that stand apart, each on its own, and no frame around them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ungroup'
 CATEGORY = 'layout'

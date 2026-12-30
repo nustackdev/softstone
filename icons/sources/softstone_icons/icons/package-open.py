@@ -1,5 +1,5 @@
 """A box from the front: two flaps out to the sides, the open rim behind and a label."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'package-open'
 CATEGORY = 'code'

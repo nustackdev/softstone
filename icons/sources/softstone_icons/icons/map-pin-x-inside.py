@@ -1,5 +1,5 @@
 """The pin of map-pin with an x in place of the hole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'map-pin-x-inside'
 CATEGORY = 'things'

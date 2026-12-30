@@ -1,5 +1,5 @@
 """gallery-vertical-end, turned: the picture at the end, and the edges of two behind it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'gallery-horizontal-end'
 CATEGORY = 'layout'

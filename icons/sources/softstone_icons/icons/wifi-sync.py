@@ -1,6 +1,6 @@
 """The two larger waves of wifi, a little higher, and the arrows of calendar-sync. The dot and the small wave would be
 crumbs beside the arrows."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'wifi-sync'
 CATEGORY = 'code'

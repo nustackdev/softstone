@@ -1,5 +1,5 @@
-"""The question mark of nupen in a round body: a flat flag, one full bend, a short stem and a dot."""
-from nuglyph.parts import *
+"""The question mark of softstone display in a round body: a flat flag, one full bend, a short stem and a dot."""
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-question-mark'
 CATEGORY = 'status'

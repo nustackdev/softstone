@@ -1,5 +1,5 @@
 """A page with a small table: two rows, two columns."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-spreadsheet'
 CATEGORY = 'files'

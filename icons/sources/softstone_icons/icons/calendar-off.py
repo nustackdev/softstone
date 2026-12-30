@@ -1,5 +1,5 @@
 """Off: the left ring and the line below it go, the slash would leave crumbs of them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-off'
 CATEGORY = 'people'

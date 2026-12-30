@@ -1,5 +1,5 @@
 """One line with a tall and a deep swing."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'activity'
 CATEGORY = 'media'

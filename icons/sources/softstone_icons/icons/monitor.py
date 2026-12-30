@@ -1,5 +1,5 @@
 """A flat board on a foot. Firm corners, big bends make it a pot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'monitor'
 CATEGORY = 'media'

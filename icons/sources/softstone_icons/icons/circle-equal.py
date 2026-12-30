@@ -1,5 +1,5 @@
 """Two level lines in a round body."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-equal'
 CATEGORY = 'status'

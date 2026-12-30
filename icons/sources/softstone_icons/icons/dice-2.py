@@ -1,5 +1,5 @@
 """The die of `dices` from the front, with two pips."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'dice-2'
 CATEGORY = 'life'

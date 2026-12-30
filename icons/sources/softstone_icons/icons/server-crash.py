@@ -1,5 +1,5 @@
 """The two units of server, and a solid bolt that strikes through both, with white all round it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'server-crash'
 CATEGORY = 'code'

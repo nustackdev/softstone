@@ -1,5 +1,5 @@
 """A true round body with a short neck, and a fuse that bends away."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bomb'
 CATEGORY = 'life'

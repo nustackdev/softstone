@@ -1,6 +1,6 @@
 """The can of database, with its lid only."""
-from nuglyph.parts import *
-from nuglyph.pen import Arc
+from softstone_icons.parts import *
+from softstone_icons.pen import Arc
 
 LUCIDE = 'cylinder'
 CATEGORY = 'things'

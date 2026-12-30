@@ -1,5 +1,5 @@
 """A level line in a plain sheet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-minus'
 CATEGORY = 'status'

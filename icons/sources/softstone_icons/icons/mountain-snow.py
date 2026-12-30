@@ -1,5 +1,5 @@
 """The two peaks of mountain. A bent line parts the snow from the rock."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mountain-snow'
 CATEGORY = 'things'

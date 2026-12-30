@@ -1,5 +1,5 @@
 """Three rows, an open box and a check, each in the middle of its row."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-todo'
 CATEGORY = 'signs'

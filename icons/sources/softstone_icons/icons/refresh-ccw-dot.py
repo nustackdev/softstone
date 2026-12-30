@@ -1,5 +1,5 @@
 """The two arrows of refresh-ccw round a dot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'refresh-ccw-dot'
 CATEGORY = 'arrows'

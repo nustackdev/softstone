@@ -1,5 +1,5 @@
 """The dot of wifi alone. Nothing moves."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'wifi-zero'
 CATEGORY = 'code'

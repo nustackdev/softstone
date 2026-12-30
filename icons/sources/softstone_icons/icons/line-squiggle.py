@@ -1,5 +1,5 @@
 """One long free line in two swings and a loop."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'line-squiggle'
 CATEGORY = 'layout'

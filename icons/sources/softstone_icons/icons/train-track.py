@@ -1,5 +1,5 @@
 """Two rails on the diagonal and four sleepers."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'train-track'
 CATEGORY = 'things'

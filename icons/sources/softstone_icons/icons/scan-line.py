@@ -1,5 +1,5 @@
 """The corners of scan and one long line across the middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scan-line'
 CATEGORY = 'layout'

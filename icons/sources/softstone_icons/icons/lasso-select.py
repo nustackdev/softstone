@@ -1,5 +1,5 @@
 """The rope of lasso, open at the lower right for the cursor of square-mouse-pointer."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'lasso-select'
 CATEGORY = 'layout'

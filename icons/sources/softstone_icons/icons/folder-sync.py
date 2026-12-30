@@ -1,5 +1,5 @@
 """A folder, and the two arrows of refresh-cw over its lower left corner, in a larger field than other tools."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-sync'
 CATEGORY = 'files'

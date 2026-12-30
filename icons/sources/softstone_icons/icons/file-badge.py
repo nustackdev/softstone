@@ -1,5 +1,5 @@
 """A page, and a medal with its ribbon over the lower left corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-badge'
 CATEGORY = 'files'

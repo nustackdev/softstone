@@ -1,5 +1,5 @@
 """A keep with battlements behind a wall with its gate."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'castle'
 CATEGORY = 'things'

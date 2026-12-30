@@ -1,5 +1,5 @@
 """A letter with its flap up. The pocket holds with both lower bends."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mail-open'
 CATEGORY = 'people'

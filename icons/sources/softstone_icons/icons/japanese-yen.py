@@ -1,5 +1,5 @@
 """A Y with two bars across its stem."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'japanese-yen'
 CATEGORY = 'life'

@@ -1,5 +1,5 @@
 """A page with an arrow that points down. Its arms are long, so white stays between them and the shaft."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-down'
 CATEGORY = 'files'

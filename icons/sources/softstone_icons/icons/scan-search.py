@@ -1,5 +1,5 @@
 """The corners of a frame around a small lens. The lens stays thin when filled, so its white stays open."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scan-search'
 CATEGORY = 'layout'

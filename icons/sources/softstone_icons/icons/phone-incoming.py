@@ -1,5 +1,5 @@
 """The handset of `phone`, and an arrow that comes in to its middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'phone-incoming'
 CATEGORY = 'people'

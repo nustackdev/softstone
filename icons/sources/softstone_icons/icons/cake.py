@@ -1,5 +1,5 @@
 """A cake on a plate with its icing and three candles."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cake'
 CATEGORY = 'life'

@@ -1,5 +1,5 @@
 """The cloud of cloud-rain on two layers of fog."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud-fog'
 CATEGORY = 'things'

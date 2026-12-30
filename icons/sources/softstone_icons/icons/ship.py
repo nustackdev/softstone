@@ -1,6 +1,6 @@
 """A bow from the front with its cabin, on one wave."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'ship'
 CATEGORY = 'things'

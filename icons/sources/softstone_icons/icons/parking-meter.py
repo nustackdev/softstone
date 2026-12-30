@@ -1,6 +1,6 @@
 """A head on a post, a dial with its hand and a slot below it."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'parking-meter'
 CATEGORY = 'things'

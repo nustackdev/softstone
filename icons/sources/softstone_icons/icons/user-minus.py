@@ -1,5 +1,5 @@
 """The person of `user-plus` with a minus in the same place."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'user-minus'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """A plane from the side with its nose up, over the runway."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'plane-takeoff'
 CATEGORY = 'things'

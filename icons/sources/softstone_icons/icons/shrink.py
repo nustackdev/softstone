@@ -1,5 +1,5 @@
 """The four arrows of expand, from the corners to the middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shrink'
 CATEGORY = 'arrows'

@@ -1,5 +1,5 @@
 """The two sheets of copy, with a check in the front one."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'copy-check'
 CATEGORY = 'files'

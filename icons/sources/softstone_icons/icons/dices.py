@@ -1,5 +1,5 @@
 """A die in front of another one that stands on its corner behind it. Both show two pips of one size."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'dices'
 CATEGORY = 'life'

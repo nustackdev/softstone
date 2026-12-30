@@ -1,5 +1,5 @@
 """Three rows, each with two short bits and a long line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'logs'
 CATEGORY = 'code'

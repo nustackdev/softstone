@@ -1,6 +1,6 @@
 """The can of database, and the way back round in a large field at its lower right."""
-from nuglyph.parts import *
-from nuglyph.pen import Arc
+from softstone_icons.parts import *
+from softstone_icons.pen import Arc
 
 LUCIDE = 'database-backup'
 CATEGORY = 'code'

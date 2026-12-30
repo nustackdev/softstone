@@ -1,6 +1,6 @@
 """A sheet and its mirror image, open towards the dashed line between them.
 All corners are equal, or it is no mirror."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'flip-horizontal'
 CATEGORY = 'layout'

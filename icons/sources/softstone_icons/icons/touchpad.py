@@ -1,5 +1,5 @@
 """A flat pad with two buttons below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'touchpad'
 CATEGORY = 'media'

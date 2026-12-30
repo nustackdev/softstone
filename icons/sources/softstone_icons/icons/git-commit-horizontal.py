@@ -1,5 +1,5 @@
 """One node on a line, as in folder-git-2. Filled, the node is solid."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-commit-horizontal'
 CATEGORY = 'code'

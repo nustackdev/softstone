@@ -1,6 +1,6 @@
 """A full bulb and a thick collar on a glass tube with a blunt tip. Filled, the tube is full up to its level."""
-from nuglyph.parts import *
-from nuglyph.pen import add, cut, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import add, cut, outline
 
 LUCIDE = 'pipette'
 CATEGORY = 'things'

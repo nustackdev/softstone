@@ -9,7 +9,7 @@ import re
 import sys
 from pathlib import Path
 
-from nuglyph.library import listed
+from softstone_icons.library import listed
 
 HERE = Path(__file__).resolve().parent
 

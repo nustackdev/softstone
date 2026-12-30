@@ -1,5 +1,5 @@
 """The dashed dividers of panel-left-dashed and panel-right-dashed in one sheet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'panel-left-right-dashed'
 CATEGORY = 'layout'

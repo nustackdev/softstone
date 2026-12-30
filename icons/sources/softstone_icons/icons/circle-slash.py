@@ -1,5 +1,5 @@
 """A short slash inside a round body, rising to the right. It does not touch the edge: that is ban."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-slash'
 CATEGORY = 'status'

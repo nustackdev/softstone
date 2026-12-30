@@ -1,5 +1,5 @@
 """The board of monitor with a check."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'monitor-check'
 CATEGORY = 'media'

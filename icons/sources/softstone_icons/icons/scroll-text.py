@@ -1,6 +1,6 @@
 """A sheet that is rolled in above and below, with two lines of text.
 When filled, one white line parts the lower roll."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scroll-text'
 CATEGORY = 'files'

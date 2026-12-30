@@ -1,5 +1,5 @@
 """The arrow of `calendar-arrow-down` turned up."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-arrow-up'
 CATEGORY = 'people'

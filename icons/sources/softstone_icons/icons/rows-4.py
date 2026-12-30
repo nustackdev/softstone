@@ -1,5 +1,5 @@
 """columns-4, turned: a plain sheet in four rows. The cuts move when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rows-4'
 CATEGORY = 'layout'

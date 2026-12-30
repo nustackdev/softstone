@@ -1,5 +1,5 @@
 """A screen on the box of a desktop computer."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'computer'
 CATEGORY = 'media'

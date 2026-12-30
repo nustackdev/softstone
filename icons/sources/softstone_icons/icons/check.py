@@ -1,5 +1,5 @@
 """The bend sits low, the long arm leans."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'check'
 CATEGORY = 'signs'

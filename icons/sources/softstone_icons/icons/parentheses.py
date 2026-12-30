@@ -1,5 +1,5 @@
 """A pair, each one long bend."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'parentheses'
 CATEGORY = 'code'

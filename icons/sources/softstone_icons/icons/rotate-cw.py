@@ -1,5 +1,5 @@
 """One round line, open on the right, that runs into its head."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rotate-cw'
 CATEGORY = 'arrows'

@@ -1,5 +1,5 @@
 """A house that narrows to its floor, with a round door, on a pole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'birdhouse'
 CATEGORY = 'life'

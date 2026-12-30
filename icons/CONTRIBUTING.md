@@ -6,23 +6,23 @@ An icon is drawn in Python. How a drawing works, and what makes it one of ours, 
 
 | File | Holds |
 |---|---|
-| `sources/nuglyph/icons/<name>.py` | one icon: the drawing, the lucide name, category, tags and status, and why it has a natural curve if it has one |
-| `sources/nuglyph/pen.py` | our curve and the natural ones, points and bends, lines, joining and cutting, soft corners, the svg path |
-| `sources/nuglyph/icon.py` | what an icon is made of: `body`, `line`, `hole`, `dot` and the others, and how both states come from them |
-| `sources/nuglyph/parts.py` | shared drawings: page, folder, person, arrow, badge, slash |
-| `sources/nuglyph/library.py` | finds and loads icons, the categories, the list |
-| `sources/nuglyph/build.py` | writes the svgs |
-| `sources/nuglyph/check.py` | the rules that can be measured |
-| `sources/nuglyph/plan.py` | what is approved, drafted and open |
+| `sources/softstone_icons/icons/<name>.py` | one icon: the drawing, the lucide name, category, tags and status, and why it has a natural curve if it has one |
+| `sources/softstone_icons/pen.py` | our curve and the natural ones, points and bends, lines, joining and cutting, soft corners, the svg path |
+| `sources/softstone_icons/icon.py` | what an icon is made of: `body`, `line`, `hole`, `dot` and the others, and how both states come from them |
+| `sources/softstone_icons/parts.py` | shared drawings: page, folder, person, arrow, badge, slash |
+| `sources/softstone_icons/library.py` | finds and loads icons, the categories, the list |
+| `sources/softstone_icons/build.py` | writes the svgs |
+| `sources/softstone_icons/check.py` | the rules that can be measured |
+| `sources/softstone_icons/plan.py` | what is approved, drafted and open |
 
 `pen` knows no icon, `icon` knows no drawing, `parts` knows no icon file. Imports go only this way.
 
 ## Add an icon
 
-1. Draw it in a file of its own, `sources/nuglyph/icons/<name>.py`, with `STATUS = 'draft'`
+1. Draw it in a file of its own, `sources/softstone_icons/icons/<name>.py`, with `STATUS = 'draft'`
 2. Look at it: `uv run python proofs/render.py show <name>`. Draw it again
 3. Draw with our curve. Only if the icon breaks with it, add one with a natural curve (`arc`, `wheel`, `ellipse`) in `variants/` and say what broke, in one line: `CURVE = 'the arrow turns, a squircle stops it'`. [Ours or natural?](docs/guide.md#our-curve) has the examples
-4. `uv run python -m nuglyph.check <name>`, then `uv run python -m nuglyph.build <name>`
+4. `uv run python -m softstone_icons.check <name>`, then `uv run python -m softstone_icons.build <name>`
 5. Commit three files: the drawing and its two svgs
 
 Nothing else has to change, so many people can do this at the same time. No table is kept by hand: the build, the check, the tests, the specimen and the plan find the icons by their files.
@@ -48,7 +48,7 @@ Never lock to make a test pass.
 
 ## Rules of the check
 
-`uv run python -m nuglyph.check` holds box, line, white, curve, corners, crumbs, the svg, the shared outer shape and the words. `RULES` in `check.py` lists them. If a rule is really wrong for one icon, say so in its file with the reason: `ALLOWED = {'thick': 'three lines meet in one corner'}`.
+`uv run python -m softstone_icons.check` holds box, line, white, curve, corners, crumbs, the svg, the shared outer shape and the words. `RULES` in `check.py` lists them. If a rule is really wrong for one icon, say so in its file with the reason: `ALLOWED = {'thick': 'three lines meet in one corner'}`.
 
 Every bend is our curve or a true arc. Any icon may have arcs, no list says which, but the check fails when it has one and no `CURVE` with the reason, in a file of `variants/` too. A circle made of many short bends is refused, whatever the file says; only the approved `cog` still has one. The check only sees that a reason is there. Whether it is a good one is seen by the reviewer.
 
@@ -73,10 +73,10 @@ The key of a blind sheet goes to `proofs/out/keys`, never into the folder of the
 ```sh
 uv run python specimen/build.py        # specimen/index.html, docs/laws/*.svg
 uv run python specimen/guide.py        # docs/guide/*.png; needs Chrome
-uv run python proofs/render.py readme  # proofs/nuglyph.png; needs Chrome
+uv run python proofs/render.py readme  # proofs/icons.png; needs Chrome
 ```
 
-The specimen takes its titles from `../fonts/nupen`, so it is built inside this repo. `specimen/mistakes.json` holds forms that were dropped on the way. They show what a rule prevents and have no sources here.
+The specimen takes its titles from `../fonts/softstone-display`, so it is built inside this repo. `specimen/mistakes.json` holds forms that were dropped on the way. They show what a rule prevents and have no sources here.
 
 ## The reference
 

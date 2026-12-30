@@ -1,7 +1,7 @@
 """A shield in two halves. When filled one half is solid and the other stays open: a white line through both points
 would make it shorter."""
-from nuglyph.parts import *
-from nuglyph.pen import both, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import both, outline
 
 LUCIDE = 'shield-half'
 CATEGORY = 'status'

@@ -1,5 +1,5 @@
 """A page with a dot and two waves."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-signal'
 CATEGORY = 'files'

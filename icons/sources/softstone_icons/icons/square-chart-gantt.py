@@ -1,5 +1,5 @@
 """The three bars of `chart-gantt` in a plain sheet, each starts later."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-chart-gantt'
 CATEGORY = 'status'

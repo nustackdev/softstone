@@ -1,5 +1,5 @@
 """A round eye on a foot. The iris stays a ring when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'webcam'
 CATEGORY = 'media'

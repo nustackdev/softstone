@@ -1,5 +1,5 @@
 """One body, soft at every point."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'play'
 CATEGORY = 'media'

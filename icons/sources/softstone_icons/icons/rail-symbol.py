@@ -1,5 +1,5 @@
 """Two tracks and the arrow that runs both ways between them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rail-symbol'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """One true round coin in front of another. Both carry a 1, only the front one has room for its flag."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'coins'
 CATEGORY = 'life'

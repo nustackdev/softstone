@@ -1,5 +1,5 @@
 """The axes of the other charts and three bars that lie."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-bar'
 CATEGORY = 'media'

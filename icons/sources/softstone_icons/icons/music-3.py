@@ -1,5 +1,5 @@
 """One plain note, the head and the stem of music-2."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'music-3'
 CATEGORY = 'media'

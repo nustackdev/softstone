@@ -1,6 +1,6 @@
 """One plain sheet in four tiles, high and low by turns. Together they have the corners of the sheet.
 The tiles are small, so their corners are smaller than FIRM."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'layout-dashboard'
 CATEGORY = 'layout'

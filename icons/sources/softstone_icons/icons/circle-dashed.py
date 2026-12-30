@@ -1,6 +1,6 @@
 """The ring of circle in eight equal dashes. Every end lies on a ray from the middle, so it is square to the ring."""
-from nuglyph.icon import disc
-from nuglyph.parts import *
+from softstone_icons.icon import disc
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-dashed'
 CATEGORY = 'status'

@@ -1,5 +1,5 @@
 """panel-left with a dashed divider. The dashes are those of square-dashed, 3 apart: whole pixels at 16."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'panel-left-dashed'
 CATEGORY = 'layout'

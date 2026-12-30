@@ -1,5 +1,5 @@
 """A dot and three waves around it, each wave one bend."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'wifi'
 CATEGORY = 'code'

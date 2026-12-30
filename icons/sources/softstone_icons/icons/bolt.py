@@ -1,5 +1,5 @@
 """The hexagon with a round hole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bolt'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """A lip and a slim neck on a full body with two ears, standing on a foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'amphora'
 CATEGORY = 'life'

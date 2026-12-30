@@ -1,5 +1,5 @@
 """A folder whose left edge is open for the arrow of `file-input`. Filled, the arrow is white inside the folder."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-input'
 CATEGORY = 'files'

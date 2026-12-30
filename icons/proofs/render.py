@@ -9,7 +9,7 @@
 
 Everything lands in proofs/out. The key of a blind sheet goes to proofs/out/keys, away from the sheet, so that a reader
 who gets the folder of the sheet cannot see it. Needs Chrome. Only the picture of the README is kept in the repo, as
-proofs/nuglyph.png: uv run python proofs/render.py readme."""
+proofs/icons.png: uv run python proofs/render.py readme."""
 import argparse
 import json
 import random
@@ -19,8 +19,8 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-from nuglyph.build import every_path, paths
-from nuglyph.library import ROOT, STATES, load, names, variants
+from softstone_icons.build import every_path, paths
+from softstone_icons.library import ROOT, STATES, load, names, variants
 
 HERE = ROOT / 'proofs'
 LUCIDE = json.loads((ROOT / 'reference/lucide.json').read_text())['icons']
@@ -151,7 +151,7 @@ def readme(studio):
     """the approved icons, in the colours of the brand"""
     cells = ''.join(f'<div class=r style="gap:8px;justify-content:center">{both(n, 30, 8)}</div>' for n in names('approved'))
     studio.shoot(f'<div style="background:#0f1826;color:#eef2f7;display:grid;grid-template-columns:repeat(10,1fr);gap:28px 0;'
-                 f'padding:44px 24px">{cells}</div>', HERE / 'nuglyph.png', 960, 2)
+                 f'padding:44px 24px">{cells}</div>', HERE / 'icons.png', 960, 2)
 
 
 def main():

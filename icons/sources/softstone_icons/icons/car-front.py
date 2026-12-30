@@ -1,6 +1,6 @@
 """From the front: a windscreen over a wide bonnet with two lamps, and two mirrors."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'car-front'
 CATEGORY = 'things'

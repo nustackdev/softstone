@@ -1,5 +1,5 @@
 """A body, paper in at the top and out at the bottom. When filled white lines keep the three apart."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'printer'
 CATEGORY = 'media'

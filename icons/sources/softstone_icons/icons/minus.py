@@ -1,5 +1,5 @@
 """One level line, as wide as the plus."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'minus'
 CATEGORY = 'signs'

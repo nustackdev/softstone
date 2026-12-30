@@ -1,5 +1,5 @@
 """The two lines of equal as waves, one bend up and one bend down."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'equal-approximately'
 CATEGORY = 'signs'

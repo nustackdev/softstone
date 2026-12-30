@@ -1,5 +1,5 @@
 """A stop sign: eight equal corners."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'octagon'
 CATEGORY = 'status'

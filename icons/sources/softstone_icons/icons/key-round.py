@@ -1,5 +1,5 @@
 """A key that points down: a large bow with its hole, and a shaft with two steps for teeth."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'key-round'
 CATEGORY = 'code'

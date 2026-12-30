@@ -1,6 +1,6 @@
 """A half circle below and a taller half ellipse above."""
-from nuglyph.parts import *
-from nuglyph.pen import Arc
+from softstone_icons.parts import *
+from softstone_icons.pen import Arc
 
 LUCIDE = 'egg'
 CATEGORY = 'life'

@@ -1,5 +1,5 @@
 """An acorn: a broad cap with its stalk and the nut below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'nut'
 CATEGORY = 'things'

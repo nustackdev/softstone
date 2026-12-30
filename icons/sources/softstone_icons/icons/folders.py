@@ -1,6 +1,6 @@
 """A folder in front, and the edge of one behind it. Filled without the white line of folder: the two
 are parted already."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folders'
 CATEGORY = 'files'

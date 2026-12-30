@@ -1,5 +1,5 @@
 """A small star in a plain sheet. It is solid: an outlined one has no room for its white."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-star'
 CATEGORY = 'status'

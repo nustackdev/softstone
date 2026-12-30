@@ -1,5 +1,5 @@
 """The P of `circle-parking` in a plain sheet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-parking'
 CATEGORY = 'status'

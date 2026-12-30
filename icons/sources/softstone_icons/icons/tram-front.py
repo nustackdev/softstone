@@ -1,6 +1,6 @@
 """A square front under its wire: two panes, two lamps, splayed rails."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'tram-front'
 CATEGORY = 'things'

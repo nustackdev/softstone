@@ -1,5 +1,5 @@
 """A thick post on a foot, with a board on each side that points away from it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'signpost-big'
 CATEGORY = 'things'

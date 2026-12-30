@@ -1,5 +1,5 @@
 """Off: as in lucide the lower half leans on the slash, the white runs along its other side only."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shield-off'
 CATEGORY = 'status'

@@ -1,5 +1,5 @@
 """Five equal corners, one of them on top."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pentagon'
 CATEGORY = 'status'

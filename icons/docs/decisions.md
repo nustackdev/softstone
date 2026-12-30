@@ -33,5 +33,5 @@ What was decided and why, newest first.
 - **Outlined is outlined everywhere.** A version with solid small parts was tried. Why not: half line and half solid looks undecided
 - **Two states, no weights.** Bold and regular were tried. Why not: next to interface text one weight is right, and outlined and filled say more: off and on
 - **Outlined is the default.** Why: in a dense list, solid icons form a dark column beside the text
-- **Solid bodies with even gaps are the starting point,** as in nubend. Thin lines like handwriting and bodies with one bend each were tried too
-- **The name is nuglyph.** nu for the family, glyph for a sign that is read
+- **Solid bodies with even gaps are the starting point,** as in nubend, the pattern of nustack. Thin lines like handwriting and bodies with one bend each were tried too
+- **The set has no name of its own.** It is the icons of softstone. Why: nobody has to learn a second name. Until then it was called nuglyph, nu for nustack and glyph for a sign that is read

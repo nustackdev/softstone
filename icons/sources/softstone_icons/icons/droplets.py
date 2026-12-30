@@ -1,5 +1,5 @@
 """A small droplet in front of a large one."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'droplets'
 CATEGORY = 'things'

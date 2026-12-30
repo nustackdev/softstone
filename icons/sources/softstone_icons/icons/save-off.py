@@ -1,5 +1,5 @@
 """Off: the disk of save, struck through. It leans on the slash, the white runs along its upper side only."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'save-off'
 CATEGORY = 'layout'

@@ -1,5 +1,5 @@
 """The low drive of hard-drive-download, and its arrow turned round: it leaves the drive."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hard-drive-upload'
 CATEGORY = 'code'

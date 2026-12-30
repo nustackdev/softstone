@@ -1,5 +1,5 @@
-"""The a and the b of nupen on one line, as in `whole-word`."""
-from nuglyph.parts import *
+"""The a and the b of softstone display on one line, as in `whole-word`."""
+from softstone_icons.parts import *
 
 LUCIDE = 'case-lower'
 CATEGORY = 'writing'

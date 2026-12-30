@@ -1,5 +1,5 @@
 """The house with the dot and two waves of wifi in it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'house-wifi'
 CATEGORY = 'things'

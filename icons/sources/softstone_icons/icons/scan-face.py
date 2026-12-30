@@ -1,5 +1,5 @@
 """The corners of scan around two eyes and a mouth."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scan-face'
 CATEGORY = 'layout'

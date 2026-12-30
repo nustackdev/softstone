@@ -1,11 +1,11 @@
-"""The A of nupen over the line of `underline`."""
-from nuglyph.parts import *
+"""The A of softstone display over the line of `underline`."""
+from softstone_icons.parts import *
 
 LUCIDE = 'baseline'
 CATEGORY = 'writing'
 TAGS = 'text colour, font, letter, format'
 STATUS = 'approved'
-ALLOWED = {'thick': 'the narrow flat crown of the A, as in nupen'}
+ALLOWED = {'thick': 'the narrow flat crown of the A, as in softstone display'}
 
 
 def draw():

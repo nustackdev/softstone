@@ -1,5 +1,5 @@
 """The lower lid of eye, as wide and with the same bends, and three lashes."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'eye-closed'
 CATEGORY = 'layout'

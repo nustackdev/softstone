@@ -1,5 +1,5 @@
 """One bowl and two stems. Filled the bowl is solid."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pilcrow'
 CATEGORY = 'writing'

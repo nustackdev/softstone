@@ -1,5 +1,5 @@
 """A true round record with a label round its hub."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'disc-2'
 CATEGORY = 'media'

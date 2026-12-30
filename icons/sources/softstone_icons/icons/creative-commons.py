@@ -1,5 +1,5 @@
 """Two small c in a round body."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'creative-commons'
 CATEGORY = 'status'

@@ -1,5 +1,5 @@
 """Two prongs on a wide rim, a round cup below it and a cord."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'plug-2'
 CATEGORY = 'code'

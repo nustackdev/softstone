@@ -1,6 +1,6 @@
 """The corners of scan around one finder square and a few modules. The square
 keeps its white middle when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scan-qr-code'
 CATEGORY = 'layout'

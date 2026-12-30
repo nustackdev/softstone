@@ -1,5 +1,5 @@
 """The board of monitor with the arrow of folder-up."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'monitor-up'
 CATEGORY = 'media'

@@ -1,5 +1,5 @@
 """A triangle and its mirror image, tip to tip across a dashed line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'flip-horizontal-2'
 CATEGORY = 'layout'

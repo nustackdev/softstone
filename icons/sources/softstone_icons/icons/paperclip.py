@@ -1,5 +1,5 @@
 """One wire that turns three times."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'paperclip'
 CATEGORY = 'writing'

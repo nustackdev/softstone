@@ -1,5 +1,5 @@
 """Six arms, each ends in a fork. A third branch between the two would clot at 16."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'snowflake'
 CATEGORY = 'things'

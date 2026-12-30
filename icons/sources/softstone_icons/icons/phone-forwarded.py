@@ -1,5 +1,5 @@
 """The handset of `phone`, and an arrow that passes the call on."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'phone-forwarded'
 CATEGORY = 'people'

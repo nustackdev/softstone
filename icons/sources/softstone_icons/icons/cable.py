@@ -1,5 +1,5 @@
 """Two plugs, one up and one down, and the cord between them, which turns twice."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cable'
 CATEGORY = 'code'

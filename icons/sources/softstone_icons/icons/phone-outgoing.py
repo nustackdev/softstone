@@ -1,5 +1,5 @@
 """The handset of `phone`, and the arrow of `phone-incoming` turned round: it goes out."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'phone-outgoing'
 CATEGORY = 'people'

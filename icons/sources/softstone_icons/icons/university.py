@@ -1,5 +1,5 @@
 """One wide front with a round window under its gable, two tall ones and an open door."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'university'
 CATEGORY = 'things'

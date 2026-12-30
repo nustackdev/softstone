@@ -1,5 +1,5 @@
 """A closed book: the round spine on the left, and at the foot the pages, open to the right between the covers."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book'
 CATEGORY = 'writing'

@@ -1,5 +1,5 @@
 """A calendar with two bars that start and end on different days."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-range'
 CATEGORY = 'people'

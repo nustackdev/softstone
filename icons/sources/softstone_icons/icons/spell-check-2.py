@@ -1,11 +1,11 @@
-"""The A of nupen, and below it the wave that marks a wrong word."""
-from nuglyph.parts import *
+"""The A of softstone display, and below it the wave that marks a wrong word."""
+from softstone_icons.parts import *
 
 LUCIDE = 'spell-check-2'
 CATEGORY = 'writing'
 TAGS = 'spelling, typo, proofread, wavy line'
 STATUS = 'approved'
-ALLOWED = {'thick': 'the narrow flat crown of the A, as in nupen'}
+ALLOWED = {'thick': 'the narrow flat crown of the A, as in softstone display'}
 
 
 def draw():

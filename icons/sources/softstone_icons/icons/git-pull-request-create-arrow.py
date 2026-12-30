@@ -1,5 +1,5 @@
 """The stem and the arrow of git-pull-request-arrow. A plus stands where the second node will be."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-pull-request-create-arrow'
 CATEGORY = 'code'

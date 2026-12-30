@@ -1,5 +1,5 @@
 """The corners of scan around three rows of text."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scan-text'
 CATEGORY = 'layout'

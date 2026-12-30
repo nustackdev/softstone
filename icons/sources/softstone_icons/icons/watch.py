@@ -1,5 +1,5 @@
 """A round face with one bent hand, between two straps."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'watch'
 CATEGORY = 'media'

@@ -1,6 +1,6 @@
 """No parking: the P of `circle-parking`, whole, in front of the slash. The slash rises to the right: the usual one is
 the leg that makes an R of the P."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-parking-off'
 CATEGORY = 'status'

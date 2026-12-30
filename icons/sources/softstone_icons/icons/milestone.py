@@ -1,5 +1,5 @@
 """A low board that points to the right, in the middle of its post."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'milestone'
 CATEGORY = 'arrows'

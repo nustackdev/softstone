@@ -1,5 +1,5 @@
 """Off: the slash takes the place of the long slant of the rune. The lower half leans on it, the upper bow is free."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bluetooth-off'
 CATEGORY = 'code'

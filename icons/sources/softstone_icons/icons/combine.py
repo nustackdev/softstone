@@ -1,5 +1,5 @@
 """Two tiles, the edges of two more that move over, and an arrow into the new one."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'combine'
 CATEGORY = 'layout'

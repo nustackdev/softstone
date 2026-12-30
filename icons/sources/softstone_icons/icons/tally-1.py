@@ -1,5 +1,5 @@
 """One stroke of a tally. It stands where `tally-5` has them, so a count grows without a jump."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tally-1'
 CATEGORY = 'signs'

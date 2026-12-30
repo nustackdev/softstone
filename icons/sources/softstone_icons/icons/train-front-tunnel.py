@@ -1,6 +1,6 @@
 """The front of a train under a vault."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'train-front-tunnel'
 CATEGORY = 'things'

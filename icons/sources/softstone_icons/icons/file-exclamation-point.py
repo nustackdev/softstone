@@ -1,5 +1,5 @@
 """A page with an exclamation mark. As in lucide it has no fold: the mark needs the room."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-exclamation-point'
 CATEGORY = 'files'

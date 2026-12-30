@@ -1,5 +1,5 @@
 """The cell of battery with all three bars."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'battery-full'
 CATEGORY = 'media'

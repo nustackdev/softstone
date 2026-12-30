@@ -1,5 +1,5 @@
 """A calendar with a small clock in its lower right corner. The clock stays a ring when filled, so it lies on top."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-clock'
 CATEGORY = 'people'

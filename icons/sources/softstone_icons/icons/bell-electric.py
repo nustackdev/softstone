@@ -1,5 +1,5 @@
 """A true round gong on its box, the clapper on a bent arm, and a line that rings."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bell-electric'
 CATEGORY = 'things'

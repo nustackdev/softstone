@@ -1,6 +1,6 @@
 """A rounded box on one wheel with a window, a door and a hitch in front."""
-from nuglyph.parts import *
-from nuglyph.pen import outline, stroke, true_circle
+from softstone_icons.parts import *
+from softstone_icons.pen import outline, stroke, true_circle
 
 LUCIDE = 'caravan'
 CATEGORY = 'things'

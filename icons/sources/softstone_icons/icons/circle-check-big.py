@@ -1,5 +1,5 @@
 """A round body that the check cuts open: it runs out at the upper right."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-check-big'
 CATEGORY = 'status'

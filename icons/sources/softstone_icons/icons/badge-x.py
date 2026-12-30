@@ -1,5 +1,5 @@
 """An x in the seal of badge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'badge-x'
 CATEGORY = 'status'

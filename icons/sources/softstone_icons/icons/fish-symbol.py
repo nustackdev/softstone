@@ -1,5 +1,5 @@
 """Two bends that meet in the nose and cross before the tail."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'fish-symbol'
 CATEGORY = 'life'

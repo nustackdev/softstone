@@ -1,5 +1,5 @@
 """A line and a dot in a stop sign. Its corners are firm, or it is circle-alert."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'octagon-alert'
 CATEGORY = 'status'

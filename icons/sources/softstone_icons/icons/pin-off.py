@@ -1,5 +1,5 @@
 """Off: the tack of pin, struck through. Its foot leans on the slash, the white runs along its upper side only."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pin-off'
 CATEGORY = 'layout'

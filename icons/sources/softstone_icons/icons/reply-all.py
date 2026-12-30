@@ -1,5 +1,5 @@
 """The arrow of `reply` with a second head in front of it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'reply-all'
 CATEGORY = 'people'

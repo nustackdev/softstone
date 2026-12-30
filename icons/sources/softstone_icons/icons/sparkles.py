@@ -1,5 +1,5 @@
 """One large star with four points, a plus and a dot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sparkles'
 CATEGORY = 'things'

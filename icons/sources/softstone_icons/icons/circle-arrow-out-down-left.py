@@ -1,5 +1,5 @@
 """A round body with an arrow that leaves it, `circle-arrow-out-up-right` turned."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-arrow-out-down-left'
 CATEGORY = 'status'

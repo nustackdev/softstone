@@ -1,5 +1,5 @@
 """The rows of table with a narrow column on the right, where the values are."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'table-properties'
 CATEGORY = 'layout'

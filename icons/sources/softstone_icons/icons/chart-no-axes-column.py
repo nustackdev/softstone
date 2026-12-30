@@ -1,5 +1,5 @@
 """Three bars on one ground, the middle one is the tallest."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-no-axes-column'
 CATEGORY = 'media'

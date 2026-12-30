@@ -1,5 +1,5 @@
 """The closed book with an arrow and a second head above it. Outlined, the cover opens for them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-up-2'
 CATEGORY = 'writing'

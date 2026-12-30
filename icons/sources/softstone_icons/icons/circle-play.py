@@ -1,5 +1,5 @@
 """The play triangle in a round body, a little to the right of the middle, where it looks centred."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-play'
 CATEGORY = 'status'

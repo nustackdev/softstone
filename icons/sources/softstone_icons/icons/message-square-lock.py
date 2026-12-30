@@ -1,5 +1,5 @@
 """The bubble of `message-square` with the lock of folder-lock over its lower right corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'message-square-lock'
 CATEGORY = 'people'

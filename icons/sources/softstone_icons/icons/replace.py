@@ -1,5 +1,5 @@
 """An arrow from an empty frame down to a solid one."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'replace'
 CATEGORY = 'writing'

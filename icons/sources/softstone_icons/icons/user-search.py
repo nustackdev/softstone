@@ -1,5 +1,5 @@
 """The person of `user-plus`, one shoulder comes down round the lens of `file-search`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'user-search'
 CATEGORY = 'people'

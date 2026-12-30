@@ -1,5 +1,5 @@
 """Two play marks, one after the other."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'fast-forward'
 CATEGORY = 'media'

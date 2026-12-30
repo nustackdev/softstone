@@ -1,5 +1,5 @@
 """The heart with the line of a pulse. When filled it stops before both edges, so the heart stays whole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'heart-pulse'
 CATEGORY = 'life'

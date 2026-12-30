@@ -1,5 +1,5 @@
 """A tall block between two lower wings, two windows and an open door."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'building-2'
 CATEGORY = 'things'

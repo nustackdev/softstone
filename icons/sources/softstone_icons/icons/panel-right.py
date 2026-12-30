@@ -1,5 +1,5 @@
 """A plain sheet with a narrow column on the right. The bend is small enough to leave that column a foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'panel-right'
 CATEGORY = 'layout'

@@ -1,6 +1,6 @@
 """A steep tent, its poles cross at the top."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'tent'
 CATEGORY = 'things'

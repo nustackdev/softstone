@@ -1,5 +1,5 @@
 """A broad arrow up. One body, its tip as soft as our triangles."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'arrow-big-up'
 CATEGORY = 'arrows'

@@ -1,5 +1,5 @@
 """A full round head. The ears stand on it, blunt and a little narrower than the cheeks. Two eyes and a nose."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cat'
 CATEGORY = 'life'

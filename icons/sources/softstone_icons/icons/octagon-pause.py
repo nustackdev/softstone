@@ -1,5 +1,5 @@
 """The two bars of circle-pause in a stop sign."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'octagon-pause'
 CATEGORY = 'status'

@@ -1,6 +1,6 @@
 """A head with two feelers, a round back and three legs on each side. Filled, the line of the
 back is a slot that ends inside."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bug'
 CATEGORY = 'code'

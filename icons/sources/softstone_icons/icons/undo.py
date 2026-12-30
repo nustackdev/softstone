@@ -1,5 +1,5 @@
 """One swing over the top that ends in a head at the lower left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'undo'
 CATEGORY = 'arrows'

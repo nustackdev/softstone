@@ -1,5 +1,5 @@
 """The axes of the other charts and two broad bars that lie, their edges on whole pixels."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-bar-big'
 CATEGORY = 'media'

@@ -1,5 +1,5 @@
 """A check over a level line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'check-line'
 CATEGORY = 'signs'

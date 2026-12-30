@@ -1,5 +1,5 @@
 """Three lines."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'menu'
 CATEGORY = 'signs'

@@ -1,6 +1,6 @@
 """Off: webhook struck through. The hook at the lower left and one arm lean on the slash. Behind it, with white between,
 the two other hooks go on. The arm that would run along the slash goes, and so does the node under it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'webhook-off'
 CATEGORY = 'code'

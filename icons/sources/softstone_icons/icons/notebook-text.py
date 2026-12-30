@@ -1,5 +1,5 @@
 """The cover and rings of `notebook`, with two lines of text."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'notebook-text'
 CATEGORY = 'writing'

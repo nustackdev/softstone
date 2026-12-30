@@ -1,5 +1,5 @@
 """The board of monitor with an x."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'monitor-x'
 CATEGORY = 'media'

@@ -1,5 +1,5 @@
 """A low socket, narrower below, with the bar of its contacts."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hdmi-port'
 CATEGORY = 'code'

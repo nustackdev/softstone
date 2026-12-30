@@ -1,5 +1,5 @@
 """The body and the long hand of `clock`, the short hand at five."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clock-5'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """The board of clipboard with two rows, a dot and a line each."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clipboard-list'
 CATEGORY = 'files'

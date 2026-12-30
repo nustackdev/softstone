@@ -1,6 +1,6 @@
 """The axes of the other charts and one node that reaches three others. They are
 dots, a hole in them would close."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-network'
 CATEGORY = 'media'

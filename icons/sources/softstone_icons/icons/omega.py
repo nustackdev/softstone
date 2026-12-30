@@ -1,5 +1,5 @@
 """One line: two feet and a round that opens between them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'omega'
 CATEGORY = 'writing'

@@ -1,5 +1,5 @@
 """The monitor with an open corner for the light of message-square-dot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'monitor-dot'
 CATEGORY = 'media'

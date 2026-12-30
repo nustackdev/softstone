@@ -1,5 +1,5 @@
 """The globe with the lock of message-square-lock over its lower right corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'globe-lock'
 CATEGORY = 'things'

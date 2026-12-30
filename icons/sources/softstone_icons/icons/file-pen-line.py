@@ -1,5 +1,5 @@
 """The page and pen of file-pen, and a line of text above it. As in lucide it has no fold."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-pen-line'
 CATEGORY = 'files'

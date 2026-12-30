@@ -1,5 +1,5 @@
 """The lens of search with a check in it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'search-check'
 CATEGORY = 'layout'

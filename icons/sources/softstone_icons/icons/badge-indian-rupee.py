@@ -1,5 +1,5 @@
 """The sign of the indian rupee, in the seal of badge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'badge-indian-rupee'
 CATEGORY = 'status'

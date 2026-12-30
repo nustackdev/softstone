@@ -1,5 +1,5 @@
 """A head with equal sides, and shoulders that fall in one arch."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'user-round'
 CATEGORY = 'people'

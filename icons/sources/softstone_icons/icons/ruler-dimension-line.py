@@ -1,5 +1,5 @@
 """A ruler lying flat, and above it the line that says how long it is."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ruler-dimension-line'
 CATEGORY = 'layout'

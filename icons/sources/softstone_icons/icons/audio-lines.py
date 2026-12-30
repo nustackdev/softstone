@@ -1,5 +1,5 @@
 """Five lines, short at both ends. Each fills a column of pixels at 16, so the row stands half a pixel to the left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'audio-lines'
 CATEGORY = 'media'

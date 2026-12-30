@@ -1,5 +1,5 @@
 """The corners of scan around a small eye. Its pupil is a dot: a ring has no room."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scan-eye'
 CATEGORY = 'layout'

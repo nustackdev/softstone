@@ -1,6 +1,6 @@
 """A tower with three merlons. All six pieces stand on
 one foot, which white parts from the piece when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chess-rook'
 CATEGORY = 'life'

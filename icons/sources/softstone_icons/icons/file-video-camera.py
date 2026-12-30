@@ -1,5 +1,5 @@
 """A page, and the camera of video over its lower left corner. The lens is solid: it is too small for a white."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-video-camera'
 CATEGORY = 'files'

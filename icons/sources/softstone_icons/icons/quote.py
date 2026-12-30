@@ -1,5 +1,5 @@
-"""The closing quotes of nupen: a block that runs on into a short tail."""
-from nuglyph.parts import *
+"""The closing quotes of softstone display: a block that runs on into a short tail."""
+from softstone_icons.parts import *
 
 LUCIDE = 'quote'
 CATEGORY = 'writing'

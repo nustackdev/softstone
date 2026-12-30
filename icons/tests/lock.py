@@ -9,9 +9,9 @@ import re
 import sys
 from pathlib import Path
 
-from nuglyph.build import paths
-from nuglyph.check import faults
-from nuglyph.library import ICONS, STATES, load
+from softstone_icons.build import paths
+from softstone_icons.check import faults
+from softstone_icons.library import ICONS, STATES, load
 
 LOCKED = Path(__file__).with_name('locked')
 ROUNDING = .015  # two computers may round the last digit differently

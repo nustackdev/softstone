@@ -1,5 +1,5 @@
 """A window with two buttons at the left end of its bar."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'app-window'
 CATEGORY = 'layout'

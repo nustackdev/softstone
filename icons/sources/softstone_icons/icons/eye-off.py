@@ -1,5 +1,5 @@
 """As in lucide the white runs along one side of the slash only: one cut, and half an iris leans on it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'eye-off'
 CATEGORY = 'layout'

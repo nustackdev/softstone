@@ -1,5 +1,5 @@
 """Two level lines and two that lean a little."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hash'
 CATEGORY = 'signs'

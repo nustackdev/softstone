@@ -1,5 +1,5 @@
 """A wall from the side, the water high on one side and low on the other."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'dam'
 CATEGORY = 'things'

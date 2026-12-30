@@ -1,5 +1,5 @@
 """The ring of squircle in eight dashes, all 5.5 long on their middle. Every end is square to its dash."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'squircle-dashed'
 CATEGORY = 'status'

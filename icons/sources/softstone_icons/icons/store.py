@@ -1,5 +1,5 @@
 """An awning with three scallops over a house with a door."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'store'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """Two tiles, each with a long and a short line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'layout-list'
 CATEGORY = 'layout'

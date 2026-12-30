@@ -1,5 +1,5 @@
 """A square in a plain sheet. When filled it stays a ring: solid white is `square-stop`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-square'
 CATEGORY = 'status'

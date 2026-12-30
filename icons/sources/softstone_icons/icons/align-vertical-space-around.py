@@ -1,5 +1,5 @@
 """One bar with equal room to the guides above and below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'align-vertical-space-around'
 CATEGORY = 'layout'

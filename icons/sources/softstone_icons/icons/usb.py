@@ -1,6 +1,6 @@
 """The trident on the diagonal: a round foot, an arrow head, and two arms that end in a dot and a square. The ends are
 solid in both states, a ring of that size has no middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'usb'
 CATEGORY = 'code'

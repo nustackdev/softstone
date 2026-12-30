@@ -1,5 +1,5 @@
 """A page, and the clock of calendar-clock over its lower left corner. No fold: filled, the page would fall apart."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-clock'
 CATEGORY = 'files'

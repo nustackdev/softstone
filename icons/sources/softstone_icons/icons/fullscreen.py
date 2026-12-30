@@ -1,5 +1,5 @@
 """The corners of a frame around a small screen."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'fullscreen'
 CATEGORY = 'layout'

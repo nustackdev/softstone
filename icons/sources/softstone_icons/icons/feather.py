@@ -1,5 +1,5 @@
 """A quill: a full vane, a shaft that runs out of it, one barb. Filled, one cut at the barb."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'feather'
 CATEGORY = 'writing'

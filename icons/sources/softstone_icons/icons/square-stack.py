@@ -1,5 +1,5 @@
 """A sheet and the edges of two behind it, as in `copy`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-stack'
 CATEGORY = 'status'

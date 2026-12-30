@@ -1,5 +1,5 @@
 """subscript with the 2 above: the same x and the same 2."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'superscript'
 CATEGORY = 'writing'

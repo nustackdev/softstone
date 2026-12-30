@@ -1,5 +1,5 @@
 """A deep pot with a wide rim, its lid lifted at a slant."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cooking-pot'
 CATEGORY = 'life'

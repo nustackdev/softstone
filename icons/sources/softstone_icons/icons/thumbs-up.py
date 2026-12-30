@@ -1,5 +1,5 @@
 """A fist with a raised thumb, and its cuff. The white is drawn by hand, so it runs from the cuff into the thumb."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'thumbs-up'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """The two axes of a chart, and a third one that goes back, dashed."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'axis-3d'
 CATEGORY = 'layout'

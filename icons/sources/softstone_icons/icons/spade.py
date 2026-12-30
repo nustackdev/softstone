@@ -1,5 +1,5 @@
 """The suit of a playing card: a heart upside down on a flared foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'spade'
 CATEGORY = 'things'

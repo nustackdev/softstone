@@ -1,5 +1,5 @@
 """The arrow, turned left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'arrow-left'
 CATEGORY = 'arrows'

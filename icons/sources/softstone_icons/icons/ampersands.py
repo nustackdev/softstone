@@ -1,5 +1,5 @@
 """The sign of `ampersand` twice, narrow. Filled they are 2.3: thicker, the loops have no white left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ampersands'
 CATEGORY = 'writing'

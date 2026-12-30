@@ -1,5 +1,5 @@
 """A speaker and two waves."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'volume-2'
 CATEGORY = 'media'

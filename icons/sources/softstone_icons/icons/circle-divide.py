@@ -1,5 +1,5 @@
 """The sign of division in a round body: a line between two dots."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-divide'
 CATEGORY = 'status'

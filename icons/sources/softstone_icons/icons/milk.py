@@ -1,7 +1,7 @@
 """A bottle with a wide neck under its cap, and a wave where the milk ends. Filled, the milk is solid and the bottle
 above it stays open."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'milk'
 CATEGORY = 'life'

@@ -1,5 +1,5 @@
 """A prompt and a cursor in a plain sheet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-terminal'
 CATEGORY = 'status'

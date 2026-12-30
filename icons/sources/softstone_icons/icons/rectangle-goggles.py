@@ -1,5 +1,5 @@
 """A flat board with a notch for the nose."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rectangle-goggles'
 CATEGORY = 'status'

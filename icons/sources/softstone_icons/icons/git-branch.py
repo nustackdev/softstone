@@ -1,5 +1,5 @@
 """Two nodes and a bend that leaves the stem well above the lower one."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-branch'
 CATEGORY = 'code'

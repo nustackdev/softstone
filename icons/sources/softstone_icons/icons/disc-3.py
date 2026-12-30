@@ -1,5 +1,5 @@
 """A true round record with light on two sides."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'disc-3'
 CATEGORY = 'media'

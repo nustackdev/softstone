@@ -1,5 +1,5 @@
 """A slice with its crust at the upper left and three round toppings."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pizza'
 CATEGORY = 'life'

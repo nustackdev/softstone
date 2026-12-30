@@ -1,5 +1,5 @@
 """A letter with the question mark of `file-question-mark` in the clear corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mail-question-mark'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """Two equal bars over the whole width."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'stretch-horizontal'
 CATEGORY = 'layout'

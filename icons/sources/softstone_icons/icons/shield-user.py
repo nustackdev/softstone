@@ -1,7 +1,7 @@
 """A head on shoulders that run into the shield, as in lucide: it is too narrow for a bust that stands free.
 When filled the bust is one white form and the edge stays whole."""
-from nuglyph.parts import *
-from nuglyph.pen import both, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import both, outline
 
 LUCIDE = 'shield-user'
 CATEGORY = 'status'

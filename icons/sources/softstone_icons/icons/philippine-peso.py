@@ -1,5 +1,5 @@
 """A P with two bars that run through its bowl and out on both sides."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'philippine-peso'
 CATEGORY = 'life'

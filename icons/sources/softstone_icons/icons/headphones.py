@@ -1,5 +1,5 @@
 """A band in one round sweep, and two cups that fill."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'headphones'
 CATEGORY = 'media'

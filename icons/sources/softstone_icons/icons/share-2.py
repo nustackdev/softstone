@@ -1,5 +1,5 @@
 """One node that reaches two others. The lines are steep enough to enter each node at its corner, without a dent."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'share-2'
 CATEGORY = 'code'

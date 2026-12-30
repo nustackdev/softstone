@@ -1,5 +1,5 @@
 """A plain sheet in two halves."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'columns-2'
 CATEGORY = 'layout'

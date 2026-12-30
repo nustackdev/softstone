@@ -1,5 +1,5 @@
 """Three rows, and the way back round of rotate-ccw beside the two short ones."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-restart'
 CATEGORY = 'signs'

@@ -1,5 +1,5 @@
 """The minus stands at the height of the rim; only the right foot makes room for it, the clapper stays whole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bell-minus'
 CATEGORY = 'people'

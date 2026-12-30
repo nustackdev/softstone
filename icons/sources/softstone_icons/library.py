@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from functools import cache
 from pathlib import Path
 
-from nuglyph.icon import Icon
+from softstone_icons.icon import Icon
 
 ROOT = Path(__file__).resolve().parents[2]
 ICONS = Path(__file__).with_name('icons')

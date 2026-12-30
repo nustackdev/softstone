@@ -1,5 +1,5 @@
 """The plug of unplug on the diagonal, and a bolt where the socket would be."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'plug-zap'
 CATEGORY = 'code'

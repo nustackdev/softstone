@@ -1,5 +1,5 @@
 """A pennant that points to the right, on its pole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'flag-triangle-right'
 CATEGORY = 'things'

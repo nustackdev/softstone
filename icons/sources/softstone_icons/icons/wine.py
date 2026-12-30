@@ -1,6 +1,6 @@
 """A glass with its level, a stem and a foot. When filled the wine is solid and the glass above it stays open."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'wine'
 CATEGORY = 'life'

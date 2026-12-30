@@ -1,5 +1,5 @@
 """A low board: four keys above, the long one between two below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'keyboard'
 CATEGORY = 'code'

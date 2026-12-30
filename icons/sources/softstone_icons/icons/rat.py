@@ -1,5 +1,5 @@
 """A head that narrows to its nose, between two large round ears. The ears are open when outlined."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rat'
 CATEGORY = 'life'

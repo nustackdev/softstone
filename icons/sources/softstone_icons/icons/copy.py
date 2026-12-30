@@ -1,5 +1,5 @@
 """One bend and the same bend turned: a sheet and the edge of the one behind it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'copy'
 CATEGORY = 'files'

@@ -1,5 +1,5 @@
 """Four leaves shaped like hearts, and a stem to the lower left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clover'
 CATEGORY = 'things'

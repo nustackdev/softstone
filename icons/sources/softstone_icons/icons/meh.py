@@ -1,5 +1,5 @@
 """The face of `smile` with a straight mouth."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'meh'
 CATEGORY = 'people'

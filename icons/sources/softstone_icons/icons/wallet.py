@@ -1,6 +1,6 @@
 """A purse with a slip behind it and a pocket at the right that runs out through the edge.
 The two right corners are smaller than FIRM: the pocket and the slip need a straight edge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'wallet'
 CATEGORY = 'life'

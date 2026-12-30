@@ -1,5 +1,5 @@
-from nuglyph.parts import *
-from nuglyph.pen import stroke, true_circle
+from softstone_icons.parts import *
+from softstone_icons.pen import stroke, true_circle
 
 LUCIDE = 'truck'
 CATEGORY = 'things'

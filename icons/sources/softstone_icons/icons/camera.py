@@ -1,5 +1,5 @@
 """A body with a hump and a round lens."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'camera'
 CATEGORY = 'media'

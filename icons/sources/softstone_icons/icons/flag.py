@@ -1,5 +1,5 @@
 """A sheet that waves from its pole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'flag'
 CATEGORY = 'things'

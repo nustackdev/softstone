@@ -1,5 +1,5 @@
 """Two bends for each lid and a round iris."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'eye'
 CATEGORY = 'layout'

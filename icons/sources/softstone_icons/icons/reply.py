@@ -1,5 +1,5 @@
 """An arrow to the left, low and wide. Its long line falls in one sweep to a short foot, `corner-up-left` is tall."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'reply'
 CATEGORY = 'people'

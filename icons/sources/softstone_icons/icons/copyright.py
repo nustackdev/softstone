@@ -1,5 +1,5 @@
 """A c in a round body."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'copyright'
 CATEGORY = 'status'

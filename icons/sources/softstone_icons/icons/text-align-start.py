@@ -1,5 +1,5 @@
 """Three rows of text that share their left edge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'text-align-start'
 CATEGORY = 'writing'

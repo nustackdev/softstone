@@ -1,5 +1,5 @@
 """The bell with a bent line on each side of its dome."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bell-ring'
 CATEGORY = 'people'

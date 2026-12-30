@@ -1,5 +1,5 @@
 """The key of key-round with a square bow that stands on its corner, as in lucide, and a slot for the hole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'key-square'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """The bug with a play sign over its lower right side. The line of its back goes, it would run along the sign."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bug-play'
 CATEGORY = 'code'

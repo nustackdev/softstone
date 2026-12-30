@@ -1,7 +1,7 @@
 """The can of database, and a bolt in its lower right corner, solid in both states. It is slimmer than zap and leans, or
 it would be a star at 16."""
-from nuglyph.parts import *
-from nuglyph.pen import Arc
+from softstone_icons.parts import *
+from softstone_icons.pen import Arc
 
 LUCIDE = 'database-zap'
 CATEGORY = 'code'

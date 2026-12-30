@@ -1,5 +1,5 @@
 """The open lock with the round keyhole of lock-keyhole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'lock-keyhole-open'
 CATEGORY = 'things'

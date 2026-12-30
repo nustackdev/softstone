@@ -1,5 +1,5 @@
 """A plate with a screw in each corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'inspection-panel'
 CATEGORY = 'layout'

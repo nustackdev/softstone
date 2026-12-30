@@ -1,5 +1,5 @@
 """A head with two eyes and ears, and a bent antenna."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bot'
 CATEGORY = 'code'

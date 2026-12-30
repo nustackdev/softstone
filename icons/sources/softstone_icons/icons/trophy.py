@@ -1,5 +1,5 @@
 """A cup with two handles on a stem and a foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'trophy'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """A cell and its pole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'battery'
 CATEGORY = 'media'

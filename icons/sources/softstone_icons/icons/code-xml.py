@@ -1,5 +1,5 @@
 """The chevrons of code, with a slash between them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'code-xml'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """The frame of `square-dashed`, open at the lower right for the cursor of `square-mouse-pointer`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-dashed-mouse-pointer'
 CATEGORY = 'status'

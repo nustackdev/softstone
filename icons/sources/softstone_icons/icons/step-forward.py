@@ -1,5 +1,5 @@
 """The line it starts from and a play mark."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'step-forward'
 CATEGORY = 'media'

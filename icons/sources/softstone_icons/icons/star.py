@@ -1,5 +1,5 @@
 """Five times the same tip."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'star'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """The lens of search with an x in it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'search-x'
 CATEGORY = 'layout'

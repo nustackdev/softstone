@@ -1,5 +1,5 @@
 """A phone and the two waves of volume-2."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'smartphone-nfc'
 CATEGORY = 'media'

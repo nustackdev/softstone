@@ -1,5 +1,5 @@
 """The closed book with a slanted key over its upper right corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-key'
 CATEGORY = 'writing'

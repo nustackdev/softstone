@@ -1,5 +1,5 @@
 """A card with a round bite in each side and a line to tear along."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ticket'
 CATEGORY = 'life'

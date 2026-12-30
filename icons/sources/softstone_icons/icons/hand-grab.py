@@ -1,6 +1,6 @@
 """Four round knuckles of uneven height, a round thumb and a bowl of a palm. When filled the cuts between the fingers
 are short and lie on whole pixels at 16."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hand-grab'
 CATEGORY = 'layout'

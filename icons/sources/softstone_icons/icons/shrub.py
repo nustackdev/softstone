@@ -1,5 +1,5 @@
 """A small round crown on a broad one, with its branches inside."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shrub'
 CATEGORY = 'things'

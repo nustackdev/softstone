@@ -1,5 +1,5 @@
 """A round body, two halves of its true round orbit, and a small body in each gap."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'orbit'
 CATEGORY = 'things'

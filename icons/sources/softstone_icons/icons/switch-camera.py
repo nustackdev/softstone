@@ -1,5 +1,5 @@
 """The camera, and where its lens is two arrows that change places. Upright: level ones have no room for a head."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'switch-camera'
 CATEGORY = 'media'

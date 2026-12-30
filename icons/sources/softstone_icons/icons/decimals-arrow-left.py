@@ -1,5 +1,5 @@
-"""A point, the 0 of nupen and an arrow to the left: one place less."""
-from nuglyph.parts import *
+"""A point, the 0 of softstone display and an arrow to the left: one place less."""
+from softstone_icons.parts import *
 
 LUCIDE = 'decimals-arrow-left'
 CATEGORY = 'signs'

@@ -1,6 +1,6 @@
 """A pointed mitre with a slant cut and a knob. All six pieces stand on
 one foot, which white parts from the piece when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chess-bishop'
 CATEGORY = 'life'

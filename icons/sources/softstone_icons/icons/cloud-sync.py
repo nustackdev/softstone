@@ -1,6 +1,6 @@
 """The cloud of cloud-rain and in front of it the two arrows of refresh-cw, small and
 the other way round, as in lucide."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud-sync'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """A page, and a pen over its lower left corner. No band: that is the pencil."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-pen'
 CATEGORY = 'files'

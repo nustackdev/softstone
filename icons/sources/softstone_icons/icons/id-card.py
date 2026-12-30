@@ -1,5 +1,5 @@
 """A flat card with a small person and two lines. The bust is solid, an open one would close at 16."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'id-card'
 CATEGORY = 'people'

@@ -1,6 +1,6 @@
 """A round cookie with a bite at the upper right and chips here and there."""
-from nuglyph.parts import *
-from nuglyph.pen import cut, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import cut, outline
 
 LUCIDE = 'cookie'
 CATEGORY = 'life'

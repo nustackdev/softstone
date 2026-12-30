@@ -1,5 +1,5 @@
 """A fork with three tines and a knife."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'utensils'
 CATEGORY = 'life'

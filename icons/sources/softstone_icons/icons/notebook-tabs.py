@@ -1,5 +1,5 @@
 """The cover and rings of `notebook`. Its band is cut into three tabs."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'notebook-tabs'
 CATEGORY = 'writing'

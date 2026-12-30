@@ -1,6 +1,6 @@
 """A folder, and a branch over its lower left corner: a stem and two nodes, solid in both states.
 It stays apart from `folder-git`, which has the commit inside."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-git-2'
 CATEGORY = 'files'

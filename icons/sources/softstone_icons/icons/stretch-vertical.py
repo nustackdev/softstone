@@ -1,5 +1,5 @@
 """stretch-horizontal, turned: two equal bars over the whole height."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'stretch-vertical'
 CATEGORY = 'layout'

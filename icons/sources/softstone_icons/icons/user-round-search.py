@@ -1,5 +1,5 @@
 """The round person of `user-round-cog`, the arch comes down round the lens of `user-search`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'user-round-search'
 CATEGORY = 'people'

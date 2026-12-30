@@ -1,5 +1,5 @@
 """Two loops whose lines cross in the middle. A loop eases from a small arc into a wider one, then runs straight."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'infinity'
 CATEGORY = 'signs'

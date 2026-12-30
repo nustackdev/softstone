@@ -1,5 +1,5 @@
 """A mast with a round head on a foot, and two waves on each side of the head."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'radio-tower'
 CATEGORY = 'code'

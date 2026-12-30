@@ -1,5 +1,5 @@
 """A folded crane: neck, wing and tail stand up from its body."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'origami'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """The swing of redo over a dot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'redo-dot'
 CATEGORY = 'arrows'

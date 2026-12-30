@@ -1,5 +1,5 @@
 """The open folder with a dot on its front leaf."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-open-dot'
 CATEGORY = 'files'

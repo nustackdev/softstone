@@ -1,5 +1,5 @@
 """The two bars of `circle-pause` in a plain sheet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-pause'
 CATEGORY = 'status'

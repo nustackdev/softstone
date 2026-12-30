@@ -1,5 +1,5 @@
 """A person who speaks, in two waves that open below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'podcast'
 CATEGORY = 'media'

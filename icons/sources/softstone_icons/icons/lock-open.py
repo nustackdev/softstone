@@ -1,5 +1,5 @@
 """The body of lock. The shackle still stands on one foot, its other end hangs free."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'lock-open'
 CATEGORY = 'code'

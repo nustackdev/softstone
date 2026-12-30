@@ -1,5 +1,5 @@
 """A page with two braces."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-braces'
 CATEGORY = 'files'

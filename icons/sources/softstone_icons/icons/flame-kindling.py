@@ -1,5 +1,5 @@
 """The flame of flame, smaller, over two crossed logs."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'flame-kindling'
 CATEGORY = 'things'

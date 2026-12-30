@@ -1,5 +1,5 @@
 """An arrow that leaves an upright line and runs right."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'arrow-right-from-line'
 CATEGORY = 'arrows'

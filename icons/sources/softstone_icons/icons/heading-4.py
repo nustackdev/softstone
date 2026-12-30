@@ -1,5 +1,5 @@
-"""The H and the 4 of nupen on one foot. The 4 is open above: closed, its white is lost at 16."""
-from nuglyph.parts import *
+"""The H and the 4 of softstone display on one foot. The 4 is open above: closed, its white is lost at 16."""
+from softstone_icons.parts import *
 
 LUCIDE = 'heading-4'
 CATEGORY = 'writing'

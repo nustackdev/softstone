@@ -1,5 +1,5 @@
 """An arrow to the right, low and wide, the mirror of `reply`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'forward'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """Two ways that become one and go up."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'merge'
 CATEGORY = 'arrows'

@@ -1,5 +1,5 @@
 """A cup with a handle and steam."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'coffee'
 CATEGORY = 'life'

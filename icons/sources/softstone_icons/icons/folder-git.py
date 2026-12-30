@@ -1,6 +1,6 @@
 """A folder with a commit as its mark: one node on a long line. Filled, the node is
 solid: a ring on a line is an eye."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-git'
 CATEGORY = 'files'

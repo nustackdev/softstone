@@ -1,5 +1,7 @@
-"""An arrow up, beside it the A of nupen over its Z, narrow. Filled they are 2.4: thicker, the A has no white left."""
-from nuglyph.parts import *
+"""An arrow up, beside it the A of softstone display over its Z, narrow.
+
+Filled they are 2.4: thicker, the A has no white left."""
+from softstone_icons.parts import *
 
 LUCIDE = 'arrow-up-a-z'
 CATEGORY = 'arrows'

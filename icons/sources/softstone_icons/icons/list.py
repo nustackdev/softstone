@@ -1,6 +1,6 @@
 """Three rows, each a dot and a line. Both grow when filled."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'list'
 CATEGORY = 'signs'

@@ -1,5 +1,5 @@
 """A head from the side with nose and chin, and two waves from its mouth."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'speech'
 CATEGORY = 'people'

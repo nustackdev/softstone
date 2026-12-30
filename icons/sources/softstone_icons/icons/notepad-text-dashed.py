@@ -1,5 +1,5 @@
 """The sheet of `notepad-text` in dashes. The edge with the rings is whole: they hold on to it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'notepad-text-dashed'
 CATEGORY = 'writing'

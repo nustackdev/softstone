@@ -5,10 +5,10 @@ import json
 import sys
 from pathlib import Path
 
-from nuglyph.icon import Icon, body, hole, line
-from nuglyph.library import ROOT
-from nuglyph.parts import badge, bell, eye, person, slash
-from nuglyph.pen import BIG, FIRM, box, outline, path_data, round_form, turn
+from softstone_icons.icon import Icon, body, hole, line
+from softstone_icons.library import ROOT
+from softstone_icons.parts import badge, bell, eye, person, slash
+from softstone_icons.pen import BIG, FIRM, box, outline, path_data, round_form, turn
 
 sys.path.insert(0, str(ROOT / 'proofs'))
 from render import INK, Studio, ours  # noqa: E402

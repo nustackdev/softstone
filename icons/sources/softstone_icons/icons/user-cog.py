@@ -1,5 +1,5 @@
 """The person of `user-plus`, one shoulder comes down round the gear of `file-cog`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'user-cog'
 CATEGORY = 'people'

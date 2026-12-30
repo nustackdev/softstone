@@ -1,5 +1,5 @@
 """Four loops round a small square, one line for each loop."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'command'
 CATEGORY = 'code'

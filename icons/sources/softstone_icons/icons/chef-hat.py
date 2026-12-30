@@ -1,6 +1,6 @@
 """Three full puffs over a straight band."""
-from nuglyph.parts import *
-from nuglyph.pen import add, cut, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import add, cut, outline
 
 LUCIDE = 'chef-hat'
 CATEGORY = 'life'

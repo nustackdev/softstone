@@ -1,5 +1,5 @@
 """A keyboard of an instrument: a slider and a button above, three black keys below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'keyboard-music'
 CATEGORY = 'media'

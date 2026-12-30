@@ -1,5 +1,5 @@
 """Lying down: a bow, a straight shaft, two teeth."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'key'
 CATEGORY = 'code'

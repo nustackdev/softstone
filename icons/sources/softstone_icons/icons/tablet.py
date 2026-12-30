@@ -1,5 +1,5 @@
 """The body of smartphone, wider, with its line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tablet'
 CATEGORY = 'media'

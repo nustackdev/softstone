@@ -1,5 +1,5 @@
 """Two bends meet in the point of each brace."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'braces'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """A screen with a triangle that comes up from below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'airplay'
 CATEGORY = 'media'

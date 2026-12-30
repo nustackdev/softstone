@@ -1,5 +1,5 @@
 """One high tile, and two square ones beside it. 3 apart, so every edge is a whole pixel at 16."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'layout-panel-left'
 CATEGORY = 'layout'

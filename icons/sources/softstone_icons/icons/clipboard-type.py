@@ -1,5 +1,5 @@
 """The board of clipboard with the T of `type` under the clip."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clipboard-type'
 CATEGORY = 'files'

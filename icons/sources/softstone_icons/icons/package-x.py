@@ -1,5 +1,5 @@
 """The box of package, with an x in the lower right corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'package-x'
 CATEGORY = 'code'

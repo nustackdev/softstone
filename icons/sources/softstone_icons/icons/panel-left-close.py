@@ -1,5 +1,5 @@
 """The sheet of panel-left, and a chevron that points to the column."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'panel-left-close'
 CATEGORY = 'layout'

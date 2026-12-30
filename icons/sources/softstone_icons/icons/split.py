@@ -1,5 +1,5 @@
 """One way that parts in two."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'split'
 CATEGORY = 'arrows'

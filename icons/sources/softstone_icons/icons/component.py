@@ -1,5 +1,5 @@
 """Four tiles on their corners, the outer ones softer."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'component'
 CATEGORY = 'code'

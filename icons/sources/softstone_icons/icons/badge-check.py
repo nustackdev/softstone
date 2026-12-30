@@ -1,5 +1,5 @@
 """A check in a seal with eight equal lobes, as in badge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'badge-check'
 CATEGORY = 'status'

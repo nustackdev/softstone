@@ -1,11 +1,11 @@
-"""The A of nupen, and a check that starts at its foot."""
-from nuglyph.parts import *
+"""The A of softstone display, and a check that starts at its foot."""
+from softstone_icons.parts import *
 
 LUCIDE = 'spell-check'
 CATEGORY = 'writing'
 TAGS = 'spelling, proofread, grammar, correct'
 STATUS = 'approved'
-ALLOWED = {'thick': 'the narrow flat crown of the A, as in nupen'}
+ALLOWED = {'thick': 'the narrow flat crown of the A, as in softstone display'}
 
 
 def draw():

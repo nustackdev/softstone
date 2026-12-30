@@ -1,6 +1,6 @@
 """The two screens of picture-in-picture-2, and an arrow from the upper left corner to the small one. Outlined,
 the large screen is open there. Filled, it stays whole and the arrow is white in it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'picture-in-picture'
 CATEGORY = 'layout'

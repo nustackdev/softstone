@@ -1,5 +1,5 @@
 """A tile that lies on two others."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bring-to-front'
 CATEGORY = 'layout'

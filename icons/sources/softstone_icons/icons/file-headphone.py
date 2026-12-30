@@ -1,5 +1,5 @@
 """A large headphone in front of the lower left corner of a page, as in lucide. The cups are solid."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-headphone'
 CATEGORY = 'files'

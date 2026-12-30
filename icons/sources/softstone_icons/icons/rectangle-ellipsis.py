@@ -1,5 +1,5 @@
 """The three dots of `circle-ellipsis` in a flat board."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rectangle-ellipsis'
 CATEGORY = 'status'

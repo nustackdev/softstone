@@ -1,6 +1,6 @@
 """A tall body with a short line below.
 The upper corners are smaller than FIRM: four alike make it a bar of soap."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'smartphone'
 CATEGORY = 'media'

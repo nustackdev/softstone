@@ -1,5 +1,5 @@
 """The board of monitor with the cloud of cloud, about half as large."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'monitor-cloud'
 CATEGORY = 'media'

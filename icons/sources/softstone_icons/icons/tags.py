@@ -1,5 +1,5 @@
 """The sheet of tag, smaller, and the edge of one behind it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tags'
 CATEGORY = 'things'

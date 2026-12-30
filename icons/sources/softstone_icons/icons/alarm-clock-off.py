@@ -1,6 +1,6 @@
 """The clock of `alarm-clock` with the slash. The bell and the foot that lie on the slash go, the hand comes out from
 under it, as in `timer-off`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'alarm-clock-off'
 CATEGORY = 'people'

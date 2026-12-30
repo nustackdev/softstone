@@ -1,5 +1,5 @@
 """The button of `timer` over an arrow that turns back round one hand."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'timer-reset'
 CATEGORY = 'people'

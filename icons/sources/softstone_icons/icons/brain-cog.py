@@ -1,5 +1,5 @@
 """The outline of brain and a small gear in its middle. It is a ring with teeth, so the hub is dark when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'brain-cog'
 CATEGORY = 'code'

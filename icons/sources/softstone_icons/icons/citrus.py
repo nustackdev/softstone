@@ -1,5 +1,5 @@
 """Half a slice of a true round fruit with its peel and three wedges, laid at a slant."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'citrus'
 CATEGORY = 'life'

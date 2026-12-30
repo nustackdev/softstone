@@ -1,5 +1,5 @@
 """An ice on its stick, round above, with two grooves."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'popsicle'
 CATEGORY = 'life'

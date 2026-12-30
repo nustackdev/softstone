@@ -1,5 +1,5 @@
 """The two bars of `pause` in a round body."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-pause'
 CATEGORY = 'status'

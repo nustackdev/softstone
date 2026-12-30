@@ -1,5 +1,5 @@
 """Three rows that make room for a play sign. A sign, so the rows are as heavy as those of the other lists."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-video'
 CATEGORY = 'signs'

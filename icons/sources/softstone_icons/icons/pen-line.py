@@ -1,5 +1,5 @@
 """The pen, and the line it writes."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pen-line'
 CATEGORY = 'writing'

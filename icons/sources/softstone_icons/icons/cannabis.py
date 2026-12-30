@@ -1,5 +1,5 @@
 """The leaf with seven fingers on a short stalk. The fingers are too narrow for white."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cannabis'
 CATEGORY = 'things'

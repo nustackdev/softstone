@@ -1,5 +1,5 @@
 """The bubble of `message-square` with the two marks of `quote`, small and solid in both states."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'message-square-quote'
 CATEGORY = 'people'

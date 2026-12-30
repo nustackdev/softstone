@@ -1,6 +1,6 @@
 """Off: `egg` under the slash."""
-from nuglyph.parts import *
-from nuglyph.pen import Arc
+from softstone_icons.parts import *
+from softstone_icons.pen import Arc
 
 LUCIDE = 'egg-off'
 CATEGORY = 'life'

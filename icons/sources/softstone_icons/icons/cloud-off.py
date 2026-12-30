@@ -1,6 +1,6 @@
 """Off: the cloud, a little smaller, so the slash stands out at both ends. As in lucide
 the lower half leans on the slash."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud-off'
 CATEGORY = 'code'

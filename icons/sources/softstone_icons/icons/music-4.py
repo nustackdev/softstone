@@ -1,5 +1,5 @@
 """The notes of music with a second beam."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'music-4'
 CATEGORY = 'media'

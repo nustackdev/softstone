@@ -1,5 +1,5 @@
 """Two stems over slanted bars. Each stem runs out into a bar at its foot, the left one to the left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'saudi-riyal'
 CATEGORY = 'life'

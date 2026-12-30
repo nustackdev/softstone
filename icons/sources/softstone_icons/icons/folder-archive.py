@@ -1,5 +1,5 @@
 """A folder with the box of `file-archive` on it: a lid that stands out and a low body."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-archive'
 CATEGORY = 'files'

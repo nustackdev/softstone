@@ -1,5 +1,5 @@
 """A ribbon that hangs from its two bends."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bookmark'
 CATEGORY = 'writing'

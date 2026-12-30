@@ -1,5 +1,5 @@
 """A flag that stands in the middle of a flat green, seen from the side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'goal'
 CATEGORY = 'life'

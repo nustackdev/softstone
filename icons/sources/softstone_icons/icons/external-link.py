@@ -1,5 +1,5 @@
 """A sheet whose corner is open for an arrow that leaves it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'external-link'
 CATEGORY = 'arrows'

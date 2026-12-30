@@ -1,5 +1,5 @@
 """Two level lines."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'equal'
 CATEGORY = 'signs'

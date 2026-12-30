@@ -1,5 +1,5 @@
 """An arrow that goes in at the open side of a door frame."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'log-in'
 CATEGORY = 'arrows'

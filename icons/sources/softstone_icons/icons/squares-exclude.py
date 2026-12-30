@@ -1,5 +1,5 @@
 """Two squares without the part they share: two angles around a white middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'squares-exclude'
 CATEGORY = 'status'

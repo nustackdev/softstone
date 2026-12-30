@@ -1,5 +1,5 @@
 """The folder with the line of its front leaf. Filled, the line stops before the edges: that parts it from `folder`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-closed'
 CATEGORY = 'files'

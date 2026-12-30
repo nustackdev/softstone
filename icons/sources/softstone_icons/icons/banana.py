@@ -1,5 +1,5 @@
 """A single full banana: a crescent with a short stem and a blunt tip."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'banana'
 CATEGORY = 'life'

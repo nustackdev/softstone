@@ -1,6 +1,6 @@
 """A tall square front with its sign, a wide windscreen, two lamps and hanging mirrors."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'bus-front'
 CATEGORY = 'things'

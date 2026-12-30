@@ -1,6 +1,6 @@
 """The waves of wifi, a little higher. The largest is whole, the others make room for the pen of file-pen. No dot,
 as in lucide."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'wifi-pen'
 CATEGORY = 'code'

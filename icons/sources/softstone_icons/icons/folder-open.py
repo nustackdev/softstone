@@ -1,5 +1,5 @@
 """The front leaf lies on the back one."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-open'
 CATEGORY = 'files'

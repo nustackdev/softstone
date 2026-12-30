@@ -1,5 +1,5 @@
 """A tall pill with its wheel, round by nature."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mouse'
 CATEGORY = 'layout'

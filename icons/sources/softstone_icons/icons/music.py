@@ -1,5 +1,5 @@
 """Two notes on one beam. The heads are wider than high, so they are notes and not dots."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'music'
 CATEGORY = 'media'

@@ -1,5 +1,5 @@
 """A page with two angle brackets."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-code'
 CATEGORY = 'files'

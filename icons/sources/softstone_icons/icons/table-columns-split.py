@@ -1,5 +1,5 @@
 """A table cut in two along a dashed line. Both parts are open at the far side: the table goes on there."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'table-columns-split'
 CATEGORY = 'layout'

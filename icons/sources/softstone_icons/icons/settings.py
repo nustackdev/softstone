@@ -1,5 +1,5 @@
 """Six calm teeth, six equal valleys with a short floor."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'settings'
 CATEGORY = 'layout'

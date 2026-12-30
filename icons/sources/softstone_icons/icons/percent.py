@@ -1,5 +1,5 @@
-"""The percent sign of nupen: a slant between two narrow rings."""
-from nuglyph.parts import *
+"""The percent sign of softstone display: a slant between two narrow rings."""
+from softstone_icons.parts import *
 
 LUCIDE = 'percent'
 CATEGORY = 'signs'

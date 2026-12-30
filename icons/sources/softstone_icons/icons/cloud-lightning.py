@@ -1,5 +1,5 @@
 """The cloud of cloud-rain and a bolt that comes out of it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud-lightning'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """A ring, a shaft with a stock, and one long swing that ends in two flukes."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'anchor'
 CATEGORY = 'things'

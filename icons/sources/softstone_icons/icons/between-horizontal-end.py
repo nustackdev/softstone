@@ -1,5 +1,5 @@
 """between-horizontal-start, turned: two rows, and a chevron from the right that points between them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'between-horizontal-end'
 CATEGORY = 'layout'

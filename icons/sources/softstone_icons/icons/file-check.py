@@ -1,5 +1,5 @@
 """A page with a check."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-check'
 CATEGORY = 'files'

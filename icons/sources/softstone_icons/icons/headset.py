@@ -1,5 +1,5 @@
 """The band and cups of `headphones`, higher, and a microphone that comes round from the right cup."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'headset'
 CATEGORY = 'people'

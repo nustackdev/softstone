@@ -1,5 +1,5 @@
 """A round body and one bent hand."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clock'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """The four corners of a sheet, pushed out."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'maximize'
 CATEGORY = 'layout'

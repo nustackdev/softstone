@@ -1,5 +1,5 @@
 """The cell of battery with a plus. When outlined the cell opens for it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'battery-plus'
 CATEGORY = 'media'

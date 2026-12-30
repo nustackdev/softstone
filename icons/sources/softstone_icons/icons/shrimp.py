@@ -1,5 +1,5 @@
 """A curled body with its folds, a feeler and a tail."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shrimp'
 CATEGORY = 'life'

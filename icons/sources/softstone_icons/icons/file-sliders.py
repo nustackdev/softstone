@@ -1,5 +1,5 @@
 """A page with two tracks and their handles. The slanted corner is enough: a fold would touch a handle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-sliders'
 CATEGORY = 'files'

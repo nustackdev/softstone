@@ -1,5 +1,5 @@
 """A true circle without a second one. Before the tips both arcs run on straight, so the horns do not hook."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'moon'
 CATEGORY = 'things'

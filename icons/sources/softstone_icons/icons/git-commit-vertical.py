@@ -1,5 +1,5 @@
 """The node of git-commit-horizontal, its line runs from top to bottom."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-commit-vertical'
 CATEGORY = 'code'

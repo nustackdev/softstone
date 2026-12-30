@@ -1,5 +1,5 @@
 """A plain sheet, open at the lower right for the cursor of mouse-pointer."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-mouse-pointer'
 CATEGORY = 'layout'

@@ -1,5 +1,5 @@
 """The swing of undo over a dot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'undo-dot'
 CATEGORY = 'arrows'

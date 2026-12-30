@@ -1,5 +1,5 @@
 """Four strokes of a tally and one across: a full hand."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tally-5'
 CATEGORY = 'signs'

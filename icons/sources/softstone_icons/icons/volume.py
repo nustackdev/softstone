@@ -1,5 +1,5 @@
 """The speaker of volume-1 and volume-2 without a wave, in the same place."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'volume'
 CATEGORY = 'media'

@@ -1,5 +1,5 @@
 """The house of house with a plus in the lower right corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'house-plus'
 CATEGORY = 'things'

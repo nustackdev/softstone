@@ -1,5 +1,5 @@
 """A tall box with a small and a large cone. The large one stays a ring when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'speaker'
 CATEGORY = 'media'

@@ -1,6 +1,6 @@
 """A ring and four ticks that cross it. Lucide keeps them inside, but then our ring is a tile with notches. All of it is
 2.4 when filled, or the ticks are stumps."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'crosshair'
 CATEGORY = 'status'

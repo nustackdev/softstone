@@ -1,5 +1,5 @@
 """A plain sheet in four columns. The cuts move when filled. Its corners are narrow, so every column keeps a foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'columns-4'
 CATEGORY = 'layout'

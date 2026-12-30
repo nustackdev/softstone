@@ -1,5 +1,5 @@
 """The wifi without its largest wave. Nothing moves."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'wifi-high'
 CATEGORY = 'code'

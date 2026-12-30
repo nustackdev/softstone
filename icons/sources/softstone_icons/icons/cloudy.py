@@ -1,5 +1,5 @@
 """The cloud of cloud, and a second one that looks out behind it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloudy'
 CATEGORY = 'things'

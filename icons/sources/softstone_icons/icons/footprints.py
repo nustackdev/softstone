@@ -1,5 +1,5 @@
 """Two soles, one ahead of the other. The heel is parted from the ball."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'footprints'
 CATEGORY = 'life'

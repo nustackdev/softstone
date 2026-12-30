@@ -1,5 +1,5 @@
 """Three quarters of a true circle, and the last quarter moved out."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-pie'
 CATEGORY = 'media'

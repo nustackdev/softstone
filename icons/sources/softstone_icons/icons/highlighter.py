@@ -1,5 +1,5 @@
 """A broad barrel, a neck and a wide tip cut level with the page. Filled, the white lies below the neck."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'highlighter'
 CATEGORY = 'writing'

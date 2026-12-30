@@ -1,5 +1,5 @@
 """Three bars on one ground, each lower than the one before."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-no-axes-column-decreasing'
 CATEGORY = 'media'

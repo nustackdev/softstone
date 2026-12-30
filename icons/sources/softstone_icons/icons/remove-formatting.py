@@ -1,5 +1,5 @@
 """A leaning T between its bars, and an x beside its foot. The x stays 2 when filled, or it is a blot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'remove-formatting'
 CATEGORY = 'writing'

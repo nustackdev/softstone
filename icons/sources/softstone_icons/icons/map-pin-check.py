@@ -1,6 +1,6 @@
 """The pin of map-pin, moved to the left, with a check in the lower right corner. The hole is a little smaller, so
 the clear corner stays away from it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'map-pin-check'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """Two arrows that chase each other round one circle, the other way round than refresh-cw."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'refresh-ccw'
 CATEGORY = 'arrows'

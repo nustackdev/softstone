@@ -1,5 +1,5 @@
 """A steep gable between two low aisles, the cross stands on its top."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'church'
 CATEGORY = 'things'

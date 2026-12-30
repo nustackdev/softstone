@@ -1,5 +1,5 @@
 """One dome on a stick with a hook."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'umbrella'
 CATEGORY = 'life'

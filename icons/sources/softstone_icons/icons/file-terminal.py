@@ -1,5 +1,5 @@
 """A page with a prompt: a chevron and the line that waits."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-terminal'
 CATEGORY = 'files'

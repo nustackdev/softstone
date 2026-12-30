@@ -1,5 +1,5 @@
 """Two hands that hold each other. The fingers lie across and end in one sweep, the thumb goes round."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'handshake'
 CATEGORY = 'people'

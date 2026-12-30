@@ -1,5 +1,5 @@
 """A folder, and a pen over its lower left corner, as in file-pen."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-pen'
 CATEGORY = 'files'

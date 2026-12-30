@@ -1,5 +1,5 @@
 """Two arrows, one back and one there."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'arrow-left-right'
 CATEGORY = 'arrows'

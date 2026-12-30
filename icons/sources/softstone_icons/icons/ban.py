@@ -1,5 +1,5 @@
 """A ring and a bar across it, falling to the right. You look through it, as through the road sign."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ban'
 CATEGORY = 'status'

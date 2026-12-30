@@ -1,6 +1,6 @@
 """A tall and a wide board over each other. Filled, white lines part what they share from the rest."""
-from nuglyph.parts import *
-from nuglyph.pen import both, cut, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import both, cut, outline
 
 LUCIDE = 'ratio'
 CATEGORY = 'layout'

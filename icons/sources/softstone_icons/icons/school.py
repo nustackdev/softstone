@@ -1,5 +1,5 @@
 """A gable with a flag on its top, between two flat wings."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'school'
 CATEGORY = 'things'

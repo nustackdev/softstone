@@ -1,5 +1,5 @@
 """A page, and a note with its flag over the lower left corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-music'
 CATEGORY = 'files'

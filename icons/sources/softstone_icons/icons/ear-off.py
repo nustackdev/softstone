@@ -1,5 +1,5 @@
 """Off: `ear` under the slash. White on both sides, so its shell stays open."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ear-off'
 CATEGORY = 'people'

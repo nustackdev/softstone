@@ -1,5 +1,5 @@
 """A tray that narrows upwards, with a dip in its front."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'inbox'
 CATEGORY = 'people'

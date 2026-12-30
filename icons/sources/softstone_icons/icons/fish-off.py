@@ -1,6 +1,6 @@
 """Off: `fish` under the slash. The upper tip of the tail goes, it would be a crumb. The eye
 stays."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'fish-off'
 CATEGORY = 'life'

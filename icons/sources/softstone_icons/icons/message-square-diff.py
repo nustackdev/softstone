@@ -1,5 +1,5 @@
 """The bubble of `message-square` with a plus above a minus."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'message-square-diff'
 CATEGORY = 'people'

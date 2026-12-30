@@ -1,5 +1,5 @@
 """A capsule in a cradle on a stem."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mic'
 CATEGORY = 'media'

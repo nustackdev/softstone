@@ -1,5 +1,5 @@
 """The two nodes of git-branch, and a plus in the free corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-branch-plus'
 CATEGORY = 'code'

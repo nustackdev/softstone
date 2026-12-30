@@ -1,6 +1,6 @@
 """Off: the upper half of the capsule leans on the slash and stays open. The cradle runs into the slash past its stem,
 its right arm ends well above."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mic-off'
 CATEGORY = 'media'

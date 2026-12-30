@@ -1,6 +1,6 @@
 """A rope laid in a wide loop, its knot, and its short loose end. The knot stands inside the corner of the loop and
 keeps its eye when filled, so it is no message."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'lasso'
 CATEGORY = 'layout'

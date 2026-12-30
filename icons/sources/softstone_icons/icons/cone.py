@@ -1,6 +1,6 @@
 """A cone seen a little from below: the back edge of its base shows."""
-from nuglyph.parts import *
-from nuglyph.pen import Arc
+from softstone_icons.parts import *
+from softstone_icons.pen import Arc
 
 LUCIDE = 'cone'
 CATEGORY = 'things'

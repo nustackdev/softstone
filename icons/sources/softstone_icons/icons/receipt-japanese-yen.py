@@ -1,5 +1,5 @@
 """The slip of `receipt` with the sign of the yen."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'receipt-japanese-yen'
 CATEGORY = 'life'

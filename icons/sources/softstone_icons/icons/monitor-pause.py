@@ -1,5 +1,5 @@
 """The board of monitor with two bars."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'monitor-pause'
 CATEGORY = 'media'

@@ -1,5 +1,5 @@
 """The suit of a playing card: three round leaves on a flared foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'club'
 CATEGORY = 'things'

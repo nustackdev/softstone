@@ -1,6 +1,6 @@
 """A plain sheet that the check cuts open: it runs out through the upper right corner. When filled the corner goes too,
 or the cut leaves two beaks."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-check-big'
 CATEGORY = 'status'

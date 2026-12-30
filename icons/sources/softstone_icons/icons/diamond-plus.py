@@ -1,5 +1,5 @@
 """A plus in a square on its point."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'diamond-plus'
 CATEGORY = 'status'

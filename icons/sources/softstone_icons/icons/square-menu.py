@@ -1,5 +1,5 @@
 """The three lines of `menu` in a plain sheet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-menu'
 CATEGORY = 'status'

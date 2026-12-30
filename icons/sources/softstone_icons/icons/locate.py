@@ -1,5 +1,5 @@
 """An open ring with four lines outside it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'locate'
 CATEGORY = 'things'

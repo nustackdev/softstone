@@ -1,5 +1,5 @@
 """A folder with a minus, without the white line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-minus'
 CATEGORY = 'files'

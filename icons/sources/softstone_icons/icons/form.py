@@ -1,5 +1,5 @@
 """Two fields, each with its label above."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'form'
 CATEGORY = 'layout'

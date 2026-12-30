@@ -1,5 +1,5 @@
 """Two nodes and one bend of our curve between them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'spline'
 CATEGORY = 'layout'

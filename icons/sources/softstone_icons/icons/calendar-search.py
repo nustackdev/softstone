@@ -1,5 +1,5 @@
 """A calendar with a lens in the clear corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-search'
 CATEGORY = 'people'

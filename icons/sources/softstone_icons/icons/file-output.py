@@ -1,5 +1,5 @@
 """The page of file-input with the arrow turned: it leaves the page. Filled, it is white, its tip outside dark."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-output'
 CATEGORY = 'files'

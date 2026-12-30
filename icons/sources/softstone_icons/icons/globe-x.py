@@ -1,5 +1,5 @@
 """The globe with an x in the lower right corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'globe-x'
 CATEGORY = 'things'

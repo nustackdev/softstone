@@ -1,5 +1,5 @@
 """The lens of search with a short slash in it, as in circle-slash."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'search-slash'
 CATEGORY = 'layout'

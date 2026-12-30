@@ -1,5 +1,5 @@
 """The paper plane of send, turned to the right."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'send-horizontal'
 CATEGORY = 'people'

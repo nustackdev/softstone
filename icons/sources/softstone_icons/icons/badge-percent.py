@@ -1,5 +1,5 @@
 """A percent sign in the seal of badge. Its rings are dots, there is no room for a hole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'badge-percent'
 CATEGORY = 'status'

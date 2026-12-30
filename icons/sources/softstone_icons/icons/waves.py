@@ -1,5 +1,5 @@
 """Three equal waves, one above the other."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'waves'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """A ring seen a little from above, so its hole lies high and flat."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'torus'
 CATEGORY = 'things'

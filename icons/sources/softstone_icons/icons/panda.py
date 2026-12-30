@@ -1,5 +1,5 @@
 """A wide head with two dark round ears, slanted eye patches and a nose."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'panda'
 CATEGORY = 'life'

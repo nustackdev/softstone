@@ -1,5 +1,5 @@
 """A page whose left edge turns in and becomes an arrow. Filled, the arrow is white."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-symlink'
 CATEGORY = 'files'

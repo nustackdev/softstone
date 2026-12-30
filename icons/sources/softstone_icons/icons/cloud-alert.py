@@ -1,5 +1,5 @@
 """The cloud of cloud-download with a line and a dot in it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud-alert'
 CATEGORY = 'things'

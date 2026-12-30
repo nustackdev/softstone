@@ -1,5 +1,5 @@
-"""The 0 and the 1 of nupen, twice, as one block."""
-from nuglyph.parts import *
+"""The 0 and the 1 of softstone display, twice, as one block."""
+from softstone_icons.parts import *
 
 LUCIDE = 'binary'
 CATEGORY = 'code'

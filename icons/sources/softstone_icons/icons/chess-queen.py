@@ -1,6 +1,6 @@
 """A crown of three points, each with a ball. All six pieces stand on
 one foot, which white parts from the piece when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chess-queen'
 CATEGORY = 'life'

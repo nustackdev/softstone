@@ -1,7 +1,7 @@
 [project]
-name = "nuglyph"
+name = "softstone-icons"
 dynamic = ["version"]
-description = "nuglyph, the icons of nustack"
+description = "The icons of softstone"
 license = "LicenseRef-Proprietary"
 license-files = ["LICENSE", "reference/LICENSE"]
 requires-python = ">=3.10"
@@ -15,10 +15,10 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.version]
-path = "sources/nuglyph/__init__.py"
+path = "sources/softstone_icons/__init__.py"
 
 [tool.hatch.build.targets.wheel]
-packages = ["sources/nuglyph"]
+packages = ["sources/softstone_icons"]
 
 [tool.pytest.ini_options]
 pythonpath = ["tests", "proofs", "specimen"]
@@ -32,5 +32,5 @@ select = ["E", "F", "I"]
 ignore = ["E741"]  # l for left, next to t, r and b
 
 [tool.ruff.lint.per-file-ignores]
-"sources/nuglyph/icons/*" = ["F403", "F405"]  # an icon file takes everything from parts
+"sources/softstone_icons/icons/*" = ["F403", "F405"]  # an icon file takes everything from parts
 "{proofs,specimen}/*" = ["E501"]  # html

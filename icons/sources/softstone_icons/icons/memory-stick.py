@@ -1,5 +1,5 @@
 """A long board with three chips, on its contacts."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'memory-stick'
 CATEGORY = 'code'

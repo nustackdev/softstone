@@ -1,6 +1,6 @@
 """A low body with a cab, a tall mast and the fork in front."""
-from nuglyph.parts import *
-from nuglyph.pen import true_circle
+from softstone_icons.parts import *
+from softstone_icons.pen import true_circle
 
 LUCIDE = 'forklift'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """The closed book with the A of `arrow-down-a-z` on its cover."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-a'
 CATEGORY = 'writing'

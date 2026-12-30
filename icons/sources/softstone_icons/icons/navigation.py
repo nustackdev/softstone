@@ -1,5 +1,5 @@
 """A broad arrow head with a deep notch, to the upper right. send is slim and has a fold."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'navigation'
 CATEGORY = 'things'

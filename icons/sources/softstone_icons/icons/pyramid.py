@@ -1,5 +1,5 @@
 """Two sides of a pyramid that meet in the front edge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pyramid'
 CATEGORY = 'things'

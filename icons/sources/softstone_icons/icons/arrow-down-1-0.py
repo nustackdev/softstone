@@ -1,5 +1,7 @@
-"""An arrow down, beside it the 1 of nupen over its 0, as high as the letters of arrow-down-a-z. Filled they are 2.4."""
-from nuglyph.parts import *
+"""An arrow down, beside it the 1 of softstone display over its 0, as high as the letters of arrow-down-a-z.
+
+Filled they are 2.4."""
+from softstone_icons.parts import *
 
 LUCIDE = 'arrow-down-1-0'
 CATEGORY = 'arrows'

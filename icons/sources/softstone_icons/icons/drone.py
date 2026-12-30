@@ -1,5 +1,5 @@
 """A body on four arms, a rotor at the end of each."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'drone'
 CATEGORY = 'things'

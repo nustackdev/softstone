@@ -1,5 +1,5 @@
 """A page with a minus in its lower right corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-minus-corner'
 CATEGORY = 'files'

@@ -1,5 +1,5 @@
 """Six round things in a pile: one, two, three."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-pile'
 CATEGORY = 'status'

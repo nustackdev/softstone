@@ -1,5 +1,5 @@
 """The two play marks of fast-forward, turned back."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rewind'
 CATEGORY = 'media'

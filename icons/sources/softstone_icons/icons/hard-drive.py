@@ -1,5 +1,5 @@
 """A drive seen from the front and a little from above, with two lights at the right of its face."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hard-drive'
 CATEGORY = 'code'

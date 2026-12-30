@@ -1,5 +1,5 @@
 """A round house with one winding on a flat foot, a raised neck and two feelers."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'snail'
 CATEGORY = 'life'

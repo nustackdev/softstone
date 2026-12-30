@@ -1,5 +1,5 @@
 """The bubble of `message-circle` with the question mark of `circle-question-mark`, a little lower."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'message-circle-question-mark'
 CATEGORY = 'people'

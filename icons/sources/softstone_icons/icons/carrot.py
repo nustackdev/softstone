@@ -1,5 +1,5 @@
 """A thick root to the lower left with two notches, and two leaves."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'carrot'
 CATEGORY = 'life'

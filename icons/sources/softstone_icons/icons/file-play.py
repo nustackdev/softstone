@@ -1,5 +1,5 @@
 """A page with a play sign."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-play'
 CATEGORY = 'files'

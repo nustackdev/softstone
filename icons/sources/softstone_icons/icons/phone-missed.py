@@ -1,5 +1,5 @@
 """The handset of `phone`, and an x where the call would be."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'phone-missed'
 CATEGORY = 'people'

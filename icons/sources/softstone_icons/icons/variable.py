@@ -1,5 +1,5 @@
 """An x between the two bends of parentheses. Filled, the x is lighter than they are, so its arms stay."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'variable'
 CATEGORY = 'code'

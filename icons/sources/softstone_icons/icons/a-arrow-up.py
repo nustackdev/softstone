@@ -1,11 +1,11 @@
 """The A of `case-sensitive`, and an arrow up as high as the letter."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'a-arrow-up'
 CATEGORY = 'writing'
 TAGS = 'larger text, increase font size, grow'
 STATUS = 'approved'
-ALLOWED = {'thick': 'the narrow flat crown of the A, as in nupen'}
+ALLOWED = {'thick': 'the narrow flat crown of the A, as in softstone display'}
 
 
 def draw():

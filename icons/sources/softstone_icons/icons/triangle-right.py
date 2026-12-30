@@ -1,5 +1,5 @@
 """A triangle with a right angle, firm where it stands and soft in both points."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'triangle-right'
 CATEGORY = 'status'

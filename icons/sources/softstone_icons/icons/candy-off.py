@@ -1,5 +1,5 @@
 """Off: the slash runs between the two ends of the wrapper. The stripes go, they would run along it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'candy-off'
 CATEGORY = 'life'

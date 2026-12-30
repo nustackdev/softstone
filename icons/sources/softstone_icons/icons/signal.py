@@ -1,5 +1,5 @@
 """Five bars, each clearly higher than the one before."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'signal'
 CATEGORY = 'code'

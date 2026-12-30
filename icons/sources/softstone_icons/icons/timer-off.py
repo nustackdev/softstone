@@ -1,5 +1,5 @@
 """The body and button of `timer` with the slash. The hand of `timer` comes out from under it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'timer-off'
 CATEGORY = 'people'

@@ -1,7 +1,7 @@
 """The frame of square: four whole corners and a dash on every side, 3 apart, so every end is on a whole pixel at 16.
 Lucide has two short dashes on a side. At 16 they run together.
 Its corners are smaller than FIRM: every piece ends straight."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-dashed'
 CATEGORY = 'status'

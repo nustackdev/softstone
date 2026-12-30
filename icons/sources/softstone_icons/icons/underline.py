@@ -1,5 +1,5 @@
-"""The U of nupen, one bend and one firm corner, over a line."""
-from nuglyph.parts import *
+"""The U of softstone display, one bend and one firm corner, over a line."""
+from softstone_icons.parts import *
 
 LUCIDE = 'underline'
 CATEGORY = 'writing'

@@ -1,5 +1,5 @@
 """One round turn to the left that runs out into an arrow to the right. The mirror image of iteration-cw."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'iteration-ccw'
 CATEGORY = 'arrows'

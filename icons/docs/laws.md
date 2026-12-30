@@ -1,6 +1,6 @@
 # The laws
 
-The icons of nustack. One curve at the core, a few laws, and every icon composed from them. They draw with the same curve as the typeface [nupen](../../fonts/nupen/README.md) and the pattern nubend.
+The icons of softstone. One curve at the core, a few laws, and every icon composed from them. They draw with the same curve as the typeface [softstone display](../../fonts/softstone-display/README.md).
 
 ## Warm and reliable
 
@@ -16,7 +16,7 @@ Always both, like a calm friend who quietly does great work.
 
 ## The curve
 
-nupen has one bend, and every letter is built from it. The icons are built from the same one: |x|³ + |y|³ = r³, a superellipse with exponent 3, a cubic one. It stays straight longer than a circle, then turns in one full, soft move.
+softstone display has one bend, and every letter is built from it. The icons are built from the same one: |x|³ + |y|³ = r³, a superellipse with exponent 3, a cubic one. It stays straight longer than a circle, then turns in one full, soft move.
 
 At 2 it would be a circle and roll. At 5 it is nearly a square corner and gets stiff. At 3 it is warm and still stands.
 
@@ -26,7 +26,7 @@ It has six uses in an icon. Only the size and the angle change:
 |---|---|---|
 | **Big bend** | 7 on a full size form | the warm one. A sheet has it lower right, a thing that holds something on both lower corners, a thing that stands on its shoulders |
 | **Firm corner** | 4 | holds the big bend in place |
-| **Round** | half the form | four bends and nothing between them, like the o of nupen |
+| **Round** | half the form | four bends and nothing between them, like the o of softstone display |
 | **Elbow** | 2.4 to 3.2 | the curve laid into a slant. It turns the tip of an arrow |
 | **End** | .85 | lines end flat. A flat end stands, a round one rolls |
 | **Inside** | .7 | inside angles, so no white ever ends in a raw point |
@@ -35,7 +35,7 @@ It has six uses in an icon. Only the size and the angle change:
 
 The curve gives the voice. The laws keep everything in its place.
 
-1. **Our curve, unless the icon breaks with it.** The cubic superellipse draws every corner, every end, every container, every body, also of things that are round in life: a sun, a lens, a wave. Only where an icon falls apart with it does a natural curve take its place: a circle for an arrow that turns all the way, an ellipse for the lid of a database. These are few. Why: our curve makes one family, with nupen and nubend, and each circle takes a little of it away. *Tried by the drawer, chosen by the owner*
+1. **Our curve, unless the icon breaks with it.** The cubic superellipse draws every corner, every end, every container, every body, also of things that are round in life: a sun, a lens, a wave. Only where an icon falls apart with it does a natural curve take its place: a circle for an arrow that turns all the way, an ellipse for the lid of a database. These are few. Why: our curve makes one family, with the typeface, and each circle takes a little of it away. *Tried by the drawer, chosen by the owner*
 
    ![a circle, and our round form](laws/curve.svg)
 2. **A bend needs firm corners.** A form gets its big bend in one place, or in a matching pair. The other corners stay firm. Only round things, like a head or a clock, bend all the way round. Why: bend all four and the form rolls away. The firm ones keep it in place. *Checked by a reviewer*
@@ -61,7 +61,7 @@ The curve gives the voice. The laws keep everything in its place.
 10. **What names it survives filling.** The pupil of an eye, the rings of a calendar, the clapper of a bell: whatever tells you what it is stays visible in the solid. Why: fill the pupil, and the eye becomes a nut. *Checked by a blind reader*
 
     ![eye, calendar and bell, outlined and filled](laws/survives.svg)
-11. **Round things need proportion.** What turns or looks, like a lens or a clock, has equal sides. What stands, like a head, is a little taller. And something always holds it: a handle, shoulders, hands. Why: alone in a square, our curve looks like a tile. nupen gives its o and a the same help. *Checked by a reviewer*
+11. **Round things need proportion.** What turns or looks, like a lens or a clock, has equal sides. What stands, like a head, is a little taller. And something always holds it: a handle, shoulders, hands. Why: alone in a square, our curve looks like a tile. The typeface gives its o and a the same help. *Checked by a reviewer*
 
     ![lens, clock, person and key](laws/round.svg)
 12. **It reads at 16.** Someone who has never seen the icon names it at 16 px, without a label. Why: a beautiful icon that nobody understands has failed. *Checked by a blind reader*

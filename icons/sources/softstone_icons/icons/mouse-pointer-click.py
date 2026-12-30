@@ -1,5 +1,5 @@
 """A cursor without a tail, and three rays at its point. Lucide has four, they turn grey at 16."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mouse-pointer-click'
 CATEGORY = 'layout'

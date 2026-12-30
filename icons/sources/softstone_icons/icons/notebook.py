@@ -1,6 +1,6 @@
 """A cover with three rings across its edge and a band.
 The corners are smaller than FIRM, so the rings and the band meet straight edges."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'notebook'
 CATEGORY = 'writing'

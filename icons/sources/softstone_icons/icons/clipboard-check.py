@@ -1,5 +1,5 @@
 """The board of clipboard with a check under the clip."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clipboard-check'
 CATEGORY = 'files'

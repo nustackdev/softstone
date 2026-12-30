@@ -1,5 +1,5 @@
-"""The dollar of nupen: its S, and the stem only above and below, so the bowls stay open."""
-from nuglyph.parts import *
+"""The dollar of softstone display: its S, and the stem only above and below, so the bowls stay open."""
+from softstone_icons.parts import *
 
 LUCIDE = 'dollar-sign'
 CATEGORY = 'life'

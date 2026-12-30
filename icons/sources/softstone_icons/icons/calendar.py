@@ -1,5 +1,5 @@
 """A sheet with two rings across its edge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar'
 CATEGORY = 'people'

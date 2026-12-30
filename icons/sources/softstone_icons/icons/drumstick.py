@@ -1,5 +1,5 @@
 """A full leg to the upper right on a bone with two knobs."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'drumstick'
 CATEGORY = 'life'

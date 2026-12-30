@@ -1,6 +1,6 @@
 """Shut: the shackle stands in the body.
 The shoulders are smaller than FIRM: the shackle stands on a flat top."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'lock'
 CATEGORY = 'code'

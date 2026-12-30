@@ -1,5 +1,5 @@
 """The table with only its middle row in two cells."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'table-cells-split'
 CATEGORY = 'layout'

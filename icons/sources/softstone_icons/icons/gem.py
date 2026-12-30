@@ -1,5 +1,5 @@
 """A cut stone from the side: its crown, and the facet below it. Filled, the same lines part it into its facets."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'gem'
 CATEGORY = 'life'

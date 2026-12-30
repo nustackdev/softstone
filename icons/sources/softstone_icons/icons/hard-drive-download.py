@@ -1,5 +1,5 @@
 """A low drive with the two lights of hard-drive, and an arrow that comes down to it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hard-drive-download'
 CATEGORY = 'code'

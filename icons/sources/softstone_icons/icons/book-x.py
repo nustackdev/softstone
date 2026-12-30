@@ -1,5 +1,5 @@
 """The closed book with an x on its cover."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-x'
 CATEGORY = 'writing'

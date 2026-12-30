@@ -1,6 +1,6 @@
 """Off: of the three waves of wifi the small one leans on the slash, the two others go on behind it, with white
 between."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'wifi-off'
 CATEGORY = 'code'

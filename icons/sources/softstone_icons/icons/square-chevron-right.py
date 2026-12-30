@@ -1,5 +1,5 @@
 """One chevron in a plain sheet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-chevron-right'
 CATEGORY = 'status'

@@ -1,5 +1,5 @@
 """A slim boat and its paddle, crossed."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'kayak'
 CATEGORY = 'things'

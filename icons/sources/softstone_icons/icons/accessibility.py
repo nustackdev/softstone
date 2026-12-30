@@ -1,5 +1,5 @@
 """The same person, with a true round wheel."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'accessibility'
 CATEGORY = 'life'

@@ -1,6 +1,6 @@
 """The sheet of image, open at the upper right for a plus: in the lower corner it would take the hill away.
 The big bend is short on the right side: the hill needs a straight edge to end on."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'image-plus'
 CATEGORY = 'media'

@@ -1,5 +1,5 @@
 """A shaft and a head that bends at the tip."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'arrow-right'
 CATEGORY = 'arrows'

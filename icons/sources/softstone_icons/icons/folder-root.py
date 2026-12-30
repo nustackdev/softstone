@@ -1,5 +1,5 @@
 """A folder with one node that stands on its lower edge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-root'
 CATEGORY = 'files'

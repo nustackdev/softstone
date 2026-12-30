@@ -1,6 +1,6 @@
 """The head of a horse from the side, with one ear and an eye. All six pieces stand on
 one foot, which white parts from the piece when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chess-knight'
 CATEGORY = 'life'

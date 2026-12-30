@@ -1,5 +1,5 @@
 """The dollar of receipt in the seal of badge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'badge-dollar-sign'
 CATEGORY = 'status'

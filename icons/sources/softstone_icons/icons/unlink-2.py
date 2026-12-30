@@ -1,5 +1,5 @@
 """The two ends of `link-2`, pulled apart, without the bar."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'unlink-2'
 CATEGORY = 'writing'

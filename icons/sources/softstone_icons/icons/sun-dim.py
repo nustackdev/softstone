@@ -1,5 +1,5 @@
 """The body of sun and eight dots in place of the rays."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sun-dim'
 CATEGORY = 'things'

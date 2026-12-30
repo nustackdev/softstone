@@ -1,5 +1,5 @@
 """One full belly under a soft point: two wide bends on each side and hardly a foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'droplet'
 CATEGORY = 'things'

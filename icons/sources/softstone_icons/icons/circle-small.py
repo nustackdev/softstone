@@ -1,6 +1,6 @@
 """A true circle, smaller than `circle`: it is nothing but its shape."""
-from nuglyph.icon import disc
-from nuglyph.parts import *
+from softstone_icons.icon import disc
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-small'
 CATEGORY = 'status'

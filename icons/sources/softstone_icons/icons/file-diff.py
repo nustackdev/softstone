@@ -1,5 +1,5 @@
 """A page with a plus over a minus. As in lucide it has no fold: the plus needs the room."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-diff'
 CATEGORY = 'files'

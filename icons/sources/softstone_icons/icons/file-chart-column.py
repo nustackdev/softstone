@@ -1,5 +1,5 @@
 """A page with three bars, the tallest in the middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-chart-column'
 CATEGORY = 'files'

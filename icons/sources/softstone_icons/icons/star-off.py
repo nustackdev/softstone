@@ -1,6 +1,6 @@
 """Off: the star, struck through. As in shield-off the lower part leans on the slash and the white runs along its upper
 side only. The leg beside the slash ends early."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'star-off'
 CATEGORY = 'things'

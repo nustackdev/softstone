@@ -1,6 +1,6 @@
 """A disk: a cut corner, a label above, a sheet below. Filled, the label is one white line: a hook would tear it.
 The lower corners are smaller than FIRM, so both feet stand flat."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'save'
 CATEGORY = 'things'

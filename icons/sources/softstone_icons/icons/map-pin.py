@@ -1,5 +1,5 @@
 """Round above, a soft point below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'map-pin'
 CATEGORY = 'things'

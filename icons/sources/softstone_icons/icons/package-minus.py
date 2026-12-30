@@ -1,5 +1,5 @@
 """The box of package, with a minus in the lower right corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'package-minus'
 CATEGORY = 'code'

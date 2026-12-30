@@ -1,5 +1,5 @@
 """The sheet of image-plus, open at the upper right for a play mark."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'image-play'
 CATEGORY = 'media'

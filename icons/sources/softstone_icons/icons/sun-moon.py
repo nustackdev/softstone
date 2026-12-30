@@ -1,5 +1,5 @@
 """The moon of moon, smaller, and a whole small sun in its bite, with three rays."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sun-moon'
 CATEGORY = 'things'

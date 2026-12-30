@@ -1,6 +1,6 @@
 """The bust of `circle-user-round` in a plain sheet."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'square-user-round'
 CATEGORY = 'status'

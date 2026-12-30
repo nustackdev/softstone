@@ -1,6 +1,6 @@
 """The axes of the other charts and five equal dots, which grow a little when filled."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'chart-scatter'
 CATEGORY = 'media'

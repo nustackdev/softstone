@@ -1,5 +1,5 @@
 """A line between two nodes, and a bend that touches it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tangent'
 CATEGORY = 'layout'

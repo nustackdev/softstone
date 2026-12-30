@@ -1,5 +1,5 @@
 """A tilted block with a band, on the ground it has cleaned."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'eraser'
 CATEGORY = 'writing'

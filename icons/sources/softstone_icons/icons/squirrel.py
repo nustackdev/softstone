@@ -1,5 +1,5 @@
 """A sitting body with one ear, in front of a tail as large as itself."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'squirrel'
 CATEGORY = 'life'

@@ -3,10 +3,10 @@ import math
 
 import pytest
 
-from nuglyph import pen
-from nuglyph.check import at, ours, shape
-from nuglyph.icon import Icon, body, disc, dot, hole, line, opening, over, seam
-from nuglyph.pen import (
+from softstone_icons import pen
+from softstone_icons.check import at, ours, shape
+from softstone_icons.icon import Icon, body, disc, dot, hole, line, opening, over, seam
+from softstone_icons.pen import (
     HANDLE,
     LINE,
     SIGN,

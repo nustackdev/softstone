@@ -1,5 +1,5 @@
 """An open hand that reaches out, palm up, with one finger over the others."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hand-helping'
 CATEGORY = 'people'

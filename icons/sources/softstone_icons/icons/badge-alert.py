@@ -1,5 +1,5 @@
 """The line and the dot of circle-alert in the seal of badge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'badge-alert'
 CATEGORY = 'status'

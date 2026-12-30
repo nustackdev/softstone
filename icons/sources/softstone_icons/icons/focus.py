@@ -1,5 +1,5 @@
 """The corners of a frame around one round spot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'focus'
 CATEGORY = 'layout'

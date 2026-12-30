@@ -1,5 +1,5 @@
 """A shaft from corner to corner with one small head. The shaft and head of move-diagonal."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'move-up-right'
 CATEGORY = 'arrows'

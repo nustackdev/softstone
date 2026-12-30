@@ -1,5 +1,5 @@
 """The closed book with the T of `type` on its cover."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-type'
 CATEGORY = 'writing'

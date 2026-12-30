@@ -1,5 +1,5 @@
 """The plus stands where `bell-minus` has its minus; only the right foot makes room for it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bell-plus'
 CATEGORY = 'people'

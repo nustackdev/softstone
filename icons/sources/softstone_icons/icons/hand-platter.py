@@ -1,5 +1,5 @@
 """A covered plate on an open hand."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hand-platter'
 CATEGORY = 'people'

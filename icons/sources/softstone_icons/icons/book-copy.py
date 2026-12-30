@@ -1,5 +1,5 @@
 """The closed book, smaller, and the edge of the one behind it, as in `copy`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-copy'
 CATEGORY = 'writing'

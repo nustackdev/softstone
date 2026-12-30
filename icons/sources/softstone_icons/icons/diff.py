@@ -1,5 +1,5 @@
 """A plus over a minus."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'diff'
 CATEGORY = 'signs'

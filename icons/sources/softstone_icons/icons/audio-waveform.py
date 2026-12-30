@@ -1,5 +1,5 @@
 """One line that runs up and down, high in the middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'audio-waveform'
 CATEGORY = 'media'

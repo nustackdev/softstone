@@ -1,5 +1,5 @@
 """A page with a sun and a hill. The hill is solid in both states: a white inside it would be a crumb."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-image'
 CATEGORY = 'files'

@@ -1,6 +1,6 @@
 """A sheet that hangs on three rings, with two lines of text.
 The upper corners are smaller than FIRM: the rings need a straight side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'notepad-text'
 CATEGORY = 'writing'

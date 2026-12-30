@@ -1,5 +1,5 @@
 """separator-horizontal, turned."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'separator-vertical'
 CATEGORY = 'layout'

@@ -1,5 +1,5 @@
 """A line that steps down, and a short one beside its upper end."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'option'
 CATEGORY = 'code'

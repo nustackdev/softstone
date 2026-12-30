@@ -1,5 +1,5 @@
 """The slip of `receipt` with the sign of the cent."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'receipt-cent'
 CATEGORY = 'life'

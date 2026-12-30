@@ -1,5 +1,5 @@
 """The two chevrons of `square-code` in the sheet of `square-dashed-bottom`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-dashed-bottom-code'
 CATEGORY = 'status'

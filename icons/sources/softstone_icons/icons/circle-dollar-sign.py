@@ -1,5 +1,5 @@
 """The dollar of `receipt` in a round body: a coin."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-dollar-sign'
 CATEGORY = 'status'

@@ -1,5 +1,5 @@
 """A calendar with the small `heart` of message-circle-heart in the clear corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-heart'
 CATEGORY = 'people'

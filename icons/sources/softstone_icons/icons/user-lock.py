@@ -1,5 +1,5 @@
 """The person of `user-cog`, one shoulder comes down round the lock of `folder-lock`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'user-lock'
 CATEGORY = 'people'

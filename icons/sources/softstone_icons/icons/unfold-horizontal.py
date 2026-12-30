@@ -1,5 +1,5 @@
 """fold-horizontal with its arrows the other way: they point away from the dashed line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'unfold-horizontal'
 CATEGORY = 'layout'

@@ -1,5 +1,5 @@
-"""The f and the i of nupen, joined: the bar of the f runs on into the stem of the i."""
-from nuglyph.parts import *
+"""The f and the i of softstone display, joined: the bar of the f runs on into the stem of the i."""
+from softstone_icons.parts import *
 
 LUCIDE = 'ligature'
 CATEGORY = 'writing'

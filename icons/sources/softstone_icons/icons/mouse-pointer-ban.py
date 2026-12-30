@@ -1,5 +1,5 @@
 """A small cursor, and the ring of ban at its foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mouse-pointer-ban'
 CATEGORY = 'layout'

@@ -1,6 +1,6 @@
 """Off: a mug under three curls of foam. What is left of the foam below the slash goes."""
-from nuglyph.parts import *
-from nuglyph.pen import add, cut, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import add, cut, outline
 
 LUCIDE = 'beer-off'
 CATEGORY = 'life'

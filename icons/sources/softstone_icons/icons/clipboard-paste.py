@@ -1,5 +1,5 @@
 """The arrow of clipboard-copy turned: it leaves the board. Filled, it is white, its tip outside dark."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clipboard-paste'
 CATEGORY = 'files'

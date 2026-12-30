@@ -1,5 +1,5 @@
 """An oval head on open shoulders."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'user'
 CATEGORY = 'people'

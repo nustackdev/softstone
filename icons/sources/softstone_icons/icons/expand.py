@@ -1,5 +1,5 @@
 """Four arrows from the middle to the corners. The shafts stay thin when filled, or the heads clot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'expand'
 CATEGORY = 'layout'

@@ -1,5 +1,5 @@
 """A page, and the heart over its lower left corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-heart'
 CATEGORY = 'files'

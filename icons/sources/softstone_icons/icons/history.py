@@ -1,5 +1,5 @@
 """The way back round a clock: the turning arrow and two hands."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'history'
 CATEGORY = 'people'

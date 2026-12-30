@@ -1,5 +1,5 @@
 """A flat card with its stripe and a short line for the number."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'credit-card'
 CATEGORY = 'life'

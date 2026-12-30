@@ -1,5 +1,5 @@
 """Three rows of text around one middle, the short one between the others."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'text-align-center'
 CATEGORY = 'writing'

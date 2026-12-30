@@ -1,7 +1,7 @@
 """A post with a beam and two wide, shallow bowls. Strings and bowl are one form. When filled the bowl is solid and the
 space between the strings stays open."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'scale'
 CATEGORY = 'life'

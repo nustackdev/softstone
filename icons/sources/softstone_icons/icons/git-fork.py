@@ -1,5 +1,5 @@
 """Two nodes whose ways meet, and one stem from there to the third."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-fork'
 CATEGORY = 'code'

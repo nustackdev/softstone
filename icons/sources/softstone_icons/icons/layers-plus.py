@@ -1,5 +1,5 @@
 """The sheets of layers, the two lower ones cut short for a plus."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'layers-plus'
 CATEGORY = 'layout'

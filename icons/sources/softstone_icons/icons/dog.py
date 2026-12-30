@@ -1,5 +1,5 @@
 """A full head with two blunt ears over it. When filled a white line runs down from the crown along each ear."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'dog'
 CATEGORY = 'life'

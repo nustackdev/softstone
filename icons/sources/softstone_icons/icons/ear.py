@@ -1,5 +1,5 @@
 """The shell of an ear that narrows to its lobe. One line follows its edge inside."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ear'
 CATEGORY = 'people'

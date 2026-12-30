@@ -1,5 +1,5 @@
 """The stop square in a round body, firm at its corners. Its sides lie on whole pixels at 16."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-stop'
 CATEGORY = 'status'

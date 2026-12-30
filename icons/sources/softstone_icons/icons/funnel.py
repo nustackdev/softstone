@@ -1,5 +1,5 @@
 """A rim, two slopes and a spout with a flat foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'funnel'
 CATEGORY = 'signs'

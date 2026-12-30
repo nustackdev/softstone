@@ -1,5 +1,5 @@
 """The moon of cloud-moon behind a smaller cloud with two drops."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud-moon-rain'
 CATEGORY = 'things'

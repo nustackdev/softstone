@@ -1,5 +1,5 @@
-"""The S of nupen, drawn whole and cut by the line that runs over its spine."""
-from nuglyph.parts import *
+"""The S of softstone display, drawn whole and cut by the line that runs over its spine."""
+from softstone_icons.parts import *
 
 LUCIDE = 'strikethrough'
 CATEGORY = 'writing'

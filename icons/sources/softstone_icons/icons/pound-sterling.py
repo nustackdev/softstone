@@ -1,5 +1,5 @@
 """A stem that hooks over to the right, one bar and a flat foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pound-sterling'
 CATEGORY = 'life'

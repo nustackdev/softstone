@@ -1,5 +1,5 @@
 """The dashed dividers of panel-top-dashed and panel-bottom-dashed in one sheet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'panel-top-bottom-dashed'
 CATEGORY = 'layout'

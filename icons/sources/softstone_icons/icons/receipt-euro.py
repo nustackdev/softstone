@@ -1,5 +1,5 @@
 """The slip of `receipt` with the sign of the euro, with one bar, as there is no room for two."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'receipt-euro'
 CATEGORY = 'life'

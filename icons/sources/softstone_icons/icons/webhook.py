@@ -1,5 +1,5 @@
 """As the icon, with true round hooks."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'webhook'
 CATEGORY = 'code'

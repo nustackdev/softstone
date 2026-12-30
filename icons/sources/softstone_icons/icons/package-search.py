@@ -1,6 +1,6 @@
 """The box of package, a little to the right, and the lens of file-search over its left side. Under the lid the wall
 stays as far down as the lens allows."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'package-search'
 CATEGORY = 'code'

@@ -1,6 +1,6 @@
 """A camera with its lens to the right.
 The two right corners are smaller than FIRM: the lens joins a straight side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'video'
 CATEGORY = 'media'

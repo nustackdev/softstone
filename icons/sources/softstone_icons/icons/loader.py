@@ -1,5 +1,5 @@
 """Eight equal spokes round an open middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'loader'
 CATEGORY = 'code'

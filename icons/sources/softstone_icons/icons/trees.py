@@ -1,5 +1,5 @@
 """A round tree beside a taller fir."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'trees'
 CATEGORY = 'things'

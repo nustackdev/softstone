@@ -1,5 +1,5 @@
 """A front page with a picture and two lines, and the page folded behind it. Filled, the fold hangs on at the foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'newspaper'
 CATEGORY = 'writing'

@@ -1,5 +1,5 @@
 """A round body with a button on top and one hand."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'timer'
 CATEGORY = 'people'

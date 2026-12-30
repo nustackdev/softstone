@@ -1,5 +1,5 @@
 """One piece, standing straight: a knob above, a knob at the right and a notch at the left, all with necks."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'puzzle'
 CATEGORY = 'code'

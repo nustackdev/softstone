@@ -1,6 +1,6 @@
 """A round target, open to the upper right, and an arrow that sticks in its middle. The white ring is wide when filled,
 so the middle is one form with the arrow."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'target'
 CATEGORY = 'status'

@@ -1,5 +1,5 @@
 """An arch open at the lower right, two stems into its top, and a flat foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'georgian-lari'
 CATEGORY = 'life'

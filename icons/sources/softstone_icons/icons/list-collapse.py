@@ -1,5 +1,5 @@
 """Three rows, and two chevrons that open them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-collapse'
 CATEGORY = 'signs'

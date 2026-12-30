@@ -1,5 +1,5 @@
 """The half sun of sunrise over two layers of haze."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'haze'
 CATEGORY = 'things'

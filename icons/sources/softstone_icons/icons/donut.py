@@ -1,6 +1,6 @@
 """A true ring with bites out of its edge."""
-from nuglyph.parts import *
-from nuglyph.pen import cut, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import cut, outline
 
 LUCIDE = 'donut'
 CATEGORY = 'life'

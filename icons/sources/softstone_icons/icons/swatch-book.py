@@ -1,5 +1,5 @@
 """Three cards of colour, fanned out from one pin."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'swatch-book'
 CATEGORY = 'layout'

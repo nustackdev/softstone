@@ -1,5 +1,5 @@
 """The closed book with the sun and the hill of `file-image` on its cover. The hill is solid in both states."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-image'
 CATEGORY = 'writing'

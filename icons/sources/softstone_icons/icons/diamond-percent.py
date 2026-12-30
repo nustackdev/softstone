@@ -1,5 +1,5 @@
 """A percent sign in a square on its point. Its slant is steep, so both dots stand where the diamond is wide."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'diamond-percent'
 CATEGORY = 'status'

@@ -1,5 +1,5 @@
 """Three cells of grid-2x2, and a check in place of the fourth."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'grid-2x2-check'
 CATEGORY = 'layout'

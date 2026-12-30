@@ -1,6 +1,6 @@
 """The sheet of image, and the edge of one behind it.
 The big bend is smaller here: the hill needs a straight edge to end on."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'images'
 CATEGORY = 'media'

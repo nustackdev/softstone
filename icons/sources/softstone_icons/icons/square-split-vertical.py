@@ -1,5 +1,5 @@
 """A frame, parted by a level line: `square-split-horizontal` turned."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-split-vertical'
 CATEGORY = 'status'

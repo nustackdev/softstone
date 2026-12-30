@@ -1,6 +1,6 @@
 """A full face with small ears and one curl that hangs from the crown."""
-from nuglyph.parts import *
-from nuglyph.pen import add, cut, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import add, cut, outline
 
 LUCIDE = 'baby'
 CATEGORY = 'people'

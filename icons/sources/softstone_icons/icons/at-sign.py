@@ -1,5 +1,5 @@
-"""The a of nupen with one bowl. One line draws it and runs on into the round that goes once about it."""
-from nuglyph.parts import *
+"""The a of softstone display with one bowl. One line draws it and runs on into the round that goes once about it."""
+from softstone_icons.parts import *
 
 LUCIDE = 'at-sign'
 CATEGORY = 'people'

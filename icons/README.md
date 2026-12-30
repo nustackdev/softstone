@@ -1,10 +1,10 @@
-# nuglyph
+# softstone icons
 
-The icons of nustack. One curve at the core, a few laws, and every icon composed from them. Warm comes from the curve, reliable from balance: weight, white and size agree, and nothing pulls.
+The icons of softstone. One curve at the core, a few laws, and every icon composed from them. Warm comes from the curve, reliable from balance: weight, white and size agree, and nothing pulls.
 
-![the approved icons of nuglyph, outlined and filled](proofs/nuglyph.png)
+![the approved icons, outlined and filled](proofs/icons.png)
 
-It draws with the same curve as the typeface [nupen](../fonts/nupen/README.md) and the pattern nubend.
+It draws with the same curve as the typeface [softstone display](../fonts/softstone-display/README.md).
 
 ## Use it
 
@@ -21,7 +21,7 @@ They are made for 16 px next to labels of 13 and 14 px, and for 20 and 24. They 
 The names are those of [lucide](https://lucide.dev), so `trash-2` here stands for `trash-2` there. Names, tags, categories and status as one json for a product:
 
 ```sh
-uv run python -m nuglyph.build --catalogue icons.json
+uv run python -m softstone_icons.build --catalogue icons.json
 ```
 
 ## What is in it
@@ -29,7 +29,7 @@ uv run python -m nuglyph.build --catalogue icons.json
 [docs/list.md](docs/list.md) names the icons the set will have. An icon is a **draft** when it is drawn and passes the check, and **approved** when it went through [the whole loop](docs/loop.md). Only approved ones are locked and safe to build on. What is where today:
 
 ```sh
-uv run python -m nuglyph.plan
+uv run python -m softstone_icons.plan
 ```
 
 To see them all, download [specimen/index.html](specimen/index.html) and open it in a browser. It is one file and works offline.
@@ -39,8 +39,8 @@ To see them all, download [specimen/index.html](specimen/index.html) and open it
 The icons are drawn in Python. You need [uv](https://docs.astral.sh/uv/). Run the commands in this folder, `icons/`.
 
 ```sh
-uv run python -m nuglyph.build         # all icons, svg/outlined and svg/filled
-uv run python -m nuglyph.check         # does every icon keep the laws that can be measured
+uv run python -m softstone_icons.build         # all icons, svg/outlined and svg/filled
+uv run python -m softstone_icons.check         # does every icon keep the laws that can be measured
 uv run pytest -q tests                 # nothing approved has moved, the files are current, the check finds what it should
 uv run python specimen/build.py        # specimen/index.html and the pictures of docs/laws.md
 uv run python proofs/render.py all     # pictures to judge by, in proofs/out; needs Chrome
@@ -53,8 +53,8 @@ How to draw an icon is in [docs/guide.md](docs/guide.md), how to change an appro
 | Folder | Holds |
 |---|---|
 | `svg/` | the finished files, outlined and filled |
-| `sources/nuglyph/icons/` | the drawings, one file for each icon with everything that is said about it |
-| `sources/nuglyph/` | the pen, the shared parts, the build and the check |
+| `sources/softstone_icons/icons/` | the drawings, one file for each icon with everything that is said about it |
+| `sources/softstone_icons/` | the pen, the shared parts, the build and the check |
 | `docs/` | how the set works and why |
 | `specimen/` | the page that shows the set |
 | `proofs/` | pictures for judging icons: next to lucide, variations, blind sheets |

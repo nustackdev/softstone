@@ -1,5 +1,5 @@
 """Two stops and the way between them, which turns twice."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'route'
 CATEGORY = 'arrows'

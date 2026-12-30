@@ -1,5 +1,5 @@
 """Four keys that point to one middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'gamepad-directional'
 CATEGORY = 'life'

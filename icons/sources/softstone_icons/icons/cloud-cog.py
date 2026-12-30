@@ -1,5 +1,5 @@
 """The cloud of cloud-rain with the gear of file-cog under it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud-cog'
 CATEGORY = 'things'

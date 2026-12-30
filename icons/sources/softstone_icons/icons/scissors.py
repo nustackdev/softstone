@@ -1,5 +1,5 @@
 """Two whole finger rings and two blades that cross."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scissors'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """Two boards on one post, the upper one points to the right and the lower one to the left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'signpost'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """A stem with its node, and a second way that bends down into a node of its own."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-pull-request'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
-"""A calendar with the 1 of nupen in its lower field."""
-from nuglyph.parts import *
+"""A calendar with the 1 of softstone display in its lower field."""
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-1'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """The full head of `cat` and `dog` under two long ears."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rabbit'
 CATEGORY = 'life'

@@ -1,6 +1,6 @@
 """Off: the wedge that names the camera stays, the lines end along the slash.
 The corners the slash takes are plain, so what is left of their sides ends flat."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'video-off'
 CATEGORY = 'media'

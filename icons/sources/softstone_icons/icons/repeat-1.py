@@ -1,6 +1,6 @@
-"""The loop of repeat round the 1 of nupen. The loop is a little higher here and its heads smaller, so the 1 has
+"""The loop of repeat round the 1 of our typeface. The loop is a little higher here and its heads smaller, so the 1 has
 room. All of it is 2.4 when filled, or the heads clot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'repeat-1'
 CATEGORY = 'arrows'

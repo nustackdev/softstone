@@ -1,6 +1,6 @@
 """A lid, a box below it and a slot high up. When filled a white line parts them.
 The lid is low, so its corners are smaller than FIRM."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'archive'
 CATEGORY = 'files'

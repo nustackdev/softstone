@@ -1,5 +1,5 @@
 """Seen from above, on its way to the upper right: a hull, two swept wings and the same wings smaller as a tail."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'plane'
 CATEGORY = 'things'

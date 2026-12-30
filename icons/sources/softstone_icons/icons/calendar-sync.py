@@ -1,5 +1,5 @@
 """A calendar with the two arrows of `folder-sync` in the clear corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-sync'
 CATEGORY = 'people'

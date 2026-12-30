@@ -1,5 +1,5 @@
 """A ring that is open at the upper right. It is made to turn."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'loader-circle'
 CATEGORY = 'code'

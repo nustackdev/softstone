@@ -1,5 +1,5 @@
 """An arrow that rises from a dot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'arrow-up-from-dot'
 CATEGORY = 'arrows'

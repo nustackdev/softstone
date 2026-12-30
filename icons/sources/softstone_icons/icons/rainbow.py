@@ -1,5 +1,5 @@
 """Three bows around one middle, on straight feet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rainbow'
 CATEGORY = 'things'

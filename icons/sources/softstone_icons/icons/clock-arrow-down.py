@@ -1,5 +1,5 @@
 """A clock with an arrow down in the clear corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clock-arrow-down'
 CATEGORY = 'people'

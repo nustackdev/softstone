@@ -1,5 +1,5 @@
 """A round body and one half of a smaller one in it. Filled, that half is white."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'contrast'
 CATEGORY = 'layout'

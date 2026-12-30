@@ -1,5 +1,5 @@
 """A slant between two dots in a round body: the rings of `percent` have no room here."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-percent'
 CATEGORY = 'status'

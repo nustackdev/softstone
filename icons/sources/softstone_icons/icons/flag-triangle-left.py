@@ -1,5 +1,5 @@
 """The pennant of flag-triangle-right, mirrored."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'flag-triangle-left'
 CATEGORY = 'things'

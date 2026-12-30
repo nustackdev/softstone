@@ -1,5 +1,5 @@
 """An arrow down, and three lines that get shorter with it. All of it is 2.4 when filled, so the lines stay lines."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'arrow-down-wide-narrow'
 CATEGORY = 'arrows'

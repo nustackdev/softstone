@@ -1,5 +1,5 @@
 """The two arrows of maximize-2, from opposite corners to the middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'minimize-2'
 CATEGORY = 'layout'

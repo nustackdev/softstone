@@ -1,5 +1,5 @@
 """The three rows of list-filter, a little to the left, and a plus in the lower right corner, as in funnel-plus."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-filter-plus'
 CATEGORY = 'signs'

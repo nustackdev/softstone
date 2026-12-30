@@ -1,5 +1,5 @@
 """A seal with eight equal lobes. None stands on an axis: there our curve looks pointed, and between them boxy."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'badge'
 CATEGORY = 'status'

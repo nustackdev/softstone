@@ -1,6 +1,6 @@
 """A screen whose open corner sends two waves, each one bend.
 The upper left corner is smaller than FIRM, so the short end below it stands straight."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cast'
 CATEGORY = 'media'

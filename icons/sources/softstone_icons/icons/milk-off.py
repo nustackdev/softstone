@@ -1,5 +1,5 @@
 """Off: the bottle with its cap under the slash. The level goes, it would run into the slash."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'milk-off'
 CATEGORY = 'life'

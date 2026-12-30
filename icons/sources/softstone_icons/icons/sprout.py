@@ -1,5 +1,5 @@
 """Two leaves on a stem. Both sides of a leaf are one long bend from tip to tip."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sprout'
 CATEGORY = 'things'

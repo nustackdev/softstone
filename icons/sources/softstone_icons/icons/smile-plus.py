@@ -1,5 +1,5 @@
 """A face with a plus, which stands where the ring opens. One bend opens it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'smile-plus'
 CATEGORY = 'people'

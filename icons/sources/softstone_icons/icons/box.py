@@ -1,5 +1,5 @@
 """A cube: a lid as flat as that of layers, and two sides."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'box'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """A chevron, and the line it points at."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chevron-last'
 CATEGORY = 'signs'

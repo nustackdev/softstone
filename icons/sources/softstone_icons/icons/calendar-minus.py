@@ -1,5 +1,5 @@
 """A calendar with a minus in the middle of its lower field, as in `calendar-plus`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-minus'
 CATEGORY = 'people'

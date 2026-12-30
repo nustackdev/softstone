@@ -1,5 +1,5 @@
 """A door that stands open in its frame, with a knob."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'door-open'
 CATEGORY = 'life'

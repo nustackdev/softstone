@@ -1,5 +1,5 @@
 """A long and a short bar that hang from one guide: `align-start-vertical` on its side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'align-start-horizontal'
 CATEGORY = 'layout'

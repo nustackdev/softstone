@@ -1,5 +1,5 @@
 """Off: the slash crosses `pen` in its middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pen-off'
 CATEGORY = 'writing'

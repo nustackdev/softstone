@@ -1,6 +1,6 @@
 """No parking: `square-parking`, struck through. The bowl leans on the slash, the white runs along its other side only:
 white on both would leave crumbs."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-parking-off'
 CATEGORY = 'status'

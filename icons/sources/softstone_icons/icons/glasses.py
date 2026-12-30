@@ -1,5 +1,5 @@
 """Two lenses with a bridge and two temples that lean back."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'glasses'
 CATEGORY = 'life'

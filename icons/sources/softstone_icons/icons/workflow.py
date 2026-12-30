@@ -1,5 +1,5 @@
 """Two boxes, and one bend from the first into the second."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'workflow'
 CATEGORY = 'code'

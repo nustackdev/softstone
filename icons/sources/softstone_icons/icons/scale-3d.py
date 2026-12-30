@@ -1,5 +1,5 @@
 """Two axes with a node at each end, and a third one that goes back."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scale-3d'
 CATEGORY = 'layout'

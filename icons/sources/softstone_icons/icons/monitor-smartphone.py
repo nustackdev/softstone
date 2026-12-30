@@ -1,5 +1,5 @@
 """A monitor and a phone in front of it, on one ground."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'monitor-smartphone'
 CATEGORY = 'media'

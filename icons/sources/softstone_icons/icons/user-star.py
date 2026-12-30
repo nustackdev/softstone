@@ -1,5 +1,5 @@
 """The person of `user-cog`, one shoulder comes down round a star. It is solid like that gear: no room for its white."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'user-star'
 CATEGORY = 'people'

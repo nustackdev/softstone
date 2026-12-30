@@ -1,5 +1,5 @@
 """The left half of sun beside the right half of snowflake."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sun-snow'
 CATEGORY = 'things'

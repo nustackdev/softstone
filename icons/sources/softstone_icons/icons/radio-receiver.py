@@ -1,5 +1,5 @@
 """A low box on two feet with a light."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'radio-receiver'
 CATEGORY = 'media'

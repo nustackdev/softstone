@@ -1,6 +1,6 @@
 """Two units of a rack, each with its light.
 The units are low, so their corners are smaller than FIRM."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'server'
 CATEGORY = 'code'

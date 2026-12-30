@@ -1,5 +1,5 @@
 """A page, and a 0 and a 1 of binary over its lower left corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-digit'
 CATEGORY = 'files'

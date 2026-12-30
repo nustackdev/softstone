@@ -1,5 +1,5 @@
 """The sheet of image-plus, open at the upper right for a minus."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'image-minus'
 CATEGORY = 'media'

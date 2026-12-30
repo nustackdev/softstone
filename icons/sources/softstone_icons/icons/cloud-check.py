@@ -1,5 +1,5 @@
 """The cloud of cloud-download, with a check inside it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud-check'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """Two true arcs, a large and a small one, a bite for the thumb and four paints."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'palette'
 CATEGORY = 'things'

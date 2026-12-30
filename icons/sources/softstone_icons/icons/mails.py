@@ -1,5 +1,5 @@
 """A letter in front of another one."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mails'
 CATEGORY = 'people'

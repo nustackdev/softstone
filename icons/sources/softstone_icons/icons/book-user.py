@@ -1,5 +1,5 @@
 """The closed book with a head and shoulders on its cover, solid, as in `id-card`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-user'
 CATEGORY = 'writing'

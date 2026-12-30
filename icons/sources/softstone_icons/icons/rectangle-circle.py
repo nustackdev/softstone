@@ -1,5 +1,5 @@
 """A board and a circle of the same height, both whole, as in lucide. Filled, their lines turn white."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rectangle-circle'
 CATEGORY = 'status'

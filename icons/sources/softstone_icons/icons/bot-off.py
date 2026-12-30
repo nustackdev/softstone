@@ -1,5 +1,5 @@
 """Off: the lower half of bot leans on the slash and keeps its eye. The white runs along the upper side only."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bot-off'
 CATEGORY = 'code'

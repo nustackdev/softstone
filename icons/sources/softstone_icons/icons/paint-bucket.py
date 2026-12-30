@@ -1,6 +1,6 @@
 """A tilted bucket with the level of its paint, a handle and one drop. Filled, the paint stands at its level."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'paint-bucket'
 CATEGORY = 'things'

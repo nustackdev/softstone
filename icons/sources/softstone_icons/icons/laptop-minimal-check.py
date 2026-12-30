@@ -1,5 +1,5 @@
 """The screen of laptop-minimal with a check."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'laptop-minimal-check'
 CATEGORY = 'media'

@@ -1,5 +1,5 @@
-"""The H and the 1 of nupen on one foot. The 1 is smaller."""
-from nuglyph.parts import *
+"""The H and the 1 of softstone display on one foot. The 1 is smaller."""
+from softstone_icons.parts import *
 
 LUCIDE = 'heading-1'
 CATEGORY = 'writing'

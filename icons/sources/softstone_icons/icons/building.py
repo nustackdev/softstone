@@ -1,5 +1,5 @@
 """A tall block on flat feet, four windows and a door that is open to the ground."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'building'
 CATEGORY = 'things'

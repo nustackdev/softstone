@@ -1,5 +1,5 @@
 """A calendar, and the gear of `file-cog` in the clear corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-cog'
 CATEGORY = 'people'

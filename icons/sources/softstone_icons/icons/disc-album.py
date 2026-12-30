@@ -1,5 +1,5 @@
 """The sleeve of a record, and the label of disc-2 on it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'disc-album'
 CATEGORY = 'media'

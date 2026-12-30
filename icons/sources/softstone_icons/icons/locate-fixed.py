@@ -1,5 +1,5 @@
 """The ring of locate with a dot in the middle: found."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'locate-fixed'
 CATEGORY = 'things'

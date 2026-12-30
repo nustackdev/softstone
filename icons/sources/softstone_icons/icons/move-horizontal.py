@@ -1,5 +1,5 @@
 """One shaft with a head at each end."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'move-horizontal'
 CATEGORY = 'arrows'

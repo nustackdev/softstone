@@ -1,5 +1,5 @@
 """A stem with its node, and the arrow of git-compare-arrows, which comes from a node of its own."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-pull-request-arrow'
 CATEGORY = 'code'

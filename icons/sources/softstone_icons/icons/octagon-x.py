@@ -1,5 +1,5 @@
 """An x in a stop sign."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'octagon-x'
 CATEGORY = 'status'

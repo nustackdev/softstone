@@ -1,5 +1,5 @@
 """Off: the ring and the ticks of locate, struck through. As in heart-off the white runs along the upper side only."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'locate-off'
 CATEGORY = 'things'

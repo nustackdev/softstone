@@ -1,6 +1,6 @@
 """A sheet with a dashed lower edge, the dashes of `square-dashed`. When filled they are the teeth of a torn edge.
 Its corners are smaller than FIRM: every piece ends straight."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-dashed-bottom'
 CATEGORY = 'status'

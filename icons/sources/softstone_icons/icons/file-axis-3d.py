@@ -1,5 +1,5 @@
 """A page with three axes that leave one corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-axis-3d'
 CATEGORY = 'files'

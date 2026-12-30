@@ -1,5 +1,5 @@
 """A folder, and a key that stands over its lower left corner: the bow below, one tooth above, as in lucide."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-key'
 CATEGORY = 'files'

@@ -1,5 +1,5 @@
 """The cell of battery with the bolt of cloud-lightning. When outlined the cell opens for it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'battery-charging'
 CATEGORY = 'media'

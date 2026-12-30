@@ -1,5 +1,5 @@
 """A tall block with a bed over the open door."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hotel'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """The cloud of cloud-rain, two drops and three balls of ice."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud-hail'
 CATEGORY = 'things'

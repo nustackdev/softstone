@@ -1,5 +1,5 @@
 """Two slants that cross."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'x'
 CATEGORY = 'signs'

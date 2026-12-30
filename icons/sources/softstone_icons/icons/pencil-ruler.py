@@ -1,5 +1,5 @@
 """A pencil across a ruler, corner to corner. The ruler keeps one tick on each side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pencil-ruler'
 CATEGORY = 'writing'

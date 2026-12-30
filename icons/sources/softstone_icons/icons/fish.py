@@ -1,5 +1,5 @@
 """A full round body that narrows to a wide tail with blunt tips, and an eye."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'fish'
 CATEGORY = 'life'

@@ -1,6 +1,6 @@
 """Off: the bubble of `message-circle`, struck through. As in heart-off the lower part leans on the slash, the white
 runs along its upper side only."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'message-circle-off'
 CATEGORY = 'people'

@@ -1,6 +1,6 @@
 """A flat screen on a wide base. When filled a white line is the hinge.
 The lid is low, so its corners are smaller than FIRM."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'laptop'
 CATEGORY = 'media'

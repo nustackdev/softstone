@@ -1,5 +1,5 @@
 """The dashed ring of `squircle-dashed` around the dot of `circle-dot`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-dot-dashed'
 CATEGORY = 'status'

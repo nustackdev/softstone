@@ -1,5 +1,5 @@
 """A thick book, a thin one, and one that leans on them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'library'
 CATEGORY = 'writing'

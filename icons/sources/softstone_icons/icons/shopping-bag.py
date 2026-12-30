@@ -1,5 +1,5 @@
 """A bag that widens to its foot. The handle hangs over the upper edge and ends in front, as white slots when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shopping-bag'
 CATEGORY = 'life'

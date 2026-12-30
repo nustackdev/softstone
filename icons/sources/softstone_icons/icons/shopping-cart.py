@@ -1,5 +1,5 @@
 """A basket that hangs on its handle, over two wheels."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shopping-cart'
 CATEGORY = 'life'

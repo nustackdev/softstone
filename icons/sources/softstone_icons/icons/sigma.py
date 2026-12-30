@@ -1,5 +1,5 @@
 """One line: two bars, and the point between them that looks to the right."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sigma'
 CATEGORY = 'code'

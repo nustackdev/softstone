@@ -1,5 +1,5 @@
 """A plain sheet with a low bar below: panel-right, turned. The bend is small enough to leave that bar a side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'panel-bottom'
 CATEGORY = 'layout'

@@ -1,5 +1,5 @@
 """A large A at the head of a text: two short rows beside it, a full one below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'text-initial'
 CATEGORY = 'writing'

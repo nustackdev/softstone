@@ -1,5 +1,5 @@
 """A pill with its knob on the left: off. It stays hollow when filled, only the knob gets solid."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'toggle-left'
 CATEGORY = 'signs'

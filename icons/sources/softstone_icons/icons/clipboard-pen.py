@@ -1,5 +1,5 @@
 """The board of clipboard, and the pen of file-pen over its lower left corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clipboard-pen'
 CATEGORY = 'files'

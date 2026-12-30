@@ -1,5 +1,5 @@
 """The two c of `creative-commons` on a flat board."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'closed-caption'
 CATEGORY = 'status'

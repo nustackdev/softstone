@@ -1,5 +1,5 @@
 """The corners of scan around three bars, unevenly spaced like a code."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scan-barcode'
 CATEGORY = 'layout'

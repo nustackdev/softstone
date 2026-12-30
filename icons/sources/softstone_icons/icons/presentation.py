@@ -1,5 +1,5 @@
 """A flat board that hangs from a rail, on two legs. Firm corners, a big bend makes it a pot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'presentation'
 CATEGORY = 'media'

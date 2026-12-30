@@ -1,5 +1,5 @@
 """The closed book with three bars of sound on its cover."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-audio'
 CATEGORY = 'writing'

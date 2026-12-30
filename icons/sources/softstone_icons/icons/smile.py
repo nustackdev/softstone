@@ -1,5 +1,5 @@
 """A round face with two eyes and a mouth."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'smile'
 CATEGORY = 'people'

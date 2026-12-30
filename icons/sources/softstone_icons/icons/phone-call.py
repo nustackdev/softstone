@@ -1,5 +1,5 @@
 """The handset of `phone` with two waves from its middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'phone-call'
 CATEGORY = 'people'

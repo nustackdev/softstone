@@ -1,5 +1,5 @@
 """A bolt, the same from above and from below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'zap'
 CATEGORY = 'things'

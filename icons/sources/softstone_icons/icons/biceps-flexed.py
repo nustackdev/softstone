@@ -1,5 +1,5 @@
 """A bent arm: a fist, the forearm, and the round muscle above the elbow."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'biceps-flexed'
 CATEGORY = 'people'

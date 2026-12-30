@@ -1,5 +1,5 @@
 """The arrow head of navigation, straight up."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'navigation-2'
 CATEGORY = 'things'

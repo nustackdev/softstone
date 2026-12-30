@@ -1,6 +1,6 @@
 """The monitor with an open corner for an arrow that leaves it.
 The lower right corner is smaller than FIRM, so the short end above it stands straight."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'screen-share'
 CATEGORY = 'media'

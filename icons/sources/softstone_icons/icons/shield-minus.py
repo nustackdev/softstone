@@ -1,5 +1,5 @@
 """A minus in a shield, a little above its middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shield-minus'
 CATEGORY = 'status'

@@ -1,5 +1,5 @@
 """The heart with a minus in the lower right corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'heart-minus'
 CATEGORY = 'things'

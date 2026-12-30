@@ -1,5 +1,5 @@
 """The axes of the other charts and one line in soft waves."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-spline'
 CATEGORY = 'media'

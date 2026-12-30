@@ -1,6 +1,6 @@
 """A chip on its pins, with the die in the middle. Four equal corners, pins on all sides.
 Its corners are smaller than FIRM: the pins need a straight side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cpu'
 CATEGORY = 'code'

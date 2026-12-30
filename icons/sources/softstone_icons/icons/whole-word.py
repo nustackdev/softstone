@@ -1,5 +1,5 @@
-"""The a and the b of nupen, held by one bracket."""
-from nuglyph.parts import *
+"""The a and the b of softstone display, held by one bracket."""
+from softstone_icons.parts import *
 
 LUCIDE = 'whole-word'
 CATEGORY = 'writing'

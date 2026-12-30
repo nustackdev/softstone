@@ -1,11 +1,11 @@
-"""The A and the a of nupen on one line."""
-from nuglyph.parts import *
+"""The A and the a of softstone display on one line."""
+from softstone_icons.parts import *
 
 LUCIDE = 'case-sensitive'
 CATEGORY = 'writing'
 TAGS = 'capitals, letters, search, match case'
 STATUS = 'approved'
-ALLOWED = {'thick': 'the narrow flat crown of the A, as in nupen'}
+ALLOWED = {'thick': 'the narrow flat crown of the A, as in softstone display'}
 
 
 def draw():

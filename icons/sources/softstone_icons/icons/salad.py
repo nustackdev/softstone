@@ -1,5 +1,5 @@
 """A bowl with a leafy head and a tomato looking over its rim."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'salad'
 CATEGORY = 'life'

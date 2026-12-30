@@ -1,8 +1,8 @@
 """The pen: points, bends and closed forms.
 
-Our curve is |x|^3 + |y|^3 = r^3, the bend of nupen and nubend, stretched or laid into a slant. It is what every point
-with a bend draws. Where it fights the thing, `arc`, `wheel` and `ellipse` draw a natural curve: a true arc. There is no
-third kind and no handle by hand.
+Our curve is |x|^3 + |y|^3 = r^3, the bend of softstone display, stretched or laid into a slant. It is what every
+point with a bend draws. Where it fights the thing, `arc`, `wheel` and `ellipse` draw a natural curve: a true arc.
+There is no third kind and no handle by hand.
 
 A point is (x, y) or (x, y, bend). The bend is how far before and after the corner the edge starts to turn; a pair
 (before, after) stretches it. The box is 24 x 24, y runs down, closed forms run clockwise."""
@@ -166,7 +166,7 @@ def box(l, t, r, b, tl=FIRM, tr=None, br=None, bl=None):
 
 
 def round_form(x, y, h, v=None):
-    """a round form: four bends and nothing between them, like the o of nupen. h and v are half its width and height"""
+    """a round form: four bends and nothing between them, like the o of our typeface. h and v are its half sizes"""
     v = v or h
     return [(x - h, y - v, (v, h)), (x + h, y - v, (h, v)), (x + h, y + v, (v, h)), (x - h, y + v, (h, v))]
 

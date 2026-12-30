@@ -1,5 +1,5 @@
 """Three scoops, one on top of two, in a bowl on a foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ice-cream-bowl'
 CATEGORY = 'life'

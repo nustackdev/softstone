@@ -1,5 +1,5 @@
 """A line and a dot in a shield."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shield-alert'
 CATEGORY = 'status'

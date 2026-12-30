@@ -8,15 +8,15 @@ You need [uv](https://docs.astral.sh/uv/) and Google Chrome. Run the commands in
 
 ```sh
 uv run python proofs/render.py show bell mail   # proofs/out/show.png: large, next to lucide. show-16.png: real pixels at 16
-uv run python -m nuglyph.check bell mail        # must pass
-uv run python -m nuglyph.build bell mail        # writes svg/outlined and svg/filled
+uv run python -m softstone_icons.check bell mail        # must pass
+uv run python -m softstone_icons.build bell mail        # writes svg/outlined and svg/filled
 ```
 
-One icon is one file, `sources/nuglyph/icons/<name>.py`, with the name lucide gives it. It holds the drawing and everything that is said about the icon. Touch only the files of your own icons and their svgs. `pen.py`, `icon.py` and `parts.py` change everybody's icons: ask before you change them.
+One icon is one file, `sources/softstone_icons/icons/<name>.py`, with the name lucide gives it. It holds the drawing and everything that is said about the icon. Touch only the files of your own icons and their svgs. `pen.py`, `icon.py` and `parts.py` change everybody's icons: ask before you change them.
 
 ```python
 """A page with two lines of text."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-text'                       # the lucide icon it stands for
 CATEGORY = 'files'                         # one of CATEGORIES in library.py, as in docs/list.md
@@ -77,7 +77,7 @@ Everything stays inside 1 to 23. Fill the keyline: too small is the most common 
 
 **The exception: an icon that is nothing but a shape** and is named after it shows that shape: `circle` and `circle-dashed` are true circles, `square` and `square-dashed` have four equal firm corners, `triangle`, `diamond` and `hexagon` have all corners alike. `squircle` and `squircle-dashed` are our own round form: the plainest thing our curve can draw. As soon as something stands in a shape or breaks it (`circle-check`, `info`, `square-pen`), it is one of ours again, with our curve and our bend.
 
-**Round forms** are four bends with nothing between them: `round_form(x, y, h, v)`. In a thin line and with equal sides they soon read as a tile, so give them what nupen gives its o, 0 and a:
+**Round forms** are four bends with nothing between them: `round_form(x, y, h, v)`. In a thin line and with equal sides they soon read as a tile, so give them what softstone display gives its o, 0 and a:
 
 - **Sides.** What turns or looks (lens, iris, hub, clock) has equal sides. What stands (head, bow) is a little taller than wide, about 1.1
 - **Company.** Something leaves it, stands under it or stands in it: a long handle, shoulders, hands, a tail
@@ -123,7 +123,7 @@ Everything stays inside 1 to 23. Fill the keyline: too small is the most common 
 
 **An arrow that crosses the edge** of a filled body is white inside and dark outside (`clipboard-copy`, `file-input`). Pairs do it at the same height.
 
-**Letters** that stand alone share top and foot. Made squatter, a letter of nupen gets a smaller bend. A letter cut by a line is drawn whole first. Numbered headings share one H in one place.
+**Letters** that stand alone share top and foot. Made squatter, a letter of softstone display gets a smaller bend. A letter cut by a line is drawn whole first. Numbered headings share one H in one place.
 
 **People.** Marks beside a person stay 2 when filled. A person behind keeps a head and a shoulder. A bust too small for its notch is solid. Round shoulders are one full bend without a peak.
 
@@ -185,7 +185,7 @@ Same silhouette, same size, same place. Switching must look like the icon fills 
 5. A cut follows a line that outlined has. The folder is the one exception, with its `seam`
 6. **What names the icon must survive filling.** The pupil of an eye, the rings of a calendar, the clapper of a bell. Ask what a stranger needs to name it, then look for it in the solid: a ring drawn as a closed `line` keeps its dark middle, a stub outside goes on as a white slot inside (`seam(..., longer=0)`), a small part under the body is a body and fills too
 7. No piece floats loose and no cut breaks a corner of the outer shape. Let the white stop short: `line(..., hinge=(0, 2.4))` ends it before the edge, so the ear of a page stays on the page. If a cut parts a body in two large pieces, both its ends run out, and both on a straight stretch of the edge
-8. Similar darkness across a family. `uv run python -m nuglyph.check --report` shows the ink against the category. A solid far above it wants a white part it already has in outlined, a sign far below it is normal
+8. Similar darkness across a family. `uv run python -m softstone_icons.check --report` shows the ink against the category. A solid far above it wants a white part it already has in outlined, a sign far below it is normal
 9. **Signs, the exception to "same shape".** If nothing can fill (plus, x, check, arrows, chevrons, lists, charts) or you look through it (search, the bow of a key), set `sign=True`: same drawing, line 2.8 instead of 2. Open lines grow to both sides by .4, closed rings only to the inside. This is on purpose: a thin sign gets lost between solids. Only the thickness grows, not the length. A mark in a lens (zoom) has a radius of 3.5, so the white around it stays above 2 when filled. One body in the icon that fills: not a sign
 
 **Look at filled as an icon of its own.** Most faults of the first batch were here, while outlined was fine:
@@ -237,7 +237,7 @@ Same silhouette, same size, same place. Switching must look like the icon fills 
 - **Flat boards** (`monitor`, a tv, a laptop screen, a sign) are no vessels: one small bend lower right or firm corners all round, no pot
 - **Small side parts** (a sound wave, steam, a fin) are at least 4 long and 2 thick, or they go
 - **Crossing lines** (`atom`) stay 2 when filled if the whites between them would fall under 1.5
-- **Letters and figures** are those of nupen: its a with one bowl, its narrow 0, its 1 with a straight flag, flat ends. Lay the font next to it. Filled, one large letter is 2.8 thick, two letters or small ones 2.5, so the whites inside stay as open as in nupen Bold
+- **Letters and figures** are those of softstone display: its a with one bowl, its narrow 0, its 1 with a straight flag, flat ends. Lay the font next to it. Filled, one large letter is 2.8 thick, two letters or small ones 2.5, so the whites inside stay as open as in softstone display Bold
 - **Pen or pencil**: a pencil has a band before its end, the eraser. A pen has none: a plain body and a point. With a line below: `-line`
 - **Faces** (smile, bot): eyes are dots, the mouth a line as wide as both eyes and a little more, above the middle of the lower half. No other features
 - **A mark on a round form** (`smile-plus`) stands at the upper right as in lucide, the ring opens for it. Filled, the clear corner is just the mark and 1.6 around it, no bite into the head

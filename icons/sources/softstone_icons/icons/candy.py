@@ -1,5 +1,5 @@
 """A round sweet with two stripes in a wrapper twisted at both ends."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'candy'
 CATEGORY = 'life'

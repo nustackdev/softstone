@@ -1,5 +1,5 @@
 """One slant from corner to corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'slash'
 CATEGORY = 'signs'

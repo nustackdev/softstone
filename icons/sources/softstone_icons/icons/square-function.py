@@ -1,5 +1,5 @@
 """The sign for a function in a plain sheet: a leaning stem that bends at both ends, and a bar."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-function'
 CATEGORY = 'code'

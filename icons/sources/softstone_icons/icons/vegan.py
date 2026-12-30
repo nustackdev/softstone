@@ -1,5 +1,5 @@
 """A round label with a V. A leaf grows from its right arm, over the edge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'vegan'
 CATEGORY = 'things'

@@ -1,6 +1,6 @@
 """Three blocks in one body and a loose one, apart and higher. Filled, two cuts come in from the left and from below and
 stop before they meet: the three stay joined in the middle and no corner is lost."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'blocks'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """A round body and a needle that points to the upper right."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'compass'
 CATEGORY = 'things'

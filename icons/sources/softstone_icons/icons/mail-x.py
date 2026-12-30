@@ -1,5 +1,5 @@
 """A letter with an x in the clear corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mail-x'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """Off: the upper part leans on the slash, so the wheel stays whole. The white runs along the lower side only."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mouse-off'
 CATEGORY = 'layout'

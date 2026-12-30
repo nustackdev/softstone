@@ -1,6 +1,6 @@
 """A plain sheet and an arrow with two heads from its middle out over the upper right corner. When filled the corner is
 clear, and inside the sheet the arrow goes on in white."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scaling'
 CATEGORY = 'arrows'

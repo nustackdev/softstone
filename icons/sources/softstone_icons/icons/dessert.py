@@ -1,5 +1,5 @@
 """A round pudding with icing that runs down and a cherry on top."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'dessert'
 CATEGORY = 'life'

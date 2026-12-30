@@ -1,5 +1,5 @@
 """Off: half of the lens looks out behind the slash, in the same place in both states."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'camera-off'
 CATEGORY = 'media'

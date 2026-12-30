@@ -1,5 +1,5 @@
 """Three columns in two rows: table, turned. The cuts between the columns move when filled, so they stay equal."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'grid-3x2'
 CATEGORY = 'layout'

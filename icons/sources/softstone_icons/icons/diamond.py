@@ -1,5 +1,5 @@
 """A square on its point, all four corners alike."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'diamond'
 CATEGORY = 'status'

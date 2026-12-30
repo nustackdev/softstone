@@ -1,5 +1,5 @@
 """The ring of a clock that breaks up on its left side, and its hands."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clock-fading'
 CATEGORY = 'people'

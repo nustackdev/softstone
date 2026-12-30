@@ -1,6 +1,6 @@
 """A long box seen from its corner, with two ribs on its side. Filled, they stop before the floor and move a
 little, so the slats are more even."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'container'
 CATEGORY = 'code'

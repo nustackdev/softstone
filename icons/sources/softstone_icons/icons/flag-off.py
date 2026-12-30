@@ -1,5 +1,5 @@
 """Off: the flag, struck through. The lower part leans on the slash, the white runs along its upper side only."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'flag-off'
 CATEGORY = 'things'

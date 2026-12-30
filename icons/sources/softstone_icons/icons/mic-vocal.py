@@ -1,5 +1,5 @@
 """A hand microphone: a round head, a handle, and its cable."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mic-vocal'
 CATEGORY = 'media'

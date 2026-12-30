@@ -1,5 +1,5 @@
 """The two lines of equal, struck through."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'equal-not'
 CATEGORY = 'signs'

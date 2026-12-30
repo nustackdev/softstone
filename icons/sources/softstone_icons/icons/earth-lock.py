@@ -1,5 +1,5 @@
 """The earth with the lock of message-square-lock over its lower right corner. Two lands are left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'earth-lock'
 CATEGORY = 'things'

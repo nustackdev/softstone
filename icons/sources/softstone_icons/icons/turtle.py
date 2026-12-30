@@ -1,6 +1,6 @@
 """A high shell with a plate line on each side. Below it, in one piece, the belly, two short legs
 and a raised head."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'turtle'
 CATEGORY = 'life'

@@ -1,5 +1,5 @@
 """Three rows, and a minus that ends the last one. It stands out to the right, apart from the text."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-minus'
 CATEGORY = 'signs'

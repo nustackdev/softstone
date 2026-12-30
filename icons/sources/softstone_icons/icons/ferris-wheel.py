@@ -1,5 +1,5 @@
 """A wheel with five cabins, its hub on two legs."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ferris-wheel'
 CATEGORY = 'things'

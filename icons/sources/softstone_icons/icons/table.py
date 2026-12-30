@@ -1,6 +1,6 @@
 """Two columns in three rows. The cuts between the rows move when filled, so the rows stay equal.
 The corners are smaller than FIRM, so the outer cells stay cells."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'table'
 CATEGORY = 'layout'

@@ -1,5 +1,5 @@
 """An arrow that runs down to a dot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'arrow-down-to-dot'
 CATEGORY = 'arrows'

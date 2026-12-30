@@ -1,5 +1,5 @@
 """A flat board on a cap, with a tassel at its right corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'graduation-cap'
 CATEGORY = 'life'

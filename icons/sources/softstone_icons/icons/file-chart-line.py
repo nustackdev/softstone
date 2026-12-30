@@ -1,5 +1,5 @@
 """A page with one line that rises."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-chart-line'
 CATEGORY = 'files'

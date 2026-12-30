@@ -1,5 +1,5 @@
 """A page, and the key of key over its lower left corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-key'
 CATEGORY = 'files'

@@ -1,5 +1,5 @@
 """A sheet seen from above, and the front edge of one more. With two there is room for a taller sheet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'layers-2'
 CATEGORY = 'layout'

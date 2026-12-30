@@ -1,5 +1,5 @@
-"""Three rows, and the 1 and the 2 of nupen in the middle of theirs. Filled they are 2.2."""
-from nuglyph.parts import *
+"""Three rows, and the 1 and the 2 of softstone display in the middle of theirs. Filled they are 2.2."""
+from softstone_icons.parts import *
 
 LUCIDE = 'list-ordered'
 CATEGORY = 'signs'

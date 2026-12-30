@@ -1,5 +1,5 @@
 """A minus in a stop sign: no entry."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'octagon-minus'
 CATEGORY = 'status'

@@ -1,5 +1,5 @@
 """The pin of map-pin-plus and the pen of user-round-pen in front of it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'map-pin-pen'
 CATEGORY = 'things'

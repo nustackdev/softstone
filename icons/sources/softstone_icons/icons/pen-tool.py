@@ -1,5 +1,5 @@
 """The nib of a fountain pen with its slit and hole, on a holder."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pen-tool'
 CATEGORY = 'writing'

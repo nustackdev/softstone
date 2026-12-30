@@ -1,5 +1,5 @@
 """The eyes, ears and antenna of bot on the bubble of message-square."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bot-message-square'
 CATEGORY = 'code'

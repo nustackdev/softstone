@@ -1,5 +1,5 @@
 """A plain sheet whose upper left corner is an arrow that leaves it: `square-arrow-out-up-right` turned."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-arrow-out-up-left'
 CATEGORY = 'status'

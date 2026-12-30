@@ -1,5 +1,5 @@
 """A low, flat pad with a cross and two buttons."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'gamepad'
 CATEGORY = 'life'

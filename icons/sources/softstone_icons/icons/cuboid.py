@@ -1,5 +1,5 @@
 """A long block: the cube of box, stretched to one side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cuboid'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """A full bulb on a neck, the socket stands apart."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'lightbulb'
 CATEGORY = 'things'

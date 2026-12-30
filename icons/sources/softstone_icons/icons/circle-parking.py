@@ -1,5 +1,5 @@
-"""The P of nupen in a round body."""
-from nuglyph.parts import *
+"""The P of softstone display in a round body."""
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-parking'
 CATEGORY = 'status'

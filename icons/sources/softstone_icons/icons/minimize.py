@@ -1,5 +1,5 @@
 """The four corners of maximize, turned to the middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'minimize'
 CATEGORY = 'layout'

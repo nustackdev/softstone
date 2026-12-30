@@ -1,5 +1,5 @@
 """The monitor of screen-share, with an x in its open corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'screen-share-off'
 CATEGORY = 'media'

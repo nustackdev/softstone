@@ -1,5 +1,5 @@
 """A box, its lid and a bow of two loops. When filled the ribbon parts the box, the lid stays whole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'gift'
 CATEGORY = 'things'

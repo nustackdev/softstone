@@ -1,5 +1,5 @@
 """The bubble of `message-circle` with three dots in the middle of its body."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'message-circle-more'
 CATEGORY = 'people'

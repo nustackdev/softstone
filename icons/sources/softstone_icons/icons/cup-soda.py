@@ -1,6 +1,6 @@
 """A paper cup with its lid and a bent straw, and a wave where the soda ends. Filled, the soda is solid."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'cup-soda'
 CATEGORY = 'life'

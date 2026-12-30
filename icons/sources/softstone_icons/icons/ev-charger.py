@@ -1,5 +1,5 @@
 """The pump of fuel, a bolt where the window was."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ev-charger'
 CATEGORY = 'things'

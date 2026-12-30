@@ -1,5 +1,5 @@
 """Two bodies."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pause'
 CATEGORY = 'media'

@@ -1,5 +1,5 @@
-"""Two S of nupen that share a middle. The lower half is the upper one, turned."""
-from nuglyph.parts import *
+"""Two S of softstone display that share a middle. The lower half is the upper one, turned."""
+from softstone_icons.parts import *
 
 LUCIDE = 'section'
 CATEGORY = 'writing'

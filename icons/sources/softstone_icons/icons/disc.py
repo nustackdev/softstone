@@ -1,5 +1,5 @@
 """A record with an open hub."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'disc'
 CATEGORY = 'media'

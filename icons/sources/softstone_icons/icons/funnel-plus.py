@@ -1,5 +1,5 @@
 """The funnel, a little to the left, and a plus beside its spout, as in funnel-x."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'funnel-plus'
 CATEGORY = 'signs'

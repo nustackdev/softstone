@@ -1,5 +1,5 @@
 """A chimney, a saw roof with two teeth, three windows."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'factory'
 CATEGORY = 'things'

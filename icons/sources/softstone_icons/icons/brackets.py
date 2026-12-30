@@ -1,5 +1,5 @@
 """A firm pair."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'brackets'
 CATEGORY = 'code'

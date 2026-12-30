@@ -1,5 +1,5 @@
 """Three axes that leave one corner, two of them with a head. All of it is 2.4 when filled, or the heads clot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'move-3d'
 CATEGORY = 'arrows'

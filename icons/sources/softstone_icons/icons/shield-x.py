@@ -1,5 +1,5 @@
 """An x in a shield. It stands in the middle of the box, a little higher it is a blot at 16."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shield-x'
 CATEGORY = 'status'

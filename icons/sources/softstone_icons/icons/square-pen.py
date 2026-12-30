@@ -1,5 +1,5 @@
 """A plain sheet, and a pen that writes on it from the upper right corner. No band: that is the pencil."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-pen'
 CATEGORY = 'status'

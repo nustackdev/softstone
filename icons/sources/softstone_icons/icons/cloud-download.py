@@ -1,5 +1,5 @@
 """The cloud of cloud, with an arrow that comes down inside it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud-download'
 CATEGORY = 'code'

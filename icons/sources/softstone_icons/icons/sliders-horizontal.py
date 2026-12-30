@@ -1,5 +1,5 @@
 """Three tracks, each parted beside its handle. The handles fill, the tracks stay thin."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sliders-horizontal'
 CATEGORY = 'layout'

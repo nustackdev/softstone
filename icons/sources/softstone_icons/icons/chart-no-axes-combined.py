@@ -1,5 +1,5 @@
 """Three bars under a line that climbs. Five bars would close when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-no-axes-combined'
 CATEGORY = 'media'

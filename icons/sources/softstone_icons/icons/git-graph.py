@@ -1,5 +1,5 @@
 """Two lines of commits. A third one bends down into the middle line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-graph'
 CATEGORY = 'code'

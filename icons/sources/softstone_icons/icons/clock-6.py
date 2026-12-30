@@ -1,5 +1,5 @@
 """The body of `clock`. Both hands make one line, the short one below the middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clock-6'
 CATEGORY = 'people'

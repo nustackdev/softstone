@@ -1,6 +1,6 @@
 """A cover with three rings, and the pen that writes in it.
 The left corners are smaller than FIRM: the rings need a straight side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'notebook-pen'
 CATEGORY = 'writing'

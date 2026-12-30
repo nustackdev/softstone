@@ -1,5 +1,5 @@
 """An arrow that rises out of a tray."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'upload'
 CATEGORY = 'arrows'

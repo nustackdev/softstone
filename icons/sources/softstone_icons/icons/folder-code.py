@@ -1,5 +1,5 @@
 """A folder with the two angle brackets of `file-code`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-code'
 CATEGORY = 'files'

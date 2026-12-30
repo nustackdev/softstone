@@ -1,5 +1,5 @@
 """A page with an x."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-x'
 CATEGORY = 'files'

@@ -1,5 +1,5 @@
 """The ribbon of bookmark with a plus in the middle of its body, above the notch."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bookmark-plus'
 CATEGORY = 'writing'

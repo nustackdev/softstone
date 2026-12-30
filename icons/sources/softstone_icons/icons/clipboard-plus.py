@@ -1,5 +1,5 @@
 """The board of clipboard with a plus under the clip."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clipboard-plus'
 CATEGORY = 'files'

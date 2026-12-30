@@ -1,5 +1,5 @@
 """A C with bent arms and two bars, the lower one shorter."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'euro'
 CATEGORY = 'life'

@@ -1,6 +1,6 @@
 """Tank and engine in one mass between two wheels, a tail behind, the fork runs up to the handle."""
-from nuglyph.parts import *
-from nuglyph.pen import true_circle
+from softstone_icons.parts import *
+from softstone_icons.pen import true_circle
 
 LUCIDE = 'motorbike'
 CATEGORY = 'things'

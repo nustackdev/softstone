@@ -1,6 +1,6 @@
 """The hand of `hand` with two fingers up and two folded."""
-from nuglyph.parts import *
-from nuglyph.pen import add, cut, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import add, cut, outline
 
 LUCIDE = 'hand-metal'
 CATEGORY = 'people'

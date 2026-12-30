@@ -1,6 +1,6 @@
 """A pump with its window and the hose that comes round to the nozzle."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'fuel'
 CATEGORY = 'things'

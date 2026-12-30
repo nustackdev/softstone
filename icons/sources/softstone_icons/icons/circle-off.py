@@ -1,5 +1,5 @@
 """Off: a round body, struck through past its edge. `ban` stays inside its ring."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-off'
 CATEGORY = 'status'

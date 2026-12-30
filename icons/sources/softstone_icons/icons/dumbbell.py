@@ -1,5 +1,5 @@
 """A bar between two wide weights, laid on a slant. Its ends look out behind them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'dumbbell'
 CATEGORY = 'life'

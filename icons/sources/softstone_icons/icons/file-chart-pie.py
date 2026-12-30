@@ -1,5 +1,5 @@
 """A page, and the pie of chart-pie over its lower left corner. Its slice is solid in both states."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-chart-pie'
 CATEGORY = 'files'

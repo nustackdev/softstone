@@ -1,5 +1,5 @@
 """Two cherries on their stems under one leaf."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cherry'
 CATEGORY = 'life'

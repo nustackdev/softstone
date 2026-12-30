@@ -1,5 +1,5 @@
 """The sign of `pilcrow`, and below it a long arrow to the left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pilcrow-left'
 CATEGORY = 'writing'

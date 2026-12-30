@@ -1,5 +1,5 @@
 """The face of `frown` under two brows that fall to the middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'angry'
 CATEGORY = 'people'

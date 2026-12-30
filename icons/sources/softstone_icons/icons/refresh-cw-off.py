@@ -1,6 +1,6 @@
 """Off: the two arrows of refresh-cw struck through. What lies below the slash leans on it, the white runs along
 its upper side only, or the arcs would fall into crumbs."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'refresh-cw-off'
 CATEGORY = 'arrows'

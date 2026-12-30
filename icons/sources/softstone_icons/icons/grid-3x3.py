@@ -1,6 +1,6 @@
 """A plain sheet in nine cells. The cuts move when filled: equal as white first, then equal as solids.
 The corners are smaller than FIRM, so the outer cells stay cells."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'grid-3x3'
 CATEGORY = 'layout'

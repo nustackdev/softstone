@@ -1,5 +1,5 @@
 """A dome that flows into its rim, with a clapper below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bell'
 CATEGORY = 'people'

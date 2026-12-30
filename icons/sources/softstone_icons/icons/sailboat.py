@@ -1,5 +1,5 @@
 """Two sails on one mast over a hull."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sailboat'
 CATEGORY = 'things'

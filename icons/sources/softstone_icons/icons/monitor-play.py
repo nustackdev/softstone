@@ -1,5 +1,5 @@
 """The board of monitor with a play triangle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'monitor-play'
 CATEGORY = 'media'

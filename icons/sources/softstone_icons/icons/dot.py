@@ -1,6 +1,6 @@
 """One dot. It grows when filled, as in `ellipsis`."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'dot'
 CATEGORY = 'status'

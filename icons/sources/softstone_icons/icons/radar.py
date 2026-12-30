@@ -1,5 +1,5 @@
 """A round screen. A hand runs from the middle to the edge, through the gap of a ring."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'radar'
 CATEGORY = 'media'

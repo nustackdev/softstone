@@ -1,5 +1,5 @@
 """The closed book with the lens of `file-search` over its upper right corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-search'
 CATEGORY = 'writing'

@@ -1,5 +1,5 @@
 """Two arches and one ridge in the middle, all leaning to the left as they run down. A gap breaks the outer arch."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'fingerprint-pattern'
 CATEGORY = 'code'

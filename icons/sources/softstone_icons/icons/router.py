@@ -1,5 +1,5 @@
 """A low box with two lights, its antenna, and two waves, each one bend."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'router'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """flip-horizontal-2, turned."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'flip-vertical-2'
 CATEGORY = 'layout'

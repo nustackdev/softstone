@@ -1,5 +1,5 @@
 """A round head on a sheet with a calm wave below, and two eyes."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ghost'
 CATEGORY = 'life'

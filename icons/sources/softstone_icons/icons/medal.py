@@ -1,6 +1,6 @@
 """A ribbon in a wide V that holds a round disc."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'medal'
 CATEGORY = 'life'

@@ -1,5 +1,5 @@
 """One box above two, on a bent line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'network'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """The sheet of panel-top, and a chevron that points away from the bar."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'panel-top-open'
 CATEGORY = 'layout'

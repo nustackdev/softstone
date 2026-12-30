@@ -1,5 +1,5 @@
 """An arrow that rises out of a box. The box is narrow and its sides are high: the tray of upload is flat and wide."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'share'
 CATEGORY = 'code'

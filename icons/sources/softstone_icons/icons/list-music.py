@@ -1,5 +1,5 @@
 """Three rows that make room for a note."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-music'
 CATEGORY = 'signs'

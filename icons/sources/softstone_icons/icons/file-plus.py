@@ -1,5 +1,5 @@
 """A page with a plus."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-plus'
 CATEGORY = 'files'

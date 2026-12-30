@@ -1,5 +1,5 @@
 """A full body with a dent above, a narrower foot and a leaf."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'apple'
 CATEGORY = 'life'

@@ -1,5 +1,5 @@
 """A folder, and the small `heart` of message-circle-heart over its lower left corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-heart'
 CATEGORY = 'files'

@@ -1,5 +1,5 @@
 """A tent beside a fir, and the sun."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tent-tree'
 CATEGORY = 'things'

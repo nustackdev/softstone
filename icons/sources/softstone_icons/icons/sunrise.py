@@ -1,5 +1,5 @@
 """Half a sun over the horizon, with four rays and an arrow above it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sunrise'
 CATEGORY = 'things'

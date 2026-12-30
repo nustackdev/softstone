@@ -1,6 +1,6 @@
 """A hand that points up: a thumb, one long finger and two folded ones. The white inside is drawn by hand, so the thumb
 stays open."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pointer'
 CATEGORY = 'layout'

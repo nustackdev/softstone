@@ -1,5 +1,5 @@
 """Three rows, and one large chevron that points to them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-indent-increase'
 CATEGORY = 'signs'

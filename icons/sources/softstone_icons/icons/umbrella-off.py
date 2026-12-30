@@ -1,5 +1,5 @@
 """Off: the umbrella, struck through. Its hook turns to the left, away from the slash."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'umbrella-off'
 CATEGORY = 'things'

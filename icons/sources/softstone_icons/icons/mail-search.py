@@ -1,5 +1,5 @@
 """A letter with the lens of `user-search` in the clear corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mail-search'
 CATEGORY = 'people'

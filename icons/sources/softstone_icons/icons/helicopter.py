@@ -1,6 +1,6 @@
 """A round cabin with its window under one long rotor, a tail and a skid."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'helicopter'
 CATEGORY = 'things'

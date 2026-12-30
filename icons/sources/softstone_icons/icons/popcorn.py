@@ -1,5 +1,5 @@
 """A striped tub that narrows to its foot, full to over the rim."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'popcorn'
 CATEGORY = 'life'

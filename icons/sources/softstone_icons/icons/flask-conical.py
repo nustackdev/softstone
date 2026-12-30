@@ -1,7 +1,7 @@
 """A straight neck with a lip, a firm base, and the level of the liquid. When filled the liquid is solid and the glass
 above it stays open."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'flask-conical'
 CATEGORY = 'things'

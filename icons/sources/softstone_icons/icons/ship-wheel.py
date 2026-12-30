@@ -1,5 +1,5 @@
 """A ring with eight grips, a solid hub and its spokes."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ship-wheel'
 CATEGORY = 'things'

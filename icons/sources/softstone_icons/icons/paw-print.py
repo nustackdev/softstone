@@ -1,5 +1,5 @@
 """Four toes and a wide pad."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'paw-print'
 CATEGORY = 'life'

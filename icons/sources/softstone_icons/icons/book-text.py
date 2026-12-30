@@ -1,5 +1,5 @@
 """The closed book with two lines of text on its cover."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-text'
 CATEGORY = 'writing'

@@ -1,5 +1,5 @@
 """A folder, and the lens of search over its lower left corner, as in file-search."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-search'
 CATEGORY = 'files'

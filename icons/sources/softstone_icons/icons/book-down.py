@@ -1,5 +1,5 @@
 """The closed book with the arrow of `folder-down` on its cover."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-down'
 CATEGORY = 'writing'

@@ -1,5 +1,5 @@
 """A long and a short bar that end at one guide: `align-start-vertical` in the mirror."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'align-end-vertical'
 CATEGORY = 'layout'

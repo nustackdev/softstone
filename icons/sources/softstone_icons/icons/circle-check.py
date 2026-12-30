@@ -1,5 +1,5 @@
 """A check in a round body."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-check'
 CATEGORY = 'status'

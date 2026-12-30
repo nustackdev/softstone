@@ -1,6 +1,6 @@
 """The bubble of `message-square` with the arrow of square-arrow-out-up-right.
 Its lower right bend is smaller, so the side below the arrow ends straight."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'message-square-share'
 CATEGORY = 'people'

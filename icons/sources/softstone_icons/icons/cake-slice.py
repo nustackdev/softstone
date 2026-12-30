@@ -1,5 +1,5 @@
 """A wedge of cake with two layers and a cherry on top."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cake-slice'
 CATEGORY = 'life'

@@ -1,5 +1,5 @@
 """A P whose bowl runs out to the left of the stem, and a short bar below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'russian-ruble'
 CATEGORY = 'life'

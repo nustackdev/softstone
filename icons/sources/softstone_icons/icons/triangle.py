@@ -1,5 +1,5 @@
 """A triangle with three soft points."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'triangle'
 CATEGORY = 'status'

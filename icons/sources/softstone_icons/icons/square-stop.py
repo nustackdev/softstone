@@ -1,5 +1,5 @@
 """The stop square of `circle-stop` in a plain sheet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-stop'
 CATEGORY = 'status'

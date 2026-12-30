@@ -1,5 +1,5 @@
 """The bubble of `message-square` with a small `reply`: the arrow to the left, its line falling to a short foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'message-square-reply'
 CATEGORY = 'people'

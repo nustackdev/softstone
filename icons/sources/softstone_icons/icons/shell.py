@@ -1,5 +1,5 @@
 """A coil of half circles, each one smaller than the one before."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shell'
 CATEGORY = 'things'

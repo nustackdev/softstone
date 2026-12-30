@@ -1,5 +1,5 @@
-"""The T of nupen: firm, no feet."""
-from nuglyph.parts import *
+"""The T of softstone display: firm, no feet."""
+from softstone_icons.parts import *
 
 LUCIDE = 'type'
 CATEGORY = 'writing'

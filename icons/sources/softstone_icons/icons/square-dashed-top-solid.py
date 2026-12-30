@@ -1,5 +1,5 @@
 """The frame of `square-dashed` with a whole upper edge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-dashed-top-solid'
 CATEGORY = 'status'

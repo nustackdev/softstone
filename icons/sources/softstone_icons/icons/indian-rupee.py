@@ -1,5 +1,5 @@
 """Two bars, a bowl that hangs on the upper one, and a leg that runs down to the right."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'indian-rupee'
 CATEGORY = 'life'

@@ -1,5 +1,5 @@
 """A broad leaf, both sides one long bend from tip to tip. The vein runs out as the stem."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'leaf'
 CATEGORY = 'things'

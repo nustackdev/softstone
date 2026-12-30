@@ -1,5 +1,5 @@
 """Off: the right foot goes, it would run along the slash. The clapper is a dash in the middle of the bell."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bell-off'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """A clock on two feet with a bell on each shoulder."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'alarm-clock'
 CATEGORY = 'people'

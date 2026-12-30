@@ -1,5 +1,5 @@
 """Off: the lower part of the speaker leans on the slash, what is above it goes. One wave stays, cut short."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'volume-off'
 CATEGORY = 'media'

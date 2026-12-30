@@ -1,5 +1,5 @@
 """A long box with two speakers under its handle, and two buttons."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'boom-box'
 CATEGORY = 'media'

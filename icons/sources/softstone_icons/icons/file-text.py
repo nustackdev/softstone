@@ -1,5 +1,5 @@
 """A page with two lines of text."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-text'
 CATEGORY = 'files'

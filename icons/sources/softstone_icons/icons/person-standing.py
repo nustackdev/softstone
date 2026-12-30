@@ -1,5 +1,5 @@
 """A round head, open arms, a body and two legs."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'person-standing'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """Four square nodes, joined by lines that bow out a little."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'vector-square'
 CATEGORY = 'layout'

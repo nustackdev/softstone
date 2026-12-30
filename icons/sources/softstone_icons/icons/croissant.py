@@ -1,5 +1,5 @@
 """Five folds that lie over each other, the widest one in the middle, its belly to the upper left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'croissant'
 CATEGORY = 'life'

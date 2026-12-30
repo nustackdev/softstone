@@ -1,5 +1,5 @@
 """An uneven white with its yolk."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'egg-fried'
 CATEGORY = 'life'

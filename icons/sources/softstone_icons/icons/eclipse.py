@@ -1,6 +1,6 @@
 """A round body and the edge of the moon before it. Filled, a crescent is lit and a thin rim closes the round."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'eclipse'
 CATEGORY = 'things'

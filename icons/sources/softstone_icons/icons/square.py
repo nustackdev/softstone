@@ -1,5 +1,5 @@
 """Four equal firm corners and no big bend: the icon shows the shape it is named after."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square'
 CATEGORY = 'status'

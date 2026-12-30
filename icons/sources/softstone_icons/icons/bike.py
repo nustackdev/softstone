@@ -1,4 +1,4 @@
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bike'
 CATEGORY = 'things'

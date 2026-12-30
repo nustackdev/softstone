@@ -4,10 +4,10 @@ import re
 import pytest
 
 from lock import locked, moved, refusal, same
-from nuglyph import check
-from nuglyph.build import OUT, SVG, catalogue, every_path
-from nuglyph.library import CATEGORIES, ROOT, STATES, listed, load, names
-from nuglyph.plan import batches
+from softstone_icons import check
+from softstone_icons.build import OUT, SVG, catalogue, every_path
+from softstone_icons.library import CATEGORIES, ROOT, STATES, listed, load, names
+from softstone_icons.plan import batches
 
 
 def test_nothing_locked_moves():
@@ -32,7 +32,7 @@ def test_the_svgs_are_current():
             path = re.search(r' d="([^"]*)"', text)
             if not path or text != SVG.format(path[1]) or not same(path[1], data):
                 old.append(f'{state}/{name}')
-    assert old == [], 'run python -m nuglyph.build'
+    assert old == [], 'run python -m softstone_icons.build'
 
 
 @pytest.mark.parametrize('state', STATES)

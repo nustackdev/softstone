@@ -1,6 +1,6 @@
 """A long bar from corner to corner with three ticks on its upper edge. Filled, the ticks are thin, long and short, so
 they read as marks and not as windows."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ruler'
 CATEGORY = 'things'

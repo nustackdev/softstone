@@ -1,5 +1,5 @@
 """The scissors, smaller, and the dashed line they cut along."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scissors-line-dashed'
 CATEGORY = 'layout'

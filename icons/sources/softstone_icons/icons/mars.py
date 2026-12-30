@@ -1,5 +1,5 @@
 """A true ring and an arrow to the upper right."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mars'
 CATEGORY = 'people'

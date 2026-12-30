@@ -1,5 +1,5 @@
 """The dot and the smallest wave of wifi. Nothing moves."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'wifi-low'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """The left half of star, open where it is cut, as in lucide."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'star-half'
 CATEGORY = 'things'

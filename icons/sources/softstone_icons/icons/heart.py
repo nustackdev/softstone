@@ -1,5 +1,5 @@
 """One bend for each shoulder, a long bend into each side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'heart'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """A folder with the arrow of file-down."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-down'
 CATEGORY = 'files'

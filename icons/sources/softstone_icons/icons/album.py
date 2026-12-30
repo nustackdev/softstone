@@ -1,6 +1,6 @@
 """A plain sheet with a ribbon that hangs over it. When filled the ribbon is one white form."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'album'
 CATEGORY = 'media'

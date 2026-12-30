@@ -1,5 +1,5 @@
 """A text cursor, split at both ends, that stands in a field."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'text-cursor-input'
 CATEGORY = 'writing'

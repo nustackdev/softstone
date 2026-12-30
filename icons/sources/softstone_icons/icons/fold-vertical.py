@@ -1,5 +1,5 @@
 """fold-horizontal, turned."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'fold-vertical'
 CATEGORY = 'layout'

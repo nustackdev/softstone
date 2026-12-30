@@ -1,5 +1,5 @@
 """A page with a fold and nothing on it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file'
 CATEGORY = 'files'

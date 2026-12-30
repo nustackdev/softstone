@@ -3,11 +3,11 @@ import math
 
 import pytest
 
-from nuglyph import check, library
-from nuglyph.icon import Icon, body, clear, disc, dot, line, opening
-from nuglyph.library import Entry
-from nuglyph.parts import circle
-from nuglyph.pen import arc, box, ellipse, wheel
+from softstone_icons import check, library
+from softstone_icons.icon import Icon, body, clear, disc, dot, line, opening
+from softstone_icons.library import Entry
+from softstone_icons.parts import circle
+from softstone_icons.pen import arc, box, ellipse, wheel
 
 GOOD = {'lucide': 'x', 'category': 'signs', 'tags': ['one', 'two'], 'status': 'draft'}
 WRONG = {
@@ -160,7 +160,7 @@ def test_the_list_of_imitations_is_closed():
 def test_the_reason_is_read_from_the_file(tmp_path, monkeypatch):
     monkeypatch.setattr(library, 'ROOT', tmp_path)
     (tmp_path / 'variants').mkdir()
-    text = 'from nuglyph.parts import *\n{}\n\ndef draw():\n    return Icon(body(wheel(12, 12, 10)))\n'
+    text = 'from softstone_icons.parts import *\n{}\n\ndef draw():\n    return Icon(body(wheel(12, 12, 10)))\n'
     for k, why in ((1, ''), (2, f'CURVE = {WHY!r}')):
         (tmp_path / f'variants/round-{k}.py').write_text(text.format(why))
     assert {rule for _, rule, _ in check.faults('variants/round-1')} == {'reason'}
@@ -182,7 +182,7 @@ def test_variations_need_no_words(tmp_path, monkeypatch):
     monkeypatch.setattr(library, 'VARIANTS', tmp_path / 'variants')
     (tmp_path / 'variants').mkdir()
     for k in (1, 2):
-        text = 'from nuglyph.parts import *\n\n\ndef draw():\n    return Icon(circle())\n'
+        text = 'from softstone_icons.parts import *\n\n\ndef draw():\n    return Icon(circle())\n'
         (tmp_path / f'variants/made-up-{k}.py').write_text(text)
     assert library.variants('made-up') == ['variants/made-up-1', 'variants/made-up-2']
     assert check.faults('variants/made-up-1') == []

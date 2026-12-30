@@ -1,5 +1,5 @@
 """Off: two keys above the slash and a long one below it, the white runs along its lower side only."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'keyboard-off'
 CATEGORY = 'code'

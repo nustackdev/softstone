@@ -1,5 +1,5 @@
 """The list-end upside down: three rows, and an arrow that goes up to the first place."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-start'
 CATEGORY = 'signs'

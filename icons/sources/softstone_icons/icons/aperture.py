@@ -1,5 +1,5 @@
 """Six blades of a shutter around an open middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'aperture'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """Two tracks, each with a round knob at the other end."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'settings-2'
 CATEGORY = 'layout'

@@ -1,5 +1,5 @@
 """A thick steak with its round bone, and the edge along its lower side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'beef'
 CATEGORY = 'life'

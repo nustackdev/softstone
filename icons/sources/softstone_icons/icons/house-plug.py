@@ -1,5 +1,5 @@
 """The house with a plug in it. Its cord leaves through the ground."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'house-plug'
 CATEGORY = 'things'

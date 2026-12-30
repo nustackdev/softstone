@@ -1,5 +1,5 @@
 """Two small chevrons, tip to tip."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chevrons-down-up'
 CATEGORY = 'signs'

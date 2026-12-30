@@ -1,5 +1,5 @@
 """Two curtains tied back over a stage."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'theater'
 CATEGORY = 'things'

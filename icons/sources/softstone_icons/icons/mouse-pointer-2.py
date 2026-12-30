@@ -1,5 +1,5 @@
 """The cursor of mouse-pointer without its tail, a little larger."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mouse-pointer-2'
 CATEGORY = 'layout'

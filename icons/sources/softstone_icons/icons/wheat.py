@@ -1,5 +1,5 @@
 """An ear laid to the upper right: one grain at the tip, two pairs along the stalk."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'wheat'
 CATEGORY = 'things'

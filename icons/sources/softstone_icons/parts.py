@@ -1,11 +1,11 @@
-"""Shared drawings and everything an icon file needs: from nuglyph.parts import *
+"""Shared drawings and everything an icon file needs: from softstone_icons.parts import *
 
 Use these instead of drawing a page, a person or an arrow again. A change here
 changes every icon that uses it."""
 import math
 
-from nuglyph.icon import Icon, body, clear, dot, hole, line, opening, over, seam
-from nuglyph.pen import (
+from softstone_icons.icon import Icon, body, clear, dot, hole, line, opening, over, seam
+from softstone_icons.pen import (
     BIG,
     END,
     FIRM,
@@ -69,7 +69,7 @@ def triangle(x, y, side, turned=0):
 
 
 def head(x=12, y=6.4, r=4.8, tall=5.3):
-    """a head is a little taller than wide, like the o of nupen"""
+    """a head is a little taller than wide, like the o of softstone display"""
     return body(round_form(x, y, r, tall))
 
 

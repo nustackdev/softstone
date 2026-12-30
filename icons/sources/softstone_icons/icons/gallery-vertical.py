@@ -1,5 +1,5 @@
 """A picture, and the edges of the ones above and below it. They are shorter, so they lie further back."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'gallery-vertical'
 CATEGORY = 'layout'

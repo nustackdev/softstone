@@ -1,5 +1,5 @@
 """The sign pi in a plain sheet: a bar on two legs, the right one ends in a small foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-pi'
 CATEGORY = 'status'

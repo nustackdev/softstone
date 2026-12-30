@@ -1,5 +1,5 @@
 """A line that runs right, bends and ends in an arrow down."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'corner-right-down'
 CATEGORY = 'arrows'

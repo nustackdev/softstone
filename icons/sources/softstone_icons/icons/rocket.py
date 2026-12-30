@@ -1,5 +1,5 @@
 """A hull with a window, two fins that end level with the tail and a flame, on its way to the upper right."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rocket'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """The cursor of `text-cursor-input` on its own: a stem that splits at both ends."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'text-cursor'
 CATEGORY = 'writing'

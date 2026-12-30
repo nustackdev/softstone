@@ -1,5 +1,5 @@
-"""The sign for writing, in few strokes, and the A of nupen."""
-from nuglyph.parts import *
+"""The sign for writing, in few strokes, and the A of softstone display."""
+from softstone_icons.parts import *
 
 LUCIDE = 'languages'
 CATEGORY = 'writing'

@@ -1,5 +1,5 @@
 """Two arrows that follow each other round a loop. All of it is 2.4 when filled, or the heads clot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'repeat'
 CATEGORY = 'arrows'

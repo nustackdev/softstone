@@ -1,5 +1,5 @@
 """A cassette: two reels on one tape, and its foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cassette-tape'
 CATEGORY = 'media'

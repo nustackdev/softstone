@@ -1,6 +1,6 @@
 """A long box from the side with a row of windows, on the wheels of `truck` and `car`."""
-from nuglyph.parts import *
-from nuglyph.pen import outline, stroke, true_circle
+from softstone_icons.parts import *
+from softstone_icons.pen import outline, stroke, true_circle
 
 LUCIDE = 'bus'
 CATEGORY = 'things'

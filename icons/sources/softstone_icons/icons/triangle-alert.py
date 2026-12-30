@@ -1,5 +1,5 @@
 """A line and a dot in a soft triangle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'triangle-alert'
 CATEGORY = 'status'

@@ -1,5 +1,5 @@
 """A true round body and the coasts of three lands, each a line from rim to rim."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'earth'
 CATEGORY = 'things'

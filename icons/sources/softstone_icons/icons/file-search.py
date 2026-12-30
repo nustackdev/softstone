@@ -1,5 +1,5 @@
 """A page, and the lens of search over its lower left corner: inside the page it is a spot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-search'
 CATEGORY = 'files'

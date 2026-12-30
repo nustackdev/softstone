@@ -1,5 +1,5 @@
 """A sheet with a head row and a head column, which cross."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'table-2'
 CATEGORY = 'layout'

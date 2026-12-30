@@ -1,5 +1,5 @@
 """The arrow of `folder-input` turned: it leaves the folder at the left. Filled, it is white inside the folder."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-output'
 CATEGORY = 'files'

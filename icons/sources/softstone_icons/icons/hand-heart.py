@@ -1,5 +1,5 @@
 """The hand of `hand-helping` under a small heart."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hand-heart'
 CATEGORY = 'people'

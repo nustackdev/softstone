@@ -1,5 +1,5 @@
 """A hop cone: scales that lie over each other in tiers, hanging from its stalk."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hop'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """A sheet with a short tail at its firm left side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'message-square'
 CATEGORY = 'people'

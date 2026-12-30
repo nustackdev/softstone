@@ -1,5 +1,5 @@
 """A dot and a line in a round body: circle-alert upside down."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'info'
 CATEGORY = 'status'

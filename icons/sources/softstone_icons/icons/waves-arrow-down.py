@@ -1,5 +1,5 @@
 """Two waves and an arrow that points down above them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'waves-arrow-down'
 CATEGORY = 'things'

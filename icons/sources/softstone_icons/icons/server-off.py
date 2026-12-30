@@ -1,6 +1,6 @@
 """Off: both units lean on the slash with their lower side, the white runs along its upper side only. The corner of the
 lower unit that would lie loose behind it is left out. The lights are bars, one in each unit: a single dot is a sun."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'server-off'
 CATEGORY = 'code'

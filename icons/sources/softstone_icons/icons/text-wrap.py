@@ -1,5 +1,5 @@
 """A full row, and one that turns and comes back as an arrow. All of it is 2.4 when filled, or the head clots."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'text-wrap'
 CATEGORY = 'signs'

@@ -1,5 +1,5 @@
 """panel-top with the dashed divider of panel-left-dashed, turned."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'panel-top-dashed'
 CATEGORY = 'layout'

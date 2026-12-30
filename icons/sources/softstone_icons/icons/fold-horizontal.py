@@ -1,5 +1,5 @@
 """Two small arrows that point to a dashed line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'fold-horizontal'
 CATEGORY = 'layout'

@@ -1,5 +1,5 @@
 """Off: of the two buttons the left one stays."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'touchpad-off'
 CATEGORY = 'media'

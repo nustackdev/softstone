@@ -1,5 +1,5 @@
 """The corners of a frame, short and wide apart."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'scan'
 CATEGORY = 'layout'

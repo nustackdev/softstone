@@ -1,5 +1,5 @@
 """Two squares that became one form."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'squares-unite'
 CATEGORY = 'status'

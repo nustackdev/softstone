@@ -1,5 +1,5 @@
 """A plain barrel with a round end, and a point. No band: that is the pencil."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pen'
 CATEGORY = 'writing'

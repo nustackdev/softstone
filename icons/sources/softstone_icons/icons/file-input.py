@@ -1,5 +1,5 @@
 """A page whose left edge is open for an arrow that goes in. Filled, the arrow goes on in white inside the page."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-input'
 CATEGORY = 'files'

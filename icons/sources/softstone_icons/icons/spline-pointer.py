@@ -1,5 +1,5 @@
 """The curve of spline and the cursor of square-mouse-pointer below it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'spline-pointer'
 CATEGORY = 'layout'

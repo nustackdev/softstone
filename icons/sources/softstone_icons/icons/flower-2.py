@@ -1,5 +1,5 @@
 """The flower on a stem with two leaves."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'flower-2'
 CATEGORY = 'things'

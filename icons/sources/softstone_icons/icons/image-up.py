@@ -1,5 +1,5 @@
 """The sheet of image-plus, open at the upper right for an arrow up."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'image-up'
 CATEGORY = 'media'

@@ -1,5 +1,5 @@
 """A page with an arrow that points up, the one of file-down turned."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-up'
 CATEGORY = 'files'

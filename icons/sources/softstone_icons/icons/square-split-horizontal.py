@@ -1,5 +1,5 @@
 """A frame, parted by an upright line. Both halves are open towards it, filled they are solid."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-split-horizontal'
 CATEGORY = 'status'

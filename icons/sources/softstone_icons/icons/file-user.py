@@ -1,6 +1,6 @@
 """A page with a head and shoulders, as in circle-user. It has no fold: the head needs the room."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'file-user'
 CATEGORY = 'files'

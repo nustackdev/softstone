@@ -1,5 +1,5 @@
 """Wider than tall, the firm left side runs down into the tail."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'message-circle'
 CATEGORY = 'people'

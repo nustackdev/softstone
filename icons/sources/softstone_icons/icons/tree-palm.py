@@ -1,5 +1,5 @@
 """A leaning trunk under four hanging leaves."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tree-palm'
 CATEGORY = 'things'

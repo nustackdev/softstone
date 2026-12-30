@@ -1,5 +1,5 @@
 """Two tiles that lie on a third. Only two short corners of it are seen."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'send-to-back'
 CATEGORY = 'layout'

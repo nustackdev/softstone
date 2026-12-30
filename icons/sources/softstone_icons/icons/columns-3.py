@@ -1,5 +1,5 @@
 """A plain sheet in three columns. The cuts move when filled: equal as white first, then equal as solids."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'columns-3'
 CATEGORY = 'layout'

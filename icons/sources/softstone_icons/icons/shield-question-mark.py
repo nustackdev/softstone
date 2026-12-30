@@ -1,5 +1,5 @@
 """The question mark of circle-question-mark in a shield, a little smaller."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shield-question-mark'
 CATEGORY = 'status'

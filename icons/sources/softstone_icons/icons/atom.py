@@ -1,5 +1,5 @@
 """Two orbits, circles seen from the side. They stay 2 thick when filled, the nucleus grows."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'atom'
 CATEGORY = 'things'

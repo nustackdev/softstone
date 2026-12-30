@@ -1,5 +1,5 @@
 """A strip with three holes on each side. When filled the picture is solid, the holes stay white inside the edge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'film'
 CATEGORY = 'media'

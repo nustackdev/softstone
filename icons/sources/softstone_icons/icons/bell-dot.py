@@ -1,5 +1,5 @@
 """The bell with the light of message-square-dot at its upper right corner. The dome keeps away from it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bell-dot'
 CATEGORY = 'things'

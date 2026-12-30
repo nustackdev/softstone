@@ -3,7 +3,7 @@ import json
 
 import build as specimen
 import render
-from nuglyph.library import load, names
+from softstone_icons.library import load, names
 
 
 def test_the_specimen_shows_every_icon():

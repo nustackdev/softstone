@@ -1,5 +1,5 @@
 """The hand of `hand-helping` under two true round coins, one before the other."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hand-coins'
 CATEGORY = 'people'

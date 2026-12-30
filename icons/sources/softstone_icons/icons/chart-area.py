@@ -1,5 +1,5 @@
 """The axes of the other charts, and one area with a peak on each side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-area'
 CATEGORY = 'media'

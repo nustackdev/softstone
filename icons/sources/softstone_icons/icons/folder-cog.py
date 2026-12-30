@@ -1,5 +1,5 @@
 """A folder, and the gear of file-cog over its lower left corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-cog'
 CATEGORY = 'files'

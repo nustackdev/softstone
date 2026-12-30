@@ -1,5 +1,5 @@
 """The board of monitor over one line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tv-minimal'
 CATEGORY = 'media'

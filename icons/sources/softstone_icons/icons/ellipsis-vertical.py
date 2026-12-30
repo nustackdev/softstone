@@ -1,6 +1,6 @@
 """Three dots, one above the other. They grow when filled."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'ellipsis-vertical'
 CATEGORY = 'signs'

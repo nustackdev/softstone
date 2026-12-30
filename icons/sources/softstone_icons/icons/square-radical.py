@@ -1,5 +1,5 @@
 """The sign of a root in a plain sheet, one line."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-radical'
 CATEGORY = 'status'

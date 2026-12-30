@@ -1,5 +1,5 @@
 """Three rows, and two checks that share their height."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-checks'
 CATEGORY = 'signs'

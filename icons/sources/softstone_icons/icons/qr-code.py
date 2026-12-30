@@ -1,5 +1,5 @@
 """Three finder squares and a few modules, all on whole pixels at 16. Filled, the squares keep a white middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'qr-code'
 CATEGORY = 'code'

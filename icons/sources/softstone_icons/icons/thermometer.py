@@ -1,6 +1,6 @@
 """A tube on a true round bulb beside its scale. Filled, it is full up to its level."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'thermometer'
 CATEGORY = 'things'

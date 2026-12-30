@@ -1,5 +1,5 @@
 """An arrow to the right whose line comes round from below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'redo-2'
 CATEGORY = 'arrows'

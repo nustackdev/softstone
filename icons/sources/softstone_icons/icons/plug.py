@@ -1,5 +1,5 @@
 """Two prongs, a round body and a cord."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'plug'
 CATEGORY = 'code'

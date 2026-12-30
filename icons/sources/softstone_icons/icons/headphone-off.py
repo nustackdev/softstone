@@ -1,5 +1,5 @@
 """Off: the right cup leans on the slash, the white runs along its lower side only."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'headphone-off'
 CATEGORY = 'media'

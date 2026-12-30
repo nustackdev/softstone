@@ -1,6 +1,6 @@
 """The frame of `book` in dashes, laid out as in `square-dashed`: whole corners and a dash between them.
 The line over the pages is whole: with it the frame stays a book at 16."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-dashed'
 CATEGORY = 'writing'

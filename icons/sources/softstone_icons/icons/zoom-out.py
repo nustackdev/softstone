@@ -1,5 +1,5 @@
 """The lens of search with a minus in it, as thick as the signs of zoom-in and search-x."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'zoom-out'
 CATEGORY = 'layout'

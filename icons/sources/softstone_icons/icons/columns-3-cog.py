@@ -1,5 +1,5 @@
 """Three columns, and the gear of settings over the lower right corner. The left column stays whole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'columns-3-cog'
 CATEGORY = 'layout'

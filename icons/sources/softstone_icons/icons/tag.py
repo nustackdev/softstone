@@ -1,5 +1,5 @@
 """A sheet hung by its corner, with a hole for the string."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tag'
 CATEGORY = 'things'

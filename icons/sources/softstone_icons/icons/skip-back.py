@@ -1,5 +1,5 @@
 """A play mark turned back and the line it stops at."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'skip-back'
 CATEGORY = 'media'

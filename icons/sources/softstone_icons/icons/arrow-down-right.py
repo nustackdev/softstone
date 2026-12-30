@@ -1,5 +1,5 @@
 """The arrow, turned into the corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'arrow-down-right'
 CATEGORY = 'arrows'

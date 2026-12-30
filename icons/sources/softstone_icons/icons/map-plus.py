@@ -1,5 +1,5 @@
 """The sheet of map with a plus in the lower right corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'map-plus'
 CATEGORY = 'things'

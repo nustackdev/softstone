@@ -1,5 +1,5 @@
 """A box whose upper side is open for an arrow that comes in. Filled, the arrow goes on in white inside the box."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'import'
 CATEGORY = 'arrows'

@@ -1,5 +1,5 @@
 """A bar across a shield, falling to the right as in ban."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shield-ban'
 CATEGORY = 'status'

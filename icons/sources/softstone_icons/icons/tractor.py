@@ -1,6 +1,6 @@
 """A cab over one large wheel, a low bonnet with a pipe over a small one."""
-from nuglyph.parts import *
-from nuglyph.pen import outline, stroke, true_circle
+from softstone_icons.parts import *
+from softstone_icons.pen import outline, stroke, true_circle
 
 LUCIDE = 'tractor'
 CATEGORY = 'things'

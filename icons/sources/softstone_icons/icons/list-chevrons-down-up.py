@@ -1,5 +1,5 @@
 """Three rows, and two chevrons beside them, tip to tip: they close the list."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-chevrons-down-up'
 CATEGORY = 'signs'

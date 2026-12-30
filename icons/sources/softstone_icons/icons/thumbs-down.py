@@ -1,5 +1,5 @@
 """`thumbs-up` turned over, with the cuff on the other side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'thumbs-down'
 CATEGORY = 'people'

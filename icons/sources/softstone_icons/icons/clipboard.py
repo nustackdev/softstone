@@ -1,5 +1,5 @@
 """A board and its clip. Filled, white around the clip keeps it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clipboard'
 CATEGORY = 'files'

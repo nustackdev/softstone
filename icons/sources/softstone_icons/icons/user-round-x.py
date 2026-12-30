@@ -1,5 +1,5 @@
 """The round person of `user-round-plus` with the mark of `user-x` in the same place."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'user-round-x'
 CATEGORY = 'people'

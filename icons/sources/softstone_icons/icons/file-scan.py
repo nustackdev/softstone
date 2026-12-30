@@ -1,5 +1,5 @@
 """A page, and the small frame of scan over its lower left corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-scan'
 CATEGORY = 'files'

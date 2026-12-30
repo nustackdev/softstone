@@ -1,5 +1,5 @@
 """The face of `smile` with its mouth turned down."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'frown'
 CATEGORY = 'people'

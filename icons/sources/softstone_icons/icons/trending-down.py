@@ -1,5 +1,5 @@
 """The zigzag of trending-up, the other way. All of it is 2.4 when filled, or the head clots."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'trending-down'
 CATEGORY = 'arrows'

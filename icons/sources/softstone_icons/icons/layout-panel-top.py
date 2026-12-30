@@ -1,5 +1,5 @@
 """layout-panel-left, turned: one wide tile, and two square ones below it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'layout-panel-top'
 CATEGORY = 'layout'

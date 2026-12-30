@@ -1,5 +1,5 @@
 """Two pages that bend down into the spine. Below, the white stops short: the pages hang together."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-open'
 CATEGORY = 'writing'

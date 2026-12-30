@@ -1,5 +1,5 @@
 """Two gusts of wind and an arrow that points down above them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'wind-arrow-down'
 CATEGORY = 'things'

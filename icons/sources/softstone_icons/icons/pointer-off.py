@@ -1,6 +1,6 @@
 """Off: the hand of pointer, struck through. The palm leans on the slash, the white runs along its
 upper side only. The folded fingers stand a little higher, or their joint with the long one would be a thread."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pointer-off'
 CATEGORY = 'layout'

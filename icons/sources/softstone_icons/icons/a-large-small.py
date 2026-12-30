@@ -1,11 +1,11 @@
 """The A of `case-sensitive`, and a small one on the same foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'a-large-small'
 CATEGORY = 'writing'
 TAGS = 'font size, text size, letters, typography'
 STATUS = 'approved'
-ALLOWED = {'thick': 'the narrow flat crown of the A, as in nupen'}
+ALLOWED = {'thick': 'the narrow flat crown of the A, as in softstone display'}
 
 
 def draw():

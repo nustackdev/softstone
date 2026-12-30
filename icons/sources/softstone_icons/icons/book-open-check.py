@@ -1,5 +1,5 @@
 """The open book with a check in the clear corner of the right page."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-open-check'
 CATEGORY = 'writing'

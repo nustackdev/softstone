@@ -1,5 +1,5 @@
 """A dish that looks to the upper right, its feed, and two waves, each one bend."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'satellite-dish'
 CATEGORY = 'code'

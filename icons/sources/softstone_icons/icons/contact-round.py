@@ -1,6 +1,6 @@
 """The sheet of `contact` with the round person of `circle-user-round`."""
-from nuglyph.parts import *
-from nuglyph.pen import outline
+from softstone_icons.parts import *
+from softstone_icons.pen import outline
 
 LUCIDE = 'contact-round'
 CATEGORY = 'people'

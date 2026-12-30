@@ -1,5 +1,5 @@
 """A page with a check in its lower right corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-check-corner'
 CATEGORY = 'files'

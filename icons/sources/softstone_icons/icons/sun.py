@@ -1,5 +1,5 @@
 """A round body and eight long rays. The slanted ones start further out, where our round form is wider."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sun'
 CATEGORY = 'things'

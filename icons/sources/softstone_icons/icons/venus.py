@@ -1,5 +1,5 @@
 """A true ring on a cross."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'venus'
 CATEGORY = 'people'

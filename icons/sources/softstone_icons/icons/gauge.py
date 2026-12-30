@@ -1,5 +1,5 @@
 """A dial of our round form, open below in both states, and a hand that starts at its middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'gauge'
 CATEGORY = 'media'

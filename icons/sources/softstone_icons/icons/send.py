@@ -1,5 +1,5 @@
 """A paper plane to the upper right. The fold stops short of the tip, or the white beside it gets too thin."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'send'
 CATEGORY = 'people'

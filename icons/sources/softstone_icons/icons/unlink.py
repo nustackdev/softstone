@@ -1,5 +1,5 @@
 """The two links of link, pulled open, and a spark on each side of the break."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'unlink'
 CATEGORY = 'writing'

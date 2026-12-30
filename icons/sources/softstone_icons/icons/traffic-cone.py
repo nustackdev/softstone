@@ -1,5 +1,5 @@
 """A cone with two bands on a flat foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'traffic-cone'
 CATEGORY = 'things'

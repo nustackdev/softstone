@@ -1,5 +1,5 @@
 """Four waves that grow to the right, each wave one bend."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'nfc'
 CATEGORY = 'code'

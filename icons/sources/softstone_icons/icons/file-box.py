@@ -1,5 +1,5 @@
 """A page, and a cube of boxes over its lower left corner. Filled, its white lines stop short of the edge."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-box'
 CATEGORY = 'files'

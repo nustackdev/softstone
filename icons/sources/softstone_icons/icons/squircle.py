@@ -1,5 +1,5 @@
 """Our round form, plain: the shape our curve draws. The true circle is `circle`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'squircle'
 CATEGORY = 'status'

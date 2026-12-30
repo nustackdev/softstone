@@ -1,6 +1,6 @@
 """A triangle, a square and a true circle: like `circle`, it shows the shapes themselves."""
-from nuglyph.icon import disc
-from nuglyph.parts import *
+from softstone_icons.icon import disc
+from softstone_icons.parts import *
 
 LUCIDE = 'shapes'
 CATEGORY = 'code'

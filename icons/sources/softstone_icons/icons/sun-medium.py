@@ -1,5 +1,5 @@
 """The sun with short rays, between sun-dim and sun."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sun-medium'
 CATEGORY = 'things'

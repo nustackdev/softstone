@@ -1,5 +1,5 @@
 """Two round lobes on a flat bottom, with a step between them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud'
 CATEGORY = 'code'

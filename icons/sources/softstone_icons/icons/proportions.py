@@ -1,5 +1,5 @@
 """A wide screen, and in its lower left corner two smaller ones, wide and tall."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'proportions'
 CATEGORY = 'layout'

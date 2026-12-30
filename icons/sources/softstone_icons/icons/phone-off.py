@@ -1,5 +1,5 @@
 """The handset lies along the usual slash, so this one runs the other way, as in lucide."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'phone-off'
 CATEGORY = 'people'

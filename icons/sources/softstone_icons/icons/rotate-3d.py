@@ -1,6 +1,6 @@
 """Two orbits, one upright and one lying, which ends in a head. All of it is 2.4 when filled, or the head clots."""
-from nuglyph.parts import *
-from nuglyph.pen import Arc
+from softstone_icons.parts import *
+from softstone_icons.pen import Arc
 
 LUCIDE = 'rotate-3d'
 CATEGORY = 'arrows'

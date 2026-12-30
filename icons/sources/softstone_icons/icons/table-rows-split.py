@@ -1,5 +1,5 @@
 """table-columns-split, turned: a table cut in two along a dashed line, the larger part below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'table-rows-split'
 CATEGORY = 'layout'

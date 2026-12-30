@@ -1,5 +1,5 @@
 """The phone with the bolt of battery-charging."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'smartphone-charging'
 CATEGORY = 'media'

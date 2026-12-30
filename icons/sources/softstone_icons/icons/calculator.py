@@ -1,5 +1,5 @@
 """A tall body with a display, four keys and one long key."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calculator'
 CATEGORY = 'life'

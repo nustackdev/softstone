@@ -1,5 +1,5 @@
 """Three rows, and an arrow that comes down to the last place. All of it is 2.4 when filled, or the head clots."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-end'
 CATEGORY = 'signs'

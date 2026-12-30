@@ -1,5 +1,5 @@
 """Two books and one that leans on them, as lines in a plain sheet."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-library'
 CATEGORY = 'status'

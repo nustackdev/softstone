@@ -1,5 +1,5 @@
 """A calendar with six days in its lower field."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-days'
 CATEGORY = 'people'

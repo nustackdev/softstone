@@ -1,5 +1,5 @@
 """A ring with its middle, and a line from there to a node on it. You look through the ring: only the node fills."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'radius'
 CATEGORY = 'layout'

@@ -1,5 +1,5 @@
 """The monitor struck through. Right of the stem the board goes, it would leave a crumb."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'monitor-off'
 CATEGORY = 'media'

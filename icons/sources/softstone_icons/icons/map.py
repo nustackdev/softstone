@@ -1,5 +1,5 @@
 """A sheet with two folds. Filled, the white of the folds stops just before the edge, so the sheet stays one piece."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'map'
 CATEGORY = 'things'

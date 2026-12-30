@@ -1,5 +1,5 @@
 """Two axes with a bend in the corner, three bars."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-column'
 CATEGORY = 'media'

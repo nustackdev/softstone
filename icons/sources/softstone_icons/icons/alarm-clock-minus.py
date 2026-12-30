@@ -1,5 +1,5 @@
 """The clock of `alarm-clock` with a minus in place of its hands."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'alarm-clock-minus'
 CATEGORY = 'people'

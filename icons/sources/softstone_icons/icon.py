@@ -3,7 +3,7 @@
 The names of the parts are lower case because they read as words: Icon(body(...), line(...), dot(...))."""
 import pathops
 
-from nuglyph.pen import (
+from softstone_icons.pen import (
     LINE,
     OVER,
     SIGN,

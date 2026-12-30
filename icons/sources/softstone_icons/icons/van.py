@@ -1,6 +1,6 @@
 """One long box with a short nose and a window over the front wheel."""
-from nuglyph.parts import *
-from nuglyph.pen import outline, stroke, true_circle
+from softstone_icons.parts import *
+from softstone_icons.pen import outline, stroke, true_circle
 
 LUCIDE = 'van'
 CATEGORY = 'things'

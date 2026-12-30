@@ -1,5 +1,5 @@
 """The heart and in it the grip of handshake: a thumb that goes round and two fingers."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'heart-handshake'
 CATEGORY = 'things'

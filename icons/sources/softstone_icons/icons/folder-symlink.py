@@ -1,5 +1,5 @@
 """A folder with a way that comes up from its lower left corner and turns into it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-symlink'
 CATEGORY = 'files'

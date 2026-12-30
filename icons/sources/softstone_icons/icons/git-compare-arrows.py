@@ -1,6 +1,6 @@
 """Two nodes, each with an arrow that bends toward the other. The same from above and from below. The nodes stand as far
 apart as in git-graph, the heads need the room."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-compare-arrows'
 CATEGORY = 'code'

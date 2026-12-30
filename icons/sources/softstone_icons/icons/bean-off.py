@@ -1,6 +1,6 @@
 """Off: the bean, struck through. Without its mark, it would be a crumb. The
 lower half leans on the slash, the white runs along its upper side only."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bean-off'
 CATEGORY = 'things'

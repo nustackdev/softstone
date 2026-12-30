@@ -1,5 +1,5 @@
 """A letter that both lower bends hold."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mail'
 CATEGORY = 'people'

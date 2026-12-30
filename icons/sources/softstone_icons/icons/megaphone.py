@@ -1,5 +1,5 @@
 """A horn that opens to the right, with a cuff at its narrow end and a handle below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'megaphone'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """Two unequal peaks on one flat foot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mountain'
 CATEGORY = 'things'

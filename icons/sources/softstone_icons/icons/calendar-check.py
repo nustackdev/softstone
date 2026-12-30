@@ -1,5 +1,5 @@
 """A calendar with a check in the middle of its lower field."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-check'
 CATEGORY = 'people'

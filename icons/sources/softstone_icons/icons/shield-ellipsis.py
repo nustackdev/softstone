@@ -1,5 +1,5 @@
 """Three dots in a shield. They are a little smaller than in circle-ellipsis: the shield is narrower."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shield-ellipsis'
 CATEGORY = 'status'

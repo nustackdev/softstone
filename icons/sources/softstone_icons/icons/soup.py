@@ -1,5 +1,5 @@
 """A deep bowl on its foot with a spoon in it and steam above."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'soup'
 CATEGORY = 'life'

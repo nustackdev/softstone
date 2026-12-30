@@ -1,5 +1,5 @@
-"""A leaning stem between two bars. The bars are what everyone knows, the I of nupen has none."""
-from nuglyph.parts import *
+"""A leaning stem between two bars. The bars are what everyone knows, the I of softstone display has none."""
+from softstone_icons.parts import *
 
 LUCIDE = 'italic'
 CATEGORY = 'writing'

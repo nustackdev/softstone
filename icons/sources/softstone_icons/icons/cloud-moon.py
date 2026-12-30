@@ -1,5 +1,5 @@
 """The cloud of cloud-sun and the moon of moon above it, whole and smaller."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud-moon'
 CATEGORY = 'things'

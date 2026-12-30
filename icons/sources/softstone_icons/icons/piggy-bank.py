@@ -1,6 +1,6 @@
 """A fat round body. A blunt ear, a snout and two short legs grow out of it, a tail and an eye."""
-from nuglyph.parts import *
-from nuglyph.pen import add, cut, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import add, cut, outline
 
 LUCIDE = 'piggy-bank'
 CATEGORY = 'life'

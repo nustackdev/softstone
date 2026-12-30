@@ -1,16 +1,16 @@
 """Writes the svgs.
 
-    uv run python -m nuglyph.build                    every icon, svg/outlined and svg/filled
-    uv run python -m nuglyph.build bell mail          only these
-    uv run python -m nuglyph.build --catalogue FILE   names, tags, categories and status of all as json, for a product
-    uv run python -m nuglyph.build ... --to /tmp/x    into another folder"""
+    uv run python -m softstone_icons.build                    every icon, svg/outlined and svg/filled
+    uv run python -m softstone_icons.build bell mail          only these
+    uv run python -m softstone_icons.build --catalogue FILE   names, tags, categories and status of all as json
+    uv run python -m softstone_icons.build ... --to /tmp/x    into another folder"""
 import argparse
 import json
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-from nuglyph.library import ROOT, STATES, load, names
-from nuglyph.pen import path_data
+from softstone_icons.library import ROOT, STATES, load, names
+from softstone_icons.pen import path_data
 
 OUT = ROOT / 'svg'
 SVG = ('<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">'

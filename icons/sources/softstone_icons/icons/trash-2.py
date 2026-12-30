@@ -1,5 +1,5 @@
 """A tall bin, its brim is the lid."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'trash-2'
 CATEGORY = 'things'

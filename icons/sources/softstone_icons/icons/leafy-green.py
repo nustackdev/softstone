@@ -1,5 +1,5 @@
 """A lettuce leaf: a wavy edge and a long vein that runs out as the stem."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'leafy-green'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """A high and a low bar, packed against a guide at the right."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'align-horizontal-justify-end'
 CATEGORY = 'layout'

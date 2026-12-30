@@ -1,5 +1,5 @@
 """Two ends of a link and the bar that reaches into both."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'link-2'
 CATEGORY = 'writing'

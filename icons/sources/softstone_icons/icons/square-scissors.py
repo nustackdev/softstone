@@ -1,5 +1,5 @@
 """Scissors in a plain sheet. The finger rings are small, but without their holes nobody sees scissors."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-scissors'
 CATEGORY = 'status'

@@ -1,5 +1,5 @@
 """A tack that stands: a cap, a neck that flares, a needle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pin'
 CATEGORY = 'things'

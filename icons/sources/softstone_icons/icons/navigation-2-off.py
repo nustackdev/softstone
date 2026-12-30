@@ -1,5 +1,5 @@
 """Off: the arrow head of navigation-2, struck through. The lower part leans on the slash."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'navigation-2-off'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """The sign for biohazard: three open rings that grow out of a small one, and a piece of the ring behind in each."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'biohazard'
 CATEGORY = 'things'

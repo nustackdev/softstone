@@ -1,5 +1,5 @@
 """The board and pen of clipboard-pen, and a line of text beside the pen."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clipboard-pen-line'
 CATEGORY = 'files'

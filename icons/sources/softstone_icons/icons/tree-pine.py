@@ -1,5 +1,5 @@
 """Three tiers that step out, on a short trunk."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tree-pine'
 CATEGORY = 'things'

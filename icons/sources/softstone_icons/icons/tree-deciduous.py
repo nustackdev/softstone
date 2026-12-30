@@ -1,5 +1,5 @@
 """A crown of five round lobes, flat below, on a trunk that runs up into it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tree-deciduous'
 CATEGORY = 'things'

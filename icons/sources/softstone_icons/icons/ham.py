@@ -1,5 +1,5 @@
 """A joint with its bone to the upper right. The cut side shows the round end of the bone."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'ham'
 CATEGORY = 'life'

@@ -1,5 +1,5 @@
 """A page with three bars that grow to the right."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-chart-column-increasing'
 CATEGORY = 'files'

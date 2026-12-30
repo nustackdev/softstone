@@ -1,5 +1,5 @@
 """A square note whose lower right corner turns up."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sticky-note'
 CATEGORY = 'files'

@@ -1,5 +1,5 @@
 """The three columns of `square-kanban` in the frame of `square-dashed`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-dashed-kanban'
 CATEGORY = 'status'

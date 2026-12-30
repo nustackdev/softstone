@@ -1,5 +1,5 @@
 """A board under its open clapper, joined at the left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clapperboard'
 CATEGORY = 'media'

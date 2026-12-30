@@ -1,5 +1,5 @@
 """A pill with its knob on the right: on. Solid with a white knob when filled."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'toggle-right'
 CATEGORY = 'signs'

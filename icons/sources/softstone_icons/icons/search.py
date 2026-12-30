@@ -1,5 +1,5 @@
 """A true ring and its handle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'search'
 CATEGORY = 'layout'

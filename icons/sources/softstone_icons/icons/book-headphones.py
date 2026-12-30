@@ -1,5 +1,5 @@
 """The closed book with `headphones` on its cover. The cups are solid."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-headphones'
 CATEGORY = 'writing'

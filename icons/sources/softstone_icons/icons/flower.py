@@ -1,5 +1,5 @@
 """Five petals in one form around an open middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'flower'
 CATEGORY = 'things'

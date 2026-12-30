@@ -1,5 +1,5 @@
 """A round person, and behind it the head and the shoulder of another, both cut straight."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'users-round'
 CATEGORY = 'people'

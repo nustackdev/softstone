@@ -1,5 +1,5 @@
 """The sign of mars with a stroke across its arrow."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mars-stroke'
 CATEGORY = 'people'

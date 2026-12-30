@@ -1,5 +1,5 @@
 """The board of monitor with a stop square."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'monitor-stop'
 CATEGORY = 'media'

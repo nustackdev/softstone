@@ -1,5 +1,5 @@
 """A long handle and a head with a flat face and a claw, to the upper right."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hammer'
 CATEGORY = 'things'

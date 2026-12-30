@@ -1,5 +1,5 @@
 """A track over a hill, down and round into a loop, on four posts."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'roller-coaster'
 CATEGORY = 'things'

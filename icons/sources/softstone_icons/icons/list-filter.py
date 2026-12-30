@@ -1,5 +1,5 @@
 """Three rows that get shorter to the middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'list-filter'
 CATEGORY = 'signs'

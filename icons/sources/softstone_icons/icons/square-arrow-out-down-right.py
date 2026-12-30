@@ -1,6 +1,6 @@
 """A sheet whose lower right corner is an arrow that leaves it: `square-arrow-out-up-left` turned, so its big bend is
 upper left. Lower right the arrow has taken it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-arrow-out-down-right'
 CATEGORY = 'status'

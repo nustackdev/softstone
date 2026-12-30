@@ -1,5 +1,5 @@
 """The disk of save, and the edge of one behind it, as in images."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'save-all'
 CATEGORY = 'layout'

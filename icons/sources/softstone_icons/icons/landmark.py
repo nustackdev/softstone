@@ -1,5 +1,5 @@
 """A gable on three columns and a step."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'landmark'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """Off: the slash crosses `pencil` below its band."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pencil-off'
 CATEGORY = 'writing'

@@ -1,5 +1,5 @@
 """A bloom of rolled petals on a bent stem with one leaf."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rose'
 CATEGORY = 'things'

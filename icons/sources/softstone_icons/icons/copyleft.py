@@ -1,5 +1,5 @@
 """The c of `copyright`, mirrored."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'copyleft'
 CATEGORY = 'status'

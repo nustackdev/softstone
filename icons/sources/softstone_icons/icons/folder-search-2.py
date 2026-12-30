@@ -1,5 +1,5 @@
 """A folder with a small lens as its mark. In `folder-search` the lens stands over the corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-search-2'
 CATEGORY = 'files'

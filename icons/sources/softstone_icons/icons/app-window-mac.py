@@ -1,5 +1,5 @@
 """The window of app-window without its bar, and three round buttons."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'app-window-mac'
 CATEGORY = 'layout'

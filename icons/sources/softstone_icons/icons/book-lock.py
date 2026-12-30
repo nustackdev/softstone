@@ -1,5 +1,5 @@
 """The closed book with the lock of `folder-lock` over its upper right corner. The foot with the pages stays whole."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'book-lock'
 CATEGORY = 'writing'

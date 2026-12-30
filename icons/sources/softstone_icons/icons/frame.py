@@ -1,5 +1,5 @@
 """Two level and two upright lines that cross near their ends."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'frame'
 CATEGORY = 'layout'

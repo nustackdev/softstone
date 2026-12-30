@@ -1,5 +1,5 @@
 """The lens of search with an exclamation mark in it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'search-alert'
 CATEGORY = 'layout'

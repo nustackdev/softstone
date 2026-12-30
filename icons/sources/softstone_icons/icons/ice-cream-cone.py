@@ -1,6 +1,6 @@
 """A scoop with its rim on a pointed cone."""
-from nuglyph.parts import *
-from nuglyph.pen import add, cut, outline
+from softstone_icons.parts import *
+from softstone_icons.pen import add, cut, outline
 
 LUCIDE = 'ice-cream-cone'
 CATEGORY = 'life'

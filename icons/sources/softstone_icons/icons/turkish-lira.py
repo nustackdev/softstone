@@ -1,5 +1,5 @@
 """A stem that swings up to the right at its foot, and two slanted bars."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'turkish-lira'
 CATEGORY = 'life'

@@ -1,5 +1,5 @@
 """A dot and two waves on each side, each wave one bend."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'radio'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """Off: one short row is left on each side of the slash, the white runs along its lower side only."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'captions-off'
 CATEGORY = 'media'

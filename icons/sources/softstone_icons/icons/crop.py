@@ -1,5 +1,5 @@
 """Two angles that lie across each other. Their two bends are a pair."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'crop'
 CATEGORY = 'layout'

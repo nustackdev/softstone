@@ -1,5 +1,5 @@
-"""The H of nupen. Its bar lies a little above the middle, where it looks centred."""
-from nuglyph.parts import *
+"""The H of softstone display. Its bar lies a little above the middle, where it looks centred."""
+from softstone_icons.parts import *
 
 LUCIDE = 'heading'
 CATEGORY = 'writing'

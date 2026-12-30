@@ -1,5 +1,5 @@
 """The tall block with its wings, a cross over the door."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hospital'
 CATEGORY = 'things'

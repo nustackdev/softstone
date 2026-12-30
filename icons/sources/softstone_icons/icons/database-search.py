@@ -1,6 +1,6 @@
 """The can of database, and the lens of package-search in its lower right corner."""
-from nuglyph.parts import *
-from nuglyph.pen import Arc
+from softstone_icons.parts import *
+from softstone_icons.pen import Arc
 
 LUCIDE = 'database-search'
 CATEGORY = 'code'

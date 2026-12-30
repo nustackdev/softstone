@@ -1,5 +1,5 @@
 """unfold-horizontal, turned."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'unfold-vertical'
 CATEGORY = 'layout'

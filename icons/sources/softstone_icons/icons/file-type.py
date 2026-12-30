@@ -1,5 +1,5 @@
 """A page with the T of type."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-type'
 CATEGORY = 'files'

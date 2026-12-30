@@ -1,5 +1,5 @@
 """A door with a pair of bends, open to the ground."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'house'
 CATEGORY = 'things'

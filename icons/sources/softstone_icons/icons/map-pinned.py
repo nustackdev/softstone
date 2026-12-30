@@ -1,5 +1,5 @@
 """A small pin that stands on a sheet. Its hole is a dot, a ring would clot."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'map-pinned'
 CATEGORY = 'things'

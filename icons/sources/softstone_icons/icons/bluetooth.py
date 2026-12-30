@@ -1,5 +1,5 @@
 """The rune, one line drawn in one go."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bluetooth'
 CATEGORY = 'code'

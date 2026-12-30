@@ -1,6 +1,6 @@
 """The board of clipboard, and a clock over its lower left corner. Filled, the white under the clip is a little
 thinner: the board has to hold together between clip and clock."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'clipboard-clock'
 CATEGORY = 'files'

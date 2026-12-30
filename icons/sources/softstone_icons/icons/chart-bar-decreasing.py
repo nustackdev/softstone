@@ -1,5 +1,5 @@
 """The axes of the other charts and three bars that lie, each shorter than the one above."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chart-bar-decreasing'
 CATEGORY = 'media'

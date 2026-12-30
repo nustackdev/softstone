@@ -1,6 +1,6 @@
 """A long body in one swing, with two feelers."""
-from nuglyph.parts import *
-from nuglyph.pen import cut, stroke
+from softstone_icons.parts import *
+from softstone_icons.pen import cut, stroke
 
 LUCIDE = 'worm'
 CATEGORY = 'life'

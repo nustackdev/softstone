@@ -1,5 +1,5 @@
 """A small arrow in a plain sheet, the arrow of `circle-arrow-right` turned."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-arrow-down'
 CATEGORY = 'status'

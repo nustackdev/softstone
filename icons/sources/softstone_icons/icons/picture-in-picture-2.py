@@ -1,5 +1,5 @@
 """A small screen in front of the lower right corner of a large one."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'picture-in-picture-2'
 CATEGORY = 'layout'

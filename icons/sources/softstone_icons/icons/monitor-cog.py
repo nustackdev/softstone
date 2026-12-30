@@ -1,5 +1,5 @@
 """The monitor with an open corner for the gear of file-cog."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'monitor-cog'
 CATEGORY = 'media'

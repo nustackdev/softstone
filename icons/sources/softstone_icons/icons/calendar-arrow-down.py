@@ -1,5 +1,5 @@
 """A calendar with an arrow down in the clear corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'calendar-arrow-down'
 CATEGORY = 'people'

@@ -1,5 +1,5 @@
 """The stem and the nodes of git-pull-request. The second way is cut off by an x."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-pull-request-closed'
 CATEGORY = 'code'

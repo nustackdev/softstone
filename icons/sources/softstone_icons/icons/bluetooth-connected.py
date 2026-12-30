@@ -1,5 +1,5 @@
 """The rune of bluetooth and a short line on each side."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'bluetooth-connected'
 CATEGORY = 'code'

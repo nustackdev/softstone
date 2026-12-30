@@ -1,5 +1,5 @@
 """The sign of the pound in a round body: a coin."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-pound-sterling'
 CATEGORY = 'status'

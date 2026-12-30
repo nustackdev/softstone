@@ -1,5 +1,5 @@
 """A folder with the three columns of `square-kanban`: middle, short, long."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-kanban'
 CATEGORY = 'files'

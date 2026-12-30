@@ -1,5 +1,5 @@
 """Three full rows of text."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'text-align-justify'
 CATEGORY = 'writing'

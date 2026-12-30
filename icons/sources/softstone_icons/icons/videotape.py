@@ -1,5 +1,5 @@
 """A video tape: its label edge above, two reels on one tape below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'videotape'
 CATEGORY = 'media'

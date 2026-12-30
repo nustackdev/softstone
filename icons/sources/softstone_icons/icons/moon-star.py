@@ -1,5 +1,5 @@
 """The moon of moon and a small star with four points in its bite."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'moon-star'
 CATEGORY = 'things'

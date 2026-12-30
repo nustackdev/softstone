@@ -1,5 +1,5 @@
 """A letter with an exclamation mark in the clear corner. It is narrow, so more of the letter stays."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mail-warning'
 CATEGORY = 'people'

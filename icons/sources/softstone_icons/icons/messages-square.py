@@ -1,6 +1,6 @@
 """Two bubbles of message-square, the second behind the first and turned the other way.
 The corners of the rear one are smaller than FIRM: both its open ends run straight."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'messages-square'
 CATEGORY = 'people'

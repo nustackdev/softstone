@@ -1,5 +1,5 @@
 """Two halves of a bun with a wavy filling between them."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hamburger'
 CATEGORY = 'life'

@@ -1,5 +1,5 @@
 """Two ways that cross, one on top. All of it is 2.4 when filled, or the crossing clots."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'shuffle'
 CATEGORY = 'arrows'

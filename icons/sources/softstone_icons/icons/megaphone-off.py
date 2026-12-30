@@ -1,6 +1,6 @@
 """Off: the megaphone, struck through. The lower part leans on the slash, the white runs along its upper side only.
 The cuff goes, it would clot beside the slash."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'megaphone-off'
 CATEGORY = 'things'

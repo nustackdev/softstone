@@ -1,5 +1,5 @@
 """A plain sheet in four cells."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'grid-2x2'
 CATEGORY = 'layout'

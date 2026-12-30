@@ -1,5 +1,5 @@
 """The heart with a crack that runs down from its cleft."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'heart-crack'
 CATEGORY = 'things'

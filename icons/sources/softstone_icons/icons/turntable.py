@@ -1,5 +1,5 @@
 """A record on its player, and the arm beside it."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'turntable'
 CATEGORY = 'media'

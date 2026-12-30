@@ -1,5 +1,5 @@
 """The half sun of sunrise, and the arrow comes down."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'sunset'
 CATEGORY = 'things'

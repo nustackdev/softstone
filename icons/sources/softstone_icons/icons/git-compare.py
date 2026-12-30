@@ -1,5 +1,5 @@
 """Two nodes, each with a way that bends toward the other. The same from above and from below."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'git-compare'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """The key that takes back: a flat board with a point to the left, and an x."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'delete'
 CATEGORY = 'signs'

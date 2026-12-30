@@ -1,5 +1,5 @@
 """Wide and short, with a flat point."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pencil'
 CATEGORY = 'writing'

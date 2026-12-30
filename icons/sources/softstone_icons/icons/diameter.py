@@ -1,5 +1,5 @@
 """A line across a true circle, with a node at each end."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'diameter'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """The chevron, turned left."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'chevron-left'
 CATEGORY = 'signs'

@@ -1,5 +1,5 @@
 """The sun of cloud-sun with five rays, the cloud and two drops of cloud-moon-rain."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'cloud-sun-rain'
 CATEGORY = 'things'

@@ -1,5 +1,5 @@
 """An open jaw to the upper right on a straight handle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'wrench'
 CATEGORY = 'things'

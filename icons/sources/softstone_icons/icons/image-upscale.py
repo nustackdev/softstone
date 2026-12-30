@@ -1,5 +1,5 @@
 """A small picture, an arrow out of it, and two corners of the large one it becomes."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'image-upscale'
 CATEGORY = 'media'

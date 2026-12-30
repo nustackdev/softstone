@@ -1,5 +1,5 @@
 """One chevron in a round body."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'circle-chevron-up'
 CATEGORY = 'status'

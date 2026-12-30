@@ -1,6 +1,6 @@
 """A long and a short bar on one axis. Filled, the axis runs on in white through both, and stops short of their outer
 edges, so each bar stays one piece."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'align-center-vertical'
 CATEGORY = 'layout'

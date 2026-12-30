@@ -1,5 +1,5 @@
 """Two ear pieces on one loop, and a tube that ends in a disc."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'stethoscope'
 CATEGORY = 'life'

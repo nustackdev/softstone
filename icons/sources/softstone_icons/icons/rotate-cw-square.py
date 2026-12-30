@@ -1,5 +1,5 @@
 """A plain sheet whose upper side is an arrow to the right. All of it is 2.4 when filled, or the head clots."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'rotate-cw-square'
 CATEGORY = 'arrows'

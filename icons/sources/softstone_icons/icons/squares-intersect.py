@@ -1,5 +1,5 @@
 """The part that two squares share is a body, what is left of them is dashed."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'squares-intersect'
 CATEGORY = 'status'

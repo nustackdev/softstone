@@ -1,5 +1,5 @@
 """A letter with a minus, in the clear corner of `mail-plus`."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'mail-minus'
 CATEGORY = 'people'

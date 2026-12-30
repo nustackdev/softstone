@@ -1,5 +1,5 @@
 """Six equal corners, one of them on top. Its upright sides stand on whole pixels at 16."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'hexagon'
 CATEGORY = 'status'

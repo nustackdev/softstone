@@ -1,5 +1,5 @@
 """The sign of division in a plain sheet: a line between two dots."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'square-divide'
 CATEGORY = 'status'

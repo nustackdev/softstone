@@ -1,5 +1,5 @@
 """Six true round grapes in rows of three, two and one, under a short twig."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'grape'
 CATEGORY = 'life'

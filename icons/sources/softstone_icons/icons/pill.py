@@ -1,5 +1,5 @@
 """A capsule on a slant, parted in the middle."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pill'
 CATEGORY = 'life'

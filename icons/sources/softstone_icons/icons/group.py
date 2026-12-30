@@ -1,5 +1,5 @@
 """The two tiles of ungroup, smaller, held by the corners of one frame."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'group'
 CATEGORY = 'layout'

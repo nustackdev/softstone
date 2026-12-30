@@ -1,9 +1,9 @@
 """Does an icon keep the laws that can be measured?
 
-    uv run python -m nuglyph.check                   every icon
-    uv run python -m nuglyph.check bell mail         only these
-    uv run python -m nuglyph.check variants          every variation in variants/, or variants/key-2 for one
-    uv run python -m nuglyph.check --report [names]  numbers for the eye, no verdict: ink against the category,
+    uv run python -m softstone_icons.check                   every icon
+    uv run python -m softstone_icons.check bell mail         only these
+    uv run python -m softstone_icons.check variants          every variation in variants/, or variants/key-2 for one
+    uv run python -m softstone_icons.check --report [names]  numbers for the eye, no verdict: ink against the category,
                                                      middle of the ink, long edges between two pixels at 16
 
 RULES says what is held. An icon that breaks one on purpose says so in its own file: ALLOWED = {'thick': 'the reason'}.
@@ -19,9 +19,9 @@ from shapely import STRtree
 from shapely.geometry import LineString, Point, Polygon
 from shapely.ops import nearest_points, unary_union
 
-from nuglyph import pen
-from nuglyph.library import CATEGORIES, STATES, STATUS, load, names, variants
-from nuglyph.pen import HANDLE, LINE, SIGN, contours, path_data, raw
+from softstone_icons import pen
+from softstone_icons.library import CATEGORIES, STATES, STATUS, load, names, variants
+from softstone_icons.pen import HANDLE, LINE, SIGN, contours, path_data, raw
 
 WHITE = 1.5  # the least white: one pixel at 16
 BOX = .95, 23.05  # 1 stays free on every side; .05 is for rounding

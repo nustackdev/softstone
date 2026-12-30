@@ -1,5 +1,5 @@
 """Two folders that hang on one trunk."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'folder-tree'
 CATEGORY = 'files'

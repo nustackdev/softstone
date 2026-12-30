@@ -1,5 +1,5 @@
 """Five level lines, each shorter, that sway on their way down."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'tornado'
 CATEGORY = 'things'

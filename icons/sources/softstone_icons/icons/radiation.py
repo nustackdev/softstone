@@ -1,5 +1,5 @@
 """The sign for radiation: three blades of 60 degrees, one of them straight down, around a disc."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'radiation'
 CATEGORY = 'things'

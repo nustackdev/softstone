@@ -1,5 +1,5 @@
 """A tall case with two drives and its button."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'pc-case'
 CATEGORY = 'code'

@@ -1,5 +1,5 @@
 """A page, and the shut lock of folder-lock over its lower left corner."""
-from nuglyph.parts import *
+from softstone_icons.parts import *
 
 LUCIDE = 'file-lock'
 CATEGORY = 'files'
