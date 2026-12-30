@@ -31,8 +31,7 @@
 	},
 	"files": [
 		"src",
-		"dist",
-		"fonts"
+		"dist"
 	],
 	"scripts": {
 		"build:css": "tailwindcss -i src/styles.entry.css -o dist/styles.css && cat src/theme.css >> dist/styles.css",

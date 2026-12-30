@@ -30,7 +30,7 @@
 @import "./theme.css";
 
 /* ============================== @font-face ================================
- * Self-hosted WOFF2 sits under ../fonts/, a sibling of src/ and
+ * Self-hosted WOFF2 sits under fonts/ in the repo root, two up from src/ and
  * dist/, so the same url resolves from both. Files from Inter 4.1
  * (github.com/rsms/inter) and JetBrains Mono 2.304 (github.com/JetBrains/
  * JetBrainsMono).
@@ -41,7 +41,7 @@
 	font-style: normal;
 	font-weight: 400;
 	font-display: swap;
-	src: url("../fonts/Inter-Regular.woff2") format("woff2");
+	src: url("../../fonts/inter/Inter-Regular.woff2") format("woff2");
 }
 
 @font-face {
@@ -49,7 +49,7 @@
 	font-style: normal;
 	font-weight: 500;
 	font-display: swap;
-	src: url("../fonts/Inter-Medium.woff2") format("woff2");
+	src: url("../../fonts/inter/Inter-Medium.woff2") format("woff2");
 }
 
 @font-face {
@@ -57,7 +57,7 @@
 	font-style: normal;
 	font-weight: 600;
 	font-display: swap;
-	src: url("../fonts/Inter-SemiBold.woff2") format("woff2");
+	src: url("../../fonts/inter/Inter-SemiBold.woff2") format("woff2");
 }
 
 @font-face {
@@ -65,7 +65,7 @@
 	font-style: normal;
 	font-weight: 700;
 	font-display: swap;
-	src: url("../fonts/Inter-Bold.woff2") format("woff2");
+	src: url("../../fonts/inter/Inter-Bold.woff2") format("woff2");
 }
 
 @font-face {
@@ -73,7 +73,7 @@
 	font-style: normal;
 	font-weight: 400;
 	font-display: swap;
-	src: url("../fonts/JetBrainsMono-Regular.woff2") format("woff2");
+	src: url("../../fonts/jetbrains-mono/JetBrainsMono-Regular.woff2") format("woff2");
 }
 
 @font-face {
@@ -81,7 +81,7 @@
 	font-style: normal;
 	font-weight: 500;
 	font-display: swap;
-	src: url("../fonts/JetBrainsMono-Medium.woff2") format("woff2");
+	src: url("../../fonts/jetbrains-mono/JetBrainsMono-Medium.woff2") format("woff2");
 }
 
 @font-face {
@@ -89,7 +89,7 @@
 	font-style: normal;
 	font-weight: 700;
 	font-display: swap;
-	src: url("../fonts/JetBrainsMono-Bold.woff2") format("woff2");
+	src: url("../../fonts/jetbrains-mono/JetBrainsMono-Bold.woff2") format("woff2");
 }
 
 /* ============================== L1: language tokens =======================

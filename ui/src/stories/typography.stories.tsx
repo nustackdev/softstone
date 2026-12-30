@@ -113,7 +113,7 @@ export const Families: StoryObj = {
 				Font families
 			</Heading>
 			<Text size="sm" tone="secondary" className="mb-10">
-				Both families self-hosted as WOFF2 under kit/src/fonts/. Consumers get them for free by
+				Both families self-hosted as WOFF2 under fonts/. Consumers get them for free by
 				importing the kit styles.
 			</Text>
 
