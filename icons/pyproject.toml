@@ -2,8 +2,8 @@
 name = "softstone-icons"
 dynamic = ["version"]
 description = "The icons of softstone"
-license = "LicenseRef-Proprietary"
-license-files = ["LICENSE", "reference/LICENSE"]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "reference/LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["fonttools", "shapely", "skia-pathops"]
 

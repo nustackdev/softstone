@@ -15,7 +15,7 @@ for (const folder of PACKAGES) {
 		problems.push(`the tag is "${tag}", but ${pkg.name} is ${pkg.version}`);
 	if (pkg.private)
 		problems.push(
-			`${pkg.name} is private. The license is being settled, until then nothing is published`,
+			`${pkg.name} is private, so nothing is published. See "Not yet" in docs/releases.md`,
 		);
 }
 const heading = readFileSync(join(ROOT, "CHANGELOG.md"), "utf8")

@@ -173,4 +173,4 @@ CSS rules the emitter keeps:
 
 ## License
 
-Being settled. Until then the package is not published.
+[Apache License 2.0](LICENSE).

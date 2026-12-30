@@ -1,6 +1,6 @@
 # Contributing
 
-Bugs, questions and ideas are welcome as [issues](https://github.com/nustackdev/softstone/issues). The license is being settled, so please ask in an issue before you write code.
+Bugs, questions and ideas are welcome as [issues](https://github.com/nustackdev/softstone/issues). For anything larger than a fix, open one before you write code, so we agree on the way first. What you contribute comes under the [license](README.md#license) of the part you change.
 
 ## Set up
 

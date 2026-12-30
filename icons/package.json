@@ -12,7 +12,7 @@
 	],
 	"homepage": "https://github.com/nustackdev/softstone/tree/main/icons#readme",
 	"bugs": "https://github.com/nustackdev/softstone/issues",
-	"license": "SEE LICENSE IN LICENSE",
+	"license": "Apache-2.0",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/nustackdev/softstone.git",
@@ -32,7 +32,8 @@
 	"files": [
 		"dist",
 		"svg",
-		"catalogue.json"
+		"catalogue.json",
+		"NOTICE"
 	],
 	"scripts": {
 		"generate": "node react/generate.ts",

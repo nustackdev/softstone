@@ -29,4 +29,4 @@ There is no npm token. npm trusts this one workflow of this repo, and signs wher
 
 ## Not yet
 
-All packages are marked `private: true` until the license is settled, so the gate stops every release. To open it: put the license into every package, remove `private`, and set up the trust on npm.
+All packages are marked `private: true`, so the gate stops every release. Before the first one: remove `private` and set up the trust on npm.

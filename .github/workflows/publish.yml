@@ -1,8 +1,8 @@
 # Publishes the four packages to npm on a tag like `softstone@0.1.0`. How a release is made, and what has
 # to be set up on npm once, is in docs/releases.md.
 #
-# The gate comes first and is cheap. It stops while a package is private, so nothing goes out before the
-# license is settled, and there is never half a release.
+# The gate comes first and is cheap. It stops while a package is private, and there is never half a
+# release.
 name: Publish
 
 on:

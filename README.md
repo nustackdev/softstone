@@ -17,7 +17,7 @@ It has a typeface of its own, 1500 icons, the values for color, type, space and 
 
 ## Start
 
-> The packages are not on npm yet. They come out as 0.1.0 when the license is settled.
+> The packages are not on npm yet. They come out as 0.1.0.
 
 ```sh
 npm install @softstone/ui @softstone/icons
@@ -64,4 +64,6 @@ For the icons and the typeface, open [icons/specimen/index.html](icons/specimen/
 
 ## License
 
-Being settled. Inter, JetBrains Mono and the lucide icons kept for reference are the work of others and carry their own licenses next to the files.
+softstone is open source. The code, the tokens and the icons are under the [Apache License 2.0](LICENSE), softstone display is under the [SIL Open Font License 1.1](fonts/softstone-display/LICENSE).
+
+Inter, JetBrains Mono and the lucide icons kept for reference are the work of others and carry their own licenses next to the files.

@@ -150,4 +150,4 @@ npm run build -w ui        # writes dist/
 
 ## License
 
-Being settled. Until then the package is not published.
+[Apache License 2.0](LICENSE). The first components were made from those of [shadcn/ui](https://ui.shadcn.com), see [NOTICE](NOTICE).
