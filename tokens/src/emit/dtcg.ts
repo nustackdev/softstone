@@ -1,12 +1,24 @@
 // The contract files: one DTCG 2025.10 file per set, and a resolver document that combines them.
 
-import { sets } from "../document/tree.ts";
-import { SCOPES, type ScopeName, type TokenDocument } from "../types.ts";
+import { isToken, sets } from "../document/tree.ts";
+import { SCOPES, type ScopeName, type TokenDocument, type TokenGroup } from "../types.ts";
 
 export const RESOLVER_FILE = "softstone.resolver.json";
 export const tokensFile = (setId: string) => `${setId}.tokens.json`;
 
 const json = (v: unknown) => `${JSON.stringify(v, null, "\t")}\n`;
+
+/** The set as it is published. `source` names a document readers of the file do not have, so it stays here. */
+function published(node: TokenGroup): TokenGroup {
+	const out: TokenGroup = {};
+	for (const [key, child] of Object.entries(node)) {
+		if (isToken(child)) {
+			const ext = child.$extensions?.["dev.nustack"];
+			out[key] = ext ? { ...child, $extensions: { "dev.nustack": { status: ext.status } } } : child;
+		} else out[key] = typeof child === "object" ? published(child) : child;
+	}
+	return out;
+}
 
 const SCOPE_TEXT: Record<ScopeName, string> = {
 	mode: "Color mode: every color primitive per mode, and the shadows built from them.",
@@ -57,7 +69,7 @@ function resolver(doc: TokenDocument): object {
 /** File name to content, relative to generated/tokens/. */
 export function emitDtcg(doc: TokenDocument): Record<string, string> {
 	const out: Record<string, string> = {};
-	for (const s of sets(doc)) out[tokensFile(s.id)] = json(s.group);
+	for (const s of sets(doc)) out[tokensFile(s.id)] = json(published(s.group));
 	out[RESOLVER_FILE] = json(resolver(doc));
 	return out;
 }

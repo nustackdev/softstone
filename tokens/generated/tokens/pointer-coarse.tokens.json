@@ -15,8 +15,7 @@
 			"$description": "16 on touch; lead 24 as on brand and docs surfaces (scale doc, xl 16/24)",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "proposed",
-					"source": "02-foundations/08-input/01-pointer-mode.md"
+					"status": "proposed"
 				}
 			}
 		},
@@ -34,8 +33,7 @@
 			"$description": "16 on touch; lead 24, the scale doc's xl lead (the pointer doc fixes only the size)",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "proposed",
-					"source": "02-foundations/08-input/01-pointer-mode.md"
+					"status": "proposed"
 				}
 			}
 		},
@@ -53,8 +51,7 @@
 			"$description": "16 on touch, the lg control label; line height equals the size; the control scale sets the height",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "proposed",
-					"source": "02-foundations/08-input/01-pointer-mode.md"
+					"status": "proposed"
 				}
 			}
 		},
@@ -72,8 +69,7 @@
 			"$description": "secondary text one step up, 12 to 13",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "proposed",
-					"source": "02-foundations/08-input/01-pointer-mode.md"
+					"status": "proposed"
 				}
 			}
 		},
@@ -91,8 +87,7 @@
 			"$description": "one step up would be 12; the never-below-13 floor takes it to 13",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "proposed",
-					"source": "02-foundations/08-input/01-pointer-mode.md"
+					"status": "proposed"
 				}
 			}
 		}
@@ -108,8 +103,7 @@
 				"$description": "44px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -122,8 +116,7 @@
 				"$description": "12px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -133,8 +126,7 @@
 				"$description": "20px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -144,8 +136,7 @@
 				"$description": "16px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -158,8 +149,7 @@
 				"$description": "8px, the lg gap; the glyph doc gives 8 at sm and up",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "locked",
-						"source": "02-foundations/06-iconography/02-glyphs.md"
+						"status": "locked"
 					}
 				}
 			},
@@ -169,8 +159,7 @@
 				"$description": "radius follows the rendered height: 44 takes 8",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "locked",
-						"source": "02-foundations/04-shape/01-radius.md"
+						"status": "locked"
 					}
 				}
 			}
@@ -185,8 +174,7 @@
 				"$description": "44px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -199,8 +187,7 @@
 				"$description": "12px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -210,8 +197,7 @@
 				"$description": "20px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -221,8 +207,7 @@
 				"$description": "16px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -235,8 +220,7 @@
 				"$description": "8px, the lg gap; the glyph doc gives 8 at sm and up",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "locked",
-						"source": "02-foundations/06-iconography/02-glyphs.md"
+						"status": "locked"
 					}
 				}
 			},
@@ -246,8 +230,7 @@
 				"$description": "radius follows the rendered height: 44 takes 8",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "locked",
-						"source": "02-foundations/04-shape/01-radius.md"
+						"status": "locked"
 					}
 				}
 			}
@@ -262,8 +245,7 @@
 				"$description": "44px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -276,8 +258,7 @@
 				"$description": "12px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -287,8 +268,7 @@
 				"$description": "20px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -298,8 +278,7 @@
 				"$description": "16px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -312,8 +291,7 @@
 				"$description": "8px, the lg gap; the glyph doc gives 8 at sm and up",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "locked",
-						"source": "02-foundations/06-iconography/02-glyphs.md"
+						"status": "locked"
 					}
 				}
 			},
@@ -323,8 +301,7 @@
 				"$description": "radius follows the rendered height: 44 takes 8",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "locked",
-						"source": "02-foundations/04-shape/01-radius.md"
+						"status": "locked"
 					}
 				}
 			}
@@ -339,8 +316,7 @@
 				"$description": "44px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -353,8 +329,7 @@
 				"$description": "12px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -364,8 +339,7 @@
 				"$description": "20px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -375,8 +349,7 @@
 				"$description": "16px, every step takes the lg values on touch",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "proposed",
-						"source": "02-foundations/08-input/01-pointer-mode.md"
+						"status": "proposed"
 					}
 				}
 			},
@@ -389,8 +362,7 @@
 				"$description": "8px, the lg gap; the glyph doc gives 8 at sm and up",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "locked",
-						"source": "02-foundations/06-iconography/02-glyphs.md"
+						"status": "locked"
 					}
 				}
 			},
@@ -400,8 +372,7 @@
 				"$description": "radius follows the rendered height: 44 takes 8",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "locked",
-						"source": "02-foundations/04-shape/01-radius.md"
+						"status": "locked"
 					}
 				}
 			}
@@ -417,8 +388,7 @@
 			"$description": "44px. Interactive rows go to 44 on touch; dense table and log rows are an open item, so every row step follows the interactive rule until it is decided",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "proposed",
-					"source": "02-foundations/08-input/01-pointer-mode.md"
+					"status": "proposed"
 				}
 			}
 		},
@@ -430,8 +400,7 @@
 			"$description": "44px. Interactive rows go to 44 on touch; dense table and log rows are an open item, so every row step follows the interactive rule until it is decided",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "proposed",
-					"source": "02-foundations/08-input/01-pointer-mode.md"
+					"status": "proposed"
 				}
 			}
 		},
@@ -443,8 +412,7 @@
 			"$description": "44px. Interactive rows go to 44 on touch; dense table and log rows are an open item, so every row step follows the interactive rule until it is decided",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "proposed",
-					"source": "02-foundations/08-input/01-pointer-mode.md"
+					"status": "proposed"
 				}
 			}
 		}
@@ -459,8 +427,7 @@
 			"$description": "44 x 44 minimum hit target, WCAG 2.5.5",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "04-accessibility/01-baseline.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -472,8 +439,7 @@
 			"$description": "adjacent independent targets keep at least 8 apart, so 44 areas never overlap",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "proposed",
-					"source": "02-foundations/08-input/01-pointer-mode.md"
+					"status": "proposed"
 				}
 			}
 		}

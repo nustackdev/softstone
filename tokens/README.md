@@ -113,7 +113,7 @@ One neutral token document, in the [DTCG 2025.10](https://www.designtokens.org/t
 - Roles come from the formula in `src/color/roles.ts`: closed vocabularies crossed per family, 371 roles, each bound to one address. Domains hold no roles
 - Colors: `$value` is `{ colorSpace: "oklch", components: [L, C, h], alpha, hex }`. OKLCH is canonical, at 4, 4 and 2 decimals (the least that converts back to the same hex for every color, plus one on h); `hex` is the sRGB fallback the generator produced. Alpha values (washes, scrims, shadows) keep their alpha; they are never composited
 - Roles are aliases (`"{color.status.red.9}"`). A role never holds a value of its own
-- Status per token in `$extensions["dev.nustack"].status`: `locked` (decided), `proposed` (needed, but not fixed yet), `draft` (names not yet approved). `source` next to it names the design document that decided the value. These documents are kept outside this repo, the name is only a reference
+- Status per token in `$extensions["dev.nustack"].status`: `locked` (decided), `proposed` (needed, but not fixed yet), `draft` (names not yet approved). The sources in `src/` also carry a `source`, the name of the design document behind the value. Those documents are not public, so the build leaves the names out of everything it writes
 
 ## Scopes
 

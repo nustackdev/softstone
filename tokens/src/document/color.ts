@@ -54,7 +54,7 @@ const SOURCE: Record<string, string> = {
 
 export function colorSource(domain: string): string {
 	const f = SOURCE[domain];
-	if (!f) throw new Error(`color: no doc for domain ${domain}`);
+	if (f === undefined) throw new Error(`color: no doc for domain ${domain}`);
 	return `02-foundations/01-color/${f}`;
 }
 

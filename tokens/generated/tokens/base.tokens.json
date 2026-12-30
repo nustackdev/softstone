@@ -6,8 +6,7 @@
 			"$description": "emphasis: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -16,8 +15,7 @@
 			"$description": "emphasis: subtle-hover",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -26,8 +24,7 @@
 			"$description": "emphasis: subtle-press",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -36,8 +33,7 @@
 			"$description": "emphasis: border-subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -46,8 +42,7 @@
 			"$description": "emphasis: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -56,8 +51,7 @@
 			"$description": "emphasis: border-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -66,8 +60,7 @@
 			"$description": "emphasis: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -76,8 +69,7 @@
 			"$description": "emphasis: bold-hover",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -86,8 +78,7 @@
 			"$description": "emphasis: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -96,8 +87,7 @@
 			"$description": "emphasis: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -106,8 +96,7 @@
 			"$description": "emphasis: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -116,8 +105,7 @@
 			"$description": "emphasis: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -126,8 +114,7 @@
 			"$description": "emphasis: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -136,8 +123,7 @@
 			"$description": "emphasis: subtle-hover",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -146,8 +132,7 @@
 			"$description": "emphasis: subtle-press",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -156,8 +141,7 @@
 			"$description": "emphasis: border-subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -166,8 +150,7 @@
 			"$description": "emphasis: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -176,8 +159,7 @@
 			"$description": "emphasis: border-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -186,8 +168,7 @@
 			"$description": "emphasis: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -196,8 +177,7 @@
 			"$description": "emphasis: bold-hover",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -206,8 +186,7 @@
 			"$description": "emphasis: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -216,8 +195,7 @@
 			"$description": "emphasis: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -226,8 +204,7 @@
 			"$description": "emphasis: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -236,8 +213,7 @@
 			"$description": "emphasis: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -246,8 +222,7 @@
 			"$description": "emphasis: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -256,8 +231,7 @@
 			"$description": "emphasis: subtle-hover",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -266,8 +240,7 @@
 			"$description": "emphasis: subtle-press",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -276,8 +249,7 @@
 			"$description": "emphasis: border-subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -286,8 +258,7 @@
 			"$description": "emphasis: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -296,8 +267,7 @@
 			"$description": "emphasis: border-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -306,8 +276,7 @@
 			"$description": "emphasis: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -316,8 +285,7 @@
 			"$description": "emphasis: bold-hover",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -326,8 +294,7 @@
 			"$description": "emphasis: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -336,8 +303,7 @@
 			"$description": "emphasis: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -346,8 +312,7 @@
 			"$description": "emphasis: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -356,8 +321,7 @@
 			"$description": "emphasis: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -366,8 +330,7 @@
 			"$description": "emphasis: dot",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -376,8 +339,7 @@
 			"$description": "emphasis: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -386,8 +348,7 @@
 			"$description": "emphasis: subtle-hover",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -396,8 +357,7 @@
 			"$description": "emphasis: subtle-press",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -406,8 +366,7 @@
 			"$description": "emphasis: border-subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -416,8 +375,7 @@
 			"$description": "emphasis: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -426,8 +384,7 @@
 			"$description": "emphasis: border-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -436,8 +393,7 @@
 			"$description": "emphasis: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -446,8 +402,7 @@
 			"$description": "emphasis: bold-hover",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -456,8 +411,7 @@
 			"$description": "emphasis: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -466,8 +420,7 @@
 			"$description": "emphasis: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -476,8 +429,7 @@
 			"$description": "emphasis: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -486,8 +438,7 @@
 			"$description": "emphasis: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -496,8 +447,7 @@
 			"$description": "emphasis: dot",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -506,8 +456,7 @@
 			"$description": "emphasis: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -516,8 +465,7 @@
 			"$description": "emphasis: subtle-hover",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -526,8 +474,7 @@
 			"$description": "emphasis: subtle-press",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -536,8 +483,7 @@
 			"$description": "emphasis: border-subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -546,8 +492,7 @@
 			"$description": "emphasis: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -556,8 +501,7 @@
 			"$description": "emphasis: border-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -566,8 +510,7 @@
 			"$description": "emphasis: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -576,8 +519,7 @@
 			"$description": "emphasis: bold-hover",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -586,8 +528,7 @@
 			"$description": "emphasis: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -596,8 +537,7 @@
 			"$description": "emphasis: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -606,8 +546,7 @@
 			"$description": "emphasis: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -616,8 +555,7 @@
 			"$description": "emphasis: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -626,8 +564,7 @@
 			"$description": "emphasis: dot",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -636,8 +573,7 @@
 			"$description": "emphasis: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -646,8 +582,7 @@
 			"$description": "emphasis: subtle-hover",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -656,8 +591,7 @@
 			"$description": "emphasis: subtle-press",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -666,8 +600,7 @@
 			"$description": "emphasis: border-subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -676,8 +609,7 @@
 			"$description": "emphasis: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -686,8 +618,7 @@
 			"$description": "emphasis: border-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -696,8 +627,7 @@
 			"$description": "emphasis: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -706,8 +636,7 @@
 			"$description": "emphasis: bold-hover",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -716,8 +645,7 @@
 			"$description": "emphasis: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -726,8 +654,7 @@
 			"$description": "emphasis: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -736,8 +663,7 @@
 			"$description": "emphasis: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -746,8 +672,7 @@
 			"$description": "emphasis: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -756,8 +681,7 @@
 			"$description": "emphasis: dot",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -766,8 +690,7 @@
 			"$description": "emphasis: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -776,8 +699,7 @@
 			"$description": "emphasis: subtle-hover",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -786,8 +708,7 @@
 			"$description": "emphasis: border-subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -796,8 +717,7 @@
 			"$description": "emphasis: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -806,8 +726,7 @@
 			"$description": "emphasis: border-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -816,8 +735,7 @@
 			"$description": "emphasis: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -826,8 +744,7 @@
 			"$description": "emphasis: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -836,8 +753,7 @@
 			"$description": "emphasis: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -846,8 +762,7 @@
 			"$description": "emphasis: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -856,8 +771,7 @@
 			"$description": "emphasis: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -866,8 +780,7 @@
 			"$description": "emphasis: dot",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -876,8 +789,7 @@
 			"$description": "identity: subtlest",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -886,8 +798,7 @@
 			"$description": "identity: subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -896,8 +807,7 @@
 			"$description": "identity: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -906,8 +816,7 @@
 			"$description": "identity: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -916,8 +825,7 @@
 			"$description": "identity: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -926,8 +834,7 @@
 			"$description": "identity: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -936,8 +843,7 @@
 			"$description": "identity: fill-subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -946,8 +852,7 @@
 			"$description": "identity: stroke-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -956,8 +861,7 @@
 			"$description": "identity: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -966,8 +870,7 @@
 			"$description": "identity: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -976,8 +879,7 @@
 			"$description": "identity: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -986,8 +888,7 @@
 			"$description": "identity: subtlest",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -996,8 +897,7 @@
 			"$description": "identity: subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1006,8 +906,7 @@
 			"$description": "identity: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1016,8 +915,7 @@
 			"$description": "identity: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1026,8 +924,7 @@
 			"$description": "identity: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1036,8 +933,7 @@
 			"$description": "identity: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1046,8 +942,7 @@
 			"$description": "identity: fill-subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1056,8 +951,7 @@
 			"$description": "identity: stroke-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1066,8 +960,7 @@
 			"$description": "identity: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1076,8 +969,7 @@
 			"$description": "identity: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1086,8 +978,7 @@
 			"$description": "identity: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1096,8 +987,7 @@
 			"$description": "identity: subtlest",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1106,8 +996,7 @@
 			"$description": "identity: subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1116,8 +1005,7 @@
 			"$description": "identity: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1126,8 +1014,7 @@
 			"$description": "identity: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1136,8 +1023,7 @@
 			"$description": "identity: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1146,8 +1032,7 @@
 			"$description": "identity: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1156,8 +1041,7 @@
 			"$description": "identity: fill-subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1166,8 +1050,7 @@
 			"$description": "identity: stroke-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1176,8 +1059,7 @@
 			"$description": "identity: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1186,8 +1068,7 @@
 			"$description": "identity: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1196,8 +1077,7 @@
 			"$description": "identity: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1206,8 +1086,7 @@
 			"$description": "identity: subtlest",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1216,8 +1095,7 @@
 			"$description": "identity: subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1226,8 +1104,7 @@
 			"$description": "identity: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1236,8 +1113,7 @@
 			"$description": "identity: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1246,8 +1122,7 @@
 			"$description": "identity: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1256,8 +1131,7 @@
 			"$description": "identity: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1266,8 +1140,7 @@
 			"$description": "identity: fill-subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1276,8 +1149,7 @@
 			"$description": "identity: stroke-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1286,8 +1158,7 @@
 			"$description": "identity: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1296,8 +1167,7 @@
 			"$description": "identity: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1306,8 +1176,7 @@
 			"$description": "identity: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1316,8 +1185,7 @@
 			"$description": "identity: subtlest",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1326,8 +1194,7 @@
 			"$description": "identity: subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1336,8 +1203,7 @@
 			"$description": "identity: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1346,8 +1212,7 @@
 			"$description": "identity: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1356,8 +1221,7 @@
 			"$description": "identity: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1366,8 +1230,7 @@
 			"$description": "identity: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1376,8 +1239,7 @@
 			"$description": "identity: fill-subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1386,8 +1248,7 @@
 			"$description": "identity: stroke-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1396,8 +1257,7 @@
 			"$description": "identity: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1406,8 +1266,7 @@
 			"$description": "identity: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1416,8 +1275,7 @@
 			"$description": "identity: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1426,8 +1284,7 @@
 			"$description": "identity: subtlest",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1436,8 +1293,7 @@
 			"$description": "identity: subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1446,8 +1302,7 @@
 			"$description": "identity: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1456,8 +1311,7 @@
 			"$description": "identity: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1466,8 +1320,7 @@
 			"$description": "identity: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1476,8 +1329,7 @@
 			"$description": "identity: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1486,8 +1338,7 @@
 			"$description": "identity: fill-subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1496,8 +1347,7 @@
 			"$description": "identity: stroke-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1506,8 +1356,7 @@
 			"$description": "identity: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1516,8 +1365,7 @@
 			"$description": "identity: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1526,8 +1374,7 @@
 			"$description": "identity: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1536,8 +1383,7 @@
 			"$description": "identity: subtlest",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1546,8 +1392,7 @@
 			"$description": "identity: subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1556,8 +1401,7 @@
 			"$description": "identity: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1566,8 +1410,7 @@
 			"$description": "identity: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1576,8 +1419,7 @@
 			"$description": "identity: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1586,8 +1428,7 @@
 			"$description": "identity: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1596,8 +1437,7 @@
 			"$description": "identity: fill-subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1606,8 +1446,7 @@
 			"$description": "identity: stroke-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1616,8 +1455,7 @@
 			"$description": "identity: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1626,8 +1464,7 @@
 			"$description": "identity: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1636,8 +1473,7 @@
 			"$description": "identity: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1646,8 +1482,7 @@
 			"$description": "identity: subtlest",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1656,8 +1491,7 @@
 			"$description": "identity: subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1666,8 +1500,7 @@
 			"$description": "identity: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1676,8 +1509,7 @@
 			"$description": "identity: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1686,8 +1518,7 @@
 			"$description": "identity: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1696,8 +1527,7 @@
 			"$description": "identity: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1706,8 +1536,7 @@
 			"$description": "identity: fill-subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1716,8 +1545,7 @@
 			"$description": "identity: stroke-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1726,8 +1554,7 @@
 			"$description": "identity: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1736,8 +1563,7 @@
 			"$description": "identity: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1746,8 +1572,7 @@
 			"$description": "identity: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1756,8 +1581,7 @@
 			"$description": "identity: subtlest",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1766,8 +1590,7 @@
 			"$description": "identity: subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1776,8 +1599,7 @@
 			"$description": "identity: subtle",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1786,8 +1608,7 @@
 			"$description": "identity: border",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1796,8 +1617,7 @@
 			"$description": "identity: bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1806,8 +1626,7 @@
 			"$description": "identity: fill-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1816,8 +1635,7 @@
 			"$description": "identity: fill-subtler",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1826,8 +1644,7 @@
 			"$description": "identity: stroke-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1836,8 +1653,7 @@
 			"$description": "identity: text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1846,8 +1662,7 @@
 			"$description": "identity: text-strong",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1856,8 +1671,7 @@
 			"$description": "identity: on-bold",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1866,8 +1680,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1876,8 +1689,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1886,8 +1698,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1896,8 +1707,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1906,8 +1716,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1916,8 +1725,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1926,8 +1734,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1936,8 +1743,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1946,8 +1752,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1956,8 +1761,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1966,8 +1770,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1976,8 +1779,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1986,8 +1788,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -1996,8 +1797,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2006,8 +1806,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2016,8 +1815,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2026,8 +1824,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2036,8 +1833,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2046,8 +1842,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2056,8 +1851,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2066,8 +1860,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2076,8 +1869,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2086,8 +1878,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2096,8 +1887,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2106,8 +1896,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2116,8 +1905,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2126,8 +1914,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2136,8 +1923,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2146,8 +1932,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2156,8 +1941,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2166,8 +1950,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2176,8 +1959,7 @@
 			"$description": "structure",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2186,8 +1968,7 @@
 			"$description": "interaction",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2196,8 +1977,7 @@
 			"$description": "interaction",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2206,8 +1986,7 @@
 			"$description": "interaction",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2216,8 +1995,7 @@
 			"$description": "interaction",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2226,8 +2004,7 @@
 			"$description": "interaction",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2236,8 +2013,7 @@
 			"$description": "interaction",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2246,8 +2022,7 @@
 			"$description": "interaction",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2256,8 +2031,7 @@
 			"$description": "interaction",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2266,8 +2040,7 @@
 			"$description": "interaction",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2276,8 +2049,7 @@
 			"$description": "interaction",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2286,8 +2058,7 @@
 			"$description": "interaction",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2296,8 +2067,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2306,8 +2076,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2316,8 +2085,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2326,8 +2094,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2336,8 +2103,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2346,8 +2112,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2356,8 +2121,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2366,8 +2130,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2376,8 +2139,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2386,8 +2148,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2396,8 +2157,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2406,8 +2166,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2416,8 +2175,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2426,8 +2184,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2436,8 +2193,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2446,8 +2202,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2456,8 +2211,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2466,8 +2220,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2476,8 +2229,7 @@
 			"$description": "action",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2486,8 +2238,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2496,8 +2247,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2506,8 +2256,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2516,8 +2265,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2526,8 +2274,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2536,8 +2283,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2546,8 +2292,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2556,8 +2301,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2566,8 +2310,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2576,8 +2319,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2586,8 +2328,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2596,8 +2337,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2606,8 +2346,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2616,8 +2355,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2626,8 +2364,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2636,8 +2373,7 @@
 			"$description": "controls",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2646,8 +2382,7 @@
 			"$description": "overlay",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2656,8 +2391,7 @@
 			"$description": "overlay",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2666,8 +2400,7 @@
 			"$description": "overlay",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2676,8 +2409,7 @@
 			"$description": "overlay",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2686,8 +2418,7 @@
 			"$description": "brand-grounds",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2696,8 +2427,7 @@
 			"$description": "brand-grounds",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2706,8 +2436,7 @@
 			"$description": "brand-grounds",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2716,8 +2445,7 @@
 			"$description": "brand-grounds",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2726,8 +2454,7 @@
 			"$description": "brand-grounds",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2736,8 +2463,7 @@
 			"$description": "brand-grounds",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2746,8 +2472,7 @@
 			"$description": "brand-grounds",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2756,8 +2481,7 @@
 			"$description": "brand-grounds",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2766,8 +2490,7 @@
 			"$description": "brand-grounds",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2776,8 +2499,7 @@
 			"$description": "brand-grounds",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2786,8 +2508,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2796,8 +2517,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2806,8 +2526,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2816,8 +2535,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2826,8 +2544,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2836,8 +2553,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2846,8 +2562,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2856,8 +2571,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2866,8 +2580,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2876,8 +2589,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2886,8 +2598,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2896,8 +2607,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2906,8 +2616,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2916,8 +2625,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2926,8 +2634,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2936,8 +2643,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2946,8 +2652,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2956,8 +2661,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2966,8 +2670,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2976,8 +2679,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2986,8 +2688,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -2996,8 +2697,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3006,8 +2706,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3016,8 +2715,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3026,8 +2724,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3036,8 +2733,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3046,8 +2742,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3056,8 +2751,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3066,8 +2760,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3076,8 +2769,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3086,8 +2778,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3096,8 +2787,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3106,8 +2796,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3116,8 +2805,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3126,8 +2814,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3136,8 +2823,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3146,8 +2832,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3156,8 +2841,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3166,8 +2850,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3176,8 +2859,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3186,8 +2868,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3196,8 +2877,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3206,8 +2886,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3216,8 +2895,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3226,8 +2904,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3236,8 +2913,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3246,8 +2922,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3256,8 +2931,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3266,8 +2940,7 @@
 			"$description": "data",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3276,8 +2949,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3286,8 +2958,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3296,8 +2967,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3306,8 +2976,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3316,8 +2985,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3326,8 +2994,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3336,8 +3003,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3346,8 +3012,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3356,8 +3021,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3366,8 +3030,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3376,8 +3039,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3386,8 +3048,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3396,8 +3057,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3406,8 +3066,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3416,8 +3075,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3426,8 +3084,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3436,8 +3093,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3446,8 +3102,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3456,8 +3111,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3466,8 +3120,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3476,8 +3129,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3486,8 +3138,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3496,8 +3147,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3506,8 +3156,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3516,8 +3165,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3526,8 +3174,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3536,8 +3183,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3546,8 +3192,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3556,8 +3201,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3566,8 +3210,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3576,8 +3219,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3586,8 +3228,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3596,8 +3237,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3606,8 +3246,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3616,8 +3255,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3626,8 +3264,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3636,8 +3273,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3646,8 +3282,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3656,8 +3291,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3666,8 +3300,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3676,8 +3309,7 @@
 			"$description": "code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3686,8 +3318,7 @@
 			"$description": "exception: a divider drawn as a box (a 1px element, a resize rail at rest)",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3696,8 +3327,7 @@
 			"$description": "exception: scrollbar thumb",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3706,8 +3336,7 @@
 			"$description": "exception: scrollbar thumb under the pointer",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "03-tokens/04-roles.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -3730,8 +3359,7 @@
 			"$description": "Inter, self-hosted, the system UI stack as fallback",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/01-faces.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3751,8 +3379,7 @@
 			"$description": "JetBrains Mono, ligatures off everywhere",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/01-faces.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3772,8 +3399,7 @@
 			"$description": "softstone display, from @softstone/fonts: brand surfaces above 32 and the wordmark",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/01-faces.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3787,8 +3413,7 @@
 			"$description": "the doc asks for the platform's color emoji font; the stack names each platform's, as the kit does",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "proposed",
-					"source": "02-foundations/02-typography/01-faces.md"
+					"status": "proposed"
 				}
 			}
 		}
@@ -3800,8 +3425,7 @@
 			"$description": "body, reading, input, table values",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3810,8 +3434,7 @@
 			"$description": "controls, selected items, labels",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3820,8 +3443,7 @@
 			"$description": "titles 14 to 20, strong emphasis",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3830,8 +3452,7 @@
 			"$description": "titles at 24 and 32 only",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -3846,8 +3467,7 @@
 			"$description": "11px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3859,8 +3479,7 @@
 			"$description": "12px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3872,8 +3491,7 @@
 			"$description": "13px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3885,8 +3503,7 @@
 			"$description": "14px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3898,8 +3515,7 @@
 			"$description": "16px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3911,8 +3527,7 @@
 			"$description": "20px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3924,8 +3539,7 @@
 			"$description": "24px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3937,8 +3551,7 @@
 			"$description": "32px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -3953,8 +3566,7 @@
 			"$description": "UI line height 16px, on the 4px grid",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3966,8 +3578,7 @@
 			"$description": "UI line height 16px, on the 4px grid",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3979,8 +3590,7 @@
 			"$description": "UI line height 20px, on the 4px grid",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -3992,8 +3602,7 @@
 			"$description": "UI line height 20px, on the 4px grid",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4005,8 +3614,7 @@
 			"$description": "UI line height 24px, on the 4px grid",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4018,8 +3626,7 @@
 			"$description": "UI line height 28px, on the 4px grid",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4031,8 +3638,7 @@
 			"$description": "UI line height 32px, on the 4px grid",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4044,8 +3650,7 @@
 			"$description": "UI line height 40px, on the 4px grid",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -4060,8 +3665,7 @@
 			"$description": "0.01em at 11px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4073,8 +3677,7 @@
 			"$description": "0.005em at 12px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4086,8 +3689,7 @@
 			"$description": "0em at 13px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4099,8 +3701,7 @@
 			"$description": "-0.003em at 14px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4112,8 +3713,7 @@
 			"$description": "-0.006em at 16px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4125,8 +3725,7 @@
 			"$description": "-0.01em at 20px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4138,8 +3737,7 @@
 			"$description": "-0.015em at 24px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4151,8 +3749,7 @@
 			"$description": "-0.02em at 32px",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -4173,8 +3770,7 @@
 			"$description": "rare hero in the product",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4192,8 +3788,7 @@
 			"$description": "page title, h1",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4211,8 +3806,7 @@
 			"$description": "dialog and card title, h2",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4230,8 +3824,7 @@
 			"$description": "section title, h3",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4249,8 +3842,7 @@
 			"$description": "group title, h4",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4268,8 +3860,7 @@
 			"$description": "uppercase, +0.025em; column headers, eyebrows. Stays xs on touch: the setting doc fixes it at xs",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/02-typography/03-setting.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4287,8 +3878,7 @@
 			"$description": "editors and logs at 12/18, unchanged on touch. Tracking 0: the doc's tracking curve is Inter's, not the mono's",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "proposed",
-					"source": "02-foundations/02-typography/03-setting.md"
+					"status": "proposed"
 				}
 			}
 		},
@@ -4306,8 +3896,7 @@
 			"$description": "shortcut keys, xs mono 500, line height equals the size; the control scale sets the height. Tracking 0, as for code",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "proposed",
-					"source": "02-foundations/02-typography/02-scale.md"
+					"status": "proposed"
 				}
 			}
 		}
@@ -4321,8 +3910,7 @@
 			"$description": "only the gap that keeps two adjacent fills apart",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4334,8 +3922,7 @@
 			"$description": "2px, half step, inside a control only: pad-y, pad-x, icon to label",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4347,8 +3934,7 @@
 			"$description": "4px, inside a control: tightest gap, chip padding",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4360,8 +3946,7 @@
 			"$description": "6px, half step, inside a control only: pad-y, pad-x, icon to label",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4373,8 +3958,7 @@
 			"$description": "8px, inside a component: small groups, row padding, form row gap",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4386,8 +3970,7 @@
 			"$description": "10px, half step, inside a control only: pad-y, pad-x, icon to label",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4399,8 +3982,7 @@
 			"$description": "12px, inside a component: small groups, row padding, form row gap",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4412,8 +3994,7 @@
 			"$description": "16px, component: card padding, dialog sections, small-screen keyline",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4425,8 +4006,7 @@
 			"$description": "20px, between components: section gap in a panel, dialog body",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4438,8 +4018,7 @@
 			"$description": "24px, between components: section gap in a panel, dialog body",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4451,8 +4030,7 @@
 			"$description": "32px, page: gutters, large section breaks",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4464,8 +4042,7 @@
 			"$description": "40px, page: gutters, large section breaks",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4477,8 +4054,7 @@
 			"$description": "48px, page: gutters, large section breaks",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4490,8 +4066,7 @@
 			"$description": "64px, brand surfaces: gaps between sections",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4503,8 +4078,7 @@
 			"$description": "80px, brand surfaces: gaps between sections",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4516,8 +4090,7 @@
 			"$description": "96px, brand surfaces: gaps between sections",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/01-spacing.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4533,8 +4106,7 @@
 			"$description": "44px, rows of a touch surface",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/02-sizes.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4546,8 +4118,7 @@
 			"$description": "at least 1px between stacked rows, so two filled rows never merge",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/02-sizes.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -4563,8 +4134,7 @@
 			"$description": "480px cap, single-column forms, settings",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/03-layout.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4576,8 +4146,7 @@
 			"$description": "560px cap, the width placed layouts stack below, not a page width",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/03-layout.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4589,8 +4158,7 @@
 			"$description": "640px cap, reading pages, docs body",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/03-layout.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4602,8 +4170,7 @@
 			"$description": "960px cap, side panels, detail views",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/03-layout.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4615,8 +4182,7 @@
 			"$description": "1200px cap, a site's main column, a centered page",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/03-layout.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4628,8 +4194,7 @@
 			"$description": "1400px cap, wide tools, dashboards, brand scenes",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/03-layout.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4641,8 +4206,7 @@
 			"$description": "592px cap, running text at the reading size, about 75 characters",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/03-layout.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -4654,8 +4218,7 @@
 			"$description": "small-screen keyline, 16 from each side",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/03-layout.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4664,8 +4227,7 @@
 			"$description": "clearance floating content keeps from the window edges",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/03-space/03-layout.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4675,8 +4237,7 @@
 				"$description": "page gutter below a 768 container",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "locked",
-						"source": "02-foundations/03-space/03-layout.md"
+						"status": "locked"
 					}
 				}
 			},
@@ -4685,8 +4246,7 @@
 				"$description": "page gutter from a 768 container",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "locked",
-						"source": "02-foundations/03-space/03-layout.md"
+						"status": "locked"
 					}
 				}
 			},
@@ -4695,8 +4255,7 @@
 				"$description": "page gutter from a 1024 container",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "locked",
-						"source": "02-foundations/03-space/03-layout.md"
+						"status": "locked"
 					}
 				}
 			}
@@ -4712,8 +4271,7 @@
 			"$description": "0px, anything that tiles or touches an edge",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/04-shape/01-radius.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4725,8 +4283,7 @@
 			"$description": "2px, data marks under 12px: heatmap cells, legend swatches",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/04-shape/01-radius.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4738,8 +4295,7 @@
 			"$description": "5px, 16px marks: checkbox, kbd",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/04-shape/01-radius.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4751,8 +4307,7 @@
 			"$description": "6px, xs and sm controls, badges, tags, tooltips",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/04-shape/01-radius.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4764,8 +4319,7 @@
 			"$description": "8px, md and lg controls: buttons, inputs, selects, tabs, menu items",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/04-shape/01-radius.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4777,8 +4331,7 @@
 			"$description": "12px, boxes: cards, panels, menus, popovers, toasts, table frames, code blocks",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/04-shape/01-radius.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4790,8 +4343,7 @@
 			"$description": "16px, windows: dialogs, sheets, drawers, the command palette",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/04-shape/01-radius.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4803,8 +4355,7 @@
 			"$description": "24px, brand panels: color fields, hero frames, large media",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/04-shape/01-radius.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4816,8 +4367,7 @@
 			"$description": "full rounding is half the short side; a radius larger than any element clamps to exactly that, so one value serves every size. Circles, round-thumb tracks and thin bars only",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "proposed",
-					"source": "02-foundations/04-shape/01-radius.md"
+					"status": "proposed"
 				}
 			}
 		}
@@ -4829,8 +4379,7 @@
 			"$description": "superellipse exponent of every scale corner, the mark's curve. Full rounding stays circular",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/04-shape/02-corners.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -4845,8 +4394,7 @@
 			"$description": "every structural line: borders, dividers, control edges, table rules",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/04-shape/03-lines.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4858,8 +4406,7 @@
 			"$description": "state only: focus ring, selected outline, drop target, active tab underline",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/04-shape/03-lines.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -4871,8 +4418,7 @@
 			"$description": "2px outline",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/04-shape/03-lines.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4884,8 +4430,7 @@
 			"$description": "2px offset, following the element's corner",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/04-shape/03-lines.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -4897,8 +4442,7 @@
 			"$description": "the page and its content",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/05-elevation/02-stacking.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4907,8 +4451,7 @@
 			"$description": "sticky headers, pinned columns, drop lines, box select",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/05-elevation/02-stacking.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4917,8 +4460,7 @@
 			"$description": "non-modal windows, drop regions over them",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/05-elevation/02-stacking.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4927,8 +4469,7 @@
 			"$description": "fixed app bars and navigation, the scrim under a chrome sheet",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/05-elevation/02-stacking.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4937,8 +4478,7 @@
 			"$description": "navigation sheets on narrow screens, banners",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/05-elevation/02-stacking.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4947,8 +4487,7 @@
 			"$description": "menus, popovers, tooltips, dialogs, drawers, sheets, command palette",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/05-elevation/02-stacking.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4957,8 +4496,7 @@
 			"$description": "toasts, above modals",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/05-elevation/02-stacking.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -4973,8 +4511,7 @@
 			"$description": "12px, chevrons in trees, tag remove, badges; beside 11 text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/06-iconography/02-glyphs.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4986,8 +4523,7 @@
 			"$description": "14px, compact toolbars, pills; beside 12 text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/06-iconography/02-glyphs.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -4999,8 +4535,7 @@
 			"$description": "16px, default: buttons, menus, tabs, rows; beside 13 and 14 text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/06-iconography/02-glyphs.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5012,8 +4547,7 @@
 			"$description": "20px, touch chrome, sheet rows, prominent controls; beside 16 text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/06-iconography/02-glyphs.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5025,8 +4559,7 @@
 			"$description": "24px, section headers; beside 20 text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/06-iconography/02-glyphs.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5038,8 +4571,7 @@
 			"$description": "32px, empty states, dialog leads; beside 24 text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/06-iconography/02-glyphs.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5051,8 +4583,7 @@
 			"$description": "48px, page headers; beside 32 text",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/06-iconography/02-glyphs.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -5067,8 +4598,7 @@
 			"$description": "state flips, press, selection",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/01-rules.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5080,8 +4610,7 @@
 			"$description": "hover, focus ring, toggles, small moves, exit of a dismissed transient",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/01-rules.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5093,8 +4622,7 @@
 			"$description": "anchored surfaces, accordion, tab indicator, toast enter",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/01-rules.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5106,8 +4634,7 @@
 			"$description": "large surfaces, backdrops, chart mount, flash fades, progress fill",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/01-rules.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -5124,8 +4651,7 @@
 			"$description": "enter; moves that chase the pointer",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/01-rules.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5139,8 +4665,7 @@
 			"$description": "exit; never on enter",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/01-rules.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5154,8 +4679,7 @@
 			"$description": "on-screen move from A to B, a sheet settling after release",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/01-rules.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5169,8 +4693,7 @@
 			"$description": "progress fill, loops. The linear curve written as a cubic bezier",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/01-rules.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -5185,8 +4708,7 @@
 			"$description": "near zero, not none, so exits still complete: under a frame, yet transition end events still fire",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/01-rules.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -5201,8 +4723,7 @@
 			"$description": "tooltip open delay",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/02-patterns.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5214,8 +4735,7 @@
 			"$description": "tooltip open delay when moving between triggers",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/02-patterns.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5227,8 +4747,7 @@
 			"$description": "quick loads never flash a placeholder",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/02-patterns.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5240,8 +4759,7 @@
 			"$description": "one skeleton hands to the next without a blank blink",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/02-patterns.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5252,8 +4770,7 @@
 			},
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/02-patterns.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5265,8 +4782,7 @@
 			"$description": "the flash holds between its fades",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/02-patterns.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5278,8 +4794,7 @@
 			"$description": "copy confirmation",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/02-patterns.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5290,8 +4805,7 @@
 			},
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/02-patterns.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5303,8 +4817,7 @@
 			"$description": "an error is read, not glanced at",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/02-patterns.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5315,8 +4828,7 @@
 			},
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/02-patterns.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -5331,8 +4843,7 @@
 			"$description": "4px toward the anchor, for fade and shift",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/02-patterns.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5343,8 +4854,7 @@
 				"$description": "fade and scale from anchor: tooltip, context menu, command palette",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "locked",
-						"source": "02-foundations/07-motion/02-patterns.md"
+						"status": "locked"
 					}
 				}
 			},
@@ -5353,8 +4863,7 @@
 				"$description": "fade and scale centered: dialog",
 				"$extensions": {
 					"dev.nustack": {
-						"status": "locked",
-						"source": "02-foundations/07-motion/02-patterns.md"
+						"status": "locked"
 					}
 				}
 			}
@@ -5367,8 +4876,7 @@
 			"$description": "the drag source stays in place, dimmed to 50%",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/07-motion/02-patterns.md"
+					"status": "locked"
 				}
 			}
 		}
@@ -5383,8 +4891,7 @@
 			"$description": "long-press opens the row's menu",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/08-input/02-touch.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5397,8 +4904,7 @@
 			"$description": "drift before a press becomes a scroll; also cancels the pressed fill",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "02-foundations/08-input/02-touch.md"
+					"status": "locked"
 				}
 			}
 		}

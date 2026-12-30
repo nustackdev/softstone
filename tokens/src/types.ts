@@ -169,7 +169,7 @@ export type TokenStatus = "locked" | "proposed" | "draft";
 
 export interface SoftstoneExtension {
 	status: TokenStatus;
-	/** The design document that decides this value, e.g. "02-foundations/03-space/01-spacing.md". See README.md. */
+	/** The design document that decides the value. For the sources only, the package does not carry it. */
 	source?: string;
 }
 

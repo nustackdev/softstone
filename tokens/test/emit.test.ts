@@ -76,6 +76,16 @@ describe("outputs", () => {
 	});
 });
 
+describe("the DTCG files", () => {
+	it("carry a status on every token and never the name of a design document", () => {
+		for (const [rel, content] of Object.entries(outputs)) {
+			if (!rel.startsWith(`${TOKENS_DIR}/`) || rel.endsWith(RESOLVER_FILE)) continue;
+			for (const t of flatten(JSON.parse(content) as TokenGroup))
+				expect(Object.keys(t.token.$extensions?.["dev.nustack"] ?? {}), t.path).toEqual(["status"]);
+		}
+	});
+});
+
 describe("color in the document", () => {
 	const all = sets(doc).flatMap((s) => colorsIn(s.group));
 

@@ -17,8 +17,7 @@
 					"$description": "wells, sidebars, status bars, inset code; L 0.189",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -35,8 +34,7 @@
 					"$description": "the page, the outermost paint; L 0.208",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -53,8 +51,7 @@
 					"$description": "the app main: the document beside a sidebar; L 0.227",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -71,8 +68,7 @@
 					"$description": "cards, panels, inputs; L 0.252",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -89,8 +85,7 @@
 					"$description": "menus, popovers, dialogs, tooltips; L 0.284",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -112,8 +107,7 @@
 					"$description": "body, headings; target Lc 90 and 12:1 on every level",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -130,8 +124,7 @@
 					"$description": "supporting text, metadata; target Lc 75 and 7:1 on every level, Lc 60 and 4.5:1 on hover and press",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -148,8 +141,7 @@
 					"$description": "labels, hints, timestamps; never body; target Lc 60 and 4.5:1 on every level, Lc 60 and 4.5:1 on hover and press",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -166,8 +158,7 @@
 					"$description": "disabled controls; exempt, still says what it is; target Lc 45 and 3:1 on every level",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -184,8 +175,7 @@
 					"$description": "label on chromatic solids (step 9, 10); the same in both modes",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -202,8 +192,7 @@
 					"$description": "label on bright solids (amber, goldenrod, yellow, lime); the same in both modes",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -225,8 +214,7 @@
 					"$description": "hairlines inside a surface; 1.25:1 vs raised",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -243,8 +231,7 @@
 					"$description": "dividers, card and panel borders; 1.5:1 vs raised",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -261,8 +248,7 @@
 					"$description": "emphasis dividers, scrollbar thumbs; 2.1:1 vs raised",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -279,8 +265,7 @@
 					"$description": "inputs, checkboxes, outline buttons; 3:1 and Lc 30 vs every level",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -303,8 +288,7 @@
 					"$description": "moves base by 0.046 L",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -322,8 +306,7 @@
 					"$description": "moves base by 0.078 L",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -341,8 +324,7 @@
 					"$description": "moves base by 0.110 L",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -361,8 +343,7 @@
 					"$description": "selected text, cells, rows",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -385,8 +366,7 @@
 					"$description": "behind a modal; primary text behind it drops to Lc 45",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -404,8 +384,7 @@
 					"$description": "shadow color at full strength; darkens canvas by 0.05 L",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -423,8 +402,7 @@
 					"$description": "under controls on a picture; white holds 4.5:1 even over white",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -441,8 +419,7 @@
 					"$description": "chips and menus on a picture: the dark overlay level",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -459,8 +436,7 @@
 					"$description": "text and glyphs on a picture",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/04-grounds.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -482,8 +458,7 @@
 					"$description": "app background; target WCAG 1.03 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -500,8 +475,7 @@
 					"$description": "subtle background; target WCAG 1.11 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -518,8 +492,7 @@
 					"$description": "component background; target WCAG 1.23 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -536,8 +509,7 @@
 					"$description": "component hover; target WCAG 1.4 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -554,8 +526,7 @@
 					"$description": "component press, selected; target WCAG 1.6 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -572,8 +543,7 @@
 					"$description": "subtle border; target WCAG 1.9 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -590,8 +560,7 @@
 					"$description": "default border; target WCAG 2.25 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -608,8 +577,7 @@
 					"$description": "strong border; target WCAG 2.7 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -626,8 +594,7 @@
 					"$description": "solid fill; target WCAG 5.3 and Lc 60 vs white label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -644,8 +611,7 @@
 					"$description": "solid hover, lifts toward the eye; target WCAG 4.6 and Lc 60 vs white label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -662,8 +628,7 @@
 					"$description": "text; target WCAG 4.5 and Lc 66 vs text",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -680,8 +645,7 @@
 					"$description": "high-contrast text; target WCAG 7 and Lc 90 vs text",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -698,8 +662,7 @@
 					"$description": "the mark on ground-light: the brand violet, violet 9",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -716,8 +679,7 @@
 					"$description": "the mark on ground-dark: least lift from violet 9 that holds 3:1 and Lc 30",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -734,8 +696,7 @@
 					"$description": "brand words on ground-light: light violet 11",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -752,8 +713,7 @@
 					"$description": "brand words on ground-dark: dark violet 11",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -772,8 +732,7 @@
 					"$description": "app background; target WCAG 1.03 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -790,8 +749,7 @@
 					"$description": "subtle background; target WCAG 1.11 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -808,8 +766,7 @@
 					"$description": "component background; target WCAG 1.23 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -826,8 +783,7 @@
 					"$description": "component hover; target WCAG 1.4 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -844,8 +800,7 @@
 					"$description": "component press, selected; target WCAG 1.6 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -862,8 +817,7 @@
 					"$description": "subtle border; target WCAG 1.9 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -880,8 +834,7 @@
 					"$description": "default border; target WCAG 2.25 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -898,8 +851,7 @@
 					"$description": "strong border; target WCAG 2.7 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -916,8 +868,7 @@
 					"$description": "solid fill; target WCAG 5.3 and Lc 60 vs white label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -934,8 +885,7 @@
 					"$description": "solid hover, lifts toward the eye; target WCAG 4.6 and Lc 60 vs white label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -952,8 +902,7 @@
 					"$description": "text; target WCAG 4.5 and Lc 66 vs text",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -970,8 +919,7 @@
 					"$description": "high-contrast text; target WCAG 7 and Lc 90 vs text",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -988,8 +936,7 @@
 					"$description": "accent words on ground-light: light azure 11",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1006,8 +953,7 @@
 					"$description": "accent words on ground-dark: dark azure 11",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -1026,8 +972,7 @@
 					"$description": "dark brand ground; the neutral law's dark canvas, L 0.208",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1044,8 +989,7 @@
 					"$description": "light brand ground; the neutral law's light canvas, L undefined",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1062,8 +1006,7 @@
 					"$description": "words on ground-dark: the dark primary ink",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1080,8 +1023,7 @@
 					"$description": "words on ground-light: the light primary ink",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/05-brand.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -1103,8 +1045,7 @@
 					"$description": "rest; white 5.22:1, Lc 80",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1121,8 +1062,7 @@
 					"$description": "hover; 0.035 L darker",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1139,8 +1079,7 @@
 					"$description": "press; 0.035 L darker again",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1157,8 +1096,7 @@
 					"$description": "edge around the fill; 1.2:1 against every primary state",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1175,8 +1113,7 @@
 					"$description": "inline and standalone links; always underlined or otherwise marked",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1193,8 +1130,7 @@
 					"$description": "Lc 85 on canvas and base, 7:1 on every level",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1211,8 +1147,7 @@
 					"$description": "keyboard focus only; the same ring on every button, field and row",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -1231,8 +1166,7 @@
 					"$description": "rest",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1249,8 +1183,7 @@
 					"$description": "hover",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1267,8 +1200,7 @@
 					"$description": "press",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1285,8 +1217,7 @@
 					"$description": "fill of a disabled primary, secondary or destructive button",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1303,8 +1234,7 @@
 					"$description": "its label; disabled links and ghost buttons use content disabled",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -1323,8 +1253,7 @@
 					"$description": "rest",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1341,8 +1270,7 @@
 					"$description": "hover",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1359,8 +1287,7 @@
 					"$description": "press",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/06-action.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -1382,8 +1309,7 @@
 					"$description": "app background; target WCAG 1.03 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1400,8 +1326,7 @@
 					"$description": "subtle background; target WCAG 1.11 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1418,8 +1343,7 @@
 					"$description": "component background; target WCAG 1.23 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1436,8 +1360,7 @@
 					"$description": "component hover; target WCAG 1.4 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1454,8 +1377,7 @@
 					"$description": "component press, selected; target WCAG 1.6 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1472,8 +1394,7 @@
 					"$description": "subtle border; target WCAG 1.9 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1490,8 +1411,7 @@
 					"$description": "default border; target WCAG 2.25 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1508,8 +1428,7 @@
 					"$description": "strong border; target WCAG 2.7 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1526,8 +1445,7 @@
 					"$description": "solid fill; target WCAG 5.3 and Lc 60 vs white label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1544,8 +1462,7 @@
 					"$description": "solid hover, lifts toward the eye; target WCAG 4.6 and Lc 60 vs white label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1562,8 +1479,7 @@
 					"$description": "text; target WCAG 4.5 and Lc 66 vs text",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1580,8 +1496,7 @@
 					"$description": "high-contrast text; target WCAG 7 and Lc 90 vs text",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1598,8 +1513,7 @@
 					"$description": "running: filled circle",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -1618,8 +1532,7 @@
 					"$description": "app background; target WCAG 1.03 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1636,8 +1549,7 @@
 					"$description": "subtle background; target WCAG 1.11 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1654,8 +1566,7 @@
 					"$description": "component background; target WCAG 1.23 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1672,8 +1583,7 @@
 					"$description": "component hover; target WCAG 1.4 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1690,8 +1600,7 @@
 					"$description": "component press, selected; target WCAG 1.6 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1708,8 +1617,7 @@
 					"$description": "subtle border; target WCAG 1.9 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1726,8 +1634,7 @@
 					"$description": "default border; target WCAG 2.25 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1744,8 +1651,7 @@
 					"$description": "strong border; target WCAG 2.7 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1762,8 +1668,7 @@
 					"$description": "solid fill; target WCAG 11.22 and Lc 60 vs dark label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1780,8 +1685,7 @@
 					"$description": "solid hover, lifts toward the eye; target WCAG 12.9 and Lc 60 vs dark label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1798,8 +1702,7 @@
 					"$description": "text; target WCAG 4.5 and Lc 66 vs text",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1816,8 +1719,7 @@
 					"$description": "high-contrast text; target WCAG 7 and Lc 90 vs text",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1834,8 +1736,7 @@
 					"$description": "invalid: filled triangle",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -1854,8 +1755,7 @@
 					"$description": "app background; target WCAG 1.03 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1872,8 +1772,7 @@
 					"$description": "subtle background; target WCAG 1.11 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1890,8 +1789,7 @@
 					"$description": "component background; target WCAG 1.23 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1908,8 +1806,7 @@
 					"$description": "component hover; target WCAG 1.4 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1926,8 +1823,7 @@
 					"$description": "component press, selected; target WCAG 1.6 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1944,8 +1840,7 @@
 					"$description": "subtle border; target WCAG 1.9 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1962,8 +1857,7 @@
 					"$description": "default border; target WCAG 2.25 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1980,8 +1874,7 @@
 					"$description": "strong border; target WCAG 2.7 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -1998,8 +1891,7 @@
 					"$description": "solid fill; target WCAG 5.3 and Lc 60 vs white label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2016,8 +1908,7 @@
 					"$description": "solid hover, lifts toward the eye; target WCAG 4.6 and Lc 60 vs white label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2034,8 +1925,7 @@
 					"$description": "text; target WCAG 4.5 and Lc 66 vs text",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2052,8 +1942,7 @@
 					"$description": "high-contrast text; target WCAG 7 and Lc 90 vs text",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2070,8 +1959,7 @@
 					"$description": "failed: filled diamond",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -2090,8 +1978,7 @@
 					"$description": "app background; target WCAG 1.03 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2108,8 +1995,7 @@
 					"$description": "subtle background; target WCAG 1.11 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2126,8 +2012,7 @@
 					"$description": "component background; target WCAG 1.23 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2144,8 +2029,7 @@
 					"$description": "component hover; target WCAG 1.4 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2162,8 +2046,7 @@
 					"$description": "component press, selected; target WCAG 1.6 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2180,8 +2063,7 @@
 					"$description": "subtle border; target WCAG 1.9 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2198,8 +2080,7 @@
 					"$description": "default border; target WCAG 2.25 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2216,8 +2097,7 @@
 					"$description": "strong border; target WCAG 2.7 vs anchor",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2234,8 +2114,7 @@
 					"$description": "solid fill; target WCAG 5.3 and Lc 60 vs white label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2252,8 +2131,7 @@
 					"$description": "solid hover, lifts toward the eye; target WCAG 4.6 and Lc 60 vs white label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2270,8 +2148,7 @@
 					"$description": "text; target WCAG 4.5 and Lc 66 vs text",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2288,8 +2165,7 @@
 					"$description": "high-contrast text; target WCAG 7 and Lc 90 vs text",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2306,8 +2182,7 @@
 					"$description": "starting: filled circle, pulse",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -2326,8 +2201,7 @@
 					"$description": "idle: hollow circle; stopped: filled square",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/07-status.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -2349,8 +2223,7 @@
 					"$description": "calendar events, large quiet areas",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2367,8 +2240,7 @@
 					"$description": "tag and chip fill",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2385,8 +2257,7 @@
 					"$description": "tag hover, tag edge, emphasized chip",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2403,8 +2274,7 @@
 					"$description": "avatar, project dot, bold tag; carries its label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2421,8 +2291,7 @@
 					"$description": "tag text on subtlest and subtler, also text on any ground",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2439,8 +2308,7 @@
 					"$description": "text on subtle",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -2459,8 +2327,7 @@
 					"$description": "calendar events, large quiet areas",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2477,8 +2344,7 @@
 					"$description": "tag and chip fill",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2495,8 +2361,7 @@
 					"$description": "tag hover, tag edge, emphasized chip",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2513,8 +2378,7 @@
 					"$description": "avatar, project dot, bold tag; carries its label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2531,8 +2395,7 @@
 					"$description": "tag text on subtlest and subtler, also text on any ground",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2549,8 +2412,7 @@
 					"$description": "text on subtle",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -2569,8 +2431,7 @@
 					"$description": "calendar events, large quiet areas",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2587,8 +2448,7 @@
 					"$description": "tag and chip fill",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2605,8 +2465,7 @@
 					"$description": "tag hover, tag edge, emphasized chip",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2623,8 +2482,7 @@
 					"$description": "avatar, project dot, bold tag; carries its label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2641,8 +2499,7 @@
 					"$description": "tag text on subtlest and subtler, also text on any ground",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2659,8 +2516,7 @@
 					"$description": "text on subtle",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -2679,8 +2535,7 @@
 					"$description": "calendar events, large quiet areas",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2697,8 +2552,7 @@
 					"$description": "tag and chip fill",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2715,8 +2569,7 @@
 					"$description": "tag hover, tag edge, emphasized chip",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2733,8 +2586,7 @@
 					"$description": "avatar, project dot, bold tag; carries its label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2751,8 +2603,7 @@
 					"$description": "tag text on subtlest and subtler, also text on any ground",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2769,8 +2620,7 @@
 					"$description": "text on subtle",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -2789,8 +2639,7 @@
 					"$description": "calendar events, large quiet areas",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2807,8 +2656,7 @@
 					"$description": "tag and chip fill",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2825,8 +2673,7 @@
 					"$description": "tag hover, tag edge, emphasized chip",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2843,8 +2690,7 @@
 					"$description": "avatar, project dot, bold tag; carries its label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2861,8 +2707,7 @@
 					"$description": "tag text on subtlest and subtler, also text on any ground",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2879,8 +2724,7 @@
 					"$description": "text on subtle",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -2899,8 +2743,7 @@
 					"$description": "calendar events, large quiet areas",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2917,8 +2760,7 @@
 					"$description": "tag and chip fill",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2935,8 +2777,7 @@
 					"$description": "tag hover, tag edge, emphasized chip",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2953,8 +2794,7 @@
 					"$description": "avatar, project dot, bold tag; carries its label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2971,8 +2811,7 @@
 					"$description": "tag text on subtlest and subtler, also text on any ground",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -2989,8 +2828,7 @@
 					"$description": "text on subtle",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -3009,8 +2847,7 @@
 					"$description": "calendar events, large quiet areas",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3027,8 +2864,7 @@
 					"$description": "tag and chip fill",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3045,8 +2881,7 @@
 					"$description": "tag hover, tag edge, emphasized chip",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3063,8 +2898,7 @@
 					"$description": "avatar, project dot, bold tag; carries its label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3081,8 +2915,7 @@
 					"$description": "tag text on subtlest and subtler, also text on any ground",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3099,8 +2932,7 @@
 					"$description": "text on subtle",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -3119,8 +2951,7 @@
 					"$description": "calendar events, large quiet areas",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3137,8 +2968,7 @@
 					"$description": "tag and chip fill",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3155,8 +2985,7 @@
 					"$description": "tag hover, tag edge, emphasized chip",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3173,8 +3002,7 @@
 					"$description": "avatar, project dot, bold tag; carries its label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3191,8 +3019,7 @@
 					"$description": "tag text on subtlest and subtler, also text on any ground",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3209,8 +3036,7 @@
 					"$description": "text on subtle",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -3229,8 +3055,7 @@
 					"$description": "calendar events, large quiet areas",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3247,8 +3072,7 @@
 					"$description": "tag and chip fill",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3265,8 +3089,7 @@
 					"$description": "tag hover, tag edge, emphasized chip",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3283,8 +3106,7 @@
 					"$description": "avatar, project dot, bold tag; carries its label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3301,8 +3123,7 @@
 					"$description": "tag text on subtlest and subtler, also text on any ground",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3319,8 +3140,7 @@
 					"$description": "text on subtle",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -3339,8 +3159,7 @@
 					"$description": "calendar events, large quiet areas",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3357,8 +3176,7 @@
 					"$description": "tag and chip fill",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3375,8 +3193,7 @@
 					"$description": "tag hover, tag edge, emphasized chip",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3393,8 +3210,7 @@
 					"$description": "avatar, project dot, bold tag; carries its label",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3411,8 +3227,7 @@
 					"$description": "tag text on subtlest and subtler, also text on any ground",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3429,8 +3244,7 @@
 					"$description": "text on subtle",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3447,8 +3261,7 @@
 					"$description": "on red bold",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3465,8 +3278,7 @@
 					"$description": "on goldenrod bold",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3483,8 +3295,7 @@
 					"$description": "on lime bold",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3501,8 +3312,7 @@
 					"$description": "on emerald bold",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3519,8 +3329,7 @@
 					"$description": "on sky bold",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3537,8 +3346,7 @@
 					"$description": "on cobalt bold",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3555,8 +3363,7 @@
 					"$description": "on iris bold",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3573,8 +3380,7 @@
 					"$description": "on purple bold",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3591,8 +3397,7 @@
 					"$description": "on pink bold",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3609,8 +3414,7 @@
 					"$description": "on slate bold",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/08-identity.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -3632,8 +3436,7 @@
 					"$description": "nearest in-tube value to Observable #4269d0, ΔE 0.83; lightness moved 0.549 to 0.596 for 3:1 and Lc 30 on every level",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3650,8 +3453,7 @@
 					"$description": "Observable as published; holds 3:1 and Lc 30 on every level as is",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3668,8 +3470,7 @@
 					"$description": "t 0.000",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3686,8 +3487,7 @@
 					"$description": "t 0.125",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3704,8 +3504,7 @@
 					"$description": "t 0.250",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3722,8 +3521,7 @@
 					"$description": "t 0.375",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3740,8 +3538,7 @@
 					"$description": "t 0.500",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3758,8 +3555,7 @@
 					"$description": "t 0.625",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3776,8 +3572,7 @@
 					"$description": "t 0.750",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3794,8 +3589,7 @@
 					"$description": "t 0.875",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3812,8 +3606,7 @@
 					"$description": "t 1.000",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -3832,8 +3625,7 @@
 					"$description": "nearest in-tube value to Observable #efb118, ΔE 0.75; holds 3:1 and Lc 30 on every level as is",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -3852,8 +3644,7 @@
 					"$description": "nearest in-tube value to Observable #ff725c, ΔE 0.96; holds 3:1 and Lc 30 on every level as is",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -3872,8 +3663,7 @@
 					"$description": "Observable as published; holds 3:1 and Lc 30 on every level as is",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -3892,8 +3682,7 @@
 					"$description": "Observable as published; holds 3:1 and Lc 30 on every level as is",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -3912,8 +3701,7 @@
 					"$description": "nearest in-tube value to Observable #ff8ab7, ΔE 0.52; holds 3:1 and Lc 30 on every level as is",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -3932,8 +3720,7 @@
 					"$description": "Observable as published; holds 3:1 and Lc 30 on every level as is",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -3952,8 +3739,7 @@
 					"$description": "nearest in-tube value to Observable #9c6b4e, ΔE 0.94; lightness moved 0.573 to 0.597 for 3:1 and Lc 30 on every level",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -3972,8 +3758,7 @@
 					"$description": "Observable as published; holds 3:1 and Lc 30 on every level as is",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -3990,8 +3775,7 @@
 					"$description": "the zero of a diverging scale",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -4010,8 +3794,7 @@
 					"$description": "u 1.000, L 0.800",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4028,8 +3811,7 @@
 					"$description": "u 0.750, L 0.680",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4046,8 +3828,7 @@
 					"$description": "u 0.500, L 0.560",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4064,8 +3845,7 @@
 					"$description": "u 0.250, L 0.440",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -4084,8 +3864,7 @@
 					"$description": "u 0.250, L 0.440",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4102,8 +3881,7 @@
 					"$description": "u 0.500, L 0.560",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4120,8 +3898,7 @@
 					"$description": "u 0.750, L 0.680",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4138,8 +3915,7 @@
 					"$description": "u 1.000, L 0.800",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/09-data.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -4161,8 +3937,7 @@
 					"$description": "the sunken level; GitHub's is #0d1117",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4179,8 +3954,7 @@
 					"$description": "GitHub #c9d1d9 lightness on slate, ΔE 0.41; 12.04:1, Lc 78",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4197,8 +3971,7 @@
 					"$description": "GitHub #8b949e lightness on slate, ΔE 10.27; 8.76:1, Lc 60",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4215,8 +3988,7 @@
 					"$description": "GitHub #484f58 lightness on slate, ΔE 1.07; exempt, black is the ground color; 2.23:1, Lc 13",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4233,8 +4005,7 @@
 					"$description": "GitHub #6e7681 lightness on slate, ΔE 11.19; dim text, 4.5:1 and Lc 45; 6.29:1, Lc 45",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4251,8 +4022,7 @@
 					"$description": "GitHub #b1bac4 lightness on slate, ΔE 0.63; text floor; 9.39:1, Lc 64",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4269,8 +4039,7 @@
 					"$description": "GitHub #ffffff lightness on slate, ΔE 0.00; text floor; 18.48:1, Lc 107",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -4289,8 +4058,7 @@
 					"$description": "GitHub keyword #ff7b72; moved ΔE 5.93 from GitHub to meet its rule; 8.72:1, Lc 60",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4307,8 +4075,7 @@
 					"$description": "GitHub #f85149; moved ΔE 20.01 from GitHub to meet its rule; 10.55:1, Lc 70, ΔE 6.1 past keyword",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4326,8 +4093,7 @@
 					"$description": "GitHub #f85149 at 0.1 over the code ground; base: GitHub fitted into the tube, ΔE 1.47",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4345,8 +4111,7 @@
 					"$description": "GitHub #f85149 at 0.4 over the code ground; base: GitHub fitted into the tube, ΔE 1.47",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4364,8 +4129,7 @@
 					"$description": "GitHub #f85149 at 0.3 over the code ground; base: GitHub fitted into the tube, ΔE 1.47",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4382,8 +4146,7 @@
 					"$description": "GitHub ansi brightRed #ffa198; GitHub fitted into the tube, ΔE 0.61; 8.66:1, Lc 64 on its line wash",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4400,8 +4163,7 @@
 					"$description": "GitHub #ff7b72; moved ΔE 5.93 from GitHub to meet its rule; 8.72:1, Lc 60",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4418,8 +4180,7 @@
 					"$description": "GitHub #ffa198; moved ΔE 2.75 from GitHub to meet its rule; 10.26:1, Lc 69; ΔE 5.1 from normal",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -4438,8 +4199,7 @@
 					"$description": "GitHub string #a5d6ff; GitHub exact, inside; 12.02:1, Lc 78",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4456,8 +4216,7 @@
 					"$description": "GitHub constant #79c0ff; GitHub exact, inside; 9.50:1, Lc 64",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4474,8 +4233,7 @@
 					"$description": "GitHub #58a6ff; moved ΔE 5.73 from GitHub to meet its rule; 8.73:1, Lc 60",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4492,8 +4250,7 @@
 					"$description": "GitHub #79c0ff; moved ΔE 2.78 from GitHub to meet its rule; 10.27:1, Lc 69; ΔE 5.2 from normal",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -4512,8 +4269,7 @@
 					"$description": "GitHub entity #d2a8ff; GitHub exact, inside; 9.49:1, Lc 64",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4530,8 +4286,7 @@
 					"$description": "GitHub #bc8cff; moved ΔE 5.55 from GitHub to meet its rule; 8.73:1, Lc 60",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4548,8 +4303,7 @@
 					"$description": "GitHub #d2a8ff; moved ΔE 2.67 from GitHub to meet its rule; 10.22:1, Lc 68; ΔE 5.0 from normal",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -4568,8 +4322,7 @@
 					"$description": "GitHub variable #ffa657; GitHub fitted into the tube, ΔE 1.86; 9.60:1, Lc 65",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -4588,8 +4341,7 @@
 					"$description": "GitHub tag #7ee787; GitHub fitted into the tube, ΔE 7.67; 11.75:1, Lc 76",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4607,8 +4359,7 @@
 					"$description": "GitHub #2ea043 at 0.15 over the code ground; base: GitHub exact, inside",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4626,8 +4377,7 @@
 					"$description": "GitHub #2ea043 at 0.4 over the code ground; base: GitHub exact, inside",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4645,8 +4395,7 @@
 					"$description": "GitHub #3fb950 at 0.3 over the code ground; base: GitHub fitted into the tube, ΔE 2.36",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4663,8 +4412,7 @@
 					"$description": "GitHub ansi brightGreen #56d364; GitHub fitted into the tube, ΔE 6.32; 7.81:1, Lc 62 on its line wash",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4681,8 +4429,7 @@
 					"$description": "GitHub #3fb950; moved ΔE 7.11 from GitHub to meet its rule; 8.70:1, Lc 60",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4699,8 +4446,7 @@
 					"$description": "GitHub #56d364; moved ΔE 7.97 from GitHub to meet its rule; 10.07:1, Lc 68; ΔE 5.0 from normal",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -4719,8 +4465,7 @@
 					"$description": "GitHub heading #1f6feb; moved ΔE 21.89 from GitHub to meet its rule; 8.76:1, Lc 60",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -4739,8 +4484,7 @@
 					"$description": "GitHub markupList #f2cc60; GitHub fitted into the tube, ΔE 0.15; 11.98:1, Lc 77",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4757,8 +4501,7 @@
 					"$description": "GitHub #d29922; moved ΔE 4.79 from GitHub to meet its rule; 8.70:1, Lc 60",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4775,8 +4518,7 @@
 					"$description": "GitHub #e3b341; moved ΔE 2.67 from GitHub to meet its rule; 10.41:1, Lc 69; ΔE 5.2 from normal",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -4795,8 +4537,7 @@
 					"$description": "GitHub #39c5cf; GitHub exact, inside; 8.85:1, Lc 61",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4813,8 +4554,7 @@
 					"$description": "GitHub #56d4dd; GitHub fitted into the tube, ΔE 1.30; 10.41:1, Lc 69; ΔE 5.2 from normal",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/10-code.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -4836,8 +4576,7 @@
 					"$description": "pale ground, pale tone of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4854,8 +4593,7 @@
 					"$description": "strong text on dark",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4872,8 +4610,7 @@
 					"$description": "text on dark, dots of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4890,8 +4627,7 @@
 					"$description": "large text on dark",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4908,8 +4644,7 @@
 					"$description": "the color itself, bold tone of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4926,8 +4661,7 @@
 					"$description": "a fill under white text of any size",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4944,8 +4678,7 @@
 					"$description": "text on light, deep tone of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -4962,8 +4695,7 @@
 					"$description": "ink on 1, dark fields",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -4982,8 +4714,7 @@
 					"$description": "pale ground, pale tone of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5000,8 +4731,7 @@
 					"$description": "strong text on dark",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5018,8 +4748,7 @@
 					"$description": "text on dark, dots of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5036,8 +4765,7 @@
 					"$description": "large text on dark",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5054,8 +4782,7 @@
 					"$description": "the color itself, bold tone of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5072,8 +4799,7 @@
 					"$description": "a fill under white text of any size",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5090,8 +4816,7 @@
 					"$description": "text on light, deep tone of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5108,8 +4833,7 @@
 					"$description": "ink on 1, dark fields",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -5128,8 +4852,7 @@
 					"$description": "pale ground, pale tone of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5146,8 +4869,7 @@
 					"$description": "strong text on dark",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5164,8 +4886,7 @@
 					"$description": "text on dark, dots of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5182,8 +4903,7 @@
 					"$description": "large text on dark",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5200,8 +4920,7 @@
 					"$description": "the color itself, bold tone of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5218,8 +4937,7 @@
 					"$description": "a fill under white text of any size",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5236,8 +4954,7 @@
 					"$description": "text on light, deep tone of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5254,8 +4971,7 @@
 					"$description": "ink on 1, dark fields",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -5274,8 +4990,7 @@
 					"$description": "pale ground, pale tone of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5292,8 +5007,7 @@
 					"$description": "strong text on dark",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5310,8 +5024,7 @@
 					"$description": "text on dark, dots of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5328,8 +5041,7 @@
 					"$description": "large text on dark",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5346,8 +5058,7 @@
 					"$description": "the color itself, bold tone of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5364,8 +5075,7 @@
 					"$description": "a fill under white text of any size",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5382,8 +5092,7 @@
 					"$description": "text on light, deep tone of the pattern",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				},
@@ -5400,8 +5109,7 @@
 					"$description": "ink on 1, dark fields",
 					"$extensions": {
 						"dev.nustack": {
-							"status": "locked",
-							"source": "02-foundations/01-color/12-marketing.md"
+							"status": "locked"
 						}
 					}
 				}
@@ -5444,8 +5152,7 @@
 			"$description": "Overlay slate shadow, 0 1 2 at 0.3.",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "07-decisions/ddr-006-elevation.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5511,8 +5218,7 @@
 			"$description": "Overlay slate shadow, 0 2 4 at 0.24, 0 8 20 at 0.3.",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "07-decisions/ddr-006-elevation.md"
+					"status": "locked"
 				}
 			}
 		},
@@ -5578,8 +5284,7 @@
 			"$description": "Overlay slate shadow, 0 4 8 at 0.24, 0 16 36 at 0.28.",
 			"$extensions": {
 				"dev.nustack": {
-					"status": "locked",
-					"source": "07-decisions/ddr-006-elevation.md"
+					"status": "locked"
 				}
 			}
 		}
