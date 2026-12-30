@@ -3,6 +3,8 @@
 	"private": true,
 	"workspaces": [
 		"tokens",
+		"icons",
+		"fonts",
 		"ui"
 	],
 	"scripts": {
