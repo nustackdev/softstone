@@ -1,0 +1,29 @@
+[project]
+name = "nupen"
+dynamic = ["version"]
+description = "nupen, the typeface of nustack"
+license = "LicenseRef-Proprietary"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["fonttools[woff]", "skia-pathops"]
+
+[dependency-groups]
+dev = ["pytest", "shapely", "playwright", "uharfbuzz"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "sources/nupen/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sources/nupen"]
+
+[tool.ruff]
+line-length = 120
+src = ["sources", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E743"]  # the glyphs l, I and O are functions with these names
