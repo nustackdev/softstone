@@ -102,6 +102,7 @@ def test_names_and_style(fonts, weight):
         assert (names[4], names[6]) == (f'softstone display {weight.name}', f'softstone-display-{weight.name}')
         assert names[3] == f'{VERSION};softstone-display-{weight.name}'
         assert names[0] == build.COPYRIGHT and names[13] == build.LICENSE
+        assert os2.fsType == 0, 'an open font may be embedded without a limit'
         assert names[5] == f'Version {VERSION}' and round(font['head'].fontRevision, 3) == float(VERSION)
         assert (os2.usWeightClass, os2.panose.bWeight) == (number, panose)
         assert os2.fsSelection == (1 << 5 if bold else 1 << 6) | 1 << 7 and font['head'].macStyle == int(bold)

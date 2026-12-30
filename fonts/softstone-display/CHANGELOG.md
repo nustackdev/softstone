@@ -6,6 +6,8 @@ The version stands in `sources/softstone_display/__init__.py` and is written int
 
 The typeface has a new name, softstone display. It was nupen. The files, the name inside them and the css family change, the letters do not.
 
+It is open now, under the SIL Open Font License. The fonts say so, and documents may embed them without a limit.
+
 Four more weights: Regular 400, Medium 500, SemiBold 600 and Black 900, each with the 178 characters of Bold. Bold has not changed.
 
 - Regular and Black are drawn, Medium and SemiBold are calculated between Regular and Bold

@@ -36,8 +36,10 @@ from .pieces import box
 
 FAMILY = 'softstone display'
 FILE = FAMILY.replace(' ', '-')  # for files and PostScript names, which cannot hold a space
-COPYRIGHT = 'Copyright 2026 Gor Arakelyan. All rights reserved.'
-LICENSE = 'Proprietary. No use, copying, change or sharing without written permission from the copyright holder.'
+COPYRIGHT = 'Copyright 2026 Gor Arakelyan (https://github.com/nustackdev/softstone)'
+LICENSE = ('This Font Software is licensed under the SIL Open Font License, Version 1.1. '
+           'This license is available with a FAQ at: https://openfontlicense.org')
+LICENSE_URL = 'https://openfontlicense.org'
 DATE = 2026, 12, 24  # of the release, for the date fields of the files; the clock would make every build different
 OUT = Path(__file__).resolve().parents[2] / 'fonts'
 SETS = [marks, maths, code, signs, figures, spacing]  # the first one that names a pair decides its kerning
@@ -203,6 +205,7 @@ def names(w):
         'version': f'Version {VERSION}',
         'psName': f'{FILE}-{w.name}',
         'licenseDescription': LICENSE,
+        'licenseInfoURL': LICENSE_URL,
     }
     return out if linked else out | {'typographicFamily': FAMILY, 'typographicSubfamily': w.name}
 
@@ -243,7 +246,7 @@ def font(w, truetype=False):
     fb.setupOS2(
         version=4,
         usWeightClass=w.number,
-        fsType=4,  # a limit: a document may hold the font to be shown and printed, not to be edited with it
+        fsType=0,  # no limit: a document may hold the font, as its license says
         fsSelection=(1 << 5 if bold else 1 << 6) | 1 << 7,  # bold or regular, and: use the typographic line metrics
         achVendID='NUST',
         panose=panose,

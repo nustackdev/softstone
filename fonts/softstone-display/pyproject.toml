@@ -2,7 +2,7 @@
 name = "softstone-display"
 dynamic = ["version"]
 description = "softstone display, the typeface of softstone"
-license = "LicenseRef-Proprietary"
+license = "OFL-1.1"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["fonttools[woff]", "skia-pathops"]
