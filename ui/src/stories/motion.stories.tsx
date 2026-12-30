@@ -139,8 +139,8 @@ export const ReducedMotion: StoryObj = {
 				Reduced motion
 			</Heading>
 			<Text size="sm" tone="secondary" className="mb-8">
-				softstone ui clamps every transition + animation to 0.01ms when the OS preference is set. 0 would
-				break Radix Presence (needs a transitionend event); 0.01ms fires the event but stays
+				softstone ui clamps every transition + animation to 0.01ms when the OS preference is set. 0
+				would break Radix Presence (needs a transitionend event); 0.01ms fires the event but stays
 				imperceptible.
 			</Text>
 
