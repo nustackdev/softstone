@@ -835,11 +835,11 @@ describe("DataTable", () => {
 			const add = [...host.querySelectorAll("button")].find((b) => b.textContent === "Add row");
 			const row = handle("row") as HTMLElement;
 			const column = handle("column") as HTMLElement;
-			const after = (a: Node, b: Node) =>
+			const follows = (a: Node, b: Node) =>
 				(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING) !== 0;
-			expect(after(cell("r3", "state"), row)).toBe(true);
-			expect(after(row, column)).toBe(true);
-			expect(after(column, add as Node)).toBe(true);
+			expect(follows(cell("r3", "state"), row)).toBe(true);
+			expect(follows(row, column)).toBe(true);
+			expect(follows(column, add as Node)).toBe(true);
 		});
 
 		it("draws no handle with nothing to offer", () => {

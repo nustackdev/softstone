@@ -203,7 +203,7 @@ export function CodeMirrorView({
 		cb.current.onCommit?.(next);
 	}, []);
 
-	// A submit can put the value back (`clear_on_submit`) in the same tick
+	// A submit can put the value back in the same tick
 	// that its commit moved it, and the two land as one render where `value`
 	// never changed, so the inbound effect below would not run and the typed
 	// text would stay. The bump makes it look again once that render is in.
@@ -226,6 +226,9 @@ export function CodeMirrorView({
 		[commit, submit],
 	);
 
+	// The view is built once and driven imperatively from here on; every prop it
+	// starts from has its own effect below that reconfigures one compartment.
+	// biome-ignore lint/correctness/useExhaustiveDependencies: built once, see above.
 	useLayoutEffect(() => {
 		const host = hostRef.current;
 		if (!host) return;
@@ -263,8 +266,6 @@ export function CodeMirrorView({
 			viewRef.current = null;
 			view.destroy();
 		};
-		// The view is built once and driven imperatively from here on; every
-		// prop below has its own effect that reconfigures one compartment.
 	}, []);
 
 	// -- inbound value -----------------------------------------------------

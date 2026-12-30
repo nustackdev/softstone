@@ -100,13 +100,11 @@ describe("Icon", () => {
 		] as const;
 		act(() =>
 			root.render(
-				<>
-					{sizes.map(([size]) =>
-						["lucide:rocket", "emoji:🌱", "gricon:b8Rt"].map((icon) => (
-							<Icon key={size + icon} icon={icon} size={size} />
-						)),
-					)}
-				</>,
+				sizes.flatMap(([size]) =>
+					["lucide:rocket", "emoji:🌱", "gricon:b8Rt"].map((icon) => (
+						<Icon key={size + icon} icon={icon} size={size} />
+					)),
+				),
 			),
 		);
 		const all = icons();

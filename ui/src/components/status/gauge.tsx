@@ -71,6 +71,7 @@ function Gauge({
 	const display = formatValue ? formatValue(clamped) : String(Math.round(clamped));
 
 	return (
+		// biome-ignore lint/a11y/useSemanticElements: a <meter> draws its own bar and cannot hold the arc.
 		<div
 			role="meter"
 			aria-valuenow={clamped}

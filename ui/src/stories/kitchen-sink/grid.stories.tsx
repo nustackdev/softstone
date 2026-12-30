@@ -25,7 +25,7 @@ function Cell({ n }: { n: number }) {
 }
 
 function cells(count: number) {
-	return Array.from({ length: count }, (_, i) => <Cell key={i} n={i + 1} />);
+	return Array.from({ length: count }, (_, i) => i + 1).map((n) => <Cell key={n} n={n} />);
 }
 
 function Grids() {

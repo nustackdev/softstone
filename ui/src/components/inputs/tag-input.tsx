@@ -77,6 +77,15 @@ interface TagInputProps
 	allowDuplicates?: boolean;
 }
 
+/**
+ * A chip's key: its tag, and which one of its kind it is. `commit` lets no tag
+ * in twice, but a caller's own value may hold duplicates.
+ */
+function chipKey(tags: readonly string[], index: number): string {
+	const tag = tags[index];
+	return `${tag}-${tags.slice(0, index).filter((t) => t === tag).length}`;
+}
+
 function TagInput({
 	className,
 	variant,
@@ -138,6 +147,7 @@ function TagInput({
 	};
 
 	return (
+		// biome-ignore lint/a11y/useSemanticElements: a box around one text field, not a form section with a legend.
 		<div
 			data-slot="tag-input"
 			data-invalid={invalid || undefined}
@@ -151,9 +161,7 @@ function TagInput({
 		>
 			{value.map((tag, index) => (
 				<span
-					// tags are unique after commit(); index disambiguates duplicates
-					// that could arrive from external onValueChange updates.
-					key={`${tag}-${index}`}
+					key={chipKey(value, index)}
 					data-slot="tag-input-chip"
 					className={cn(
 						"inline-flex items-center gap-1 rounded-sm bg-bg-press text-text-primary border border-transparent font-medium",

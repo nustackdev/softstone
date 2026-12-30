@@ -155,8 +155,6 @@ export function BreadcrumbLink({ className, asChild = false, ...props }: Breadcr
 export function BreadcrumbPage({ className, ...props }: React.HTMLAttributes<HTMLSpanElement>) {
 	return (
 		<span
-			role="link"
-			aria-disabled="true"
 			aria-current="page"
 			data-slot="breadcrumb-page"
 			className={cn("text-text-primary font-medium", className)}

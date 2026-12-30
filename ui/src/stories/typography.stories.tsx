@@ -139,7 +139,7 @@ export const Families: StoryObj = {
 						Code, kbd chips, tick labels, id columns.
 					</div>
 					<div className="mt-4 font-mono text-sm text-text-muted">
-						0O1lI iIl1 // legibility with dense punctuation
+						{"0O1lI iIl1 // legibility with dense punctuation"}
 					</div>
 				</div>
 			</div>

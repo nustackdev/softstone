@@ -262,7 +262,10 @@ export function ProseEditor({
 	if (mdRef.current?.schema !== schema) {
 		mdRef.current = { schema, md: createMarkdown(schema) };
 	}
-	const md = (): Markdown => (mdRef.current as { schema: ProseSchema; md: Markdown }).md;
+	const md = useCallback(
+		(): Markdown => (mdRef.current as { schema: ProseSchema; md: Markdown }).md,
+		[],
+	);
 
 	const commit = useCallback((): void => {
 		if (saveTimer.current !== null) {
@@ -282,7 +285,7 @@ export function ProseEditor({
 		const waiting = [...committedRef.current.keys()];
 		committedRef.current.clear();
 		for (const fn of waiting) fn();
-	}, []);
+	}, [md]);
 
 	/**
 	 * `MarkdownHandle.saved`: `fn` once the current text is in the store. With
@@ -326,7 +329,7 @@ export function ProseEditor({
 		cb.current.onHandle?.(editable ? handle : null);
 	}, []);
 
-	// A send can put the value back (`clear_on_submit`) in the same tick that
+	// A send can put the value back in the same tick that
 	// its commit moved it, and the two land as one render where `value` never
 	// changed, so the inbound effect below would not run and the typed text
 	// would stay. The bump makes it look again once that render is in.
@@ -512,7 +515,7 @@ export function ProseEditor({
 			view.destroy();
 		};
 		// The view is built once per schema and driven imperatively from here on.
-	}, [commit, saved, hold, announce, queueSave, submit, schema, touch]);
+	}, [commit, saved, hold, announce, queueSave, submit, schema, touch, md]);
 
 	// -- inbound value -----------------------------------------------------
 	//

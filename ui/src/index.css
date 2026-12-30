@@ -713,9 +713,13 @@ body {
 	*,
 	*::before,
 	*::after {
+		/* biome-ignore lint/complexity/noImportantStyles: has to win over any class, whatever its specificity. */
 		animation-duration: 0.01ms !important;
+		/* biome-ignore lint/complexity/noImportantStyles: has to win over any class, whatever its specificity. */
 		animation-iteration-count: 1 !important;
+		/* biome-ignore lint/complexity/noImportantStyles: has to win over any class, whatever its specificity. */
 		transition-duration: 0.01ms !important;
+		/* biome-ignore lint/complexity/noImportantStyles: has to win over any class, whatever its specificity. */
 		scroll-behavior: auto !important;
 	}
 }

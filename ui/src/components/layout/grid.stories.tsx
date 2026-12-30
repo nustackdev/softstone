@@ -58,8 +58,8 @@ export const AutoFit: StoryObj = {
 	render: () => (
 		<div className="p-8">
 			<Grid minCellWidth={160} gap={3}>
-				{Array.from({ length: 10 }, (_, i) => (
-					<Tile key={i} n={i + 1} />
+				{Array.from({ length: 10 }, (_, i) => i + 1).map((n) => (
+					<Tile key={n} n={n} />
 				))}
 			</Grid>
 		</div>

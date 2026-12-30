@@ -2,9 +2,8 @@
 // same canvas chrome the app uses, and wires the theme toggle onto <html>.
 
 import "./preview.css";
-import type { Preview } from "@storybook/react-vite";
 import { withThemeByClassName } from "@storybook/addon-themes";
-import React from "react";
+import type { Preview } from "@storybook/react-vite";
 import { TouchProvider } from "../src/lib/touch";
 
 const preview: Preview = {

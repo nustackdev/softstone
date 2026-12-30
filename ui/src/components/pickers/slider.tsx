@@ -148,7 +148,6 @@ export function Slider({
 		"aria-describedby": ariaDescribedBy,
 	};
 	return (
-		// biome-ignore lint/a11y/useSemanticElements: a group named by a label elsewhere, not a form section with a legend.
 		<div
 			role={range ? "group" : undefined}
 			data-slot="slider-field"

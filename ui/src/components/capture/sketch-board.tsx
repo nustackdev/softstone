@@ -198,7 +198,7 @@ const Committed = React.memo(function Committed({
 	return (
 		<g data-slot="sketch-board-elements">
 			{elements.map((el, i) => (
-				// Elements only append, undo or clear: the index is a stable key.
+				// biome-ignore lint/suspicious/noArrayIndexKey: elements only append, undo or clear, so an index keeps its element.
 				<ElementView key={i} el={el} w={w} h={h} />
 			))}
 		</g>
@@ -470,11 +470,12 @@ export function SketchBoard({
 }: SketchBoardProps) {
 	const W = width > 0 ? width : 280;
 	const H = height && height > 0 ? height : W;
-	const config = React.useMemo(
-		() => sketchConfig({ tools: toolsProp, controls: controlsProp, defaults: defaultsProp }),
-		// Compared by content, not identity: a parent may rebuild the arrays per render.
-		[JSON.stringify([toolsProp, controlsProp, defaultsProp])],
-	);
+	// Compared by content, not identity: a parent may rebuild the arrays per render.
+	const asked = JSON.stringify([toolsProp, controlsProp, defaultsProp]);
+	const config = React.useMemo(() => {
+		const [tools, controls, defaults] = JSON.parse(asked) as unknown[];
+		return sketchConfig({ tools, controls, defaults });
+	}, [asked]);
 	const { tools, controls, defaults } = config;
 	const elements = React.useMemo(() => normalizeElements(value, defaults), [value, defaults]);
 

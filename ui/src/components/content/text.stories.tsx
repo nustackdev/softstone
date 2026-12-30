@@ -45,7 +45,7 @@ export const Matrix: StoryObj = {
 
 			<div>
 				<div className="mb-3 font-mono text-xs uppercase tracking-widest text-text-muted">mono</div>
-				<Text mono>const x = 42; // monospace text via `mono` prop</Text>
+				<Text mono>{"const x = 42; // monospace text via `mono` prop"}</Text>
 			</div>
 		</div>
 	),

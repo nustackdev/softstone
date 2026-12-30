@@ -51,7 +51,9 @@ const { values: args } = parseArgs({
 	},
 });
 if (!args.grep) {
-	console.error("usage: npm run shots -- --grep <story id regex> [--webkit] [--url <storybook>] [--out <dir>]");
+	console.error(
+		"usage: npm run shots -- --grep <story id regex> [--webkit] [--url <storybook>] [--out <dir>]",
+	);
 	process.exit(2);
 }
 
@@ -91,7 +93,9 @@ function readStory() {
 	const shown = (cls) => body.classList.contains(cls);
 	if (shown("sb-show-errordisplay") || shown("sb-show-nopreview")) {
 		const message = document.querySelector("#error-message")?.textContent?.trim();
-		return { error: message || (shown("sb-show-nopreview") ? "no preview" : "storybook error page") };
+		return {
+			error: message || (shown("sb-show-nopreview") ? "no preview" : "storybook error page"),
+		};
 	}
 	const text = body.innerText || "";
 	const m = text.match(/Failed to fetch dynamically imported module[^\n]*/);
@@ -112,11 +116,15 @@ function readStory() {
 
 async function bootStorybook() {
 	const port = await freePort();
-	const proc = spawn("npx", ["storybook", "dev", "--ci", "--no-open", "--quiet", "-p", String(port)], {
-		cwd: root,
-		stdio: ["ignore", "ignore", "inherit"],
-		detached: true,
-	});
+	const proc = spawn(
+		"npx",
+		["storybook", "dev", "--ci", "--no-open", "--quiet", "-p", String(port)],
+		{
+			cwd: root,
+			stdio: ["ignore", "ignore", "inherit"],
+			detached: true,
+		},
+	);
 	const url = `http://localhost:${port}`;
 	await waitFor(`${url}/index.json`, 180_000);
 	return { url, stop: () => process.kill(-proc.pid, "SIGTERM") };
@@ -173,7 +181,9 @@ try {
 					({ error: broken } = await load());
 				}
 				if (broken) errors.unshift(`storybook: ${broken}`);
-				const touchOn = await page.evaluate(() => document.documentElement.hasAttribute("data-softstone-touch"));
+				const touchOn = await page.evaluate(() =>
+					document.documentElement.hasAttribute("data-softstone-touch"),
+				);
 				const file = `${story.id}--${mode.name}-${engine}.png`;
 				await page.screenshot({ path: path.join(args.out, file), fullPage: false });
 				const bad = mode.touch !== touchOn;
@@ -181,7 +191,9 @@ try {
 				rows.push({ story: story.id, mode: mode.name, engine, file, touchOn, errors, bad });
 				console.log(
 					`${bad || errors.length ? "FAIL" : "ok  "} ${story.id} ${mode.name} ${engine}` +
-						(bad ? ` (touch mode ${touchOn ? "on" : "off"}, expected ${mode.touch ? "on" : "off"})` : "") +
+						(bad
+							? ` (touch mode ${touchOn ? "on" : "off"}, expected ${mode.touch ? "on" : "off"})`
+							: "") +
 						(errors.length ? ` (${errors.length} page errors: ${errors[0]})` : ""),
 				);
 			}
@@ -195,7 +207,10 @@ try {
 	const cell = (id, col) => {
 		const r = rows.find((x) => x.story === id && `${x.mode}-${x.engine}` === col);
 		if (!r) return "<td></td>";
-		const note = r.bad || r.errors.length ? `<div class="bad">${r.bad ? "wrong touch mode " : ""}${r.errors.map((e) => e.replace(/</g, "&lt;")).join("<br>")}</div>` : "";
+		const note =
+			r.bad || r.errors.length
+				? `<div class="bad">${r.bad ? "wrong touch mode " : ""}${r.errors.map((e) => e.replace(/</g, "&lt;")).join("<br>")}</div>`
+				: "";
 		return `<td><a href="${r.file}"><img src="${r.file}" loading="lazy"></a>${note}</td>`;
 	};
 	writeFileSync(

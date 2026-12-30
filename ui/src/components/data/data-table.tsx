@@ -476,6 +476,7 @@ export function DataTable({
 	// it, and the focus with it. Once the host's rows come back, put the focus
 	// on the moved row, or on what now sits where the deleted one was; unless
 	// the focus has gone somewhere else meanwhile (a menu puts it back itself).
+	// biome-ignore lint/correctness/useExhaustiveDependencies: runs when rows come back, not when a callback it calls changes.
 	useLayoutEffect(() => {
 		const was = editingRef.current;
 		if (was && !order.includes(was.row)) setEditing(null);
@@ -495,6 +496,7 @@ export function DataTable({
 	// Columns come back from the host the same way: an edit, a rename or a
 	// menu on a column that went away ends; a request answered puts the focus
 	// on the new column, the one now where the deleted one was, or the moved one.
+	// biome-ignore lint/correctness/useExhaustiveDependencies: runs when columns come back, not when a callback it calls changes.
 	useLayoutEffect(() => {
 		const was = editingRef.current;
 		if (was && !colKeys.includes(was.col)) setEditing(null);

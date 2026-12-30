@@ -221,7 +221,7 @@ function hold(sizes: number[], held: boolean[], from: number, to: number): numbe
 }
 
 /** Where a panel lands when something asks for `want`, folding if it may. */
-function fit(want: number, b: Bound): number {
+function within(want: number, b: Bound): number {
 	if (b.collapsible && want < b.collapsed + (b.min - b.collapsed) / 2) return b.collapsed;
 	return clamp(want, b.min, b.max);
 }
@@ -251,8 +251,8 @@ function moveBorder(sizes: number[], before: number, delta: number, bounds: Boun
 	const l = before;
 	const r = before + 1;
 	const pair = sizes[l] + sizes[r];
-	let left = fit(sizes[l] + delta, bounds[l]);
-	const right = fit(pair - left, bounds[r]);
+	let left = within(sizes[l] + delta, bounds[l]);
+	const right = within(pair - left, bounds[r]);
 	left = clamp(pair - right, Math.min(bounds[l].collapsed, bounds[l].min), bounds[l].max);
 	const next = [...sizes];
 	next[l] = left;
@@ -268,10 +268,10 @@ function moveBorder(sizes: number[], before: number, delta: number, bounds: Boun
 function pushBorder(sizes: number[], before: number, delta: number, bounds: Bound[]): number[] {
 	const l = before;
 	const r = before + 1;
-	const left = fit(sizes[l] + delta, bounds[l]);
+	const left = within(sizes[l] + delta, bounds[l]);
 	const next = [...sizes];
 	next[l] = left;
-	next[r] = fit(sizes[r] - (left - sizes[l]), bounds[r]);
+	next[r] = within(sizes[r] - (left - sizes[l]), bounds[r]);
 	return next;
 }
 
@@ -377,11 +377,13 @@ export function ResizablePanelGroup({
 	// Once before the first paint as well, so a px default never flashes, and
 	// again when the group unstacks: measured stacked, the panels read full
 	// width each.
+	// biome-ignore lint/correctness/useExhaustiveDependencies: other panels or an unstack change what is measured.
 	useLayoutEffect(() => setSpan(measure()), [measure, shape, stacked]);
 
 	// A scrolling group's panels take their share of what the handles leave,
 	// in CSS, so the handles are measured before the first paint.
 	const [handles, setHandles] = useState(0);
+	// biome-ignore lint/correctness/useExhaustiveDependencies: other panels or an unstack change what is measured.
 	useLayoutEffect(() => {
 		if (scroll) setHandles(lengthOf(HANDLES));
 	}, [scroll, lengthOf, shape, stacked]);
@@ -416,6 +418,7 @@ export function ResizablePanelGroup({
 		const share = open > 0 ? Math.max(0, 100 - taken) / open : 0;
 		return normalize(given.map((s) => s ?? share));
 	}, []);
+	// biome-ignore lint/correctness/useExhaustiveDependencies: `shape` says the panels it reads through a ref changed.
 	const defaults = useMemo(() => defaultsAt(span), [defaultsAt, span, shape]);
 
 	// Panels with a px default hold their px when the group resizes (fit only:
@@ -602,7 +605,7 @@ export function ResizablePanelGroup({
 			setLayout: (next) => {
 				if (!sameLength(next, count)) return;
 				const b = boundsAt(measure());
-				commit(settle(next.map((s, i) => fit(s, b[i]))));
+				commit(settle(next.map((s, i) => within(s, b[i]))));
 			},
 			reset,
 			collapse: (i) => setFolded(i, true),
