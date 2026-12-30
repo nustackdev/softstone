@@ -1,0 +1,125 @@
+# Everything that has to hold, on every push and pull request, and once more before a release
+# (publish.yml). The jobs do not wait for each other. The commands are the ones of CONTRIBUTING.md.
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  code:
+    name: Lint, boundaries, version, types
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm run typecheck
+
+  test:
+    name: Tests, jsdom and browser
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps firefox
+      - run: npm test
+
+  packages:
+    name: Packages, build and new app
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: The generated files in the repo are the ones the sources give
+        run: |
+          git status --short
+          test -z "$(git status --porcelain)"
+      - run: npm run packages:check
+      - run: npx playwright install --with-deps firefox
+      - name: The README works in a new app
+        run: npm run test:app
+
+  storybook:
+    name: Storybook
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run storybook:build -w ui
+
+  icons:
+    name: Icons
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: icons
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --locked
+      - name: Lint
+        run: uv run ruff check .
+      - name: Every icon keeps the laws
+        run: uv run python -m softstone_icons.check
+      - name: The files in the repo are the ones the drawings give
+        run: |
+          uv run python -m softstone_icons.build
+          uv run python specimen/build.py
+          git status --short
+          test -z "$(git status --porcelain)"
+      - name: Nothing approved has moved
+        run: uv run pytest -q tests
+
+  typeface:
+    name: Typeface
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: fonts/softstone-display
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --locked
+      - name: Lint
+        run: uvx ruff@0.17.8 check .
+      - name: The fonts in the repo are the ones the drawings give
+        run: |
+          uv run python -m softstone_display.build
+          uv run python specimen/build.py
+          git status --short
+          test -z "$(git status --porcelain)"
+      - name: Nothing approved has moved
+        run: uv run pytest -q tests

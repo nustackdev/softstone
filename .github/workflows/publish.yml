@@ -1,0 +1,70 @@
+# Publishes the four packages to npm on a tag like `softstone@0.1.0`. How a release is made, and what has
+# to be set up on npm once, is in docs/releases.md.
+#
+# The gate comes first and is cheap. It stops while a package is private, so nothing goes out before the
+# license is settled, and there is never half a release.
+name: Publish
+
+on:
+  push:
+    tags: ["softstone@*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    name: May it go out
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/version.mjs
+      - run: node scripts/check-release.mjs "$GITHUB_REF_NAME"
+
+  checks:
+    needs: gate
+    uses: ./.github/workflows/checks.yml
+
+  publish:
+    name: Publish to npm
+    needs: checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write # trusted publishing, and the provenance
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          registry-url: "https://registry.npmjs.org"
+      - run: npm ci
+      - run: npm run build
+
+      # npm trades the token of this job for one that publishes once, no secret is stored. Needs npm
+      # 11.5.1 or newer.
+      - name: npm with trusted publishing
+        run: npm install -g npm@latest
+
+      # ui comes last, it depends on fonts. What is already there is left out, so a run that failed
+      # halfway can be started again.
+      - name: Publish
+        run: |
+          VERSION="${GITHUB_REF_NAME#softstone@}"
+          for FOLDER in tokens icons fonts ui; do
+            if npm view "@softstone/$FOLDER@$VERSION" version 2>/dev/null | grep -qx "$VERSION"; then
+              echo "@softstone/$FOLDER@$VERSION is already on npm"
+            else
+              npm publish --workspace "$FOLDER" --access public --provenance
+            fi
+          done
