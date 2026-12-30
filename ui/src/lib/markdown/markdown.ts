@@ -1,8 +1,7 @@
 // Markdown in, markdown out.
 //
-// The Ref's value is a markdown string and stays one. The wire, the server
-// and the Nu program never learn that a document engine exists in the
-// browser. That is the point: the editor is a *view* over markdown, not a new
+// The value is a markdown string and stays one. Whoever stores it never
+// learns that a document engine exists in the browser. That is the point: the editor is a *view* over markdown, not a new
 // format with a markdown export.
 //
 // Which is why this is hand-written rather than borrowed. A markdown library
@@ -945,7 +944,7 @@ export function createMarkdown(s: ProseSchema): Markdown {
 
 	/**
 	 * The document as markdown. Empty means empty: a lone empty paragraph is the
-	 * resting state of a fresh Ref and must serialize to "", not "\n", or every
+	 * resting state of a fresh document and must serialize to "", not "\n", or every
 	 * new document would arrive dirty.
 	 */
 	function serializeMarkdown(doc: PMNode): string {
@@ -955,7 +954,7 @@ export function createMarkdown(s: ProseSchema): Markdown {
 
 	/**
 	 * Markdown for a range of the document. `cut` rather than `slice`: a caller
-	 * splitting the document is about to hand the halves to two separate Refs,
+	 * splitting the document is about to hand the halves to two separate documents,
 	 * so a half-open node is fine and schema validation would only get in the
 	 * way.
 	 */

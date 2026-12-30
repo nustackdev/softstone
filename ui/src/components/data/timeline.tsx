@@ -1,12 +1,6 @@
 // Timeline primitive. Lanes over one time window: a label on the left (a
 // page link: mark and title), a track of intervals in the middle, the lane's
 // count on the right, a time axis under them all.
-// Design refs:
-//   palette.md       status tones for bars, text-muted for neutral,
-//                    border-subtle for the track rule
-//   form.md          lines over boxes: the track is a hairline, bars sit on it
-//   cursor.md        lane labels are in-app navigation, they keep the arrow
-//   typography.md    text-sm labels, text-xs counts and ticks, tabular nums
 //
 // Generic: colored intervals on a time axis. An item is a bar from its start
 // to its end, placed in percent of the window, so it needs no layout pass,
@@ -26,11 +20,11 @@
 // hundred bars a lane over twenty lanes stays two thousand plain spans.
 //
 // Capping is honest. Past `maxLanes` the rest is a "+N more" row, N counted
-// from `totalLanes` when the host knows more lanes than it sent. Past
+// from `totalLanes` when the caller knows more lanes than it passed. Past
 // `maxItems` a lane draws its danger items and then its newest ones, and the
 // count on the right is still the lane's full count.
 //
-// Phones and narrow columns (language/mobile.md). In touch mode there is no
+// Phones and narrow columns. In touch mode there is no
 // hover: a tap on a track picks the bar under the finger (or the nearest one
 // within half a tap's width, since a short bar is 3px) and shows what the
 // tooltip says in place, over the bar (`AnchorTip`, as the calendar heatmap
@@ -76,14 +70,14 @@ export interface TimelineLane {
 	/** Where the label goes. No href draws the label as plain text. */
 	href?: string;
 	target?: "_self" | "_blank";
-	/** Replaces the whole left cell: a slot for a host's own page link. */
+	/** Replaces the whole left cell: a slot for your own page link. */
 	label?: React.ReactNode;
 	items: TimelineItem[];
-	/** The lane's full count, when the host sent fewer items than there are. */
+	/** The lane's full count, when you pass fewer items than there are. */
 	count?: number;
 	/**
 	 * Words for the count cell in place of the counted ones ("100+ jobs"), for a
-	 * host that knows only a lower bound. `count` still sets the full-count title.
+	 * caller that knows only a lower bound. `count` still sets the full-count title.
 	 */
 	countLabel?: string;
 }
@@ -95,7 +89,7 @@ export interface TimelineProps extends Omit<React.HTMLAttributes<HTMLDivElement>
 	start: number;
 	end: number;
 	lanes: TimelineLane[];
-	/** How many lanes there are in all, when the host sent only some. */
+	/** How many lanes there are in all, when you pass only some. */
 	totalLanes?: number;
 	/** Lanes drawn before the "+N more" row. 0 draws every lane sent. */
 	maxLanes?: number;
@@ -499,7 +493,7 @@ export interface TimelineLegendProps extends React.HTMLAttributes<HTMLDivElement
 	names: Partial<Record<TimelineTone, string>>;
 }
 
-/** The key to a timeline's tones. The Timeline draws its own; this is for a host that puts it in a header. */
+/** The key to a timeline's tones. The Timeline draws its own; this is for a page that puts it in a header. */
 export function TimelineLegend({ names, className, ...props }: TimelineLegendProps) {
 	return (
 		<div

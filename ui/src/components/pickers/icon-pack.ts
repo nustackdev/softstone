@@ -87,7 +87,7 @@ export const ICON_PACK: readonly IconPackGroup[] = [
 			["cloud", "remote"],
 			["network", "graph nodes"],
 			["workflow", "flow pipeline"],
-			["box", "cell container"],
+			["box", "container"],
 			["boxes", "containers"],
 			["package", "box module"],
 			["puzzle", "plugin extension"],

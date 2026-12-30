@@ -8,7 +8,7 @@
 // The library's copy is a button per row that shows on hover. Touch mode
 // (../../lib/touch.ts) has no hover, so there the rows carry none and one
 // copy of the whole value stands in the corner instead, always shown, the
-// way a code block's does. A host that draws its own copy of the whole value
+// way a code block's does. A caller that draws its own copy of the whole value
 // turns that one off with `copyAll={false}`.
 //
 // Every copy goes through the kit's `copyText` (../../lib/clipboard.ts), the

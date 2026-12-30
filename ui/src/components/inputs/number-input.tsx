@@ -6,7 +6,7 @@ import { useCallback, useEffect, useState } from "react";
 import { control, field } from "../../lib/recipes";
 import { cn } from "../../lib/utils";
 
-// Matching Input sm/md/lg row heights per space-radius.md §Density Input.
+// The same sm / md / lg row heights as Input.
 const numberInputVariants = cva(
 	[
 		"inline-flex items-center gap-1 rounded-md",
@@ -59,7 +59,7 @@ export interface NumberInputProps
 }
 
 // Kept a text input with numeric inputMode + pattern so browser step arrows and
-// scroll-wheel-changes-value never appear. See primitives.md §NumberInput.
+// scroll-wheel-changes-value never appear.
 export function NumberInput({
 	className,
 	size,

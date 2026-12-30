@@ -10,7 +10,7 @@
 // A failed `getUserMedia` throws a DOMException whose name says why;
 // `mediaError` folds those names into the few codes a person can act on.
 
-/** Where a capture node is. See the task contract, section 3. */
+/** Where a capture is: closed, asking for the device, open, recording, or blocked. */
 export type CaptureStatus = "idle" | "asking" | "live" | "recording" | "paused" | "blocked";
 
 /** Why a device cannot be used, or went away. "" when nothing is wrong. */

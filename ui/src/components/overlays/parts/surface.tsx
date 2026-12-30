@@ -1,7 +1,4 @@
 // Overlay surface parts: the frame of any overlay. Internal to the kit.
-// Design refs:
-//   primitives.md    §Dialog, §Sheet (header, footer, close)
-//   motion.md        §3 (scrim fades with its surface)
 //
 // One copy each of what Dialog, Drawer, BottomSheet and CommandPalette used to
 // draw on their own: header, title, title box, description, footer, corner

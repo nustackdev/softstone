@@ -38,7 +38,7 @@ import {
 	lineNumbers,
 } from "@codemirror/view";
 import { kitSearch } from "./search";
-import { kitHighlight, kitTheme } from "./theme";
+import { codeHighlight, codeTheme } from "./theme";
 
 /** The look, and the few settings that decide how text is laid out. */
 export const codeBase: Extension = [
@@ -46,8 +46,8 @@ export const codeBase: Extension = [
 	drawSelection(),
 	EditorState.tabSize.of(4),
 	indentUnit.of("    "),
-	syntaxHighlighting(kitHighlight),
-	kitTheme,
+	syntaxHighlighting(codeHighlight),
+	codeTheme,
 ];
 
 /** Selectable and copyable, nothing more: no keymaps, no history, no completion. */

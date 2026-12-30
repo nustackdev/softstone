@@ -1,13 +1,8 @@
 // Breadcrumb primitive. Hierarchical path navigation.
 //
-// Design refs:
-//   primitives.md    §Breadcrumb (compound parts, sizes, variants)
-//   palette.md       text tiers, accent for links
-//   a11y.md          §4 <nav aria-label="Breadcrumb"><ol>
-//
 // Compound shape (BreadcrumbList/Item/Link/Page/Separator/Ellipsis) matches
 // shadcn's Breadcrumb pattern so consumer sites feel familiar. `Slot.Root` on
-// BreadcrumbLink lets a router <Link> take over the anchor node without a
+// BreadcrumbLink lets a router <Link> take over the anchor element without a
 // wrapper.
 //
 // Narrow: the trail follows the room it has, not the screen. When a trail of
@@ -188,8 +183,8 @@ export function BreadcrumbSeparator({ className, children, ...props }: Breadcrum
 	);
 }
 
-// Ellipsis condenses middle crumbs. Non-interactive by default; a Popover
-// integration can layer on later per primitives.md §Breadcrumb.
+// Ellipsis condenses middle crumbs. Non-interactive: put it inside a
+// DropdownMenuTrigger to open the hidden ones.
 export function BreadcrumbEllipsis({ className, ...props }: React.HTMLAttributes<HTMLSpanElement>) {
 	return (
 		<span

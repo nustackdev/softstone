@@ -1,11 +1,4 @@
 // Accordion primitive. Wraps @radix-ui/react-accordion.
-// Design refs:
-//   primitives.md    §Accordion (compound parts, chevron auto-rotate)
-//   palette.md       backgrounds, text tiers, borders
-//   space-radius.md  §Density Accordion (header pad-y 12, content pad-top 8)
-//   motion.md        §3 Accordion (content height base + ease-in-out, chevron
-//                     rotate fast + ease-out)
-//   a11y.md          §3 Accordion (Radix wires arrows, Space/Enter, Home/End)
 //
 // Content height animation uses Radix's --radix-accordion-content-height CSS
 // var; consumers do not need to measure content themselves.

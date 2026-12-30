@@ -6,7 +6,7 @@
 // chart's own element, so a chart inside a `.dark` subtree (the kitchen sink's
 // dark column) gets Dusk while its neighbour gets Dawn. `chartTheme` turns
 // them into an ECharts theme: the chart palette, muted mono tick labels at the
-// xs step (typography.md, chart tick labels), subtle grid lines, and a tooltip
+// xs step, subtle grid lines, and a tooltip
 // dressed like the kit's own.
 
 import { STACK_WIDTH } from "../stack";
@@ -112,8 +112,8 @@ export function resolveVar(el: Element | null, value: string): string {
 }
 
 /**
- * The option with every `var(--x)` string swapped for its value at `el`, so a
- * server can color a series with a kit token. Data arrays of plain values are
+ * The option with every `var(--x)` string swapped for its value at `el`, so an
+ * option built elsewhere can color a series with a kit token. Data arrays of plain values are
  * skipped whole, which keeps a big series cheap.
  */
 export function resolveVars<T>(el: Element | null, value: T): T {

@@ -3,7 +3,7 @@
 //
 // The editor owns exactly one markdown value and knows nothing about its
 // neighbours (see ./editor.tsx, "what is deliberately not here"). A host that
-// lays editors out in a sequence, a page of cells, a notebook, does know
+// lays editors out in a sequence, a notebook, a page of blocks, does know
 // them, and wants writing to flow across the seams: the caret arrowing out of
 // the last line into the next editor, Backspace on a blank one removing
 // it, Cmd-Enter opening a new one below. None of that can be decided here,
@@ -119,8 +119,8 @@ export interface MarkdownHandle {
 	 * is unsaved or waiting to be read back, otherwise when the read for the
 	 * latest save is answered (unsaved edits are saved first, at the next
 	 * commit). Returns the unsubscribe. An editor with no store behind it
-	 * (a plain editor, no node) counts a commit as the store. `lost`, when
-	 * the editor or its node goes away first: that text will never be stored.
+	 * (no `stored` given) counts a commit as the store. `lost`, when
+	 * the editor goes away first: that text will never be stored.
 	 */
 	saved(fn: () => void, lost?: () => void): () => void;
 	/**
@@ -175,7 +175,7 @@ export type HandleContract = {
 };
 
 /** Marks a transaction that only changes what the editor draws, not the document. */
-const HINT = "nu-hint";
+const HINT = "softstone-hint";
 
 /* ============================== edges ==================================== */
 

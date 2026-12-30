@@ -35,11 +35,6 @@
 // back, Android's back and the iOS edge swipe make.
 //
 // Not touch only: it is a layout, so a narrow desktop pane can wear it too.
-//
-// Design refs:
-//   language/mobile.md  §app chrome
-//   typography.md       xl 16 / 600 title, sm 12 subtitle
-//   palette.md          text tiers
 
 import { ChevronLeft } from "lucide-react";
 import type * as React from "react";

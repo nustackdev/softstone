@@ -287,7 +287,7 @@ export function placeholder(text: string | (() => string), s: ProseSchema): Plug
 				if (!hint || !isBlank(state, s)) return null;
 				return DecorationSet.create(state.doc, [
 					Decoration.node(0, state.doc.firstChild?.nodeSize ?? 2, {
-						"data-nu-placeholder": hint,
+						"data-prose-placeholder": hint,
 					}),
 				]);
 			},
@@ -298,7 +298,7 @@ export function placeholder(text: string | (() => string), s: ProseSchema): Plug
 /**
  * The hint on an empty last line of a document that has text: the line
  * Enter leaves you on, where a host may say what the way out is ("Cmd+Enter
- * for a new cell"). The same decoration as the placeholder, drawn the same
+ * for a new block"). The same decoration as the placeholder, drawn the same
  * way, on the last paragraph when it is empty and not the only block; a
  * blank document is the placeholder's.
  */
@@ -313,7 +313,7 @@ export function tailHint(text: () => string, s: ProseSchema): Plugin {
 				if (last.type !== s.nodeType.paragraph || last.content.size !== 0) return null;
 				const at = doc.content.size - last.nodeSize;
 				return DecorationSet.create(doc, [
-					Decoration.node(at, at + last.nodeSize, { "data-nu-placeholder": hint }),
+					Decoration.node(at, at + last.nodeSize, { "data-prose-placeholder": hint }),
 				]);
 			},
 		},

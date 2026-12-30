@@ -73,7 +73,7 @@ export function loadEmoji(): Promise<EmojiGroup[]> {
 /* ============================== Recent picks ============================ */
 
 /** Where the kit keeps recent picks when the caller names no key of its own. */
-export const RECENT_ICONS_KEY = "nu.icons.recent";
+export const RECENT_ICONS_KEY = "softstone.icons.recent";
 
 /** How many recent picks are kept. Two rows of the desktop grid. */
 export const RECENT_MAX = 18;

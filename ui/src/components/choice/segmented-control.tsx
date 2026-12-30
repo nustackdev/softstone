@@ -8,7 +8,7 @@ import { cn } from "../../lib/utils";
 // Single choice drawn as a joined row of buttons (`Day | Week | Month`).
 // Radix RadioGroup underneath, so it is a radiogroup to assistive tech and
 // the keyboard: Tab enters on the picked segment, arrows move the pick, Tab
-// leaves (a11y.md §3 RadioGroup). The look is the segmented Tabs list: a
+// leaves, as in any radio group. The look is the segmented Tabs list: a
 // track with the picked segment raised on a surface pill, so a segmented
 // filter and segmented tabs read as one family. The track is the press
 // wash, the same as every track in the kit (switch off, slider, progress),

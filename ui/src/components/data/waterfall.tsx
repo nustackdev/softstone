@@ -17,10 +17,9 @@
 // words.
 //
 // `onSelect` makes each row a button; `selected` marks one with the press
-// wash (palette.md states). Rows are controls, so the arrow cursor
-// (cursor.md).
+// wash. Rows are controls, so they keep the arrow cursor.
 //
-// Phones and narrow columns (language/mobile.md). In touch mode there is no
+// Phones and narrow columns. In touch mode there is no
 // hover tooltip: the label and duration are inline already, and a tap on a
 // row says the rest in place, over its bar (`AnchorTip`, as the calendar
 // heatmap does), unless `onSelect` owns the tap (the rows are buttons either
@@ -132,7 +131,7 @@ function Waterfall({
 	// Touch mode, no `onSelect`: the tapped span, its tip shown over its bar.
 	const [tapped, setTapped] = React.useState<WaterfallSpan | null>(null);
 	const rowsRef = React.useRef<HTMLUListElement>(null);
-	// What a row tap does: the host's select, or in touch mode the tip (the
+	// What a row tap does: the caller's select, or in touch mode the tip (the
 	// same row again hides it).
 	const pick =
 		onSelect ??

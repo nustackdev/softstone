@@ -3,7 +3,7 @@ import type * as React from "react";
 import { list } from "../../lib/recipes";
 import { cn } from "../../lib/utils";
 
-// A bulleted or numbered run of short items (design/primitives.md §List).
+// A bulleted or numbered run of short items.
 // Semantic `<ul>` / `<ol>`, so a screen reader announces a list and its
 // length.
 //

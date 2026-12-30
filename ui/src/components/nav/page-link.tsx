@@ -2,19 +2,11 @@
 // title, a line about it, and a trailing note. A row in a list of pages, a
 // tile in a grid of them, or `inline`: a mention, just the mark and the
 // title on one line, at home in a paragraph or on a line of its own.
-// Design refs:
-//   typography.md    §Body (title base/lg medium, description sm secondary,
-//                    meta xs muted)
-//   palette.md       bg-hover / bg-press rows, border tiers on the tile
-//   elevation.md     level 0 tile (border-default, strong on hover)
-//   cursor.md        in-app navigation keeps the arrow
-//   space-radius.md  §radius md rows, lg tiles; §Density 32px mark at md
-//   motion.md        §3 row hover (bg + color, duration-fast ease-out)
 //
-// Always a real <a href>: a host shell routes same-origin clicks on anchors,
+// Always a real <a href>: an app can route same-origin clicks on anchors,
 // and middle click, copy link and open in new tab work for free. The mark is
 // an icon the kit Icon draws (`icon`: a lucide glyph, a stored "lucide:",
-// "emoji:" or "gricon:" value) or a text node (`mark`: a letter, a bare
+// "emoji:" or "gricon:" value) or text (`mark`: a letter, a bare
 // emoji); in a row or a tile it sits in the Icon frame, a fixed square, so a
 // list of pages lines up whatever each mark is. Description clamps to one line in a
 // row and two in a tile; title truncates. Inline drops the frame, the

@@ -5,8 +5,7 @@ import { control, controlSize } from "../../lib/recipes";
 import { cn, ringClasses } from "../../lib/utils";
 
 // Two-state on/off button. Radix's Toggle exposes `data-state="on|off"` so
-// the styling attaches through variant selectors (design/primitives.md
-// §Toggle + motion.md §3 Toggle). Sizes track IconButton so a toolbar can
+// the styling attaches through variant selectors. Sizes track IconButton so a toolbar can
 // mix them without row wobble.
 const toggleVariants = cva(
 	[

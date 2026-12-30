@@ -1,10 +1,4 @@
 // IconPicker: an icon from a lucide pack or an emoji, searched, picked from a grid.
-// Design refs:
-//   space-radius.md  §Density Popover (the parts pad, the popover does not)
-//   palette.md       text tiers; hover and the current cell on the neutral washes
-//   motion.md        Popover (kit PopoverContent)
-//   a11y.md          §3 Popover; the grid is one tab stop (a roving tabindex)
-//   language/mobile.md  overlays as sheets, 44px taps, no tooltips
 //
 // The value is a stored icon string ("lucide:folder", "emoji:🌱", "" for
 // none; ./icon-picker-model.ts reads and writes it). The picker only says

@@ -1,13 +1,7 @@
 // DropdownMenu primitive: vertical command menu anchored to a trigger.
-// Design refs:
-//   primitives.md    §DropdownMenu (parts, item variants, motion)
-//   palette.md       backgrounds, bg-hover for hover
-//   space-radius.md  item row 28
-//   motion.md        §3 DropdownMenu (`duration-base` fade + y-shift)
-//   a11y.md          §3 DropdownMenu (arrows, submenu, typeahead)
 //
 // `DropdownMenuDetails` holds facts, not actions: label and value rows a
-// menu shows about what it acts on (a cell's id, version, last run).
+// menu shows about what it acts on (a file's owner, size, last change).
 //
 // In touch mode (../../lib/touch.ts) the same parts render the menu's rows in
 // the bottom sheet (./parts/touch-menu.tsx): rows at 44px, a submenu

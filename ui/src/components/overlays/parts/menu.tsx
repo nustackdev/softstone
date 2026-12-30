@@ -1,9 +1,5 @@
 // Menu parts: the rows inside any menu or list. Internal to the kit, apart
 // from the recipes the root entry exports for a hand-built list.
-// Design refs:
-//   primitives.md       §DropdownMenu (item variants), §CommandPalette, §Select
-//   language/mobile.md  rows at 44px on a sheet
-//   space-radius.md     item row 28
 //
 // One recipe per piece, read by DropdownMenu, ContextMenu, CommandPalette,
 // Select, Combobox, Autocomplete, MultiSelect and the pickers:

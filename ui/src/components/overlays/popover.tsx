@@ -1,10 +1,4 @@
 // Popover primitive: anchored floating content, not focus-trapping.
-// Design refs:
-//   primitives.md    §Popover (parts, motion)
-//   palette.md       backgrounds, borders
-//   space-radius.md  §Density Popover (pad 12, radius `md`)
-//   motion.md        §3 Popover (`duration-base` fade+y-shift)
-//   a11y.md          §3 Popover (Esc, focus restore, no trap)
 //
 // In touch mode (../../lib/touch.ts) the same parts render a bottom sheet
 // (../touch/bottom-sheet.tsx): the root, trigger and close map one to one, the
@@ -103,7 +97,7 @@ function PopoverContent({
 	if (sheet) {
 		// Placement means nothing at the bottom of the screen. The caller's
 		// classes style the body, its width yields to the sheet's, and so does
-		// a width in the style (a node's `width`).
+		// a width in the style.
 		const { style, children, ...rest } = withoutPlacement(props);
 		return (
 			<BottomSheetContent
@@ -130,7 +124,7 @@ function PopoverContent({
 					floatFit,
 					floatScroll,
 					"bg-bg-elevated text-text-primary border border-border-default rounded-md shadow-floating",
-					// Motion tokens per motion.md §3 Popover.
+					// Motion tokens.
 					"data-[state=open]:animate-in data-[state=closed]:animate-out",
 					"data-[state=open]:fade-in-0 data-[state=closed]:fade-out-0",
 					"data-[state=open]:duration-base data-[state=closed]:duration-base",

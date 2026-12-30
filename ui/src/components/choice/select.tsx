@@ -19,9 +19,8 @@ import {
 import { BottomSheet, BottomSheetContent, BottomSheetTrigger } from "../touch/bottom-sheet";
 
 // Radix Select wrapped with kit tokens. Trigger reads like the Input primitive
-// (design/primitives.md §Select) so form rows stay flush. Content is a
-// portal-mounted popover styled per design/palette.md (bg-hover highlight) for
-// highlighted rows.
+// so form rows stay flush. Content is a
+// portal-mounted popover with `bg-hover` on the highlighted row.
 //
 // In touch mode (../../lib/touch.ts) the same parts render the options as
 // rows of a bottom sheet (../touch/bottom-sheet.tsx), the way
@@ -122,7 +121,7 @@ function TouchSelect({
 		(key: string, label: React.ReactNode) => {
 			const before = labels.get(key);
 			labels.set(key, label);
-			// A label is a node, a new object each render: only a new option or
+			// A label is an element, a new object each render: only a new option or
 			// a changed text label is news, or every render would bump again.
 			if (before === undefined || (typeof label !== "object" && before !== label)) {
 				setVersion((v) => v + 1);

@@ -14,7 +14,7 @@
 // phone. An iPad with a trackpad reports a fine pointer and gets desktop.
 //
 // Components read `useTouch()`, none of them queries the device on its own.
-// The kit's touch CSS keys on `data-nu-touch` on the document element, set
+// The kit's touch CSS keys on `data-softstone-touch` on the document element, set
 // here at load when the device is touch. `TouchProvider` forces a mode for a
 // subtree, and marks the document to match while it is mounted: for stories
 // and tests, never for an app.
@@ -25,7 +25,7 @@ import { createContext, createElement, type ReactNode, useContext, useLayoutEffe
 export const TOUCH_QUERY = "(pointer: coarse) and (hover: none)";
 
 /** The document attribute the kit's touch CSS keys on. */
-export const TOUCH_ATTR = "data-nu-touch";
+export const TOUCH_ATTR = "data-softstone-touch";
 
 /** How long a finger rests before it is a long-press (the touch right-click), in ms. */
 export const LONG_PRESS_MS = 500;

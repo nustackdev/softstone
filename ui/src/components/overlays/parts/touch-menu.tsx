@@ -1,7 +1,4 @@
 // Touch menu: a menu's rows inside the BottomSheet. Internal to the kit.
-// Design refs:
-//   language/mobile.md  overlays become bottom sheets, rows at 44px
-//   primitives.md       §DropdownMenu (the parts this mirrors one to one)
 //
 // Not a surface of its own: DropdownMenu and ContextMenu render these parts
 // in touch mode, inside the one BottomSheet (../../touch/bottom-sheet.tsx),

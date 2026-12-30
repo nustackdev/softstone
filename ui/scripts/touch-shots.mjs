@@ -173,7 +173,7 @@ try {
 					({ error: broken } = await load());
 				}
 				if (broken) errors.unshift(`storybook: ${broken}`);
-				const touchOn = await page.evaluate(() => document.documentElement.hasAttribute("data-nu-touch"));
+				const touchOn = await page.evaluate(() => document.documentElement.hasAttribute("data-softstone-touch"));
 				const file = `${story.id}--${mode.name}-${engine}.png`;
 				await page.screenshot({ path: path.join(args.out, file), fullPage: false });
 				const bad = mode.touch !== touchOn;

@@ -27,11 +27,6 @@
 //
 // `hidden` hides the bar while a mode owns the screen (editing), without the
 // app unmounting it; the frame gives the screen its room.
-//
-// Design refs:
-//   language/mobile.md  §app chrome
-//   palette.md          ground, hairline, text tiers
-//   a11y.md             aria-current="page" on the current place
 
 import type * as React from "react";
 import { createContext, useContext } from "react";

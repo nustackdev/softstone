@@ -11,7 +11,7 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 // Where a control's focus ring sits, as the `ring` variant on every control
-// that takes focus. `offset` floats it 2px clear of the box (a11y.md §1);
+// that takes focus. `offset` floats it 2px clear of the box;
 // `inset` draws it inside, for dense rows where a parent's overflow would
 // clip the offset.
 export const ringClasses = {

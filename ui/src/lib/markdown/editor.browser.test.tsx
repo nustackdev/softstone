@@ -48,7 +48,7 @@ afterEach(async () => {
 });
 
 function editable(el: HTMLElement): HTMLElement {
-	const node = el.querySelector(".nu-prose-editor");
+	const node = el.querySelector(".softstone-prose-editor");
 	if (!node) throw new Error("no editor mounted");
 	return node as HTMLElement;
 }

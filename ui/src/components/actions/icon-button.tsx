@@ -7,8 +7,8 @@ import { cn, ringClasses } from "../../lib/utils";
 import { Tooltip, TooltipContent, TooltipTrigger } from "../overlays/tooltip";
 
 // Square icon-only button. Shares Button's variant map but drops text sizing
-// and locks side = height: 20 / 24 / 32 / 44, glyph 12 / 14 / 16 / 20. See design/primitives.md §IconButton.
-// aria-label is required by the type (§a11y.md §4) so screen readers get a
+// and locks side = height: 20 / 24 / 32 / 44, glyph 12 / 14 / 16 / 20.
+// aria-label is required by the type so screen readers get a
 // name even when the icon is the only child.
 //
 // `tip` puts the kit Tooltip on it, the usual way to say what a glyph does
@@ -43,7 +43,7 @@ const iconButtonVariants = cva(
 				soft: "bg-bg-hover text-text-muted border border-transparent hover:bg-bg-press hover:text-text-primary active:bg-bg-press-strong",
 				destructive:
 					"bg-status-danger-solid text-text-inverse border border-transparent hover:bg-status-danger-solid-hover active:bg-status-danger-solid-pressed",
-				// kept for parity with Button; primitives.md discourages link
+				// kept for parity with Button; rarely the right look for an icon
 				// styling on icon-only surfaces (no text to underline).
 				link: "bg-transparent text-accent-text border border-transparent hover:opacity-80",
 			},

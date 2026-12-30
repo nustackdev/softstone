@@ -1,12 +1,13 @@
-// Icons by name: any lucide glyph, named the way the wire names it.
+// Icons by name: any lucide glyph, for an app that stores or sends which icon
+// to draw instead of importing it.
 //
-// The wire carries lucide's own kebab name ("refresh-cw", "palette"), and
+// The name is lucide's own kebab name ("refresh-cw", "palette"), and
 // every name lucide ships draws, its older names included ("home" is
 // "house"). The names come from lucide's generated table, which maps each
 // one to its own module, so a page bundles the table and fetches a glyph's
 // drawing the first time something draws it. Nothing here lists icons.
 //
-// `iconFor` answers at once, so a node knows whether it has an icon before
+// `iconFor` answers at once, so a caller knows whether there is an icon before
 // the drawing is in: an unknown name is null (warned once, so a typo shows
 // in the console instead of a blank square), a known one a component that
 // draws an empty svg of its own size until its drawing lands, then every
@@ -52,7 +53,7 @@ function glyph(name: IconName): LucideIcon {
 				let live = true;
 				load(name).then(
 					(got) => live && setNode(got),
-					(error) => console.error(`[ui-kit] icon "${name}" did not load`, error),
+					(error) => console.error(`[softstone] icon "${name}" did not load`, error),
 				);
 				return () => {
 					live = false;
@@ -76,7 +77,7 @@ export function iconFor(name: string): LucideIcon | null {
 	if (!isIconName(name)) {
 		if (!warned.has(name)) {
 			warned.add(name);
-			console.warn(`[ui-kit] unknown icon "${name}"; drawing the label alone`);
+			console.warn(`[softstone] unknown icon "${name}"; drawing the label alone`);
 		}
 		return null;
 	}

@@ -571,7 +571,7 @@ export const ColumnLayout: StoryObj = { render: () => <ColumnLayoutHost /> };
 // opens the desktop menu. Wide puts a table wider than its box, with a height
 // of its own: the first column pins, the header sticks.
 
-const isTouch = () => document.documentElement.hasAttribute("data-nu-touch");
+const isTouch = () => document.documentElement.hasAttribute("data-softstone-touch");
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 function cellOf(root: HTMLElement, row: number, col: number): HTMLElement | null {

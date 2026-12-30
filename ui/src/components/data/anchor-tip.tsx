@@ -3,14 +3,10 @@
 // heatmap days, timeline bars, waterfall spans). Internal to data/: not
 // exported, and not an overlay.
 //
-// Design refs:
-//   space-radius.md  §Density Tooltip (pad 4x8, radius `sm`, text-xs)
-//   palette.md       backgrounds (bg-bg-elevated), the tooltip's own look
-//
 // It is the kit tooltip's look without Radix: no trigger, no hover state, so
 // it also shows in touch mode, where a tooltip never opens. That is its use
 // there: a tap on a mark shows what the desktop hover says, in place, over
-// the mark (language/mobile.md). `useTapAway` is the other half: the next
+// the mark. `useTapAway` is the other half: the next
 // tap outside the marks, or any scroll (the tip is fixed to where the mark
 // was), hides it.
 //

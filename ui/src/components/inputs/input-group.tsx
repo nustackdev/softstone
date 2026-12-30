@@ -5,7 +5,7 @@
 // row leaves to the caller: the field takes the width the buttons leave, and
 // the buttons sit on the field's bottom edge, so a field with its label above
 // lines its box up with the buttons beside it. Gap 8px (2), the small gap
-// between controls that belong together (space-radius.md).
+// between controls that belong together.
 //
 // Which child grows: every child marked `data-fill`, or the first child when
 // none is. Everything else keeps its own width and never shrinks below it.

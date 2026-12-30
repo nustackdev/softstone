@@ -3,7 +3,7 @@
 // Thin <img> wrapper with radius + fit + aspect ratio + loading placeholder.
 // Lazy by default: the browser fetches it only as it nears the viewport.
 // Pass loading="eager" for an image that must show on first paint.
-// Alt is required in the prop type per a11y.md §7.
+// Alt is required in the prop type, `alt=""` for a decorative image.
 
 import type * as React from "react";
 

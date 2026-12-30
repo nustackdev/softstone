@@ -1,9 +1,5 @@
 // Section primitive. Top-level page grouping with title + description, or a
 // header line the caller composes in their place.
-// Design refs:
-//   primitives.md    §Section (semantic <section>, title + description + actions)
-//   typography.md    §Headings (h3 = 2xl / semibold), §Body prose secondary text
-//   space-radius.md  §Density Section (24 gap at md, 32 at lg)
 //
 // Semantic only, no surface: a Card is the boxed version. The title is a
 // plain <h2> on the type scale and the description a <p>.
@@ -28,7 +24,7 @@ const sectionVariants = cva("flex flex-col", {
 export interface SectionProps
 	extends Omit<React.HTMLAttributes<HTMLElement>, "title">,
 		VariantProps<typeof sectionVariants> {
-	// Slot: allow rich nodes (badge, icon) alongside plain text, so widen from
+	// Slot: allow rich content (badge, icon) alongside plain text, so widen from
 	// the built-in HTMLAttributes `title: string`.
 	title?: React.ReactNode;
 	description?: React.ReactNode;

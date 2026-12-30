@@ -1,10 +1,4 @@
 // Tabs primitive. Wraps @radix-ui/react-tabs.
-// Design refs:
-//   primitives.md    §Tabs (variants pill / underline / segmented, compound parts)
-//   palette.md       accent for indicators, borders
-//   space-radius.md  §Density Tabs (32 row default, pad-y 6 pad-x 12)
-//   motion.md        §3 Tabs indicator (base + ease-in-out for the moving line)
-//   a11y.md          §3 Tabs (Radix wires roving tabindex, arrows, Home/End)
 //
 // TabsList variants:
 //   line       underline under active trigger. Fleet-flavored default.

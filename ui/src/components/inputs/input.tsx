@@ -4,12 +4,12 @@ import { field } from "../../lib/recipes";
 import { cn, ringClasses } from "../../lib/utils";
 
 // Text field. Sizes 24 / 32 / 44 match Button row heights so form rows sit
-// flush (space-radius.md §4 Input, the field map in lib/recipes.ts). Pad-x = 10 at md, closer to the border
-// than shadcn's 12, to earn the Fleet-flavored feel called out in the doc.
+// flush (the field map in lib/recipes.ts). Side padding is 10 at md, a little
+// tighter than usual, which keeps a dense form calm.
 //
 // `invalid` variant flips border + focus ring to the danger hue and is kept
 // in sync with the `aria-invalid` attribute: consumers pass either the
-// `invalid` prop or `aria-invalid`, both wire the same visual state.
+// `invalid` prop or `aria-invalid`, both give the same visual state.
 const inputVariants = cva(
 	[
 		"flex w-full rounded-md border bg-bg-surface text-text-primary",
@@ -18,7 +18,7 @@ const inputVariants = cva(
 		"hover:border-border-strong",
 		"focus-visible:outline-hidden focus-visible:ring-2 focus-visible:border-border-strong",
 		"disabled:bg-bg-sunken disabled:opacity-50 disabled:pointer-events-none",
-		// `aria-invalid` variant so consumers can wire the invalid look
+		// `aria-invalid` variant so consumers can set the invalid look
 		// through the a11y attribute directly, without the `invalid` prop.
 		"aria-invalid:border-status-danger aria-invalid:focus-visible:ring-status-danger aria-invalid:focus-visible:border-status-danger",
 	].join(" "),

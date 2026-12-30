@@ -2,7 +2,7 @@
 //
 // CodeMirror ships a search panel built from bare <input> and <button>
 // elements, which is browser chrome in the middle of a kit surface. Its
-// `createPanel` hook hands us the DOM node instead, so the panel here is kit
+// `createPanel` hook hands us the DOM element instead, so the panel here is kit
 // `Input`, `Toggle` and `IconButton` mounted into it, while CodeMirror keeps
 // owning everything that is not looks: the query state, the match
 // highlighting, the commands and the keymap that opens it.
@@ -244,7 +244,7 @@ function SearchBar({ view }: { view: EditorView }) {
 
 function createPanel(view: EditorView): Panel {
 	const dom = document.createElement("div");
-	dom.className = "nu-code-search";
+	dom.className = "softstone-code-search";
 	const root = createRoot(dom);
 	let live = true;
 	const render = () => {

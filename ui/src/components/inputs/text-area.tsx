@@ -3,8 +3,8 @@ import type * as React from "react";
 import { field } from "../../lib/recipes";
 import { cn, ringClasses } from "../../lib/utils";
 
-// Multi-line input. Mirrors Input's variant + size shape (space-radius.md
-// §4 TextArea). pad-y doubled vs Input to give the first line breathing
+// Multi-line input. Mirrors Input's variant + size shape,
+// pad-y doubled vs Input to give the first line breathing
 // room, `resize-y` so users can grow it but not warp the row width.
 const textAreaVariants = cva(
 	[

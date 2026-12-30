@@ -96,7 +96,7 @@ type Chase = {
 	still: number;
 };
 
-/** An element laid out at all: `display: none`, a detached node and jsdom have no boxes. */
+/** An element laid out at all: `display: none`, a detached element and jsdom have no boxes. */
 const laidOut = (el: Element) => el.getClientRects().length > 0;
 
 const now = () => performance.now();

@@ -1,11 +1,6 @@
 // DataTable: a table you can work in. One tab stop, arrows between cells,
 // edits in place, rows that select, sort, insert, delete and move.
 //
-// Design refs:
-//   a11y.md        §4 grid pattern (role grid / row / gridcell / columnheader,
-//                  aria-selected, aria-sort, aria-readonly), roving tabindex
-//   primitives.md  §Table (built on the Table family and its recipes)
-//
 // ## The split
 //
 // The kit owns how a grid behaves, the host owns what it means. The rows are

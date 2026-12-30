@@ -1,11 +1,6 @@
 // Tree: nested rows that fold, one tab stop, arrows inside, optional rename
 // and drag.
 //
-// Design refs:
-//   a11y.md   §4 tree pattern (role tree / treeitem, aria-expanded, level,
-//             posinset, setsize), roving tabindex
-//   motion.md §3 row washes (bg + opacity, duration-fast ease-out)
-//
 // ## The split
 //
 // The kit owns how a tree behaves, the app owns what it means. The tree is the

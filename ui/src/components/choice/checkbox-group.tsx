@@ -7,8 +7,8 @@ import { type ChoiceOption, toggleOption } from "./option";
 
 // Multi choice as a list of checkboxes, one per option. The value is the
 // list of ticked option values, kept in option order. Each box is a real
-// kit Checkbox with its own label (Tab moves box to box, Space ticks, per
-// a11y.md §3 Checkbox); the list is a `<fieldset>` (a group) named by
+// kit Checkbox with its own label (Tab moves box to box, Space
+// ticks); the list is a `<fieldset>` (a group) named by
 // whoever draws its label (`aria-labelledby`). Invalid, readonly and size
 // reach every box, disabled reaches them through the fieldset.
 

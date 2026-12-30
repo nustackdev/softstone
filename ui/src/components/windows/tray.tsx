@@ -146,14 +146,6 @@
 //     shows. The more menu shows only when the app gives it items
 // Closed (`minimized` in the state) only the bar shows. Only the front tray
 // is live on a phone (`runningTrays`), so an app runs one tray there.
-//
-// Design refs:
-//   language/elevation.md  level 2 floating: overlay ground, line, floating shadow
-//                          (radius 8, not 6: a long lived window next to cards)
-//   language/mobile.md     a tray is a bar and a screen on touch, no drag
-//   motion.md              base to enter and leave, fast for a switch, slow for the panel
-//   cursor.md              grab on a free header, resize on the handles
-//   a11y.md                non-modal dialog, no trap, a toolbar, labelled controls
 
 import { ChevronLeft, Ellipsis, Plus, X } from "lucide-react";
 import type * as React from "react";
@@ -2526,9 +2518,9 @@ function TrayTab({
 					!leaving &&
 					!locked &&
 					"hover:bg-bg-hover has-[[data-slot=tray-tab-button]:active]:bg-bg-press",
-				phase === "enter" && "animate-[nu-tray-tab-in_var(--duration-base)_var(--ease-out)]",
+				phase === "enter" && "animate-[tray-tab-in_var(--duration-base)_var(--ease-out)]",
 				leaving &&
-					"pointer-events-none animate-[nu-tray-tab-out_var(--duration-base)_var(--ease-in)_forwards]",
+					"pointer-events-none animate-[tray-tab-out_var(--duration-base)_var(--ease-in)_forwards]",
 			)}
 		>
 			<button

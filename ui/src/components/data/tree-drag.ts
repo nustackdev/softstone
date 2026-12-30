@@ -22,7 +22,7 @@ import {
 } from "./tree-model";
 
 /** What a row's drag carries by default: its key. */
-export const TREE_MIME = "application/x-nu-tree-key";
+export const TREE_MIME = "application/x-softstone-tree-key";
 
 export type TreeDragOptions = {
 	source: TreeSource;

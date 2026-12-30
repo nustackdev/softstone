@@ -1,13 +1,5 @@
 // Resizable: split panels with drag handles between them.
 //
-// Design refs:
-//   cursor.md   resizers: col-resize / row-resize, arrow everywhere else
-//   palette.md  the handle is the `border-subtle` hairline, the drag line
-//               `accent` (the same line as the sidebar's edge handle)
-//   a11y.md     §1 focus ring on the handle; window splitter pattern:
-//               role separator, aria-valuenow / min / max, arrows step,
-//               Home / End to the bounds, Enter folds a collapsible panel
-//
 // ## Shape
 //
 //   <ResizablePanelGroup orientation="horizontal" storageKey="app.split">

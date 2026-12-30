@@ -21,13 +21,13 @@
 //
 // A code fence is an editor of its own inside this one (./fence.tsx), and
 // focus in it is not focus on ProseMirror's element, so ProseMirror never
-// hears a blur that starts there. So the host also watches focus leave it
+// hears a blur that starts there. So the editor also watches focus leave it
 // altogether, from wherever inside it focus was.
 //
 // A save goes out and may come back as the next inbound value, more than
 // once and out of order with other saves. Telling such an echo from a real
 // write is the owner's business, not this editor's: the owner sees the value
-// go out and the frames come in (see ../../nodes/content/markdown.tsx). This
+// go out and the new ones come in. This
 // editor adopts whatever inbound value it is handed while clean.
 //
 // ## Submit
@@ -38,8 +38,8 @@
 // `submitOn="enter"` the two swap, shift+Enter doing whatever Enter would.
 // It sends from a paragraph, a list or a table alike; inside a code fence
 // both keys stay the fence's own. Cmd+Enter is never a send: it leaves a
-// table or a fence, and is otherwise the host's (`break`) to bind. Whatever the owner does with `value`
-// in the send (puts the declared text back, say) lands in the document.
+// table or a fence, and is otherwise the host's (`break`) to bind. Whatever
+// the owner does with `value` in the send (puts the declared text back, say) lands in the document.
 //
 // ## Read-only
 //
@@ -52,7 +52,7 @@
 //
 // In touch mode (../touch.ts) the editor types the same; what changes is what
 // hover and the keyboard reached. The host's tail hint is a key to press
-// ("Cmd+Enter for a new cell"), so it is not drawn; the blank document's
+// ("Cmd+Enter for a new block"), so it is not drawn; the blank document's
 // placeholder still is, it says what goes here. A table's handles follow the
 // caret (./table.tsx). Nothing changes size.
 //
@@ -101,7 +101,7 @@ import { type ProseSchema, proseSchema } from "./schema";
 import { cellBelow, exitTable, leaveTable, nextCell, previousCell, proseTables } from "./table";
 
 /** Marks a transaction as the inbound value landing, not an edit. */
-const INBOUND = "nu-inbound";
+const INBOUND = "softstone-inbound";
 
 /**
  * A checklist item: the schema's own `toDOM` for the layout, with the kit's
@@ -458,7 +458,7 @@ export function ProseEditor({
 			state,
 			editable: () => !cb.current.readOnly,
 			attributes: () => ({
-				class: "nu-prose-editor",
+				class: "softstone-prose-editor",
 				spellcheck: cb.current.readOnly ? "false" : "true",
 			}),
 			nodeViews: {
@@ -470,7 +470,7 @@ export function ProseEditor({
 				const next = view.state.apply(tr);
 				view.updateState(next);
 				// The inbound value landing is not an edit: committing it back would
-				// echo the server's write, normalized, as if someone had typed it.
+				// echo the owner's write, normalized, as if someone had typed it.
 				if (tr.docChanged && !tr.getMeta(INBOUND)) {
 					dirtyRef.current = true;
 					queueSave();
@@ -518,7 +518,7 @@ export function ProseEditor({
 	//
 	// Last actor wins, but not mid-keystroke: an inbound value must never yank
 	// text out from under someone who has uncommitted edits. Once the document
-	// is clean the server's copy is the truth and gets adopted, caret or no
+	// is clean the owner's copy is the truth and gets adopted, caret or no
 	// caret.
 	// biome-ignore lint/correctness/useExhaustiveDependencies: a send asks for a fresh look.
 	useEffect(() => {
@@ -543,5 +543,5 @@ export function ProseEditor({
 		announce();
 	}, [readOnly, announce]);
 
-	return <div ref={hostRef} className={cn("nu-prose-host", className)} />;
+	return <div ref={hostRef} className={cn("softstone-prose", className)} />;
 }

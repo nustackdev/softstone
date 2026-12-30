@@ -2,7 +2,7 @@
 //
 // The kit never holds the tree. The app hands it a `TreeSource` (the top-level
 // keys, and how to get a key's children, in order) and the kit reads it. What
-// a key stands for (a file, a Plane, a JSON path) is the app's business.
+// a key stands for (a file, a page, a JSON path) is the app's business.
 //
 // The tree is flattened into the rows the fold state shows before anything is
 // drawn. Off a flat list every cross-row question (what is below me, who is my

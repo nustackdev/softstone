@@ -12,7 +12,7 @@ import type * as React from "react";
 import { useCallback, useLayoutEffect, useRef, useState } from "react";
 
 /**
- * A callback ref for the row (handing the node on to `forwarded`), and
+ * A callback ref for the row (handing the element on to `forwarded`), and
  * whether its children run past its edge.
  */
 export function useOverflowX(

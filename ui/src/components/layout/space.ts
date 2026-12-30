@@ -48,7 +48,7 @@ export const PADDING_CLASSES: Record<number, string> = {
 	16: "p-16",
 };
 
-/** A step as given (a prop, a wire value): a whole number from 0 to 16, or undefined for anything else. */
+/** A step as given: a whole number from 0 to 16, or undefined for anything else. */
 export function readStep(raw: unknown): number | undefined {
 	return typeof raw === "number" && Number.isInteger(raw) && raw >= 0 && raw <= SPACE_STEPS
 		? raw

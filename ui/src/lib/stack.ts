@@ -1,7 +1,6 @@
 // The stack width: the one width a placed layout gives up its columns at.
 //
-// Layout follows a component's own width, never the screen's (see
-// language/mobile.md "layout"). Fluid layouts (equal grids, wrapping rows)
+// Layout follows a component's own width, never the screen's. Fluid layouts (equal grids, wrapping rows)
 // reflow on their own and need no number. Placed ones (a "2fr 1fr" board, a
 // split of fill children side by side) cannot squeeze forever, so below this
 // width they stack into one column, in source order. A resizable group is not

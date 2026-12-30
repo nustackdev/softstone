@@ -1,11 +1,4 @@
 // NavLink primitive. Sidebar/nav-bar link that is active-aware.
-//
-// Design refs:
-//   primitives.md    §NavLink (variants, sizes, states, asChild for router link)
-//   palette.md       bg-press (active bg), text tiers
-//   space-radius.md  §Density Button (24/32/44 row map, lib/recipes.ts)
-//   motion.md        §3 NavLink row (bg + color, duration-fast ease-out)
-//   a11y.md          §4 aria-current="page" on active
 
 import { cva, type VariantProps } from "class-variance-authority";
 import { Slot as SlotPrimitive } from "radix-ui";
@@ -56,7 +49,7 @@ export interface NavLinkProps
 	// Active is a plain prop so consumers who resolve it from the router (e.g.
 	// TanStack Router `useMatch`) can pass a boolean without hand-setting
 	// aria-current. When true both aria-current="page" and data-active="true"
-	// get emitted; primitives.md §NavLink notes this pairing.
+	// get emitted: one for screen readers, one for styling.
 	active?: boolean;
 }
 

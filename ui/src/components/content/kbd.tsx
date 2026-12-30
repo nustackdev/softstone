@@ -3,7 +3,7 @@ import type * as React from "react";
 import { cn } from "../../lib/utils";
 
 // A key, or a whole combination as one: semantic `<kbd>` in the text face
-// (design/primitives.md §Kbd). It draws whatever it is given and knows nothing
+// It draws whatever it is given and knows nothing
 // of platforms: a combination spelled per platform is a `Shortcut`
 // (./shortcut.tsx), which hands its text to one of these.
 //

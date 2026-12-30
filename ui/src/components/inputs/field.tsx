@@ -2,8 +2,8 @@ import { TriangleAlert } from "lucide-react";
 import * as React from "react";
 import { cn } from "../../lib/utils";
 
-// Field chrome per a11y.md §5: one label tied to the control, help that stays,
-// an error that announces itself, and the ids that wire them together.
+// Field chrome: one label tied to the control, help that stays,
+// an error that announces itself, and the ids that tie them together.
 //
 // `Field` owns the ids. It derives `<id>`, `<id>-help` and `<id>-error` from
 // `useId()` (or the `id` it is given) and hands them, with the field's

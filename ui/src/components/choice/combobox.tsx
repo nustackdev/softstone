@@ -14,7 +14,7 @@ import { BottomSheet, BottomSheetContent, BottomSheetTrigger } from "../touch/bo
 import { selectTriggerVariants } from "./select";
 
 // Combobox is Popover + cmdk. No Radix primitive covers the free-text +
-// filterable menu shape (design/primitives.md §Combobox). Trigger reuses
+// filterable menu shape. Trigger reuses
 // the Select trigger's visual variants so form rows read as one family.
 //
 // In touch mode (../../lib/touch.ts) the list opens in a bottom sheet

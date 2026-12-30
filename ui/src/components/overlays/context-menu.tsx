@@ -1,8 +1,4 @@
 // ContextMenu primitive: right-click/long-press menu on a region.
-// Design refs:
-//   primitives.md    §ContextMenu (mirrors DropdownMenu shape)
-//   motion.md        §3 ContextMenu (`duration-base` fade+scale, no y-shift)
-//   a11y.md          §3 ContextMenu (Menu key / Shift+F10, then DropdownMenu keys)
 //
 // The rows are DropdownMenu's rows (./parts/menu-family.tsx), so the two
 // menus look and act alike. The panel scales in instead of sliding: its

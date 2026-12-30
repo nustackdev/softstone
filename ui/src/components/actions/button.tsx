@@ -5,11 +5,9 @@ import { control, controlSize } from "../../lib/recipes";
 import { cn, ringClasses } from "../../lib/utils";
 import { Spinner } from "../status/spinner";
 
-// Base + variants per design/primitives.md §Button.
-// Motion tokens: transition-colors duration-fast ease-out (motion.md §3).
-// Focus ring: 2px ring-ring, 2px offset from bg-canvas or inset (`ring`, a11y.md §1).
+// Focus ring: 2px, offset 2px from the box or drawn inside it (`ring`).
 // Sizes: 24 / 32 / 44 row heights off the kit's one control scale
-// (lib/recipes.ts, space-radius.md §4 Button), plus a 20px `xs` for controls
+// (lib/recipes.ts), plus a 20px `xs` for controls
 // tucked inside a dense row (a tree's fold chevron). lg is the touch size:
 // 44 tall, 16px text, 20px glyph.
 const buttonVariants = cva(
@@ -37,7 +35,7 @@ const buttonVariants = cva(
 				soft: "bg-bg-hover text-text-secondary border border-transparent hover:bg-bg-press hover:text-text-primary active:bg-bg-press-strong",
 				destructive:
 					"bg-status-danger-solid text-text-inverse border border-transparent hover:bg-status-danger-solid-hover active:bg-status-danger-solid-pressed",
-				// `link` ignores size (per primitives.md); pad + height zeroed so
+				// `link` is text, so it ignores size; pad + height zeroed so
 				// it inlines with the surrounding text.
 				link: "bg-transparent text-accent-text border border-transparent underline-offset-4 hover:underline p-0 h-auto",
 			},

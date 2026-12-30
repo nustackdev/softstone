@@ -1,19 +1,15 @@
 // Container primitive. The page frame: full width up to a named cap, centred.
-// Design refs:
-//   space-radius.md  §3 container widths (the `--container-*` tokens)
-//   space-radius.md  §1 spacing scale (gutter and gap steps)
 //
 // Fluid below the cap, so the width never jumps at a breakpoint. The side
 // gutter steps with the room the frame is given, not the window: 16px, 32px
 // from 768px wide, 48px from 1024px. A frame that fills the page reads the
 // page's width, the same steps `md` and `lg` would take; a frame in a narrow
-// desktop column gets the phone's 16px, since layout follows the box (see
-// language/mobile.md "layout"). Padding in percent is a share of the width
+// desktop column gets the phone's 16px, since layout follows the box
+// and not the screen. Padding in percent is a share of the width
 // the frame sits in, and `clamp` turns each step into a switch: 0 below
 // its width, the full 16px above it. `padding` (a space step, 0..16) replaces it with
 // one step on every side, `padding={0}` for a page that runs edge to edge.
-// Children stack down the frame with `gap` between them. The props are the
-// wire's: `maxWidth` is `max_width`, `padding` is `padding`.
+// Children stack down the frame with `gap` between them.
 //
 // Sizes are the theme's container tokens, spelled out so Tailwind sees every
 // class. Prose reads its token by name: `max-w-prose` is Tailwind's own 65ch

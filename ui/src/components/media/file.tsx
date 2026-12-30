@@ -1,16 +1,11 @@
 // File primitive: a file you can open or save, drawn as one row. Its kind's
 // glyph in a framed square, its name, a line with its size and type, and a
 // download link at the end, like the media players' rows.
-// Design refs:
-//   typography.md    §Body (name base medium, meta xs muted)
-//   palette.md       bg-hover / bg-press on the name link
-//   space-radius.md  §radius md row; §Density 32px mark at md
-//   motion.md        §3 row hover (bg + color, duration-fast ease-out)
 //
 // The name is a real <a href target="_blank"> to `src`, so the browser opens
 // what it can show (a pdf, a text file) in a new tab, and middle click and
 // copy link work for free. `download` is a separate url that saves the file
-// (a blob's `?download=1` url, so the saved name is the server's). With no
+// (one the server answers with a file name). With no
 // `src` the row is muted and inert, named `name` or "No file", so a file set
 // later has a place to land.
 //

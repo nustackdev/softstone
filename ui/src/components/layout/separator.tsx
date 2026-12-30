@@ -1,7 +1,7 @@
 // Separator primitive.
 //
-// Radix Separator + optional label slot for horizontal dividers (per refs.md
-// Separator gap). Labeled variant renders text with lines on both sides,
+// Radix Separator + optional label slot for horizontal dividers.
+// The labeled variant renders text with lines on both sides,
 // centered by default; `labelAlign` start / end pulls it to one edge, a short
 // lead line before it so the rule still reads as one.
 

@@ -229,7 +229,7 @@ describe("C. blank prose cell", () => {
 	it("row 59: placeholder_on_blank", async () => {
 		const h = open("", { hint: "Write here" });
 		const hinted = () =>
-			h.el.querySelector("[data-nu-placeholder]")?.getAttribute("data-nu-placeholder");
+			h.el.querySelector("[data-prose-placeholder]")?.getAttribute("data-prose-placeholder");
 		expect(hinted()).toBe("Write here");
 		act(() => h.doc.focus("start"));
 		await press("x");
@@ -987,8 +987,8 @@ describe("K. split", () => {
 
 describe("N. hints drawn through the editor", () => {
 	const hinted = (h: Host) =>
-		[...h.el.querySelectorAll("[data-nu-placeholder]")].map((n) =>
-			n.getAttribute("data-nu-placeholder"),
+		[...h.el.querySelectorAll("[data-prose-placeholder]")].map((n) =>
+			n.getAttribute("data-prose-placeholder"),
 		);
 
 	it("draws a host hint on a blank document in place of the placeholder, and clears it", async () => {
@@ -1016,7 +1016,7 @@ describe("N. hints drawn through the editor", () => {
 		await press("{Enter}");
 		await expect.poll(() => h.view.state.doc.childCount).toBe(2);
 		expect(hinted(h)).toEqual(["Cmd+Enter for a new cell"]);
-		expect(h.el.querySelector("p:last-child")?.getAttribute("data-nu-placeholder")).toBe(
+		expect(h.el.querySelector("p:last-child")?.getAttribute("data-prose-placeholder")).toBe(
 			"Cmd+Enter for a new cell",
 		);
 		await press("y");

@@ -5,8 +5,8 @@ import * as React from "react";
 import { control, field } from "../../lib/recipes";
 import { cn } from "../../lib/utils";
 
-// Multi-value input rendered as chip tokens. No Radix equivalent
-// (design/primitives.md §TagInput). Wrapper mirrors Input variants so it
+// Multi-value input rendered as chip tokens. No Radix equivalent.
+// Wrapper mirrors Input variants so it
 // sits flush next to other form controls.
 //
 // In touch mode a chip's remove button keeps its look and takes a 44px tap

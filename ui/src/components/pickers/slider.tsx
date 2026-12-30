@@ -5,8 +5,8 @@
 // otherwise) that cannot cross. The root is then a `role="group"`: name it
 // with `aria-labelledby` (or `aria-label`), and each thumb carries its own
 // name from `thumbLabels` ("Minimum", "Maximum" by default), so a screen
-// reader hears the group, then which end it is on. Keys are a11y.md §3
-// Slider. A range shows its "low - high" readout unless `showValue` is off.
+// reader hears the group, then which end it is on. Keys are the usual
+// slider ones: arrows, Page Up and Down, Home and End. A range shows its "low - high" readout unless `showValue` is off.
 //
 // Marks sit where the thumb centre sits at that value: Radix keeps a thumb
 // inside the track at the ends, so a mark is nudged in by the same amount.

@@ -1,10 +1,4 @@
 // Dialog primitive: modal surface with backdrop scrim, focus-trap, Esc-to-close.
-// Design refs:
-//   primitives.md    §Dialog (parts, sizes, states)
-//   palette.md       backgrounds (`bg-bg-elevated`, `bg-bg-overlay`)
-//   space-radius.md  §Density Dialog (pad 24, radius `lg`)
-//   motion.md        §3 Dialog (overlay + content: `duration-slow` fade+scale)
-//   a11y.md          §3 Dialog (focus trap, Esc, focus restore)
 //
 // In touch mode (../../lib/touch.ts) a dialog is a bottom sheet
 // (../touch/bottom-sheet.tsx), the popover pattern (./popover.tsx): the root,
@@ -34,14 +28,14 @@ import * as Surface from "./parts/surface";
 
 // `width` caps the content (512px unless set: a number is px, text any CSS
 // length) and stays fluid under it, so the dialog fits a narrow window; the
-// content decides height and scroll. The wire's word, as on the Dialog node.
+// content decides height and scroll.
 const dialogContentClasses = [
 	// One column that may shrink below its content, so a long one-line
 	// title cuts instead of widening the dialog past its max width.
 	"fixed left-1/2 top-1/2 z-50 grid w-full max-w-lg grid-cols-[minmax(0,1fr)] -translate-x-1/2 -translate-y-1/2 gap-4",
 	"bg-bg-elevated text-text-primary border border-border-default rounded-lg shadow-modal",
 	"p-6",
-	// Motion tokens per motion.md §3 Dialog.
+	// Motion tokens.
 	"data-[state=open]:animate-in data-[state=closed]:animate-out",
 	"data-[state=open]:fade-in-0 data-[state=closed]:fade-out-0",
 	"data-[state=open]:zoom-in-95 data-[state=closed]:zoom-out-95",

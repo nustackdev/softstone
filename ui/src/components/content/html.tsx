@@ -33,7 +33,7 @@ function withMeasure(html: string): string {
 export interface HtmlProps
 	extends Omit<React.IframeHTMLAttributes<HTMLIFrameElement>, "srcDoc" | "height" | "title"> {
 	html: string;
-	// Names the frame for screen readers (a11y.md §4).
+	// Names the frame for screen readers.
 	title: string;
 	// Fixed height in px. Unset follows the content.
 	height?: number | null;

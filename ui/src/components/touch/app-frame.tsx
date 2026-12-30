@@ -44,10 +44,6 @@
 // What the kit's touch root already does (no tap flash, no double-tap zoom,
 // ../../index.css) is not repeated here. Scroll restoration per screen is
 // the app's.
-//
-// Design refs:
-//   language/mobile.md  §app chrome, §the page (safe areas, dvh)
-//   palette.md          ground
 
 import type * as React from "react";
 

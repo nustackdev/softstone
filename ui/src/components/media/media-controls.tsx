@@ -563,8 +563,8 @@ export function MediaFullscreenButton({
 }
 
 /**
- * A link that saves the media. `href` is what the server hands out for a
- * download (a blob's `?download=1` url), so the file name is the server's.
+ * A link that saves the media. `href` is the url that downloads it, so the
+ * file name is the one the server gives.
  */
 export function MediaDownloadButton({
 	href,

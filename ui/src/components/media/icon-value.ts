@@ -7,8 +7,7 @@
 //   "gricon:<seed>"   a generated mark drawn from the seed (../../lib/gricon.ts)
 //   "" or absent      no icon
 //
-// A bare name, no prefix, is a lucide one, the way a node names its icon on
-// the wire. A name lucide does not have, or any other prefix, reads as no
+// A bare name, no prefix, is a lucide one. A name lucide does not have, or any other prefix, reads as no
 // icon, so the caller falls back to whatever it shows by default. The kit
 // Icon (./icon.tsx) draws every kind.
 

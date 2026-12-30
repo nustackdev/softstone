@@ -1,8 +1,4 @@
 // Collapsible primitive. Wraps @radix-ui/react-collapsible.
-// Design refs:
-//   primitives.md    §Collapsible (thin wrapper, applies kit motion tokens)
-//   motion.md        §3 Collapsible (content height base + ease-in-out)
-//   a11y.md          §3 Collapsible (Radix wires Tab + Space/Enter)
 //
 // Simpler than Accordion: no roving focus, no group, single toggleable region.
 // Content height animation rides Radix's --radix-collapsible-content-height.
@@ -68,7 +64,7 @@ export function useClipWhileMoving(
 		if (!el || typeof el.getAnimations !== "function") return;
 		const check = () => {
 			if (el.getAnimations().length === 0) return;
-			// Straight on the node too: a flip lands in a microtask, and the
+			// Straight on the element too: a flip lands in a microtask, and the
 			// render the state asks for may come after the next paint.
 			el.setAttribute("data-moving", "");
 			setMoving(true);

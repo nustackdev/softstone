@@ -1,15 +1,9 @@
 // CommandPalette primitive: global cmd+k command runner.
-// Design refs:
-//   primitives.md    §CommandPalette (parts, motion, mod+k contract)
-//   palette.md       backgrounds, bg-hover (highlight)
-//   space-radius.md  input row 44, item row 32
-//   motion.md        §3 CommandPalette (`duration-base` fade+scale on dialog)
-//   a11y.md          §3 CommandPalette (Esc close, arrows navigate)
 //
 // Composition: a Radix Dialog + `cmdk` <Command.*> parts. The dialog handles
 // focus trap + backdrop + Esc; cmdk handles filter, item roving, typeahead.
 // Consumer wires the mod+k hotkey via the exported `useCommandPaletteHotkey`
-// helper (a11y.md keeps global shortcuts consumer-owned).
+// helper: a global shortcut is always the app's to claim.
 //
 // In touch mode (../../lib/touch.ts) the palette is the bottom sheet
 // (../touch/bottom-sheet.tsx) opened at its 90% max height: the search field
@@ -253,7 +247,7 @@ function CommandShortcut(
 
 // Consumer wires mod+k -> setOpen(o => !o). Runs on window keydown, cleans up
 // on unmount. Not automatic: multiple palettes / test envs shouldn't fight
-// for the same combo. See a11y.md §3 (global shortcut ownership rule).
+// for the same combo.
 function useCommandPaletteHotkey(setOpen: React.Dispatch<React.SetStateAction<boolean>>) {
 	React.useEffect(() => {
 		function handler(event: KeyboardEvent) {

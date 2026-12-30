@@ -7,14 +7,13 @@
 // one space (`LineRun`), the word space of the body face, which collapses
 // at the start and end of a line the way any space in a paragraph does, so
 // a wrapped line never starts indented and the runs can break between
-// items. A lone child gets none: the Line node hands its children over as
-// one and puts `LineRun` on each itself.
+// items. A lone child gets none: a wrapper that hands its children over
+// as one puts `LineRun` on each itself.
 //
-// Type is the kit body (design/systems/kit/typography.md "Body prose":
-// base, 400, text-primary), with a 24px line box instead of 1.5: a key cap
+// Type is the kit body (base, 400, text-primary), with a 24px line box instead of 1.5: a key cap
 // is 20px tall and a badge 17px, and a line box that holds them with room
 // to spare keeps every wrapped line the same height, on the 4px grid
-// (design/language/space-radius.md). The box carries the same 4px of
+// The box carries the same 4px of
 // vertical padding as Text and Markdown, padding never margin.
 //
 // Chips sit on the text's baseline (`lineChip`): an inline-flex box's

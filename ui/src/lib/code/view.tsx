@@ -271,7 +271,7 @@ export function CodeMirrorView({
 	//
 	// Last actor wins, but not mid-keystroke: an inbound value never yanks text
 	// out from under someone with uncommitted edits. Once the buffer is clean
-	// the server's copy is the truth and gets adopted, caret or no caret.
+	// the owner's copy is the truth and gets adopted, caret or no caret.
 	// biome-ignore lint/correctness/useExhaustiveDependencies: a submit asks for a fresh look.
 	useEffect(() => {
 		const view = viewRef.current;
@@ -332,8 +332,8 @@ export function CodeMirrorView({
 	}, [language, slots, armDiff]);
 
 	const bounds = {
-		"--nu-code-min": minHeight > 0 ? `${minHeight}px` : "0",
-		"--nu-code-max": maxHeight > 0 ? `${maxHeight}px` : "none",
+		"--code-min": minHeight > 0 ? `${minHeight}px` : "0",
+		"--code-max": maxHeight > 0 ? `${maxHeight}px` : "none",
 	} as React.CSSProperties;
 
 	return <div ref={hostRef} className={className} style={bounds} />;

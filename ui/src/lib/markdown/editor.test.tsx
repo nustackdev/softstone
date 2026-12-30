@@ -65,7 +65,7 @@ afterEach(async () => {
 
 /** The contenteditable ProseMirror builds inside our host div. */
 function editable(el: HTMLElement): HTMLElement {
-	const node = el.querySelector(".nu-prose-editor");
+	const node = el.querySelector(".softstone-prose-editor");
 	if (!node) throw new Error("no editor mounted");
 	return node as HTMLElement;
 }
@@ -140,11 +140,11 @@ describe("ProseEditor", () => {
 
 	it("shows the placeholder on an empty document and not otherwise", () => {
 		const el = mount(<ProseEditor value="" placeholder="Write something" onCommit={() => {}} />);
-		expect(editable(el).querySelector("[data-nu-placeholder]")).not.toBeNull();
+		expect(editable(el).querySelector("[data-prose-placeholder]")).not.toBeNull();
 		rerender(
 			<ProseEditor value={"not empty\n"} placeholder="Write something" onCommit={() => {}} />,
 		);
-		expect(editable(el).querySelector("[data-nu-placeholder]")).toBeNull();
+		expect(editable(el).querySelector("[data-prose-placeholder]")).toBeNull();
 	});
 
 	it("refuses edits when read only", () => {

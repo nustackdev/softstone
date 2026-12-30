@@ -1,8 +1,4 @@
 // ScrollArea primitive: a scroller with overlay scrollbars.
-// Design refs:
-//   palette.md       borders (thumb on border-strong, text-muted on hover)
-//   motion.md        §1 (`duration-base` fade in, `ease-out` / `ease-in`)
-//   a11y.md          §1 (inset ring when the viewport takes focus)
 //
 // Radix ScrollArea underneath: the viewport is a native scroller with its own
 // scrollbar hidden, so wheel, trackpad and keyboard scrolling stay the

@@ -1,9 +1,5 @@
 // Bottom sheet (touch/, `@nustackdev/ui-kit/touch`): the touch-mode surface
 // every kit overlay becomes, and the kit's only bottom sheet.
-// Design refs:
-//   language/mobile.md  the mobile design language (overlays, sheets, sizing)
-//   palette.md          backgrounds, borders
-//   motion.md           `duration-slow`, ease out in, ease in out (index.css)
 //
 // Built on vaul, itself on Radix Dialog: same portal, focus trap, Esc and
 // open / onOpenChange as Dialog and Drawer, plus drag down to dismiss. vaul is

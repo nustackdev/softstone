@@ -12,12 +12,6 @@
 // palette, read off the tokens where the trigger sits (lib/chart/theme.ts),
 // so a swatch row follows the theme it opens in.
 //
-// Design refs:
-//   space-radius.md  §Popover (pad 12, radius md)
-//   motion.md        Popover (kit PopoverContent), Slider thumb
-//   a11y.md          §3 Popover, Slider keys; the area is a 2D slider:
-//                    arrows move one step, Shift+arrow ten.
-//
 // In touch mode the kit Popover is a bottom sheet (../overlays/popover.tsx), so the
 // picker fills the sheet's width. The area and the hue slider opt out of the
 // sheet's drag to dismiss (`data-vaul-no-drag`), or a drag down the area

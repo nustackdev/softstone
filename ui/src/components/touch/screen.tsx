@@ -121,7 +121,7 @@ function ScreenContent({
 }: ScreenContentProps) {
 	const { id, open, setOpen } = useContext(ScreenContext);
 	const ref = useRef<HTMLDivElement | null>(null);
-	// The screen keeps its own ref (swipe, focus) and hands the node on to a
+	// The screen keeps its own ref (swipe, focus) and hands the element on to a
 	// caller's, so a caller's ref never takes the place of the screen's.
 	const setRef = useCallback(
 		(el: HTMLDivElement | null) => {

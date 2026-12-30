@@ -1,8 +1,6 @@
 // Gricon: a generated icon. An abstract geometric mark drawn from a seed, the
 // same seed always the same mark, for a thing that has no icon of its own.
 // Drawn by the kit Icon for a "gricon:<seed>" value (../components/media/icon.tsx).
-// Design refs:
-//   palette.md       text tiers (a gricon keeps its own colors, like an emoji)
 //
 // The drawing is jdenticon's (MIT): its shapes and its colors, hashed from
 // the seed. It is drawn at the pixel size it shows at, so the shapes land on
@@ -23,7 +21,7 @@ export const GRICON_CONFIG: JdenticonConfig = {
 	backColor: "#0000",
 };
 
-// Seeds repeat (a sidebar draws the same plane in several places), so keep
+// Seeds repeat (a sidebar draws the same page in several places), so keep
 // each drawing. Bounded: a long session never grows it past this.
 const MAX_CACHED = 1000;
 const drawn = new Map<string, string>();

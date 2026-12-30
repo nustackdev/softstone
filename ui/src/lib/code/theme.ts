@@ -9,7 +9,7 @@ import { HighlightStyle } from "@codemirror/language";
 import { EditorView } from "@codemirror/view";
 import { tags as t } from "@lezer/highlight";
 
-export const kitTheme = EditorView.theme({
+export const codeTheme = EditorView.theme({
 	"&": {
 		color: "var(--text-primary)",
 		backgroundColor: "transparent",
@@ -21,8 +21,8 @@ export const kitTheme = EditorView.theme({
 	".cm-scroller": {
 		fontFamily: "var(--font-mono)",
 		lineHeight: "1.5",
-		minHeight: "var(--nu-code-min, 0)",
-		maxHeight: "var(--nu-code-max, none)",
+		minHeight: "var(--code-min, 0)",
+		maxHeight: "var(--code-max, none)",
 		overflow: "auto",
 	},
 	".cm-content": {
@@ -115,7 +115,7 @@ export const kitDiffTheme = EditorView.theme({
 	},
 });
 
-export const kitHighlight = HighlightStyle.define([
+export const codeHighlight = HighlightStyle.define([
 	{
 		tag: [
 			t.keyword,

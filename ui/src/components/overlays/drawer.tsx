@@ -1,12 +1,6 @@
 // Drawer: a panel that slides in from the left or right edge over the page,
 // the page still visible beside it. One component on both devices: a side
 // panel or inspector on desktop, a narrow sidebar or a rail on a phone.
-// Design refs:
-//   primitives.md    §Sheet (parts, sides, width)
-//   palette.md       backgrounds, borders
-//   space-radius.md  §Density Sheet (pad 20, radius `xl`)
-//   motion.md        §3 Sheet (`duration-slow` slide, no content fade)
-//   a11y.md          §3 Sheet (same focus trap as Dialog)
 //
 // Built on Radix Dialog: portal, scrim, focus trap, Escape and focus restore.
 // It closes on the scrim, Escape, a DrawerClose, or in touch mode a swipe
@@ -136,7 +130,7 @@ function DrawerContent({
 	const touch = useTouch();
 	const setOpen = useContext(DrawerContext);
 	const edge: DrawerSide = side ?? "right";
-	// The node in state, so the swipe listens once the portal has mounted it.
+	// The element in state, so the swipe listens once the portal has mounted it.
 	const [node, setNode] = useState<HTMLDivElement | null>(null);
 	const nodeRef = useMemo(() => ({ current: node }), [node]);
 	const setRef = useCallback(

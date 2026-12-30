@@ -1,6 +1,6 @@
 // Heading primitive.
 //
-// Renders a real h1..h6 (semantic HTML) with typography per typography.md §4.
+// Renders a real h1..h6 (semantic HTML) on the type scale.
 // `as` picks the tag; `size` decouples visual size from semantic level so a
 // visual "section title" can still ship as an h2 or h3.
 

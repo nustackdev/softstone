@@ -1,10 +1,4 @@
 // Card primitive. Bounded surface with optional header/footer/action.
-// Design refs:
-//   primitives.md    §Card (compound parts, variants, sizes, states)
-//   palette.md       backgrounds, borders
-//   space-radius.md  §Density Card (pad 12 / 16 / 24, gap 8 / 12 / 16)
-//   motion.md        §3 Button hover row (interactive borrows the same fast+ease-out)
-//   a11y.md          §1 focus-ring for interactive variant
 //
 // One surface for content and for controls. `density` picks the ladder:
 // `comfortable` (default) hosts content, an article; `compact` hosts controls
@@ -45,7 +39,7 @@ const cardVariants = cva(
 			},
 		},
 		compoundVariants: [
-			// space-radius §Density Card: 8 / 12 / 16, one step tighter when compact.
+			// Gap 8 / 12 / 16, one step tighter when compact.
 			{ density: "comfortable", size: "sm", className: "gap-2" },
 			{ density: "comfortable", size: "md", className: "gap-3" },
 			{ density: "comfortable", size: "lg", className: "gap-4" },

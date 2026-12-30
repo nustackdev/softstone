@@ -33,10 +33,6 @@
 // group named "page n of m". The scroller takes focus, and on it the arrows
 // step a page, Home and End go to the ends; a key inside a page is the
 // page's own.
-//
-// Design refs:
-//   language/mobile.md  §layout (one screen at a time on the phone)
-//   motion.md           smooth scroll, none under reduced motion
 
 import type * as React from "react";
 import {

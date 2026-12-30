@@ -16,7 +16,7 @@ import { BottomSheet, BottomSheetContent, BottomSheetTrigger } from "../touch/bo
 
 // DatePicker = kit Popover + react-day-picker. react-day-picker owns keyboard
 // nav and grid semantics; the wrapper paints their class hooks with kit
-// tokens (design/primitives.md §DatePicker). Trigger reuses the Select
+// tokens. Trigger reuses the Select
 // trigger variants so form rows read as one family.
 //
 // In touch mode (../../lib/touch.ts) the calendar opens in a bottom sheet
@@ -57,8 +57,8 @@ interface DatePickerProps extends DatePickerBaseProps {
 	max?: Date;
 }
 
-// react-day-picker v10 exposes `classNames` keyed by the UI enum values
-// (design/primitives.md refers to react-day-picker classes). Painting these
+// react-day-picker v10 exposes `classNames` keyed by the UI enum values.
+// Painting these
 // once keeps DatePicker + DateRangePicker (date-range-picker.tsx) in sync.
 const dayPickerClassNames = {
 	root: "p-3",

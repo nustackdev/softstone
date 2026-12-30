@@ -7,9 +7,9 @@
 // worth of prose and nothing wider.
 //
 // What is deliberately absent is what keeps this safe to embed. There is no
-// node for a program, a section or a page, so the engine cannot represent a
-// document bigger than one Ref's value and cannot grow opinions about
-// ordering or lifecycle above it. Whatever hosts the Ref owns those.
+// node for a section or a page, so the engine cannot represent a
+// document bigger than one value and cannot grow opinions about
+// ordering or lifecycle above it. Whatever hosts the editor owns those.
 //
 // Styling comes from two places. The kit's own schema (`proseSchema`) hands
 // the element recipes (../recipes.ts) to `toDOM` for headings, lists and

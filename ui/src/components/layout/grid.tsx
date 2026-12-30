@@ -1,8 +1,5 @@
 // Grid primitive. Equal cells, row after row, as many per row as the width
 // allows.
-// Design refs:
-//   language/space-radius.md  §grid (4px), §spacing (gap and padding steps)
-//   space-radius.md           §1 spacing scale (Tailwind step names)
 //
 // `maxColumns` caps the cells on a row (0: no cap), `minCellWidth` is the
 // narrowest a cell gets. Every track is the same width, so a dashboard of stat cards

@@ -1,8 +1,4 @@
 // Quote primitive. A header line over a body, set apart as quoted.
-// Design refs:
-//   palette.md       accent-line (accent borders), text-secondary
-//   space-radius.md  pad 12 off the rule, 4 between header and body
-//   typography.md    text-sm header, weight for emphasis, never ornament
 //
 // The look markdown gives a blockquote (`markdown.tsx`): a 2px Afterglow line
 // down the left edge and quieter ink. Afterglow marks the place as a line,

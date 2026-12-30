@@ -1,12 +1,6 @@
 // Tooltip primitive: hover/focus hint anchored to a trigger.
-// Design refs:
-//   primitives.md    §Tooltip (parts, sizes, motion)
-//   palette.md       backgrounds (bg-bg-elevated)
-//   space-radius.md  §Density Tooltip (pad 4x8, radius `sm`, text-xs)
-//   motion.md        §3 Tooltip (`duration-base` fade+scale-96)
-//   a11y.md          §3 Tooltip (trigger-focus opens, Esc dismisses)
 //
-// Kit overrides the Radix 300ms default to 200ms (primitives.md §Tooltip);
+// Kit overrides the Radix 300ms default to 200ms;
 // mount TooltipProvider once near the app root.
 //
 // In touch mode (../../lib/touch.ts) a tooltip never opens: there is no
@@ -97,7 +91,7 @@ function TooltipProvider({
 interface TooltipState {
 	/** Asked before the tooltip starts opening; false keeps it shut. */
 	canOpen?: () => boolean;
-	/** Overflow mode: the trigger's node, measured as it opens. */
+	/** Overflow mode: the trigger's element, measured as it opens. */
 	triggerRef?: (el: HTMLElement | null) => void;
 	/** Overflow mode: a `right` tooltip that would run off the window opens below. */
 	rightToBottom?: boolean;

@@ -1,10 +1,5 @@
 // Chart primitive. Draws one ECharts option, themed by the kit tokens.
 //
-// Design refs:
-//   language/color.md   chart-1..10 in order, sequential and diverging ramps
-//   typography.md       tick labels: mono, xs, muted
-//   palette.md          chart tooltip on the floating elevation
-//
 // Every chart type is the same component: what kind of chart it is lives in
 // the option, so a new type is a new option and no new TypeScript. ECharts
 // itself loads on first mount (lib/chart/load), the modular build for the
@@ -21,7 +16,7 @@
 // The `patch` handle merges a partial option straight into the instance, no
 // React render, which is what a stream of points goes through.
 //
-// Phones and narrow columns (language/mobile.md): a chart cannot reflow, so
+// Phones and narrow columns: a chart cannot reflow, so
 // it keeps its height and draws fewer ticks once its own box is narrower than
 // `CHART_NARROW`, and in touch mode its tooltip opens on a tap instead of a
 // hover. Both are theme defaults (`chartTheme`'s fit), so crossing the width
@@ -50,10 +45,10 @@ import { cn } from "../../lib/utils";
 
 export type { ChartOption } from "../../lib/chart/option";
 
-/** A click on a data item. JSON-safe, so a node can forward it as is. */
+/** A click on a data item. Plain JSON, so it can be sent on as is. */
 export type ChartClick = {
 	series: string;
-	series_index: number;
+	seriesIndex: number;
 	name: string;
 	index: number;
 	value: unknown;
@@ -114,7 +109,7 @@ function prepare(el: Element | null, option: ChartOption): ChartOption {
 function toClick(p: Record<string, unknown>): ChartClick {
 	return {
 		series: typeof p.seriesName === "string" ? p.seriesName : "",
-		series_index: typeof p.seriesIndex === "number" ? p.seriesIndex : 0,
+		seriesIndex: typeof p.seriesIndex === "number" ? p.seriesIndex : 0,
 		name: typeof p.name === "string" ? p.name : String(p.name ?? ""),
 		index: typeof p.dataIndex === "number" ? p.dataIndex : -1,
 		value: p.value ?? null,
@@ -171,7 +166,7 @@ export function Chart({
 		let live = true;
 		loadECharts(wantFull).then(
 			(l) => live && setLib(() => l),
-			(err) => console.error("nu.ui: chart failed to load ECharts", err),
+			(err) => console.error("[softstone] chart failed to load ECharts", err),
 		);
 		return () => {
 			live = false;
@@ -179,7 +174,7 @@ export function Chart({
 	}, [wantFull]);
 
 	// Theme: read now, and again whenever <html> or <body> changes class or
-	// style (how nudle and nuspace switch Dusk and Dawn), or the OS scheme
+	// style (how an app switches themes), or the OS scheme
 	// flips. Only a change in the resolved tokens re-inits.
 	React.useLayoutEffect(() => {
 		const node = el.current;

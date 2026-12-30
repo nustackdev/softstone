@@ -43,7 +43,7 @@ const GENRES = [
 
 // Story only: outlines every hit area. The areas are `::after` boxes that
 // exist in touch mode only; the story forces it.
-const SHOW_TAPS = `[data-nu-touch] [data-taps] .nu-tap::after {
+const SHOW_TAPS = `[data-softstone-touch] [data-taps] .softstone-tap::after {
 	outline: 1px dashed color-mix(in oklab, var(--accent) 70%, transparent);
 	background: color-mix(in oklab, var(--accent) 8%, transparent);
 	border-radius: 4px;

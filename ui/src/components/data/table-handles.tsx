@@ -1,9 +1,5 @@
 // TableHandles: the row and column handles a table shows under the pointer.
 //
-// Design refs:
-//   primitives.md  §DropdownMenu, §ContextMenu (the menus these open)
-//   a11y.md        §3 menus (Shift+F10 / the Menu key), §4 named icon buttons
-//
 // A right-click menu is invisible until you know it is there. A handle is a
 // button you can see: one on the table's left edge, level with the row under
 // the pointer (or the focused one), and one on its top edge, over that row's

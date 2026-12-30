@@ -1,8 +1,4 @@
-// TriggerRow -- a disclosure's trigger row whose header may hold controls.
-// Design refs:
-//   a11y.md          §3 Collapsible / Accordion (one trigger keeps Space/Enter)
-//   cursor.md        (clickable rows wear the arrow)
-//   motion.md        (hover wash on `duration-fast`, ease-out)
+// TriggerRow: a disclosure's trigger row whose header may hold controls.
 //
 // A Radix trigger is a <button>, and a header with a button, a switch or a
 // link in it cannot sit inside one. So the row splits in two: the trigger
