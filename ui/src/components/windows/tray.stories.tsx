@@ -87,9 +87,9 @@ function Logs() {
 function Chat() {
 	const lines = [
 		["you", "Can you check why the deploy took 4 minutes?"],
-		["sonny", "The sync step waited on the cache lock twice. It cleared on retry."],
+		["agent", "The sync step waited on the cache lock twice. It cleared on retry."],
 		["you", "Pin that in the notes."],
-		["sonny", "Done. It is the third line now."],
+		["agent", "Done. It is the third line now."],
 	];
 	return (
 		<div className="flex flex-col gap-3 p-3 text-base">

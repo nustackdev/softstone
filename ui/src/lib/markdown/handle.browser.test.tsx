@@ -1,12 +1,10 @@
 // The markdown handle, under real keys.
 //
-// One test per row of the interaction table (task-162) whose test column is
-// `kit-browser`, named by row number so the mapping can be checked. Each row
-// is a caret somewhere, a key, and what the editor did with it: kept it (a
-// list splits, a table moves a cell, the caret moves a line) or reported an
-// intent to the host. The host here records every intent and answers true,
-// so a reported key is consumed; where the row says the key is the kit's
-// own, no intent may appear and the document shows the kit's result.
+// Each test is a caret somewhere, a key, and what the editor did with it: kept
+// it (a list splits, a table moves a cell, the caret moves a line) or reported
+// an intent to the host. The host here records every intent and answers true,
+// so a reported key is consumed; where the key is the editor's own, no intent
+// may appear and the document shows the result.
 //
 // Keys go through `userEvent`, which Playwright delivers to Firefox as
 // input, so the browser decides what an arrow on a wrapped line means.
@@ -165,8 +163,8 @@ const text = (h: Host) => h.view.state.doc.textContent;
 const long = "the quick brown fox jumps over the lazy dog and keeps running far past the fence";
 const TABLE = "| a | b |\n|---|---|\n| c | d |\n";
 
-describe("A. input line", () => {
-	it("row 22: type_applies_input_rules", async () => {
+describe("input line", () => {
+	it("type applies input rules", async () => {
 		const h = open("");
 		act(() => {
 			h.doc.focus("end");
@@ -178,8 +176,8 @@ describe("A. input line", () => {
 	});
 });
 
-describe("C. blank prose cell", () => {
-	it("row 41: erase_back_on_blank", async () => {
+describe("blank document", () => {
+	it("erase back on blank", async () => {
 		const h = open("");
 		act(() => h.doc.focus("start"));
 		await press("{Backspace}");
@@ -187,7 +185,7 @@ describe("C. blank prose cell", () => {
 		expect(h.doc.blank()).toBe(true);
 	});
 
-	it("row 47: slash_reported_only_when_blank", async () => {
+	it("slash reported only when blank", async () => {
 		const h = open("");
 		act(() => h.doc.focus("start"));
 		await press("/");
@@ -197,7 +195,7 @@ describe("C. blank prose cell", () => {
 		expect(text(h)).toBe("");
 	});
 
-	it("row 48: slash_not_reported_with_text", async () => {
+	it("slash not reported with text", async () => {
 		const h = open("text\n");
 		act(() => h.doc.focus("end"));
 		await press("/");
@@ -205,7 +203,7 @@ describe("C. blank prose cell", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 52: break_reported_outside_table_fence", async () => {
+	it("break reported outside table fence", async () => {
 		const h = open("");
 		act(() => h.doc.focus("start"));
 		await press(MOD_ENTER);
@@ -213,7 +211,7 @@ describe("C. blank prose cell", () => {
 		expect(h.doc.blank()).toBe(true);
 	});
 
-	it("row 58: enter_on_blank_is_kits", async () => {
+	it("enter on blank stays in the editor", async () => {
 		const h = open("");
 		act(() => h.doc.focus("start"));
 		await press("{Enter}");
@@ -226,7 +224,7 @@ describe("C. blank prose cell", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 59: placeholder_on_blank", async () => {
+	it("placeholder on blank", async () => {
 		const h = open("", { hint: "Write here" });
 		const hinted = () =>
 			h.el.querySelector("[data-prose-placeholder]")?.getAttribute("data-prose-placeholder");
@@ -237,7 +235,7 @@ describe("C. blank prose cell", () => {
 		expect(hinted()).toBeUndefined();
 	});
 
-	it("row 60: backspace_empty_heading", async () => {
+	it("backspace empty heading", async () => {
 		const h = open("");
 		act(() => h.doc.focus("start"));
 		await press("# ");
@@ -251,7 +249,7 @@ describe("C. blank prose cell", () => {
 		await reported(h, { kind: "erase", dir: "back" });
 	});
 
-	it("row 61: slash_empty_heading", async () => {
+	it("slash empty heading", async () => {
 		const h = open("");
 		act(() => h.doc.focus("start"));
 		await press("# ");
@@ -262,7 +260,7 @@ describe("C. blank prose cell", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 62: backspace_empty_item_lifts", async () => {
+	it("backspace empty item lifts", async () => {
 		// A variant's prefill: an empty to-do item.
 		const h = open("- [ ] \n");
 		expect(h.view.state.doc.firstChild?.type.name).toBe("task_list");
@@ -276,8 +274,8 @@ describe("C. blank prose cell", () => {
 	});
 });
 
-describe("D. arrows, plain and wrapped", () => {
-	it("row 64 (and 38): leave_up_first_line", async () => {
+describe("arrows, plain and wrapped", () => {
+	it("leave up first line", async () => {
 		const h = open("hello\n");
 		caret(h, 3);
 		const x = h.view.coordsAtPos(3).left;
@@ -286,14 +284,14 @@ describe("D. arrows, plain and wrapped", () => {
 		expect(head(h)).toBe(3);
 	});
 
-	it("row 67: leave_down_last_line", async () => {
+	it("leave down last line", async () => {
 		const h = open("hello\n");
 		caret(h, 3);
 		await press(DOWN);
 		await reported(h, { kind: "leave", dir: "down", extend: false });
 	});
 
-	it("row 75: no_leave_off_edge", async () => {
+	it("no leave off edge", async () => {
 		const h = open("hello world\n");
 		caret(h, 3);
 		await press(LEFT);
@@ -301,7 +299,7 @@ describe("D. arrows, plain and wrapped", () => {
 		await browsersOwn(h, "ArrowLeft", "ArrowRight");
 	});
 
-	it("row 76: wrapped_inner_up", async () => {
+	it("wrapped inner up", async () => {
 		const h = open(`${long}\n`, { width: 160 });
 		caret(h, h.view.state.doc.content.size - 1);
 		expect(h.view.endOfTextblock("up")).toBe(false);
@@ -309,14 +307,14 @@ describe("D. arrows, plain and wrapped", () => {
 		await browsersOwn(h, "ArrowUp");
 	});
 
-	it("row 77: wrapped_first_line_leaves", async () => {
+	it("wrapped first line leaves", async () => {
 		const h = open(`${long}\n`, { width: 160 });
 		caret(h, 3);
 		await press(UP);
 		await reported(h, { kind: "leave", dir: "up" });
 	});
 
-	it("row 78: wrapped_last_line_leaves", async () => {
+	it("wrapped last line leaves", async () => {
 		const h = open(`${long}\n`, { width: 160 });
 		const last = h.view.state.doc.content.size - 1;
 		caret(h, last - 2);
@@ -324,7 +322,7 @@ describe("D. arrows, plain and wrapped", () => {
 		await reported(h, { kind: "leave", dir: "down" });
 	});
 
-	it("row 79: wrapped_inner_down", async () => {
+	it("wrapped inner down", async () => {
 		const h = open(`${long}\n`, { width: 160 });
 		caret(h, 3);
 		expect(h.view.endOfTextblock("down")).toBe(false);
@@ -332,21 +330,21 @@ describe("D. arrows, plain and wrapped", () => {
 		await browsersOwn(h, "ArrowDown");
 	});
 
-	it("row 80: inner_block_up", async () => {
+	it("inner block up", async () => {
 		const h = open("one\n\ntwo\n");
 		caret(h, 7);
 		await press(UP);
 		await browsersOwn(h, "ArrowUp");
 	});
 
-	it("row 81: inner_block_down", async () => {
+	it("inner block down", async () => {
 		const h = open("one\n\ntwo\n");
 		caret(h, 2);
 		await press(DOWN);
 		await browsersOwn(h, "ArrowDown");
 	});
 
-	it("row 82: leave_needs_collapsed_caret", async () => {
+	it("leave needs collapsed caret", async () => {
 		const h = open("hello\n");
 		select(h, 1, 4);
 		await press(UP);
@@ -356,7 +354,7 @@ describe("D. arrows, plain and wrapped", () => {
 		await reported(h, { kind: "leave", dir: "up", extend: false });
 	});
 
-	it("row 83: leave_only_at_true_edge", async () => {
+	it("leave only at true edge", async () => {
 		const h = open("---\n\nhello\n");
 		caret(h, 2);
 		// Up selects the divider, up again reaches the gap before it: both the
@@ -370,7 +368,7 @@ describe("D. arrows, plain and wrapped", () => {
 		await reported(h, { kind: "leave", dir: "up" });
 	});
 
-	it("row 84: focus_x_wrapped", async () => {
+	it("focus x wrapped", async () => {
 		const h = open(`${long}\n`, { width: 160 });
 		const last = h.view.state.doc.content.size - 1;
 		const top = (pos: number) => h.view.coordsAtPos(pos).top;
@@ -385,7 +383,7 @@ describe("D. arrows, plain and wrapped", () => {
 		expect(h.view.hasFocus()).toBe(true);
 	});
 
-	it("row 85: focus_x_table", async () => {
+	it("focus x table", async () => {
 		const h = open(TABLE);
 		const cell = (pos: number) => h.view.state.doc.resolve(pos).parent.textContent;
 		// The x of the second column: where "b" is drawn.
@@ -400,7 +398,7 @@ describe("D. arrows, plain and wrapped", () => {
 		expect(cell(head(h))).toBe("d");
 	});
 
-	it("row 86: focus_x_fence", async () => {
+	it("focus x fence", async () => {
 		const h = open("```\nabcdef\nghijkl\n```\n");
 		const cm = fence(h);
 		// Just inside the 4th column of the code, measured on its last line.
@@ -414,7 +412,7 @@ describe("D. arrows, plain and wrapped", () => {
 		await expect.poll(() => cm.state.selection.main.head).toBe(3);
 	});
 
-	it("row 87: focus_x_past_end", async () => {
+	it("focus x past end", async () => {
 		const h = open("hi\n");
 		act(() => h.doc.focus({ x: 100000, edge: "first" }));
 		expect(head(h)).toBe(3);
@@ -422,7 +420,7 @@ describe("D. arrows, plain and wrapped", () => {
 		expect(head(h)).toBe(1);
 	});
 
-	it("row 91: enter_never_reported", async () => {
+	it("enter never reported", async () => {
 		const h = open("hello\n");
 		act(() => h.doc.focus("end"));
 		await press("{Enter}");
@@ -431,15 +429,15 @@ describe("D. arrows, plain and wrapped", () => {
 	});
 });
 
-describe("E. Shift+arrows", () => {
-	it("row 92: leave_extend_reports_head", async () => {
+describe("Shift+arrows", () => {
+	it("leave extend reports head", async () => {
 		const h = open("hello\n");
 		caret(h, 3);
 		await press(SHIFT_UP);
 		await reported(h, { kind: "leave", dir: "up", extend: true });
 	});
 
-	it("row 98: wrapped_extend_inner", async () => {
+	it("wrapped extend inner", async () => {
 		const h = open(`${long}\n`, { width: 160 });
 		caret(h, h.view.state.doc.content.size - 1);
 		expect(h.view.endOfTextblock("up")).toBe(false);
@@ -447,7 +445,7 @@ describe("E. Shift+arrows", () => {
 		await browsersOwn(h, "ArrowUp");
 	});
 
-	it("row 103: table_edge_shift_reports", async () => {
+	it("table edge shift reports", async () => {
 		const h = open(TABLE);
 		// The second cell of the first row: the row is the edge, not the cell.
 		let bPos = 0;
@@ -459,7 +457,7 @@ describe("E. Shift+arrows", () => {
 		await reported(h, { kind: "leave", dir: "up", extend: true });
 	});
 
-	it("row 104: table_shift_inner", async () => {
+	it("table shift inner", async () => {
 		const h = open(TABLE);
 		let cPos = 0;
 		h.view.state.doc.descendants((n, pos) => {
@@ -471,7 +469,7 @@ describe("E. Shift+arrows", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 105: fence_edge_shift", async () => {
+	it("fence edge shift", async () => {
 		const h = open("```\nabc\ndef\n```\n");
 		act(() => h.doc.focus("start"));
 		const cm = fence(h);
@@ -485,7 +483,7 @@ describe("E. Shift+arrows", () => {
 		await reported(h, { kind: "leave", dir: "down", extend: true });
 	});
 
-	it("row 106: gap_edge_shift_reports", async () => {
+	it("gap edge shift reports", async () => {
 		const h = open(TABLE);
 		act(() => h.doc.focus("start"));
 		await press(UP);
@@ -495,7 +493,7 @@ describe("E. Shift+arrows", () => {
 		await reported(h, { kind: "leave", dir: "up", extend: true });
 	});
 
-	it("row 107: list_edge_shift_reports", async () => {
+	it("list edge shift reports", async () => {
 		const h = open("- a\n- b\n");
 		act(() => h.doc.focus("start"));
 		await press(SHIFT_UP);
@@ -508,8 +506,8 @@ describe("E. Shift+arrows", () => {
 	});
 });
 
-describe("F. lists", () => {
-	it("row 108: list_enter_kits", async () => {
+describe("lists", () => {
+	it("list enter stays in the editor", async () => {
 		const h = open("- a\n");
 		act(() => h.doc.focus("end"));
 		await press("{Enter}");
@@ -517,7 +515,7 @@ describe("F. lists", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 109: list_enter_empty_lifts", async () => {
+	it("list enter empty lifts", async () => {
 		const h = open("- a\n");
 		act(() => h.doc.focus("end"));
 		await press("{Enter}");
@@ -529,7 +527,7 @@ describe("F. lists", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 110: list_backspace_joins", async () => {
+	it("list backspace joins", async () => {
 		const h = open("- a\n- b\n");
 		caret(h, 8);
 		expect(h.view.state.selection.$head.parent.textContent).toBe("b");
@@ -539,7 +537,7 @@ describe("F. lists", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 111: list_backspace_first_lifts", async () => {
+	it("list backspace first lifts", async () => {
 		const h = open("- a\n");
 		act(() => h.doc.focus("start"));
 		await press("{Backspace}");
@@ -550,21 +548,21 @@ describe("F. lists", () => {
 		await reported(h, { kind: "erase", dir: "back" });
 	});
 
-	it("row 113: list_first_item_leaves", async () => {
+	it("list first item leaves", async () => {
 		const h = open("- a\n- b\n");
 		act(() => h.doc.focus("start"));
 		await press(UP);
 		await reported(h, { kind: "leave", dir: "up" });
 	});
 
-	it("row 114: list_last_item_leaves", async () => {
+	it("list last item leaves", async () => {
 		const h = open("- a\n- b\n");
 		act(() => h.doc.focus("end"));
 		await press(DOWN);
 		await reported(h, { kind: "leave", dir: "down" });
 	});
 
-	it("row 115: list_inner_arrows", async () => {
+	it("list inner arrows", async () => {
 		const h = open("- a\n- b\n");
 		act(() => h.doc.focus("end"));
 		await press(UP);
@@ -576,7 +574,7 @@ describe("F. lists", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 116: split_tail_in_list", async () => {
+	it("split tail in list", async () => {
 		const h = open("- ab\n- c\n");
 		caret(h, 4);
 		expect(h.view.state.doc.textBetween(1, 4)).toBe("a");
@@ -591,7 +589,7 @@ describe("F. lists", () => {
 		expect(h.doc.markdown()).toBe("- a\n");
 	});
 
-	it("row 116b: split_at_item_end_takes_no_empty_item", async () => {
+	it("split at item end takes no empty item", async () => {
 		const h = open("- a\n- b\n- c\n");
 		caret(h, 9);
 		expect(h.view.state.doc.textBetween(8, 9)).toBe("b");
@@ -606,7 +604,7 @@ describe("F. lists", () => {
 		expect(h.doc.markdown()).toBe("- a\n- b\n");
 	});
 
-	it("row 116c: split_at_heading_end_takes_no_empty_heading", async () => {
+	it("split at heading end takes no empty heading", async () => {
 		const h = open("# Title\n\nbody\n");
 		caret(h, 6);
 		await press(MOD_ENTER);
@@ -614,7 +612,7 @@ describe("F. lists", () => {
 		expect(h.doc.tail().trim()).toBe("body");
 	});
 
-	it("row 117: list_break_at_end", async () => {
+	it("list break at end", async () => {
 		const h = open("- a\n- b\n");
 		act(() => h.doc.focus("end"));
 		await press(MOD_ENTER);
@@ -622,8 +620,8 @@ describe("F. lists", () => {
 	});
 });
 
-describe("G. tables and the gap cursor", () => {
-	it("row 121: table_mod_enter_not_reported", async () => {
+describe("tables and the gap cursor", () => {
+	it("table mod enter not reported", async () => {
 		const h = open(TABLE);
 		act(() => h.doc.focus("start"));
 		await press(MOD_ENTER);
@@ -633,7 +631,7 @@ describe("G. tables and the gap cursor", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 123: gap_up_reports", async () => {
+	it("gap up reports", async () => {
 		const h = open(TABLE);
 		act(() => h.doc.focus("start"));
 		await press(UP);
@@ -643,7 +641,7 @@ describe("G. tables and the gap cursor", () => {
 		await reported(h, { kind: "leave", dir: "up", extend: false });
 	});
 
-	it("row 125: table_left_to_gap", async () => {
+	it("table left to gap", async () => {
 		const h = open(TABLE);
 		act(() => h.doc.focus("start"));
 		await press(LEFT);
@@ -652,7 +650,7 @@ describe("G. tables and the gap cursor", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 126: gap_left_reports", async () => {
+	it("gap left reports", async () => {
 		const h = open(TABLE);
 		act(() => h.doc.focus("start"));
 		await press(LEFT);
@@ -661,7 +659,7 @@ describe("G. tables and the gap cursor", () => {
 		await reported(h, { kind: "leave", dir: "left", extend: false });
 	});
 
-	it("row 128: gap_down_reports", async () => {
+	it("gap down reports", async () => {
 		const h = open(TABLE);
 		act(() => h.doc.focus("end"));
 		await press(DOWN);
@@ -671,7 +669,7 @@ describe("G. tables and the gap cursor", () => {
 		await reported(h, { kind: "leave", dir: "down", extend: false });
 	});
 
-	it("row 129: table_right_to_gap", async () => {
+	it("table right to gap", async () => {
 		const h = open(TABLE);
 		act(() => h.doc.focus("end"));
 		await press(RIGHT);
@@ -680,7 +678,7 @@ describe("G. tables and the gap cursor", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 130: gap_right_reports", async () => {
+	it("gap right reports", async () => {
 		const h = open(TABLE);
 		act(() => h.doc.focus("end"));
 		await press(RIGHT);
@@ -689,7 +687,7 @@ describe("G. tables and the gap cursor", () => {
 		await reported(h, { kind: "leave", dir: "right", extend: false });
 	});
 
-	it("row 133: gap_break_at_end", async () => {
+	it("gap break at end", async () => {
 		const h = open(TABLE);
 		act(() => h.doc.focus("end"));
 		await press(DOWN);
@@ -698,7 +696,7 @@ describe("G. tables and the gap cursor", () => {
 		await reported(h, { kind: "break", at: "end" });
 	});
 
-	it("row 135: gap_erase_back", async () => {
+	it("gap erase back", async () => {
 		const h = open(TABLE);
 		const before = h.doc.markdown();
 		act(() => h.doc.focus("start"));
@@ -709,7 +707,7 @@ describe("G. tables and the gap cursor", () => {
 		expect(h.doc.markdown()).toBe(before);
 	});
 
-	it("row 136: table_cell_backspace_not_reported", async () => {
+	it("table cell backspace not reported", async () => {
 		const h = open(TABLE);
 		act(() => h.doc.focus("start"));
 		await press("{Backspace}");
@@ -719,8 +717,8 @@ describe("G. tables and the gap cursor", () => {
 	});
 });
 
-describe("H. code fences", () => {
-	it("row 138: fence_mod_enter_not_reported", async () => {
+describe("code fences", () => {
+	it("fence mod enter not reported", async () => {
 		const h = open("```\nabc\n```\n");
 		act(() => h.doc.focus("end"));
 		await expect.poll(() => fence(h).hasFocus).toBe(true);
@@ -730,7 +728,7 @@ describe("H. code fences", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 140: fence_backspace_start_silent", async () => {
+	it("fence backspace start silent", async () => {
 		const h = open("```\nabc\n```\n");
 		act(() => h.doc.focus("start"));
 		await expect.poll(() => fence(h).hasFocus).toBe(true);
@@ -740,7 +738,7 @@ describe("H. code fences", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 142: fence_start_up_reports", async () => {
+	it("fence start up reports", async () => {
 		const h = open("```\nabc\ndef\n```\n\nafter\n");
 		act(() => h.doc.focus("start"));
 		const cm = fence(h);
@@ -751,7 +749,7 @@ describe("H. code fences", () => {
 		expectX(await reported(h, { kind: "leave", dir: "up", extend: false }), x);
 	});
 
-	it("row 143: fence_start_left_reports", async () => {
+	it("fence start left reports", async () => {
 		const h = open("```\nabc\n```\n\nafter\n");
 		act(() => h.doc.focus("start"));
 		await expect.poll(() => fence(h).hasFocus).toBe(true);
@@ -759,7 +757,7 @@ describe("H. code fences", () => {
 		await reported(h, { kind: "leave", dir: "left", extend: false });
 	});
 
-	it("row 144: fence_end_down_reports", async () => {
+	it("fence end down reports", async () => {
 		const h = open("before\n\n```\nabc\ndef\n```\n");
 		act(() => h.doc.focus("end"));
 		const cm = fence(h);
@@ -768,7 +766,7 @@ describe("H. code fences", () => {
 		await reported(h, { kind: "leave", dir: "down", extend: false });
 	});
 
-	it("row 145: fence_end_right_reports", async () => {
+	it("fence end right reports", async () => {
 		const h = open("before\n\n```\nabc\n```\n");
 		act(() => h.doc.focus("end"));
 		await expect.poll(() => fence(h).hasFocus).toBe(true);
@@ -777,22 +775,22 @@ describe("H. code fences", () => {
 	});
 });
 
-describe("I. blockquote", () => {
-	it("row 148: quote_up_reports", async () => {
+describe("blockquote", () => {
+	it("quote up reports", async () => {
 		const h = open("> q\n\nafter\n");
 		act(() => h.doc.focus("start"));
 		await press(UP);
 		await reported(h, { kind: "leave", dir: "up" });
 	});
 
-	it("row 149: quote_down_reports", async () => {
+	it("quote down reports", async () => {
 		const h = open("before\n\n> q\n");
 		act(() => h.doc.focus("end"));
 		await press(DOWN);
 		await reported(h, { kind: "leave", dir: "down" });
 	});
 
-	it("row 151: quote_backspace_lifts", async () => {
+	it("quote backspace lifts", async () => {
 		const h = open("> q\n");
 		act(() => h.doc.focus("start"));
 		await press("{Backspace}");
@@ -801,7 +799,7 @@ describe("I. blockquote", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 153: quote_break_at_end", async () => {
+	it("quote break at end", async () => {
 		const h = open("> q\n");
 		act(() => h.doc.focus("end"));
 		await press(MOD_ENTER);
@@ -809,8 +807,8 @@ describe("I. blockquote", () => {
 	});
 });
 
-describe("J. merge", () => {
-	it("row 154: erase_back_at_doc_start", async () => {
+describe("merge", () => {
+	it("erase back at doc start", async () => {
 		const h = open("hello\n");
 		act(() => h.doc.focus("start"));
 		await press("{Backspace}");
@@ -818,7 +816,7 @@ describe("J. merge", () => {
 		expect(h.doc.markdown()).toBe("hello\n");
 	});
 
-	it("row 154: append_caret_at_join", async () => {
+	it("append caret at join", async () => {
 		const h = open("one\n");
 		act(() => h.doc.append("two\n"));
 		expect(h.doc.markdown()).toBe("one\n\ntwo\n");
@@ -833,7 +831,7 @@ describe("J. merge", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 155: append_into_blank", async () => {
+	it("append into blank", async () => {
 		const h = open("");
 		act(() => h.doc.append("two\n"));
 		expect(h.doc.markdown()).toBe("two\n");
@@ -841,7 +839,7 @@ describe("J. merge", () => {
 		expect(head(h)).toBe(1);
 	});
 
-	it("row 160: backspace_inner_join_kits", async () => {
+	it("backspace inner join stays in the editor", async () => {
 		const h = open("one\n\ntwo\n");
 		caret(h, 6);
 		await press("{Backspace}");
@@ -850,7 +848,7 @@ describe("J. merge", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 161: backspace_selection_kits", async () => {
+	it("backspace selection stays in the editor", async () => {
 		const h = open("hello\n");
 		select(h, 1, 4);
 		await press("{Backspace}");
@@ -859,8 +857,8 @@ describe("J. merge", () => {
 	});
 });
 
-describe("K. split", () => {
-	it("row 164: split_keeps_head_returns_tail", async () => {
+describe("split", () => {
+	it("split keeps head returns tail", async () => {
 		const h = open("hello world\n");
 		caret(h, 6);
 		await press(MOD_ENTER);
@@ -878,7 +876,7 @@ describe("K. split", () => {
 	// The held cut: what split's sugar does once the new cell holds the tail.
 	// It shows at once, and this document saves nothing until the host says
 	// how the move ended, so the store keeps the tail here meanwhile.
-	it("row 164b: cut_shows_at_once_commits_nothing", async () => {
+	it("cut shows at once commits nothing", async () => {
 		const h = open("one\n\ntwo\n");
 		caret(h, 6);
 		let cut: Cut | null = null;
@@ -899,7 +897,7 @@ describe("K. split", () => {
 		expect(h.doc.markdown()).toBe("one!\n");
 	});
 
-	it("row 164c: cut_keep_commits", async () => {
+	it("cut keep commits", async () => {
 		const h = open("one\n\ntwo\n");
 		caret(h, 6);
 		let cut: Cut | null = null;
@@ -924,7 +922,7 @@ describe("K. split", () => {
 		expect(h.commits).toEqual(["one!\n", "one!?\n"]);
 	});
 
-	it("row 164d: cut_undo_restores_exactly", async () => {
+	it("cut undo restores exactly", async () => {
 		const h = open("one\n\ntwo\n");
 		caret(h, 6);
 		const before = h.view.state.doc;
@@ -942,7 +940,7 @@ describe("K. split", () => {
 		expect(h.commits).toEqual([]);
 	});
 
-	it("row 164e: cut_undo_after_edit_appends_tail", async () => {
+	it("cut undo after edit appends tail", async () => {
 		const h = open("one\n\ntwo\n");
 		caret(h, 6);
 		let cut: Cut | null = null;
@@ -958,14 +956,14 @@ describe("K. split", () => {
 		expect(h.commits).toEqual(["one!\n\ntwo\n"]);
 	});
 
-	it("row 168: break_at_end_flag", async () => {
+	it("break at end flag", async () => {
 		const h = open("hello\n");
 		act(() => h.doc.focus("end"));
 		await press(MOD_ENTER);
 		await reported(h, { kind: "break", at: "end" });
 	});
 
-	it("row 169: break_trailing_empty_is_end", async () => {
+	it("break trailing empty is end", async () => {
 		const h = open("hello\n");
 		act(() => h.doc.focus("end"));
 		await press("{Enter}{Enter}");
@@ -975,7 +973,7 @@ describe("K. split", () => {
 		await reported(h, { kind: "break", at: "end" });
 	});
 
-	it("row 170: break_with_selection", async () => {
+	it("break with selection", async () => {
 		const h = open("hello world\n");
 		select(h, 7, 12);
 		await press(MOD_ENTER);
@@ -985,7 +983,7 @@ describe("K. split", () => {
 	});
 });
 
-describe("N. hints drawn through the editor", () => {
+describe("hints drawn through the editor", () => {
 	const hinted = (h: Host) =>
 		[...h.el.querySelectorAll("[data-prose-placeholder]")].map((n) =>
 			n.getAttribute("data-prose-placeholder"),
@@ -1010,36 +1008,34 @@ describe("N. hints drawn through the editor", () => {
 
 	it("draws a tail hint on an empty last line only, and clears it", async () => {
 		const h = open("hello\n");
-		act(() => h.doc.hint("Cmd+Enter for a new cell", "tail"));
+		act(() => h.doc.hint("Cmd+Enter for a new block", "tail"));
 		expect(hinted(h)).toEqual([]);
 		act(() => h.doc.focus("end"));
 		await press("{Enter}");
 		await expect.poll(() => h.view.state.doc.childCount).toBe(2);
-		expect(hinted(h)).toEqual(["Cmd+Enter for a new cell"]);
+		expect(hinted(h)).toEqual(["Cmd+Enter for a new block"]);
 		expect(h.el.querySelector("p:last-child")?.getAttribute("data-prose-placeholder")).toBe(
-			"Cmd+Enter for a new cell",
+			"Cmd+Enter for a new block",
 		);
 		await press("y");
 		await expect.poll(() => text(h)).toBe("helloy");
 		expect(hinted(h)).toEqual([]);
 		await press("{Backspace}");
 		await expect.poll(() => text(h)).toBe("hello");
-		expect(hinted(h)).toEqual(["Cmd+Enter for a new cell"]);
+		expect(hinted(h)).toEqual(["Cmd+Enter for a new block"]);
 		act(() => h.doc.hint(null, "tail"));
 		expect(hinted(h)).toEqual([]);
 	});
 
 	it("leaves a blank document to the placeholder, never the tail hint", () => {
 		const h = open("", { hint: "The host's" });
-		act(() => h.doc.hint("Cmd+Enter for a new cell", "tail"));
+		act(() => h.doc.hint("Cmd+Enter for a new block", "tail"));
 		expect(hinted(h)).toEqual(["The host's"]);
 	});
 });
 
-// Rows 188 and 189 (the echo guard) live in ../../nodes/content/markdown.test.tsx:
-// the guard is Markdown's, where the saves go out and the frames come in.
-describe("M. live writes", () => {
-	it("row 186: inbound_lands_when_clean", async () => {
+describe("live writes", () => {
+	it("inbound lands when clean", async () => {
 		const h = open("");
 		act(() => h.doc.focus("start"));
 		h.set("written\n");
@@ -1050,7 +1046,7 @@ describe("M. live writes", () => {
 		expect(h.intents).toEqual([]);
 	});
 
-	it("row 187: inbound_held_while_dirty", async () => {
+	it("inbound held while dirty", async () => {
 		const h = open("a\n");
 		act(() => h.doc.focus("end"));
 		await press("b");
@@ -1059,7 +1055,7 @@ describe("M. live writes", () => {
 		expect(text(h)).toBe("ab");
 	});
 
-	it("row 191: type_after_prefill", async () => {
+	it("type after prefill", async () => {
 		const h = open("# \n");
 		expect(h.view.state.doc.firstChild?.type.name).toBe("heading");
 		act(() => {

@@ -111,7 +111,7 @@ function CollapsibleDemo() {
 				<PanelLeft />
 			</IconButton>
 			<div className="h-80 overflow-hidden rounded-md border border-border-default">
-				<ResizablePanelGroup ref={group} storageKey="ui-kit.story.resizable">
+				<ResizablePanelGroup ref={group} storageKey="softstone.story.resizable">
 					<ResizablePanel defaultSize="240px" minSize="160px" maxSize="400px" collapsible>
 						<Pane label="sidebar" tone="bg-bg-sunken" />
 					</ResizablePanel>
