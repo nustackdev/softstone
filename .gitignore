@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+.venv/
+
+# built
+dist/
+build/
+storybook-static/
+*.tsbuildinfo
+
+# caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.uv-cache/
+
+# sheets and trials of icons and fonts
+proofs/out/
+variants/
+out/
+
+# screenshots of failed browser tests, touch shots
+__screenshots__/
+.shots/
+
+# logs, local files
+*.log
+*.local
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
