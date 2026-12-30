@@ -13,10 +13,7 @@ for (const folder of PACKAGES) {
 	const pkg = manifest(folder);
 	if (pkg.version !== version)
 		problems.push(`the tag is "${tag}", but ${pkg.name} is ${pkg.version}`);
-	if (pkg.private)
-		problems.push(
-			`${pkg.name} is private, so nothing is published`,
-		);
+	if (pkg.private) problems.push(`${pkg.name} is private, so nothing is published`);
 }
 const heading = readFileSync(join(ROOT, "CHANGELOG.md"), "utf8")
 	.split("\n")
