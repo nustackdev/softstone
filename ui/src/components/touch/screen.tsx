@@ -11,11 +11,12 @@
 //   - always mounted: closed, it waits off screen, hidden and inert, so it
 //     opens with its scroll and folds as it left them
 //   - back leaves it: give it a `mark` (`useOpenState`,
-//     ../overlays/parts/behavior.tsx, on `History.pushMark`, see
-//     ../../tree/history.ts) and open is "the entry carries the mark", so
-//     the system back, Android's back and the iOS edge swipe close it, and
-//     nothing keeps a flag in step with the url. A link that leaves a marked
-//     screen goes `History.backThen` so the stack never keeps its entry
+//     ../overlays/parts/behavior.tsx, on the app's navigation, see
+//     ../../lib/navigation/navigation.tsx) and open is "the entry carries the
+//     mark", so the system back, Android's back and the iOS edge swipe close
+//     it, and nothing keeps a flag in step with the url. A link that leaves a
+//     marked screen drops the mark first and then navigates, so the history
+//     never keeps its entry
 //   - swiped toward its own edge it closes (`useSwipeDismiss`,
 //     ../../lib/gestures.ts), following the finger, then sliding the rest of
 //     the way from where the finger let go. Escape closes it too
@@ -27,8 +28,8 @@
 // without it the body would keep the drag.
 //
 //   <Screen mark="sidebar">
-//     <ScreenTrigger>Planes</ScreenTrigger>
-//     <ScreenContent side="left" aria-label="Planes">…</ScreenContent>
+//     <ScreenTrigger>Menu</ScreenTrigger>
+//     <ScreenContent side="left" aria-label="Menu">…</ScreenContent>
 //   </Screen>
 
 import { Slot as SlotPrimitive } from "radix-ui";
@@ -36,8 +37,8 @@ import type * as React from "react";
 import { createContext, useCallback, useContext, useEffect, useId, useRef } from "react";
 
 import { useSwipeDismiss } from "../../lib/gestures";
+import { BACK_TIMEOUT_MS } from "../../lib/navigation/adapter";
 import { cn } from "../../lib/utils";
-import { TRAVERSE_WINDOW_MS } from "../../tree/history";
 import { type OpenStateProps, useOpenState } from "../overlays/parts/behavior";
 
 export type ScreenSide = "left" | "right";
@@ -136,7 +137,7 @@ function ScreenContent({
 		enabled: open,
 		onDismiss: () => {
 			// Slide on from where the finger let go, not from rest: the close
-			// lands later (a back is a popstate), and the class then agrees.
+			// may land later, as any move back, and the class then agrees.
 			if (ref.current) ref.current.style.transform = CLOSED_INLINE[side];
 			setOpen(false);
 		},
@@ -153,7 +154,7 @@ function ScreenContent({
 		}
 		const timer = setTimeout(() => {
 			el.style.transform = "";
-		}, TRAVERSE_WINDOW_MS);
+		}, BACK_TIMEOUT_MS);
 		return () => clearTimeout(timer);
 	}, [open]);
 

@@ -21,10 +21,10 @@
 
 import * as React from "react";
 
+import { useHasMark, useNavigation } from "../../../lib/navigation/navigation";
 import { useOnScreenKeyboard } from "../../../lib/on-screen-keyboard";
 import { useTouch } from "../../../lib/touch";
 import { cn } from "../../../lib/utils";
-import { History, useMark } from "../../../tree/history";
 
 /**
  * A value the caller may control. `value` wins when given, our own state
@@ -53,19 +53,19 @@ const NO_MARK = "";
 
 /**
  * Open while the history entry carries `mark`. Opening pushes the entry again
- * with it, closing leaves it (`History.pushMark`, `History.dropMark`, see
- * ../../../tree/history.ts), so the system back closes the surface and
- * nothing keeps a flag in step with the url.
+ * with it, closing leaves it (../../../lib/navigation/navigation.tsx), so the
+ * system back closes the surface and nothing keeps a flag in step with the url.
  */
 export function useHistoryMark(mark: string | undefined): [boolean, (next: boolean) => void] {
-	const marked = useMark(mark ?? NO_MARK) !== undefined;
+	const navigation = useNavigation();
+	const marked = useHasMark(mark ?? NO_MARK);
 	const set = React.useCallback(
 		(next: boolean) => {
 			if (!mark) return;
-			if (next) History.pushMark(mark);
-			else History.dropMark(mark);
+			if (next) navigation.pushMark(mark);
+			else navigation.dropMark(mark);
 		},
-		[mark],
+		[mark, navigation],
 	);
 	return [Boolean(mark) && marked, set];
 }

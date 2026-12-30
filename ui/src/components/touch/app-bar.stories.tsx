@@ -1,8 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Ellipsis, Plus, Search } from "lucide-react";
 import { useState } from "react";
-import { Phone, pushStep } from "../../stories/phone";
-import { useEntry } from "../../tree/history";
+import { Phone, pushStep, useHash } from "../../stories/phone";
 import { Button } from "../actions/button";
 import { AppBar, AppBarAction, AppBarBack } from "./app-bar";
 
@@ -10,8 +9,7 @@ import { AppBar, AppBarAction, AppBarBack } from "./app-bar";
 // has an entry of its own to go back to: "Go deeper" pushes one.
 
 function Deeper() {
-	const entry = useEntry();
-	const depth = entry.hash ? entry.hash.replace("#", "") : "top";
+	const depth = useHash().replace("#", "") || "top";
 	return (
 		<div className="flex flex-col gap-3 p-4 text-sm text-text-secondary">
 			<p>At: {depth}</p>

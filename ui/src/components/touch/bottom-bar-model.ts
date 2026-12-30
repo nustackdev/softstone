@@ -1,14 +1,13 @@
 // BottomBar's one decision, as a plain function: whether an item is the
 // place on screen. The bar (./bottom-bar.tsx) only draws it.
 //
-// The same rule a nav item follows (../../nodes/nav/nav-link.tsx):
 // `active` true or false is what it says; unset, an item with an href is
 // active while the page's pathname is the href's or under it ("/docs" on
 // "/docs/intro"), unless `exact`. "/" only ever matches itself. The matcher
-// is the kit's one, `matchesPath`. An item with no href (a toggle) is active
+// is `matchesPath` (../../lib/anchor.ts). An item with no href (a toggle) is active
 // only when told.
 
-import { matchesPath } from "../../tree/history";
+import { matchesPath } from "../../lib/anchor";
 
 export type ItemActivity = {
 	active?: boolean;

@@ -3,12 +3,14 @@
 // a Screen or a toast inside stays inside it, the way it would on a
 // phone. On a phone-sized viewport (the touch shots) it is the whole screen.
 //
-// `Deeper` pushes an entry of this page, so the History back trail has
-// somewhere to go back to and AppBarBack shows.
+// The stories keep where they are in the hash of the page, so a story's own
+// url stays put. `pushStep` adds an entry, so there is somewhere to go back to
+// and AppBarBack shows.
 
 import type * as React from "react";
+import { useSyncExternalStore } from "react";
+import { browserNavigation } from "../lib/navigation/browser";
 import { cn } from "../lib/utils";
-import { History } from "../tree/history";
 
 export function Phone({ children, className }: { children: React.ReactNode; className?: string }) {
 	return (
@@ -26,8 +28,13 @@ export function Phone({ children, className }: { children: React.ReactNode; clas
 	);
 }
 
-/** Push this page again with `step` in the hash: one more entry on the back trail. */
+/** The hash of the page, rendering again on every move. */
+export function useHash(): string {
+	return useSyncExternalStore(browserNavigation.subscribe, () => window.location.hash);
+}
+
+/** Push this page again with `step` in the hash: one more entry to go back over. */
 export function pushStep(step: string): void {
 	const { pathname, search } = window.location;
-	History.push(`${pathname}${search}#${step}`);
+	browserNavigation.push(`${pathname}${search}#${step}`);
 }

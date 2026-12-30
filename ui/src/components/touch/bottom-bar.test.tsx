@@ -4,7 +4,7 @@ import type * as React from "react";
 import { act } from "react";
 import { createRoot } from "react-dom/client";
 import { beforeEach, describe, expect, it } from "vitest";
-import { History } from "../../tree/history";
+import { browserNavigation } from "../../lib/navigation/browser";
 import { BottomBar, BottomBarItem } from "./bottom-bar";
 import { itemActive } from "./bottom-bar-model";
 
@@ -60,7 +60,7 @@ describe("BottomBar", () => {
 		]);
 		expect([...items].map((i) => i.getAttribute("aria-current"))).toEqual([null, "page", null]);
 		act(() => {
-			History.push("/search");
+			browserNavigation.push("/search");
 		});
 		expect(items[2]?.getAttribute("aria-current")).toBe("page");
 		expect(items[1]?.getAttribute("aria-current")).toBeNull();

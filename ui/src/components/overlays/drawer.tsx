@@ -31,10 +31,10 @@ import type * as React from "react";
 import { createContext, useCallback, useContext, useMemo, useState } from "react";
 
 import { useSwipeDismiss } from "../../lib/gestures";
+import { BACK_TIMEOUT_MS } from "../../lib/navigation/adapter";
 import { usePortalContainer } from "../../lib/portal";
 import { useTouch } from "../../lib/touch";
 import { cn } from "../../lib/utils";
-import { TRAVERSE_WINDOW_MS } from "../../tree/history";
 import { lengthCss, useOpenState } from "./parts/behavior";
 import * as Surface from "./parts/surface";
 
@@ -156,11 +156,11 @@ function DrawerContent({
 			// The exit slide only says where it ends, so it starts from here.
 			node.style.transform = `translateX(${offset}px)`;
 			setOpen(false);
-			// A close by mark lands later (a back is a popstate); one that never
+			// A close by mark may land later, as any move back; one that never
 			// lands, or a drawer opened again, goes back to rest.
 			setTimeout(() => {
 				if (node.dataset.state === "open") node.style.transform = "";
-			}, TRAVERSE_WINDOW_MS);
+			}, BACK_TIMEOUT_MS);
 		},
 	});
 

@@ -29,9 +29,9 @@
 // without one a text action (Done, Save), a ghost Button lg at weight 600 in
 // primary ink, the iOS pattern, no pill.
 //
-// AppBarBack is a part, not a prop: it reads the History back trail
-// (`useCanGoBack`) and draws nothing when a back would leave the app (a fresh
-// load, a deep link). It goes `History.back()`, the same move the system
+// AppBarBack is a part, not a prop: it asks the app's navigation
+// (../../lib/navigation/navigation.tsx) and draws nothing when a back would
+// leave the app (a fresh load, a deep link). It makes the same move the system
 // back, Android's back and the iOS edge swipe make.
 //
 // Not touch only: it is a layout, so a narrow desktop pane can wear it too.
@@ -44,8 +44,8 @@
 import { ChevronLeft } from "lucide-react";
 import type * as React from "react";
 
+import { useCanGoBack, useNavigation } from "../../lib/navigation/navigation";
 import { cn } from "../../lib/utils";
-import { History, useCanGoBack } from "../../tree/history";
 import { Button } from "../actions/button";
 import { IconButton } from "../actions/icon-button";
 
@@ -144,6 +144,7 @@ export interface AppBarBackProps
 
 /** Back one entry in the app's own history; nothing when a back would leave the app. */
 function AppBarBack({ label = "Back", onClick, ...props }: AppBarBackProps) {
+	const navigation = useNavigation();
 	const canBack = useCanGoBack();
 	if (!canBack) return null;
 	return (
@@ -155,7 +156,7 @@ function AppBarBack({ label = "Back", onClick, ...props }: AppBarBackProps) {
 			aria-label={label}
 			onClick={(e) => {
 				onClick?.(e);
-				if (!e.defaultPrevented) History.back();
+				if (!e.defaultPrevented) navigation.back();
 			}}
 			{...props}
 		>

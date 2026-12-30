@@ -4,8 +4,9 @@
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { type BrowserNavigation, createBrowserNavigation } from "../../lib/navigation/browser";
+import { NavigationProvider } from "../../lib/navigation/navigation";
 import { TouchProvider } from "../../lib/touch";
-import { History, restartTrail } from "../../tree/history";
 import {
 	Drawer,
 	DrawerClose,
@@ -20,10 +21,11 @@ import {
 
 let host: HTMLDivElement;
 let root: Root;
+let navigation: BrowserNavigation;
 
 beforeEach(() => {
 	window.history.replaceState(null, "", "/home");
-	restartTrail();
+	navigation = createBrowserNavigation();
 	host = document.createElement("div");
 	document.body.append(host);
 	root = createRoot(host);
@@ -48,13 +50,15 @@ function render(
 	act(() =>
 		root.render(
 			<TouchProvider value={touch} markDocument={false}>
-				<Drawer {...rest}>
-					<DrawerTrigger>Open</DrawerTrigger>
-					<DrawerContent side={side} width={width} swipe={swipe}>
-						<DrawerTitle>Inspector</DrawerTitle>
-						<DrawerClose>Done</DrawerClose>
-					</DrawerContent>
-				</Drawer>
+				<NavigationProvider value={navigation}>
+					<Drawer {...rest}>
+						<DrawerTrigger>Open</DrawerTrigger>
+						<DrawerContent side={side} width={width} swipe={swipe}>
+							<DrawerTitle>Inspector</DrawerTitle>
+							<DrawerClose>Done</DrawerClose>
+						</DrawerContent>
+					</Drawer>
+				</NavigationProvider>
 			</TouchProvider>,
 		),
 	);
@@ -148,7 +152,7 @@ describe("Drawer", () => {
 	it("binds its open state to a history mark", () => {
 		render({ mark: "inspector" });
 		act(() => host.querySelector<HTMLButtonElement>("[data-slot=drawer-trigger]")?.click());
-		expect(History.mark("inspector")).toBe(true);
+		expect(navigation.hasMark("inspector")).toBe(true);
 		expect(content()).not.toBeNull();
 	});
 });

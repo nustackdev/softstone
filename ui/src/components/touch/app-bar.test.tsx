@@ -4,21 +4,24 @@ import type * as React from "react";
 import { act } from "react";
 import { createRoot } from "react-dom/client";
 import { beforeEach, describe, expect, it } from "vitest";
-import { History, restartTrail } from "../../tree/history";
+import { type BrowserNavigation, createBrowserNavigation } from "../../lib/navigation/browser";
+import { NavigationProvider } from "../../lib/navigation/navigation";
 import { AppBar, AppBarAction, AppBarBack } from "./app-bar";
 
 (globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true;
 
+let navigation: BrowserNavigation;
+
 function mount(node: React.ReactNode) {
 	const host = document.createElement("div");
 	const root = createRoot(host);
-	act(() => root.render(node));
+	act(() => root.render(<NavigationProvider value={navigation}>{node}</NavigationProvider>));
 	return { host, unmount: () => act(() => root.unmount()) };
 }
 
 beforeEach(() => {
 	window.history.replaceState(null, "", "/start");
-	restartTrail();
+	navigation = createBrowserNavigation();
 });
 
 describe("AppBar", () => {
@@ -55,7 +58,7 @@ describe("AppBarBack", () => {
 		const { host, unmount } = mount(<AppBar start={<AppBarBack />} title="Plane" />);
 		expect(host.querySelector("[data-slot=app-bar-back]")).toBeNull();
 		act(() => {
-			History.push("/deeper");
+			navigation.push("/deeper");
 		});
 		const back = host.querySelector("[data-slot=app-bar-back]");
 		expect(back?.getAttribute("aria-label")).toBe("Back");

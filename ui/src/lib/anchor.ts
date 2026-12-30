@@ -55,3 +55,22 @@ export function crossHost(href: string): boolean {
 	const url = resolveHref(href);
 	return url !== null && url.host !== "" && url.host !== window.location.host;
 }
+
+/** A pathname without its trailing slash, "/" kept as is. */
+function trimSlash(path: string): string {
+	return path.length > 1 && path.endsWith("/") ? path.slice(0, -1) : path;
+}
+
+/**
+ * Whether `href` names the page at `pathname`, or one above it unless `exact`:
+ * "/docs" matches "/docs/intro". "/" only ever matches itself.
+ */
+export function matchesPath(href: string, pathname: string, exact = false): boolean {
+	const url = resolveHref(href);
+	if (!url || url.origin !== window.location.origin) return false;
+	const want = trimSlash(url.pathname);
+	const here = trimSlash(pathname);
+	if (want === here) return true;
+	if (exact || want === "/") return false;
+	return here.startsWith(`${want}/`);
+}

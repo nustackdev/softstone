@@ -1,8 +1,9 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { House, Menu, Plus, Search } from "lucide-react";
 import { useEffect } from "react";
+import { browserNavigation } from "../../lib/navigation/browser";
+import { useHasMark } from "../../lib/navigation/navigation";
 import { Phone } from "../../stories/phone";
-import { History, useMark } from "../../tree/history";
 import { Button } from "../actions/button";
 import { AppBar, AppBarAction } from "./app-bar";
 import { AppFrame, AppFrameBody } from "./app-frame";
@@ -35,10 +36,11 @@ function PlanesScreen({ marked = true }: { marked?: boolean }) {
 }
 
 function FramedDemo({ marked = true }: { marked?: boolean }) {
-	const open = useMark("sidebar") !== undefined;
+	const open = useHasMark("sidebar");
 	// A reload while open lands on a marked entry with nothing under it.
-	useEffect(() => History.settleMarks(), []);
-	const toggle = () => (open ? History.dropMark("sidebar") : History.pushMark("sidebar"));
+	useEffect(() => browserNavigation.settleMarks(), []);
+	const toggle = () =>
+		open ? browserNavigation.dropMark("sidebar") : browserNavigation.pushMark("sidebar");
 	return (
 		<AppFrame
 			className="h-full"

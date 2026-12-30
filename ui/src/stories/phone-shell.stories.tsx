@@ -9,12 +9,13 @@ import { AppFrame, AppFrameBody } from "../components/touch/app-frame";
 import { BottomBar, BottomBarItem } from "../components/touch/bottom-bar";
 import { Pager, PagerPage } from "../components/touch/pager";
 import { Screen, ScreenContent } from "../components/touch/screen";
-import { History, useEntry, useMark } from "../tree/history";
-import { Phone } from "./phone";
+import { browserNavigation } from "../lib/navigation/browser";
+import { useHasMark } from "../lib/navigation/navigation";
+import { Phone, useHash } from "./phone";
 
 // The phone chrome together: AppFrame, each screen's own AppBar, the
 // BottomBar, the sidebar as a Screen on the history mark "sidebar", and
-// a Pager desk. Every move is one History move, so the AppBar's back, the
+// a Pager desk. Every move goes through one navigation, so the AppBar's back, the
 // browser's back and the Screen's swipe all walk the same stack:
 //
 //   - open a plane from Home, then back (the ‹ shows only now)
@@ -52,7 +53,7 @@ function hrefOf(screen: string): string {
 
 /** Go to `screen`, leaving the sidebar first when it is open. */
 function go(screen: string): void {
-	History.dropMark("sidebar", () => History.push(hrefOf(screen)));
+	browserNavigation.dropMark("sidebar", () => browserNavigation.push(hrefOf(screen)));
 }
 
 function PlaneRow({ name }: { name: string }) {
@@ -158,22 +159,22 @@ function Desk({ editing, onEditing }: { editing: boolean; onEditing: (on: boolea
 }
 
 function Shell() {
-	const entry = useEntry();
-	const screen = screenOf(entry.hash);
-	const sidebar = useMark("sidebar") !== undefined;
+	const screen = screenOf(useHash());
+	const sidebar = useHasMark("sidebar");
 	const [editing, setEditing] = useState(false);
 
 	// A fresh load: no stale marks, and a screen in the hash.
 	useEffect(() => {
-		History.settleMarks();
-		if (!History.current().hash.startsWith("#/")) History.replace(hrefOf("home"));
+		browserNavigation.settleMarks();
+		if (!window.location.hash.startsWith("#/")) browserNavigation.replace(hrefOf("home"));
 	}, []);
 	// Edit mode belongs to the desk.
 	useEffect(() => {
 		if (screen.kind !== "desk") setEditing(false);
 	}, [screen.kind]);
 
-	const toggleSidebar = () => (sidebar ? History.dropMark("sidebar") : History.pushMark("sidebar"));
+	const toggleSidebar = () =>
+		sidebar ? browserNavigation.dropMark("sidebar") : browserNavigation.pushMark("sidebar");
 	const at = (kind: Route["kind"]) => !sidebar && screen.kind === kind;
 
 	return (

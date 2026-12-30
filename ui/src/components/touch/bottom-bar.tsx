@@ -16,12 +16,12 @@
 // The current place is drawn in primary ink at a heavier stroke, the rest in
 // quiet ink at a lighter one: no background, no dot. Weight is the shape
 // signal besides color that a11y asks for, and `aria-current="page"`
-// carries it to a screen reader. Which item is current follows the nav item
-// rule (./bottom-bar-model.ts): `active` when given, else the href against
-// the page's pathname.
+// carries it to a screen reader. Which item is current is decided in
+// ./bottom-bar-model.ts: `active` when given, else the href against the
+// page's pathname (../../lib/navigation/navigation.tsx).
 //
-// An item is a link (`href`: a real anchor, so the app's anchor catching and
-// the browser's own link handling apply) or a button (`onClick`: a toggle,
+// An item is a link (`href`: a real anchor, so the app's router and the browser's
+// own link handling apply) or a button (`onClick`: a toggle,
 // like a sidebar's). Places only, never actions. Plain navigation: every tap
 // is one move on the one history, no stacks per item.
 //
@@ -37,9 +37,9 @@ import type * as React from "react";
 import { createContext, useContext } from "react";
 
 import { anchorProps } from "../../lib/anchor";
+import { usePathname } from "../../lib/navigation/navigation";
 import { control } from "../../lib/recipes";
 import { cn } from "../../lib/utils";
-import { usePathname } from "../../tree/history";
 import { itemActive } from "./bottom-bar-model";
 
 const LabelsContext = createContext(false);
