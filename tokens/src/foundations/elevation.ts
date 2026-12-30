@@ -16,7 +16,7 @@ interface Layer {
 type Level = "raised" | "floating" | "modal";
 
 /**
- * The three shadows, per mode, as decided in ddr-006 on the elevation specimen (40-elevation).
+ * The three shadows, per mode, as decided by eye on a full interface.
  * Raised and floating are the kit's, by eye; modal is the kit's eased to "calm": its widest blur is twice
  * floating's, the same step raised to floating takes in reach. Dark is heavier at every level because the
  * same alpha disappears on a dark ground. No lit top edge: in dark the lighter overlay level and the line

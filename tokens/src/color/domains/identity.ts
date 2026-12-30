@@ -7,7 +7,7 @@
 // Six steps per hue and mode, named after Atlassian's: subtlest, subtler, subtle, bold, text, text-bold; plus the label on bold.
 import type { ModeId } from "../../types.ts";
 import type { Hex } from "../engine.ts";
-import * as NU from "../laws.ts";
+import * as laws from "../laws.ts";
 
 // The experiment ran this body once as a script at load; buildColor() runs it once per build, after a reset.
 export function load(): void {
@@ -15,7 +15,7 @@ export function load(): void {
 		f1 = (x: number) => x.toFixed(1),
 		f2 = (x: number) => x.toFixed(2),
 		min = (a: number[]) => Math.min(...a);
-	const AT = NU.REF.atlassian;
+	const AT = laws.REF.atlassian;
 
 	// ---------- parameters ----------
 	const HUES = ["red", "goldenrod", "lime", "emerald", "sky", "cobalt", "iris", "purple", "pink"];
@@ -59,7 +59,7 @@ export function load(): void {
 		"text-bold": "text on subtle",
 		"on-bold": "the label on bold: white, or dark where bold is light (dark mode)",
 	};
-	const B = (m: ModeId) => NU.base(m);
+	const B = (m: ModeId) => laws.base(m);
 
 	// ---------- builders ----------
 	const memo = new Map<string, unknown>(),
@@ -75,45 +75,50 @@ export function load(): void {
 	// cobalt and iris converge in dark mode once bold lifts for its dark label: each leans to the far edge of its width, away from the other
 	const LEAN: Record<string, number> = { cobalt: -1, iris: 1 };
 	const inSub = (sub: string, L: number, C: number, h: number): Hex => {
-		const σ = NU.Σ[sub],
-			sp = NU.spine(sub, L),
+		const σ = laws.Σ[sub],
+			sp = laws.spine(sub, L),
 			hh = LEAN[sub]
 				? sp + LEAN[sub] * (σ.w - 0.2)
-				: sp + Math.max(-σ.w, Math.min(σ.w, NU.angD(h, sp)));
+				: sp + Math.max(-σ.w, Math.min(σ.w, laws.angD(h, sp)));
 		const c = Math.max(
-			NU.floor(sub, L, hh) + 0.0015,
-			Math.min(C, NU.cap(sub, L, hh) - 0.0015, NU.maxC(L, hh) * 0.98),
+			laws.floor(sub, L, hh) + 0.0015,
+			Math.min(C, laws.cap(sub, L, hh) - 0.0015, laws.maxC(L, hh) * 0.98),
 		);
-		return NU.hex(L, c, hh);
+		return laws.hex(L, c, hh);
 	};
 	// the source value for a step: Atlassian's lightness and chroma, placed in our sub-sphere
 	const source = (sub: string, m: ModeId, i: string): Hex =>
 		once(`src${sub}${m}${i}`, () => {
 			const key = STEPS[i];
 			if (sub === NEUTRAL) {
-				const x = NU.lch(AT[B(m)].gray[key]);
-				return NU.neutral(m, x.L, { band: "l" });
+				const x = laws.lch(AT[B(m)].gray[key]);
+				return laws.neutral(m, x.L, { band: "l" });
 			}
 			if (SRC[sub]) {
-				const x = NU.lch(AT[B(m)][SRC[sub]][key]);
+				const x = laws.lch(AT[B(m)][SRC[sub]][key]);
 				return inSub(sub, x.L, x.C, x.h);
 			}
-			const hs = MEDIAN_OF.map((a) => NU.lch(AT[B(m)][a][key])),
+			const hs = MEDIAN_OF.map((a) => laws.lch(AT[B(m)][a][key])),
 				L = median(hs.map((x) => x.L)),
-				k = median(hs.map((x) => x.C / Math.max(NU.maxC(x.L, x.h), 1e-4)));
-			const h = NU.spine(sub, L);
-			return inSub(sub, L, k * NU.maxC(L, h), h);
+				k = median(hs.map((x) => x.C / Math.max(laws.maxC(x.L, x.h), 1e-4)));
+			const h = laws.spine(sub, L);
+			return inSub(sub, L, k * laws.maxC(L, h), h);
 		});
 	// the same chroma share and hue at another lightness
 	const at = (sub: string, m: ModeId, hx: Hex, L: number): Hex => {
-		const c = NU.lch(hx);
+		const c = laws.lch(hx);
 		return sub === NEUTRAL
-			? NU.neutral(m, L, { band: "l" })
-			: inSub(sub, L, c.C * Math.min(1, NU.maxC(L, c.h) / Math.max(NU.maxC(c.L, c.h), 1e-4)), c.h);
+			? laws.neutral(m, L, { band: "l" })
+			: inSub(
+					sub,
+					L,
+					c.C * Math.min(1, laws.maxC(L, c.h) / Math.max(laws.maxC(c.L, c.h), 1e-4)),
+					c.h,
+				);
 	};
 	// move a value along lightness (dir +1 lighter, -1 darker) until test holds; Atlassian's value when it already does
 	const lift = (sub: string, m: ModeId, hx: Hex, dir: number, test: (v: Hex) => boolean): Hex => {
-		let L = NU.lch(hx).L,
+		let L = laws.lch(hx).L,
 			v = hx;
 		for (let n = 0; n < 120 && !test(v); n++) {
 			L = Math.max(0.05, Math.min(0.99, L + dir * 0.004));
@@ -121,8 +126,9 @@ export function load(): void {
 		}
 		return v;
 	};
-	const reads = (t: Hex, gs: Hex[]) => gs.every((g) => NU.cr(t, g) >= 4.5 && NU.apca(t, g) >= 60.5);
-	const away = (m: ModeId) => (NU.base(m) === "dark" ? 1 : -1);
+	const reads = (t: Hex, gs: Hex[]) =>
+		gs.every((g) => laws.cr(t, g) >= 4.5 && laws.apca(t, g) >= 60.5);
+	const away = (m: ModeId) => (laws.base(m) === "dark" ? 1 : -1);
 	// Atlassian's steps, then the rules: text is solved to read on subtlest and subtler; bold text on subtle (subtle moves toward
 	// the ground when even the deepest bold text cannot reach it); bold moves away from its label until the label reads.
 	// every step name above returns; the experiment had no fallthrough either
@@ -143,17 +149,17 @@ export function load(): void {
 				);
 			if (i === "bold") {
 				const b0 = source(sub, m, "bold"),
-					w = NU.get("content", m, "slate", "on-solid"),
-					d = NU.get("content", m, "slate", "on-bright"),
-					lab = NU.cr(w, b0) >= NU.cr(d, b0) ? w : d;
+					w = laws.get("content", m, "slate", "on-solid"),
+					d = laws.get("content", m, "slate", "on-bright"),
+					lab = laws.cr(w, b0) >= laws.cr(d, b0) ? w : d;
 				return lift(sub, m, b0, lab === w ? -1 : 1, (v) => reads(lab, [v]));
 			}
 		}) as Hex;
 	const onBold = (sub: string, m: ModeId) => {
 		const b = source(sub, m, "bold"),
-			w = NU.get("content", m, "slate", "on-solid"),
-			d = NU.get("content", m, "slate", "on-bright");
-		return NU.cr(w, b) >= NU.cr(d, b) ? w : d;
+			w = laws.get("content", m, "slate", "on-solid"),
+			d = laws.get("content", m, "slate", "on-bright");
+		return laws.cr(w, b) >= laws.cr(d, b) ? w : d;
 	};
 
 	// ---------- assignment order: the cyclic order of the nine that keeps neighbours furthest apart under red-green blindness ----------
@@ -163,7 +169,7 @@ export function load(): void {
 				d = (a: string, b: string) =>
 					min(
 						(["deutan", "protan"] as const).map((k) =>
-							NU.dE(NU.sim(bold(a), k), NU.sim(bold(b), k)),
+							laws.dE(laws.sim(bold(a), k), laws.sim(bold(b), k)),
 						),
 					);
 			// greedy from each start, keep the best ring
@@ -183,16 +189,16 @@ export function load(): void {
 		});
 
 	// ---------- measures ----------
-	const levels = (m: ModeId) => NU.LEVELS.map((l) => NU.get("surface", m, "slate", l));
-	const id = (m: ModeId, s: string, i: string) => NU.get("identity", m, s, i);
+	const levels = (m: ModeId) => laws.LEVELS.map((l) => laws.get("surface", m, "slate", l));
+	const id = (m: ModeId, s: string, i: string) => laws.get("identity", m, s, i);
 	// pairs: [text, ground, name]
 	const worst = (pairs: string[][], cr: number, lc: number) => {
 		let wc = 1e9,
 			wl = 1e9,
 			at = "";
 		for (const [t, g, n] of pairs) {
-			const c = NU.cr(t, g),
-				l = NU.apca(t, g);
+			const c = laws.cr(t, g),
+				l = laws.apca(t, g);
 			if (c < wc) {
 				wc = c;
 				at = n;
@@ -202,7 +208,7 @@ export function load(): void {
 		return { ok: wc >= cr && wl >= lc, value: `${f2(wc)}:1 (${at}), Lc ${f0(wl)}` };
 	};
 
-	NU.domain({
+	laws.domain({
 		name: "identity",
 		job: "Tell tags, labels, avatars, people and projects apart. Says which, never how it went. Nine hues to assign, slate as the neutral, each on Atlassian's six-step progression.",
 		subspheres: [
@@ -299,7 +305,7 @@ export function load(): void {
 				check: (m) =>
 					worst(
 						ALL.flatMap((s) =>
-							levels(m).map((g, i) => [id(m, s, "text"), g, `${s} on ${NU.LEVELS[i]}`]),
+							levels(m).map((g, i) => [id(m, s, "text"), g, `${s} on ${laws.LEVELS[i]}`]),
 						),
 						4.5,
 						0,
@@ -311,7 +317,7 @@ export function load(): void {
 				check: (m) =>
 					worst(
 						HUES.flatMap((s) =>
-							levels(m).map((g, i) => [id(m, s, "bold"), g, `${s} on ${NU.LEVELS[i]}`]),
+							levels(m).map((g, i) => [id(m, s, "bold"), g, `${s} on ${laws.LEVELS[i]}`]),
 						),
 						3,
 						0,
@@ -321,8 +327,8 @@ export function load(): void {
 				text: "closest pair of bold hues at least ΔE 5 (deuteranopia reported, not gated)",
 				why: "nine hues must still tell apart; under red-green blindness the name carries it",
 				check: (m) => {
-					const p = NU.minPair(HUES.map((s) => [s, id(m, s, "bold")])),
-						d = NU.minPair(
+					const p = laws.minPair(HUES.map((s) => [s, id(m, s, "bold")])),
+						d = laws.minPair(
 							HUES.map((s) => [s, id(m, s, "bold")]),
 							"deutan",
 						);
@@ -337,8 +343,10 @@ export function load(): void {
 				why: "a progression, not a set of picks",
 				check: (m) => {
 					const bad = ALL.filter((s) => {
-						const L = ["subtlest", "subtler", "subtle", "bold"].map((i) => NU.lch(id(m, s, i)).L);
-						return !L.every((v, i) => !i || (NU.base(m) === "light" ? v < L[i - 1] : v > L[i - 1]));
+						const L = ["subtlest", "subtler", "subtle", "bold"].map((i) => laws.lch(id(m, s, i)).L);
+						return !L.every(
+							(v, i) => !i || (laws.base(m) === "light" ? v < L[i - 1] : v > L[i - 1]),
+						);
 					});
 					return {
 						ok: !bad.length,
@@ -361,7 +369,6 @@ export function load(): void {
 			"Under deuteranopia nine hues cannot all stay apart (closest about ΔE 1.2, as in Atlassian): a tag always shows its name and an avatar its initials.",
 		],
 		proposals: [
-			"08-identity.md: rewrite for the nine hues, the six steps and the Atlassian lineage.",
 			"Cobalt at ±3.3 touches azure (±5.8) by about 1° at dark lightness; tighten azure if a collision ever shows.",
 		],
 	});

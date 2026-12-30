@@ -1,5 +1,5 @@
 // tailwind.css and tailwind.strict.css compiled with the real Tailwind: the utilities a kit writes come out
-// as Nu values, and the strict variant drops Tailwind's defaults.
+// as softstone values, and the strict variant drops Tailwind's defaults.
 import { compile } from "@tailwindcss/node";
 import { describe, expect, it } from "vitest";
 import { buildColor } from "../src/color/index.ts";
@@ -48,7 +48,7 @@ describe("tailwind.css compiled", async () => {
 		expect(rule(css, "@form:grid")).toContain("@container (width >= 30rem)");
 	});
 
-	it("gives Nu's prose width as max-w-reading; max-w-prose stays Tailwind's", () => {
+	it("gives our prose width as max-w-reading; max-w-prose stays Tailwind's", () => {
 		expect(rule(css, "max-w-reading")).toContain("var(--container-reading)");
 		expect(css).toMatch(/--container-reading: 40rem;/);
 		expect(rule(css, "max-w-prose")).toContain("65ch");
@@ -62,7 +62,7 @@ describe("tailwind.css compiled", async () => {
 });
 
 describe("roles compiled", async () => {
-	// Rule 6 of 04-roles.md: the class is the role name and works only on its property.
+	// The class is the role name and works only on its property.
 	const on: [string, string][] = [
 		["bg-surface-canvas", "background-color: var(--role-bg-surface-canvas)"],
 		["bg-danger-bold", "background-color: var(--role-bg-danger-bold)"],
@@ -116,7 +116,7 @@ describe("tailwind.strict.css compiled", async () => {
 		for (const c of off) expect(rule(css, c), c).toBe("");
 	});
 
-	it("keeps every Nu utility", () => {
+	it("keeps every softstone utility", () => {
 		for (const c of on) expect(rule(css, c), c).not.toBe("");
 	});
 });

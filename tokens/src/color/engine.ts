@@ -1,6 +1,5 @@
 // The shared engine: color math, the 25 sub-spheres, references, and the domain registry.
-// Ported from the experiment's engine.js (design-next/08-research/03-experiments/26-color-primitives), where it hung off a
-// global NU object. Here it is a module; the domains import it as `NU` so their code reads as it did.
+// Ported from the experiment the color system was designed in. The domains import it through laws.ts, as `laws`.
 // Every expression keeps the experiment's order, iteration counts and rounding: the port is value-identical by test.
 import type { ColorGroup, ColorItem, ColorRule, ModeId, TubeResult } from "../types.ts";
 
@@ -187,7 +186,7 @@ export const blend = (under: Hex, over: Hex, alpha: number): Hex =>
 		)
 		.join("")}`;
 
-// ---------- the theme: 25 sub-spheres (02-foundations/01-color/02-theme.md) ----------
+// ---------- the theme: 25 sub-spheres ----------
 /** A sub-sphere: hue spine h0 + drift * (L - 0.6), half width w, chroma ceiling cmax peaking at L pk (null for slate). */
 export interface SubSphere {
 	n: string;
@@ -285,7 +284,7 @@ export const PATCH: Record<string, Patch> = {
 	cobalt: { w: 3.3, why: "Atlassian blue (identity), 258 to 259" },
 	slate: {
 		h0: 261,
-		why: "the neutral picked on the nuspace specimen: dark v3 and light l3, hue 260 to 262 in both modes",
+		why: "the neutral picked by eye on a full interface: dark v3 and light l3, hue 260 to 262 in both modes",
 	},
 };
 const PATCH_SPINE = ["h0", "drift", "cmax", "sUp", "rel"] as const;
@@ -395,7 +394,7 @@ export const REF: {
 	atlassian: Record<Base, Record<string, Record<string, Hex>>>;
 	github: Record<Base, GithubTheme>;
 } = {
-	// the kit today (nu/pkgs/ts/ui-kit/src/index.css)
+	// the first component kit, whose colors people already know
 	kit: {
 		light: {
 			"ground-deep": "#f7f8fa",

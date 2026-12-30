@@ -1,19 +1,19 @@
 // Status: meaning. success (green), warning (amber), danger (red), info (azure), and the runtime dots.
-// Every ladder comes from the step law (NU.scale); options below are the only tuning, each with its reason.
+// Every ladder comes from the step law (laws.scale); options below are the only tuning, each with its reason.
 // Dots are solved against every ground level. Labels on solids are content's two labels (on-solid, on-bright).
 import type { ModeId } from "../../types.ts";
 import type { Hex } from "../engine.ts";
-import * as NU from "../laws.ts";
+import * as laws from "../laws.ts";
 
 // The experiment ran this body once as a script at load; buildColor() runs it once per build, after a reset.
 export function load(): void {
 	const f0 = (x: number) => x.toFixed(0),
 		f1 = (x: number) => x.toFixed(1),
 		f2 = (x: number) => x.toFixed(2);
-	const dark = (m: ModeId) => NU.base(m) === "dark";
+	const dark = (m: ModeId) => laws.base(m) === "dark";
 	const min = (a: number[]) => Math.min(...a),
 		max = (a: number[]) => Math.max(...a);
-	const lv = (m: ModeId) => NU.LEVELS.map((l) => NU.get("surface", m, "slate", l));
+	const lv = (m: ModeId) => laws.LEVELS.map((l) => laws.get("surface", m, "slate", l));
 	const INTENT: Record<string, string> = {
 		success: "green",
 		warning: "amber",
@@ -36,10 +36,10 @@ export function load(): void {
 			hi = 0.97;
 		for (let i = 0; i < 40; i++) {
 			const L = (lo + hi) / 2;
-			if (NU.apca(NU.LABEL.bright, NU.at("amber", L)) >= LABEL_LC) hi = L;
+			if (laws.apca(laws.LABEL.bright, laws.at("amber", L)) >= LABEL_LC) hi = L;
 			else lo = L;
 		}
-		return Math.ceil(NU.cr(NU.LABEL.bright, NU.at("amber", hi)) * 100) / 100;
+		return Math.ceil(laws.cr(laws.LABEL.bright, laws.at("amber", hi)) * 100) / 100;
 	})();
 	const AMBER_T = (m: ModeId) => ({
 		"9": { cr: amberCr },
@@ -48,13 +48,13 @@ export function load(): void {
 	// Light soft fills (3) take the full chroma share instead of the law's 0.7: step 3 lands at the lightness of the sunken
 	// level, so chroma is all that tells a soft badge from a sidebar. Dark 3 sits well above every level and keeps the law.
 	const K = (m: ModeId) => (dark(m) ? undefined : { "3": 1 });
-	const opts = (sub: string, m: ModeId): NU.ScaleOpts =>
+	const opts = (sub: string, m: ModeId): laws.ScaleOpts =>
 		Object.assign(
 			{ k: K(m) },
 			sub === "amber" ? { targets: AMBER_T(m) } : {},
 			DH[sub] ? { dh: DH[sub] } : {},
 		);
-	const scale = (sub: string, m: ModeId) => NU.scale(sub, m, opts(sub, m));
+	const scale = (sub: string, m: ModeId) => laws.scale(sub, m, opts(sub, m));
 
 	// ---------- dots ----------
 	// An 8px runtime dot is a graphic object: at least 3:1 (WCAG 1.4.11) and Lc 45 (the baseline's icon target) on every
@@ -68,13 +68,13 @@ export function load(): void {
 			cons = [{ vs: lv(m), cr: t.cr, lc: t.lc }];
 		if (sub === "slate")
 			return {
-				hex: NU.solve("slate", m, { dir: dark(m) ? 1 : -1, cons }).hex,
+				hex: laws.solve("slate", m, { dir: dark(m) ? 1 : -1, cons }).hex,
 				how: "solved slate",
 			};
 		const s9 = scale(sub, m)[8].hex;
-		if (NU.meets(s9, cons)) return { hex: s9, how: "the solid, step 9" };
+		if (laws.meets(s9, cons)) return { hex: s9, how: "the solid, step 9" };
 		return {
-			hex: NU.solve(sub, m, { dir: dark(m) ? 1 : -1, k: 1, dh: DH[sub] || 0, cons }).hex,
+			hex: laws.solve(sub, m, { dir: dark(m) ? 1 : -1, k: 1, dh: DH[sub] || 0, cons }).hex,
 			how: "solved: step 9 is under target here",
 		};
 	};
@@ -94,16 +94,16 @@ export function load(): void {
 		info: "info",
 	};
 
-	const S = (m: ModeId, sub: string, i: string) => NU.get("status", m, sub, i);
-	const label = (sub: string) => (NU.isBright(sub) ? NU.LABEL.bright : NU.LABEL.solid);
+	const S = (m: ModeId, sub: string, i: string) => laws.get("status", m, sub, i);
+	const label = (sub: string) => (laws.isBright(sub) ? laws.LABEL.bright : laws.LABEL.solid);
 	const textOn = (hx: Hex, grounds: Hex[]) => ({
-		c: min(grounds.map((g) => NU.cr(hx, g))),
-		a: min(grounds.map((g) => NU.apca(hx, g))),
+		c: min(grounds.map((g) => laws.cr(hx, g))),
+		a: min(grounds.map((g) => laws.apca(hx, g))),
 	});
 	const cvd = (a: Hex, b: Hex) =>
-		(["deutan", "protan"] as const).map((k) => NU.dE(NU.sim(a, k), NU.sim(b, k)));
+		(["deutan", "protan"] as const).map((k) => laws.dE(laws.sim(a, k), laws.sim(b, k)));
 
-	NU.domain({
+	laws.domain({
 		name: "status",
 		job: "Meaning: something succeeded, needs attention, failed, or is worth knowing. Four 12-step ladders by one law, so equal steps weigh equally, plus the runtime dots.",
 		subspheres: [
@@ -174,7 +174,7 @@ export function load(): void {
 						a = min(r.map((x) => x.a));
 					return {
 						ok: c >= 4.5 && a >= 60,
-						value: `min ${f2(c)}:1, Lc ${f0(a)}; canvas ${f2(min(HUES.map((s) => NU.cr(S(m, s, "11"), lv(m)[1]))))}:1`,
+						value: `min ${f2(c)}:1, Lc ${f0(a)}; canvas ${f2(min(HUES.map((s) => laws.cr(S(m, s, "11"), lv(m)[1]))))}:1`,
 					};
 				},
 			},
@@ -212,8 +212,8 @@ export function load(): void {
 				text: "equal steps weigh equally: green, red, azure 9 within 0.15:1 against white; all four 11 within 0.15:1 on canvas",
 				why: "a red badge and a green badge must look equally strong, or one meaning shouts",
 				check: (m) => {
-					const a = ["green", "red", "azure"].map((s) => NU.cr(S(m, s, "9"), "#ffffff")),
-						b = HUES.map((s) => NU.cr(S(m, s, "11"), lv(m)[1]));
+					const a = ["green", "red", "azure"].map((s) => laws.cr(S(m, s, "9"), "#ffffff")),
+						b = HUES.map((s) => laws.cr(S(m, s, "11"), lv(m)[1]));
 					const da = max(a) - min(a),
 						db = max(b) - min(b);
 					return { ok: da <= 0.15 && db <= 0.15, value: `9 spread ${f2(da)}, 11 spread ${f2(db)}` };
@@ -223,7 +223,7 @@ export function load(): void {
 				text: "green 9 and red 9 at least ΔE 8 apart",
 				why: "pass and fail must never be confused",
 				check: (m) => {
-					const d = NU.dE(S(m, "green", "9"), S(m, "red", "9"));
+					const d = laws.dE(S(m, "green", "9"), S(m, "red", "9"));
 					return { ok: d >= 8, value: `ΔE ${f1(d)}` };
 				},
 			},
@@ -261,14 +261,14 @@ export function load(): void {
 				text: "every soft 3 at least ΔE 2 (one noticeable step) from every surface level",
 				why: "a soft badge must show as a shape before its text is read, on a sidebar too",
 				check: (m) => {
-					const d = min(HUES.flatMap((s) => lv(m).map((g) => NU.dE(S(m, s, "3"), g))));
+					const d = min(HUES.flatMap((s) => lv(m).map((g) => laws.dE(S(m, s, "3"), g))));
 					return {
 						ok: d >= 2,
 						value:
 							"min ΔE " +
 							f2(d) +
 							", canvas " +
-							f2(min(HUES.map((s) => NU.dE(S(m, s, "3"), lv(m)[1])))),
+							f2(min(HUES.map((s) => laws.dE(S(m, s, "3"), lv(m)[1])))),
 					};
 				},
 			},
@@ -302,7 +302,6 @@ export function load(): void {
 			"Laws: in dark the step law puts 8 (strong border, Lc 30 vs soft) at L 0.56 and 9 at L 0.51, so the strong border is lighter than the solid. 8 should cap at the solid's lightness or 9 should target Lc 30 on the levels too.",
 			"Laws: light step 3 (WCAG 1.15 vs white) coincides with the light sunken level (L 0.955), so soft fills on a sidebar hold only ΔE 2.1. The light anchor for steps 1 to 7 should be the sunken level, or 3 should step past it.",
 			'Laws: for bright sub-spheres the solid target should be "dark label at Lc 75" rather than WCAG 10, so goldenrod, yellow and lime get the same small-text label as amber here.',
-			'Docs, 07-status.md: amber solid L 0.85 (not 0.84); dark dots lift off the solid; the deutan ΔE for green vs red 9 now clears 8 in light-1 and dark-1, so the "deutan mode must move them" open item narrows to soft fills and text, which carry words.',
 			"Modes: a light-deutan-1 mode should still move green 11 and red 11 apart in lightness (dark 11 sits at ΔE under 3 under deuteranopia); text always has a word, so this is comfort, not a gate.",
 		],
 	});

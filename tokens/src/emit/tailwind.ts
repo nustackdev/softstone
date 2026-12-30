@@ -1,6 +1,6 @@
 // tailwind.css: roles and foundations mapped into Tailwind v4 theme namespaces (checked against tailwindcss 4.3).
-// Each role lands in the namespace of its property only, so the class is the role name (04-roles.md rule 6).
-// tailwind.strict.css: the same theme over a reset of every namespace Nu owns, so off-system utilities
+// Each role lands in the namespace of its property only, so the class is the role name.
+// tailwind.strict.css: the same theme over a reset of every namespace softstone owns, so off-system utilities
 // (bg-red-500, shadow-md, rounded-3xl) stop compiling.
 
 import { aliasOf, DEFAULT_CONTEXT, flatten, Resolved, sets } from "../document/tree.ts";
@@ -57,7 +57,7 @@ const isBare = (role: string) =>
  */
 const RENAMED: Record<string, string> = { "width.prose": "--container-reading" };
 
-/** The namespaces the strict variant clears before the theme: everything Nu maps, plus Tailwind's other shadows. */
+/** The namespaces the strict variant clears before the theme: everything softstone maps, plus Tailwind's other shadows. */
 export const STRICT_RESETS = [
 	"--color-*",
 	"--font-*",
@@ -122,7 +122,7 @@ function entries(doc: TokenDocument, r: Resolved): Entry[] {
 			);
 		out.push({ name: `--text-${key}--font-weight`, field: field("fontWeight") });
 	}
-	// Tailwind multiplies one spacing unit (p-4 is 4 units); the 4px step makes every Nu step a utility
+	// Tailwind multiplies one spacing unit (p-4 is 4 units); the 4px step makes every step a utility
 	// (p-px 1, p-0.5 2, p-1.5 6, p-4 16).
 	out.push({ name: "--spacing", path: "space.4" });
 	const names = new Set<string>();
@@ -204,7 +204,7 @@ export function emitTailwind(doc: TokenDocument): string {
 	);
 }
 
-/** The same theme with Tailwind's defaults cleared in every namespace Nu owns. */
+/** The same theme with Tailwind's defaults cleared in every namespace softstone owns. */
 export function emitTailwindStrict(doc: TokenDocument): string {
 	const resets = STRICT_RESETS.map((n) => `\t${n}: initial;`).join("\n");
 	return [

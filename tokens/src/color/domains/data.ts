@@ -1,20 +1,20 @@
 // The data domain: categorical (Observable 10), sequential (cobalt), diverging (azure, slate, orange).
-// Anchors are Observable 10's published hexes (NU.REF.observable10); every other value comes from the solver, the sub-sphere
+// Anchors are Observable 10's published hexes (laws.REF.observable10); every other value comes from the solver, the sub-sphere
 // geometry or the documented parameters below. Nothing here is a typed hex.
 import type { ColorGroup, ModeId } from "../../types.ts";
 import type { Hex } from "../engine.ts";
-import * as NU from "../laws.ts";
+import * as laws from "../laws.ts";
 
 // The continuous ramps live at module level so the package can export them; they read only the engine and the laws.
 // Call them after buildColor(): the engine's gamut memo is then filled in the experiment's order, as the golden expects.
 
 // ---------- sequential ----------
-// cobalt, lightness linear in t from the ground side to the ink side (09-data.md), chroma at the cap (k 1), hue on the
+// cobalt, lightness linear in t from the ground side to the ink side, chroma at the cap (k 1), hue on the
 // drifting spine. Low end sits near the ground so "none" reads as almost nothing; high end sits near the ink.
 export const SEQ = { light: { L0: 0.95, L1: 0.33 }, dark: { L0: 0.3, L1: 0.92 }, k: 1, n: 9 };
 export const seqFn = (m: ModeId): ((t: number) => Hex) => {
-	const p = SEQ[NU.base(m)];
-	return (t: number) => NU.at("cobalt", p.L0 + (p.L1 - p.L0) * t, { k: SEQ.k });
+	const p = SEQ[laws.base(m)];
+	return (t: number) => laws.at("cobalt", p.L0 + (p.L1 - p.L0) * t, { k: SEQ.k });
 };
 
 // ---------- diverging ----------
@@ -31,31 +31,31 @@ export const DIV = {
 	n: 4,
 };
 export const divL = (m: ModeId, u: number): number => {
-	const p = DIV[NU.base(m)];
+	const p = DIV[laws.base(m)];
 	return p.Lc + (p.Le - p.Lc) * u;
 };
 export const divC = (m: ModeId, u: number): number => {
 	const Lu = divL(m, u);
-	return Math.min(...[NU.cap(DIV.below, Lu), NU.cap(DIV.above, Lu)]);
+	return Math.min(...[laws.cap(DIV.below, Lu), laws.cap(DIV.above, Lu)]);
 };
 export const arm =
 	(m: ModeId, sub: string) =>
 	(u: number): Hex =>
-		NU.at(sub, divL(m, u), { C: divC(m, u) });
+		laws.at(sub, divL(m, u), { C: divC(m, u) });
 
 // The experiment ran this body once as a script at load; buildColor() runs it once per build, after a reset.
 export function load(): void {
-	const L = (hx: Hex) => NU.lch(hx).L,
+	const L = (hx: Hex) => laws.lch(hx).L,
 		f2 = (x: number) => x.toFixed(2),
 		f3 = (x: number) => x.toFixed(3),
 		f0 = (x: number) => x.toFixed(0);
-	const dark = (m: ModeId) => NU.base(m) === "dark";
+	const dark = (m: ModeId) => laws.base(m) === "dark";
 	const min = (a: number[]) => Math.min(...a),
 		max = (a: number[]) => Math.max(...a);
-	const lv = (m: ModeId) => NU.levels(m);
+	const lv = (m: ModeId) => laws.levels(m);
 
 	// ---------- categorical ----------
-	// Observable's own order. obs: index into NU.REF.observable10. sub: the sub-sphere the slot binds.
+	// Observable's own order. obs: index into laws.REF.observable10. sub: the sub-sphere the slot binds.
 	const SLOTS = [
 		{ idx: "c1", name: "blue", obs: 0, sub: "cobalt" },
 		{ idx: "c2", name: "yellow", obs: 1, sub: "goldenrod" },
@@ -68,35 +68,35 @@ export function load(): void {
 		{ idx: "c9", name: "brown", obs: 8, sub: "copper" },
 		{ idx: "c10", name: "gray", obs: 9, sub: "slate" },
 	];
-	// a mark is a graphic object: WCAG 3:1 and APCA Lc 30 on every level (04-accessibility/01-baseline.md)
+	// a mark is a graphic object: WCAG 3:1 and APCA Lc 30 on every level
 	const MARK = { cr: 3, lc: 30 };
 	// an anchor outside its sub-sphere is replaced by the nearest in-tube value at the same lightness when that is
 	// visibly the same (ΔE under VISIBLE); otherwise the exact anchor stays and a proposal names the theme change
 	const VISIBLE = 2;
 	const nearest = (sub: string, hx: Hex): Hex => {
-		const c = NU.lch(hx),
-			σ = NU.Σ[sub];
-		if (σ.neutral) return NU.hex(c.L, Math.min(c.C, NU.ceil(sub, c.L)), c.h);
-		const sp = NU.spine(sub, c.L),
-			h = sp + Math.max(-σ.w, Math.min(σ.w, NU.angD(c.h, sp)));
-		const C = Math.max(NU.floor(sub, c.L, h), Math.min(NU.cap(sub, c.L, h), c.C));
-		return NU.fit(sub, NU.hex(c.L, C, h), c.L, { C, dh: h - sp });
+		const c = laws.lch(hx),
+			σ = laws.Σ[sub];
+		if (σ.neutral) return laws.hex(c.L, Math.min(c.C, laws.ceil(sub, c.L)), c.h);
+		const sp = laws.spine(sub, c.L),
+			h = sp + Math.max(-σ.w, Math.min(σ.w, laws.angD(c.h, sp)));
+		const C = Math.max(laws.floor(sub, c.L, h), Math.min(laws.cap(sub, c.L, h), c.C));
+		return laws.fit(sub, laws.hex(c.L, C, h), c.L, { C, dh: h - sp });
 	};
 	const ANCHOR: Record<string, { hex: Hex; how: string; out?: boolean }> = {};
 	SLOTS.forEach((s) => {
-		const hx = NU.REF.observable10[s.obs];
-		if (NU.inTube(s.sub, hx).ok) {
+		const hx = laws.REF.observable10[s.obs];
+		if (laws.inTube(s.sub, hx).ok) {
 			ANCHOR[s.idx] = { hex: hx, how: "Observable as published" };
 			return;
 		}
 		const n = nearest(s.sub, hx),
-			d = NU.dE(hx, n);
+			d = laws.dE(hx, n);
 		ANCHOR[s.idx] =
-			d < VISIBLE && NU.inTube(s.sub, n).ok
+			d < VISIBLE && laws.inTube(s.sub, n).ok
 				? { hex: n, how: `nearest in-tube value to Observable ${hx}, ΔE ${f2(d)}` }
 				: {
 						hex: hx,
-						how: `Observable ${hx} as published, outside ${s.sub}: ${NU.inTube(s.sub, hx).why}`,
+						how: `Observable ${hx} as published, outside ${s.sub}: ${laws.inTube(s.sub, hx).why}`,
 						out: true,
 					};
 	});
@@ -107,12 +107,12 @@ export function load(): void {
 	const cat = (m: ModeId, s: (typeof SLOTS)[number]) => {
 		const a = ANCHOR[s.idx],
 			cons = markCons(m);
-		if (NU.meets(a.hex, cons))
+		if (laws.meets(a.hex, cons))
 			return { hex: a.hex, note: `${a.how}; holds 3:1 and Lc 30 on every level as is` };
-		const c = NU.lch(a.hex),
-			σ = NU.Σ[s.sub],
-			dh = σ.neutral ? 0 : NU.angD(c.h, NU.spine(s.sub, c.L));
-		const r = NU.solve(
+		const c = laws.lch(a.hex),
+			σ = laws.Σ[s.sub],
+			dh = σ.neutral ? 0 : laws.angD(c.h, laws.spine(s.sub, c.L));
+		const r = laws.solve(
 			s.sub,
 			m,
 			dark(m) ? { dir: 1, C: c.C, dh, lo: c.L, cons } : { dir: -1, C: c.C, dh, hi: c.L, cons },
@@ -138,10 +138,10 @@ export function load(): void {
 			const t = i / (SEQ.n - 1);
 			return {
 				idx: `s${i + 1}`,
-				hex: NU.fit(
+				hex: laws.fit(
 					"cobalt",
 					seqFn(m)(t),
-					SEQ[NU.base(m)].L0 + (SEQ[NU.base(m)].L1 - SEQ[NU.base(m)].L0) * t,
+					SEQ[laws.base(m)].L0 + (SEQ[laws.base(m)].L1 - SEQ[laws.base(m)].L0) * t,
 					{ k: SEQ.k },
 				),
 				note: `t ${f3(t)}`,
@@ -149,13 +149,13 @@ export function load(): void {
 		});
 
 	// ---------- diverging ----------
-	const center = (m: ModeId) => NU.neutral(m, DIV[NU.base(m)].Lc);
+	const center = (m: ModeId) => laws.neutral(m, DIV[laws.base(m)].Lc);
 	const armItems = (m: ModeId, sub: string, side: string) =>
 		[...Array(DIV.n)].map((_, i) => {
 			const u = (i + 1) / DIV.n;
 			return {
 				idx: `${side}-${i + 1}`,
-				hex: NU.fit(sub, arm(m, sub)(u), divL(m, u), { C: divC(m, u) }),
+				hex: laws.fit(sub, arm(m, sub)(u), divL(m, u), { C: divC(m, u) }),
 				note: `u ${f3(u)}, L ${f3(divL(m, u))}`,
 			};
 		});
@@ -174,7 +174,7 @@ export function load(): void {
 			name: "sequential",
 			kind: "spectrum" as const,
 			fn: seqFn(m),
-			note: `continuous t 0 to 1, L ${SEQ[NU.base(m)].L0} to ${SEQ[NU.base(m)].L1} linear, chroma at the cap; ${SEQ.n} samples`,
+			note: `continuous t 0 to 1, L ${SEQ[laws.base(m)].L0} to ${SEQ[laws.base(m)].L1} linear, chroma at the cap; ${SEQ.n} samples`,
 			items: seqItems(m),
 		},
 		{
@@ -182,14 +182,14 @@ export function load(): void {
 			name: "diverging, below",
 			kind: "spectrum" as const,
 			fn: (t: number) => arm(m, DIV.below)(1 - t),
-			note: `u 1 to 0 (left to right), L ${DIV[NU.base(m)].Le} to ${DIV[NU.base(m)].Lc}; shared chroma`,
+			note: `u 1 to 0 (left to right), L ${DIV[laws.base(m)].Le} to ${DIV[laws.base(m)].Lc}; shared chroma`,
 			items: armItems(m, DIV.below, "below").reverse(),
 		},
 		{
 			sub: "slate",
 			name: "diverging, center",
 			kind: "set" as const,
-			note: `slate at L ${DIV[NU.base(m)].Lc}, the mode's tint share`,
+			note: `slate at L ${DIV[laws.base(m)].Lc}, the mode's tint share`,
 			items: [{ idx: "center", hex: center(m), note: "the zero of a diverging scale" }],
 		},
 		{
@@ -197,7 +197,7 @@ export function load(): void {
 			name: "diverging, above",
 			kind: "spectrum" as const,
 			fn: arm(m, DIV.above),
-			note: `u 0 to 1, L ${DIV[NU.base(m)].Lc} to ${DIV[NU.base(m)].Le}; shared chroma`,
+			note: `u 0 to 1, L ${DIV[laws.base(m)].Lc} to ${DIV[laws.base(m)].Le}; shared chroma`,
 			items: armItems(m, DIV.above, "above"),
 		},
 	];
@@ -206,9 +206,10 @@ export function load(): void {
 	const named = (m: ModeId) => catHex(m).map((s) => [s.idx, s.hex] as const);
 	const seq = (m: ModeId) => seqItems(m).map((i) => i.hex);
 	const divArm = (m: ModeId, sub: string, side: string) => armItems(m, sub, side).map((i) => i.hex);
-	const pairs = (m: ModeId, k: NU.CvdKind | null, n: number) => NU.minPair(named(m).slice(0, n), k);
+	const pairs = (m: ModeId, k: laws.CvdKind | null, n: number) =>
+		laws.minPair(named(m).slice(0, n), k);
 
-	NU.domain({
+	laws.domain({
 		name: "data",
 		file: "domains/data.js",
 		job: "Data in charts. Readable first, pretty second. Categorical tells series apart, sequential shows how much, diverging shows below and above a center.",
@@ -242,8 +243,8 @@ export function load(): void {
 				check: (m) => {
 					const r = catHex(m).map((s) => ({
 						i: s.idx,
-						c: min(lv(m).map((g) => NU.cr(s.hex, g))),
-						a: min(lv(m).map((g) => NU.apca(s.hex, g))),
+						c: min(lv(m).map((g) => laws.cr(s.hex, g))),
+						a: min(lv(m).map((g) => laws.apca(s.hex, g))),
 					}));
 					const w = r.reduce((x, y) => (y.c < x.c ? y : x));
 					return {
@@ -291,7 +292,7 @@ export function load(): void {
 					const o = catHex("light-1"),
 						p = catHex("dark-1"),
 						d = o.map((s, i) =>
-							s.sub === "slate" ? 0 : Math.abs(NU.angD(NU.lch(s.hex).h, NU.lch(p[i].hex).h)),
+							s.sub === "slate" ? 0 : Math.abs(laws.angD(laws.lch(s.hex).h, laws.lch(p[i].hex).h)),
 						);
 					return { ok: max(d) <= 4, value: `max Δh ${f2(max(d))}°` };
 				},
@@ -316,7 +317,7 @@ export function load(): void {
 				why: "each step must look like the same amount more",
 				check: (m) => {
 					const a = seq(m),
-						d = a.slice(1).map((x, i) => NU.dE(x, a[i]));
+						d = a.slice(1).map((x, i) => laws.dE(x, a[i]));
 					return { ok: max(d) / min(d) < 1.6, value: `ΔE ${f2(min(d))} to ${f2(max(d))}` };
 				},
 			},
@@ -324,7 +325,7 @@ export function load(): void {
 				text: "sequential high end at least 3:1 on canvas",
 				why: "the most must stand off the ground as a mark does",
 				check: (m) => {
-					const c = NU.cr(seq(m).at(-1) as Hex, NU.get("surface", m, "slate", "canvas"));
+					const c = laws.cr(seq(m).at(-1) as Hex, laws.get("surface", m, "slate", "canvas"));
 					return { ok: c >= 3, value: `${f2(c)}:1` };
 				},
 			},
@@ -335,7 +336,7 @@ export function load(): void {
 					const a = divArm(m, DIV.below, "below"),
 						b = divArm(m, DIV.above, "above");
 					const dl = max(a.map((x, i) => Math.abs(L(x) - L(b[i])))),
-						dc = max(a.map((x, i) => Math.abs(NU.lch(x).C - NU.lch(b[i]).C)));
+						dc = max(a.map((x, i) => Math.abs(laws.lch(x).C - laws.lch(b[i]).C)));
 					return { ok: dl < 0.01 && dc <= 0.012, value: `ΔL ${f3(dl)}, ΔC ${f3(dc)}` };
 				},
 			},
@@ -348,7 +349,7 @@ export function load(): void {
 							divArm(m, DIV.above, "above").at(-1),
 						] as Hex[],
 						r = ([null, "deutan", "protan"] as const).map((k) =>
-							NU.dE(NU.sim(e[0], k), NU.sim(e[1], k)),
+							laws.dE(laws.sim(e[0], k), laws.sim(e[1], k)),
 						);
 					return { ok: min(r) >= 15, value: `normal / deutan / protan ${r.map(f2).join(" / ")}` };
 				},
@@ -357,7 +358,7 @@ export function load(): void {
 				text: "diverging center at least ΔE 3 from canvas",
 				why: "zero must still be painted, so an empty cell is not mistaken for zero",
 				check: (m) => {
-					const d = NU.dE(center(m), NU.get("surface", m, "slate", "canvas"));
+					const d = laws.dE(center(m), laws.get("surface", m, "slate", "canvas"));
 					return { ok: d >= 3, value: `ΔE ${f2(d)}` };
 				},
 			},
@@ -369,8 +370,8 @@ export function load(): void {
 						divArm(m, DIV.below, "below").at(-1),
 						divArm(m, DIV.above, "above").at(-1),
 					] as Hex[];
-					const c = min(e.flatMap((x) => lv(m).map((g) => NU.cr(x, g)))),
-						a = min(e.flatMap((x) => lv(m).map((g) => NU.apca(x, g))));
+					const c = min(e.flatMap((x) => lv(m).map((g) => laws.cr(x, g)))),
+						a = min(e.flatMap((x) => lv(m).map((g) => laws.apca(x, g))));
 					return { ok: c >= 4.5 && a >= 60, value: `${f2(c)}:1, Lc ${f0(a)}` };
 				},
 			},
@@ -390,11 +391,10 @@ export function load(): void {
 			"Known weak pairs, carried by marker, dash or direct label: yellow and red in light-1 under deuteranopia (ΔE 3.7, both land near L 0.65), cyan and gray (1.7 deutan), red and brown (2.8 protan), cyan and pink.",
 		],
 		proposals: [
-			'Theme, steel: data no longer picks it (light blue sits in cobalt). Update 02-theme.md: steel is picked by identity only, and its "light chart blue" reason goes.',
+			"Theme, steel: data no longer picks it (light blue sits in cobalt). Steel is picked by identity only.",
 			"Theme, cobalt depth: in light-1 the light blue must sit near L 0.64 for 3:1, where cobalt's 15% depth forces chroma 0.135 or more; it lands at #5689e5 (C 0.149), a mid blue ΔE 9.2 from c1 instead of Observable's pale periwinkle (the kit used #7395cd, C 0.092). Ask: let cobalt's depth reach 45% under the ceiling between L 0.55 and 0.75, or accept the brighter light-1 c8.",
 			"Theme, cobalt hue (optional): h0 259 to 263 with width 2.5 (the azure gap grows to 13°, indigo stays 10° or more away) would hold Observable's blue hue exactly instead of 4° bluer-cyan. Not needed: ΔE 1.05 today.",
 			"Theme, copper (optional): Observable's brown sits at hue 51, 8.7° under copper's spine. Holding it exactly needs h0 near 53, past the ±6° allowance and close to orange; the in-tube value is ΔE 0.94, so no change is asked.",
-			'Docs: 09-data.md categorical table changes to Observable\'s order with these bindings (c1 cobalt, c2 goldenrod, c3 tomato, c4 teal, c5 green, c6 pink, c7 violet, c8 cobalt, c9 copper, c10 slate), no off-spine moves; the "3:1 on canvas" rule becomes "3:1 and Lc 30 on every level", and the deuteranopia floor is open item resolved as reported, not gated.',
 		],
 	});
 }

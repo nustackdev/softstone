@@ -1,5 +1,5 @@
 {
-	"source": "pkgs/ts/design/src/color",
+	"source": "tokens/src/color",
 	"modes": [
 		"light-1",
 		"dark-1"

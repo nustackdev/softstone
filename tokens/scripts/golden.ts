@@ -1,4 +1,4 @@
-// Writes test/fixtures/color-golden.json from the TS generator, in the shape scripts/golden.cjs dumped from the experiment.
+// Writes test/fixtures/color-golden.json from the TS generator.
 // Run it only for an intended color change, after reading what moved in the failing golden test.
 // usage: node scripts/golden.ts
 import { writeFileSync } from "node:fs";
@@ -6,7 +6,7 @@ import { buildColor } from "../src/color/index.ts";
 
 const model = buildColor();
 const out = {
-	source: "pkgs/ts/design/src/color",
+	source: "tokens/src/color",
 	modes: [...model.modes],
 	domains: Object.fromEntries(
 		model.domains.map((d) => [

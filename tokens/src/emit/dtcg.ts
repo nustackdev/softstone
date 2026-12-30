@@ -3,7 +3,7 @@
 import { sets } from "../document/tree.ts";
 import { SCOPES, type ScopeName, type TokenDocument } from "../types.ts";
 
-export const RESOLVER_FILE = "nu.resolver.json";
+export const RESOLVER_FILE = "softstone.resolver.json";
 export const tokensFile = (setId: string) => `${setId}.tokens.json`;
 
 const json = (v: unknown) => `${JSON.stringify(v, null, "\t")}\n`;
@@ -36,10 +36,10 @@ function resolver(doc: TokenDocument): object {
 	}
 	return {
 		$schema: "https://www.designtokens.org/schemas/2025.10/resolver.json",
-		name: "Nu",
+		name: "softstone",
 		version: "2025.10",
 		description:
-			"The Nu design language: color primitives and roles, and every foundation. Roles are aliases of primitives.",
+			"The softstone design language: color primitives and roles, and every foundation. Roles are aliases of primitives.",
 		sets: {
 			base: {
 				description: "Scope-free tokens: the roles and every foundation value that does not vary.",

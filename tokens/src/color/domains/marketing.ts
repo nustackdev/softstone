@@ -3,13 +3,13 @@
 // the nearest value inside its sub-sphere. Fixed in every mode, like the brand grounds. The button and the mark stay brand's.
 import type { ModeId } from "../../types.ts";
 import type { Hex } from "../engine.ts";
-import * as NU from "../laws.ts";
+import * as laws from "../laws.ts";
 
 export function load(): void {
 	const f1 = (x: number) => x.toFixed(1),
 		f0 = (x: number) => x.toFixed(0),
 		min = (a: number[]) => Math.min(...a);
-	const WHITE = NU.LABEL.solid;
+	const WHITE = laws.LABEL.solid;
 
 	// ---------- parameters ----------
 	const HUES: [sub: string, h: number, why: string][] = [
@@ -37,21 +37,21 @@ export function load(): void {
 
 	// ---------- builder ----------
 	const step = (sub: string, h: number, L: number, C: number): Hex => {
-		const w = NU.Σ[sub].w - EDGE,
-			dh = Math.max(-w, Math.min(w, NU.angD(h, NU.spine(sub, L))));
+		const w = laws.Σ[sub].w - EDGE,
+			dh = Math.max(-w, Math.min(w, laws.angD(h, laws.spine(sub, L))));
 		// one chroma for the step: what the weakest of the four hues can hold
-		const target = min([C, ...HUES.map(([, x]) => NU.maxC(L, x))]);
-		return NU.at(sub, L, { dh, C: target });
+		const target = min([C, ...HUES.map(([, x]) => laws.maxC(L, x))]);
+		return laws.at(sub, L, { dh, C: target });
 	};
 
 	// ---------- helpers for rules ----------
-	const g = (m: ModeId, sub: string, idx: string) => NU.get("marketing", m, sub, idx);
-	const ground = (m: ModeId, k: "dark" | "light") => NU.get("brand", m, "slate", `ground-${k}`);
+	const g = (m: ModeId, sub: string, idx: string) => laws.get("marketing", m, sub, idx);
+	const ground = (m: ModeId, k: "dark" | "light") => laws.get("brand", m, "slate", `ground-${k}`);
 	/** The worst of the four hues for a text and ground pair, against a floor. */
 	const worst = (pair: (sub: string) => [Hex, Hex], cr: number, lc: number) => {
 		const p = HUES.map(([s]) => pair(s)),
-			c = min(p.map(([t, b]) => NU.cr(t, b))),
-			a = min(p.map(([t, b]) => NU.apca(t, b)));
+			c = min(p.map(([t, b]) => laws.cr(t, b))),
+			a = min(p.map(([t, b]) => laws.apca(t, b)));
 		return { ok: c >= cr && a >= lc, value: `${f1(c)}:1, Lc ${f0(a)}` };
 	};
 	const both = (...r: { ok: boolean; value: string }[]) => ({
@@ -59,7 +59,7 @@ export function load(): void {
 		value: r.map((x) => x.value).join("; "),
 	});
 
-	NU.domain({
+	laws.domain({
 		name: "marketing",
 		job: "Color on brand surfaces: the site, covers, slides, social and the pattern on them. Never in product UI.",
 		subspheres: HUES.map(([sub, , why]) => ({ sub, why })),
@@ -77,7 +77,7 @@ export function load(): void {
 				why: "a brand surface looks the same everywhere, like the grounds it sits on",
 				check: (m) => {
 					const bad = HUES.flatMap(([s]) =>
-						STEPS.filter(([i]) => NU.MODES.some((x) => g(x.id, s, i) !== g(m, s, i))).map(
+						STEPS.filter(([i]) => laws.MODES.some((x) => g(x.id, s, i) !== g(m, s, i))).map(
 							([i]) => `${s} ${i}`,
 						),
 					);
@@ -144,8 +144,10 @@ export function load(): void {
 				why: "four colors, not three; under deuteranopia cobalt and violet meet, so hue is never the only signal",
 				check: (m) => {
 					const v = HUES.map(([s]) => g(m, s, "5")),
-						d = min(v.slice(1).map((x, i) => NU.dE(x, v[i]))),
-						dd = min(v.slice(1).map((x, i) => NU.dE(NU.sim(x, "deutan"), NU.sim(v[i], "deutan"))));
+						d = min(v.slice(1).map((x, i) => laws.dE(x, v[i]))),
+						dd = min(
+							v.slice(1).map((x, i) => laws.dE(laws.sim(x, "deutan"), laws.sim(v[i], "deutan"))),
+						);
 					return { ok: d >= 8, value: `ΔE ${f1(d)}, deutan ${f1(dd)}` };
 				},
 			},
@@ -154,7 +156,7 @@ export function load(): void {
 				why: "a brand color must not read as an error",
 				check: (m) => {
 					const d = min(
-						["5", "6"].map((i) => NU.dE(g(m, "pink", i), NU.get("status", m, "red", "9"))),
+						["5", "6"].map((i) => laws.dE(g(m, "pink", i), laws.get("status", m, "red", "9"))),
 					);
 					return { ok: d >= 8, value: `ΔE ${f1(d)}` };
 				},

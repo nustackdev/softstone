@@ -1,5 +1,4 @@
 import { existsSync, readFileSync } from "node:fs";
-import { homedir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { foundations } from "../src/foundations/index.ts";
@@ -18,9 +17,8 @@ import {
 } from "../src/types.ts";
 import golden from "./fixtures/color-golden.json" with { type: "json" };
 
-const DOCS =
-	process.env.NU_DESIGN_DOCS ??
-	join(homedir(), "Projects/arkkln/go/projects/nustackdev/design-next");
+// The design documents the tokens cite live outside this repo. Point SOFTSTONE_DESIGN_DOCS at them to check the citations.
+const DOCS = process.env.SOFTSTONE_DESIGN_DOCS ?? "";
 
 // ---------- a color model stub from the golden, until the color port lands ----------
 
@@ -264,7 +262,7 @@ describe("foundations", () => {
 		expect(bad.map((t) => `${t.where}: ${t.path}`)).toEqual([]);
 	});
 
-	it.skipIf(!existsSync(DOCS))("cites a source doc that exists under design-next", () => {
+	it.skipIf(!existsSync(DOCS))("cites a source doc that exists", () => {
 		const bad = all.filter((t) => {
 			const source = t.token.$extensions?.["dev.nustack"].source;
 			if (!source) return true;

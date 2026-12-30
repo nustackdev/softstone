@@ -1,5 +1,5 @@
-// The role formula: the TS port gives the experiment's roles (test/fixtures/roles-formula.json, dumped by
-// scripts/roles.cjs from formula.cjs), every name follows the grammar of 04-roles.md, every role resolves.
+// The role formula: the TS port gives the experiment's roles (its dump, test/fixtures/roles-formula.json),
+// every name follows the grammar, every role resolves.
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { buildColor } from "../src/color/index.ts";
@@ -27,7 +27,7 @@ const formula: { modes: string[]; roles: FormulaRole[] } = JSON.parse(
 );
 const doc = buildDocument(buildColor(), foundations);
 
-/** The counts 04-roles.md states per family. */
+/** The counts per family. */
 const SPEC_COUNTS: Record<RoleFamily, number> = {
 	emphasis: 87,
 	identity: 99,
@@ -57,7 +57,7 @@ describe("role formula", () => {
 		expect(Object.keys(SPEC_COUNTS)).toEqual([...ROLE_FAMILIES]);
 	});
 
-	it("binds the same names to the same addresses as formula.cjs, in its order", () => {
+	it("binds the same names to the same addresses as the experiment, in its order", () => {
 		const got = ROLES.map((r) => ({ name: r.name, family: r.family, ref: [...r.ref] }));
 		const want = formula.roles.map(({ values: _, ...r }) => r);
 		expect(got).toEqual(want);
@@ -74,8 +74,8 @@ describe("role formula", () => {
 				if (got !== f.values[m]) apart[`${m} ${f.ref.join(".")}`] = `${f.values[m]} -> ${got}`;
 			}
 		}
-		// formula.cjs reads each address lazily, in role order, from an unsealed experiment, so its gamut memo
-		// rounds this one primitive a step apart from the experiment's own dump (scripts/golden.cjs). The
+		// The experiment read each address lazily, in role order, from an unsealed engine, so its gamut memo
+		// rounded this one primitive a step apart from the experiment's own dump of the colors. The
 		// generator matches the dump, as the golden test proves; the address is the formula's.
 		expect(apart).toEqual({
 			"light-1 identity.goldenrod.subtler": "#fce2a2 -> #fce2a3",

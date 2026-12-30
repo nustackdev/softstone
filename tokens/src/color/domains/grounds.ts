@@ -3,24 +3,24 @@
 // which is the top of slate's gray core and the label of every solid.
 import type { ModeId } from "../../types.ts";
 import type { Hex } from "../engine.ts";
-import * as NU from "../laws.ts";
+import * as laws from "../laws.ts";
 
 // The experiment ran this body once as a script at load; buildColor() runs it once per build, after a reset.
 export function load(): void {
-	const L = (hx: Hex) => NU.lch(hx).L,
+	const L = (hx: Hex) => laws.lch(hx).L,
 		f2 = (x: number) => x.toFixed(2),
 		f3 = (x: number) => x.toFixed(3),
 		f0 = (x: number) => x.toFixed(0);
-	const dark = (m: ModeId) => NU.base(m) === "dark";
-	const lv = (m: ModeId) => NU.LEVELS.map((l) => NU.get("surface", m, "slate", l));
-	const ink = (m: ModeId, i: string) => NU.get("content", m, "slate", i);
+	const dark = (m: ModeId) => laws.base(m) === "dark";
+	const lv = (m: ModeId) => laws.LEVELS.map((l) => laws.get("surface", m, "slate", l));
+	const ink = (m: ModeId, i: string) => laws.get("content", m, "slate", i);
 	const min = (a: number[]) => Math.min(...a);
 	// composite of a state wash over a ground
-	const over = (m: ModeId, w: string, g: Hex) => NU.get("state", m, "slate", w, g);
+	const over = (m: ModeId, w: string, g: Hex) => laws.get("state", m, "slate", w, g);
 	const washed = (m: ModeId) => lv(m).flatMap((g) => ["hover", "press"].map((w) => over(m, w, g)));
 	const textOn = (hx: Hex, grounds: Hex[], cr: number, lc: number) => {
-		const c = min(grounds.map((g) => NU.cr(hx, g))),
-			a = min(grounds.map((g) => NU.apca(hx, g)));
+		const c = min(grounds.map((g) => laws.cr(hx, g))),
+			a = min(grounds.map((g) => laws.apca(hx, g)));
 		return { ok: c >= cr && a >= lc, value: `${f2(c)}:1, Lc ${f0(a)}` };
 	};
 
@@ -32,7 +32,7 @@ export function load(): void {
 		raised: "cards, panels, inputs",
 		overlay: "menus, popovers, dialogs, tooltips",
 	};
-	NU.domain({
+	laws.domain({
 		name: "surface",
 		job: "What everything sits on, by level. Five slate levels, higher is lighter in both modes; in dark the levels carry elevation.",
 		subspheres: [
@@ -46,11 +46,11 @@ export function load(): void {
 				sub: "slate",
 				name: "levels",
 				kind: "scale",
-				note: `neutral law: canvas L ${NU.NEUTRAL[NU.base(m)].canvas}, step ${NU.NEUTRAL[NU.base(m)].step}, growth ${NU.NEUTRAL[NU.base(m)].g}`,
-				items: NU.LEVELS.map((l) => ({
+				note: `neutral law: canvas L ${laws.NEUTRAL[laws.base(m)].canvas}, step ${laws.NEUTRAL[laws.base(m)].step}, growth ${laws.NEUTRAL[laws.base(m)].g}`,
+				items: laws.LEVELS.map((l) => ({
 					idx: l,
-					hex: NU.level(m, l),
-					note: `${LEVEL_JOB[l]}; L ${f3(NU.levelL(m, l))}`,
+					hex: laws.level(m, l),
+					note: `${LEVEL_JOB[l]}; L ${f3(laws.levelL(m, l))}`,
 				})),
 			},
 		],
@@ -71,7 +71,7 @@ export function load(): void {
 				check: (m) => {
 					const d = lv(m)
 						.slice(1)
-						.map((h, i) => NU.dE(h, lv(m)[i]));
+						.map((h, i) => laws.dE(h, lv(m)[i]));
 					return { ok: min(d) >= 1, value: `min ΔE ${f2(min(d))}` };
 				},
 			},
@@ -100,7 +100,7 @@ export function load(): void {
 				why: "an untinted gray beside a tinted one reads as dirt",
 				check: (m) => {
 					const a = lv(m).filter((h) => h !== "#ffffff"),
-						c = min(a.map((h) => NU.lch(h).C));
+						c = min(a.map((h) => laws.lch(h).C));
 					return { ok: c >= 0.002, value: `min C ${f3(c)}` };
 				},
 			},
@@ -116,12 +116,11 @@ export function load(): void {
 		proposals: [
 			"Theme: bright sub-spheres (amber, goldenrod, yellow, lime) have ceilings near 0.014 below L 0.3, so their dark-mode steps 1 to 7 read brown-gray. A wider spread below the peak (s 0.45 instead of 0.33) for these four would let dark warning backgrounds carry visible tint.",
 			"check.cjs: alpha items skip the tube check; checking the alpha base color too would catch an untinted scrim or wash.",
-			"Docs: 04-grounds.md should take this domain's indices (line strong, content on-solid and on-bright) and its laws; 11-laws.md should replace the step table with NU.STEPS (targets, not lightnesses).",
 		],
 	});
 
 	// ---------- content ----------
-	NU.domain({
+	laws.domain({
 		name: "content",
 		job: "Text and icons on surfaces. Four positions in equal APCA notches, held on every level and on hover and press washes.",
 		subspheres: [
@@ -134,24 +133,24 @@ export function load(): void {
 				kind: "set",
 				note: "placed by APCA and WCAG targets against the worst level, never by lightness",
 				items: [
-					...Object.keys(NU.INK).map((i) => {
-						const t = NU.INK[i],
-							lc = typeof t.lc === "object" ? t.lc[NU.base(m)] : t.lc;
-						const ow = t.onWash && (t.onWash.light ? t.onWash[NU.base(m)] : t.onWash);
+					...Object.keys(laws.INK).map((i) => {
+						const t = laws.INK[i],
+							lc = typeof t.lc === "object" ? t.lc[laws.base(m)] : t.lc;
+						const ow = t.onWash && (t.onWash.light ? t.onWash[laws.base(m)] : t.onWash);
 						return {
 							idx: i,
-							hex: NU.ink(m, i),
+							hex: laws.ink(m, i),
 							note: `${t.job}; target Lc ${lc} and ${t.cr}:1 on every level${ow ? `, Lc ${ow.lc} and ${ow.cr}:1 on hover and press` : ""}`,
 						};
 					}),
 					{
 						idx: "on-solid",
-						hex: NU.LABEL.solid,
+						hex: laws.LABEL.solid,
 						note: "label on chromatic solids (step 9, 10); the same in both modes",
 					},
 					{
 						idx: "on-bright",
-						hex: NU.LABEL.bright,
+						hex: laws.LABEL.bright,
 						note: "label on bright solids (amber, goldenrod, yellow, lime); the same in both modes",
 					},
 				],
@@ -162,7 +161,7 @@ export function load(): void {
 				text: "primary at least 12:1 on canvas",
 				why: "body text read for hours; margin above AAA",
 				check: (m) => {
-					const c = NU.cr(ink(m, "primary"), NU.get("surface", m, "slate", "canvas"));
+					const c = laws.cr(ink(m, "primary"), laws.get("surface", m, "slate", "canvas"));
 					return { ok: c >= 12, value: `${f2(c)}:1` };
 				},
 			},
@@ -204,8 +203,8 @@ export function load(): void {
 				text: "adjacent positions at least ΔE 5 apart",
 				why: "each position must read one notch quieter, or it is not a position",
 				check: (m) => {
-					const a = Object.keys(NU.INK).map((i) => ink(m, i)),
-						d = a.slice(1).map((h, i) => NU.dE(h, a[i]));
+					const a = Object.keys(laws.INK).map((i) => ink(m, i)),
+						d = a.slice(1).map((h, i) => laws.dE(h, a[i]));
 					return { ok: min(d) >= 5, value: `ΔE ${d.map(f2).join(" / ")}` };
 				},
 			},
@@ -213,7 +212,7 @@ export function load(): void {
 				text: "on-solid at least 4.5:1 and Lc 60 on azure, red, green, violet 9",
 				why: "words on a fill; the step law places 9 for this label",
 				check: (m) => {
-					const a = ["azure", "red", "green", "violet"].map((s) => NU.scale(s, m)[8].hex);
+					const a = ["azure", "red", "green", "violet"].map((s) => laws.scale(s, m)[8].hex);
 					return textOn(ink(m, "on-solid"), a, 4.5, 60);
 				},
 			},
@@ -222,7 +221,8 @@ export function load(): void {
 				why: "bright solids carry the dark label; white on them fails",
 				check: (m) => {
 					const a = ["amber", "yellow", "goldenrod", "lime"].flatMap((s) =>
-						NU.scale(s, m)
+						laws
+							.scale(s, m)
 							.slice(8, 10)
 							.map((x) => x.hex),
 					);
@@ -243,7 +243,7 @@ export function load(): void {
 	});
 
 	// ---------- line ----------
-	NU.domain({
+	laws.domain({
 		name: "line",
 		job: "Borders and dividers. Three grouping lines by ratio on raised, one control line that holds 3:1 everywhere.",
 		subspheres: [
@@ -258,11 +258,11 @@ export function load(): void {
 				name: "lines",
 				kind: "scale",
 				note: "solid, never alpha: a solid line keeps one value on every level",
-				items: Object.keys(NU.LINE).map((i) => {
-					const t = NU.LINE[i];
+				items: Object.keys(laws.LINE).map((i) => {
+					const t = laws.LINE[i];
 					return {
 						idx: i,
-						hex: NU.line(m, i),
+						hex: laws.line(m, i),
 						note: `${t.job}; ${t.cr}:1${t.lc ? ` and Lc ${t.lc}` : ""} vs ${t.vs === "levels" ? "every level" : t.vs}`,
 					};
 				}),
@@ -273,9 +273,9 @@ export function load(): void {
 				text: "control at least 3:1 on raised",
 				why: "a control's edge is how you find it (WCAG 1.4.11)",
 				check: (m) => {
-					const c = NU.cr(
-						NU.get("line", m, "slate", "control"),
-						NU.get("surface", m, "slate", "raised"),
+					const c = laws.cr(
+						laws.get("line", m, "slate", "control"),
+						laws.get("surface", m, "slate", "raised"),
 					);
 					return { ok: c >= 3, value: `${f2(c)}:1` };
 				},
@@ -283,15 +283,15 @@ export function load(): void {
 			{
 				text: "control at least 3:1 and Lc 30 on every level",
 				why: "inputs sit in sidebars, on cards and in dialogs",
-				check: (m) => textOn(NU.get("line", m, "slate", "control"), lv(m), 3, 30),
+				check: (m) => textOn(laws.get("line", m, "slate", "control"), lv(m), 3, 30),
 			},
 			{
 				text: "subtle, default, strong, control rise in contrast on every level",
 				why: "a stronger line must never read weaker on some surface",
 				check: (m) => {
-					const ls = Object.keys(NU.LINE).map((i) => NU.get("line", m, "slate", i));
+					const ls = Object.keys(laws.LINE).map((i) => laws.get("line", m, "slate", i));
 					const ok = lv(m).every((g) =>
-						ls.every((h, i) => !i || NU.cr(h, g) > NU.cr(ls[i - 1], g)),
+						ls.every((h, i) => !i || laws.cr(h, g) > laws.cr(ls[i - 1], g)),
 					);
 					return { ok, value: ok ? "holds" : "breaks" };
 				},
@@ -300,7 +300,7 @@ export function load(): void {
 				text: "subtle at least ΔE 3 from every level",
 				why: "a hairline must show on every surface it crosses, menus included",
 				check: (m) => {
-					const d = min(lv(m).map((g) => NU.dE(NU.get("line", m, "slate", "subtle"), g)));
+					const d = min(lv(m).map((g) => laws.dE(laws.get("line", m, "slate", "subtle"), g)));
 					return { ok: d >= 3, value: `min ΔE ${f2(d)}` };
 				},
 			},
@@ -309,10 +309,12 @@ export function load(): void {
 				why: "they group, they do not identify",
 				check: (m) => ({
 					ok: true,
-					value: `${Object.keys(NU.LINE)
+					value: `${Object.keys(laws.LINE)
 						.slice(0, 3)
 						.map((i) =>
-							f2(NU.cr(NU.get("line", m, "slate", i), NU.get("surface", m, "slate", "raised"))),
+							f2(
+								laws.cr(laws.get("line", m, "slate", i), laws.get("surface", m, "slate", "raised")),
+							),
 						)
 						.join(" / ")} on raised`,
 				}),
@@ -332,12 +334,12 @@ export function load(): void {
 	// so every text position keeps reading on a selected row or selected text
 	const SEL = { k: 1 };
 	const selection = (m: ModeId) =>
-		NU.solve("azure", m, {
+		laws.solve("azure", m, {
 			dir: dark(m) ? -1 : 1,
 			k: SEL.k,
-			cons: [{ vs: [NU.ink(m, "tertiary")], cr: 4.55, lc: 60.5 }],
+			cons: [{ vs: [laws.ink(m, "tertiary")], cr: 4.55, lc: 60.5 }],
 		}).hex; // a hair over the floor so 8-bit rounding never lands under it
-	NU.domain({
+	laws.domain({
 		name: "state",
 		job: "Interaction washes (hover, press, press-strong) made of primary ink at alpha, and selection on azure.",
 		subspheres: [
@@ -352,11 +354,11 @@ export function load(): void {
 				sub: "slate",
 				name: "washes",
 				kind: "set",
-				note: `primary ink at alpha; ΔL over base ${["hover", "press", "press-strong"].map((w) => f3(NU.washDL(m, w))).join(" / ")}`,
+				note: `primary ink at alpha; ΔL over base ${["hover", "press", "press-strong"].map((w) => f3(laws.washDL(m, w))).join(" / ")}`,
 				items: ["hover", "press", "press-strong"].map((w) => ({
 					idx: w,
-					alpha: NU.wash(m, w),
-					note: `moves base by ${f3(NU.washDL(m, w))} L`,
+					alpha: laws.wash(m, w),
+					note: `moves base by ${f3(laws.washDL(m, w))} L`,
 				})),
 			},
 			{
@@ -372,7 +374,7 @@ export function load(): void {
 				text: "washes step evenly: press and press-strong each one equal step past hover",
 				why: "rest, hover, press always move the same way by the same amount",
 				check: (m) => {
-					const b = NU.get("surface", m, "slate", "base"),
+					const b = laws.get("surface", m, "slate", "base"),
 						d = ["hover", "press", "press-strong"].map((w) => Math.abs(L(b) - L(over(m, w, b)))),
 						s1 = d[1] - d[0],
 						s2 = d[2] - d[1];
@@ -391,20 +393,21 @@ export function load(): void {
 				text: "press reads apart from hover on every level (ΔE at least 2.5)",
 				why: "pressing must visibly answer, not just hold the hover",
 				check: (m) => {
-					const d = min(lv(m).map((g) => NU.dE(over(m, "hover", g), over(m, "press", g))));
+					const d = min(lv(m).map((g) => laws.dE(over(m, "hover", g), over(m, "press", g))));
 					return { ok: d >= 2.5, value: `min ΔE ${f2(d)}` };
 				},
 			},
 			{
 				text: "primary text at least 7:1 and Lc 75 on selection",
 				why: "selected text is still being read",
-				check: (m) => textOn(ink(m, "primary"), [NU.get("state", m, "azure", "selection")], 7, 75),
+				check: (m) =>
+					textOn(ink(m, "primary"), [laws.get("state", m, "azure", "selection")], 7, 75),
 			},
 			{
 				text: "secondary and tertiary at least 4.5:1 and Lc 60 on selection",
 				why: "a selected row keeps its metadata",
 				check: (m) => {
-					const s = [NU.get("state", m, "azure", "selection")],
+					const s = [laws.get("state", m, "azure", "selection")],
 						a = textOn(ink(m, "secondary"), s, 4.5, 60),
 						b = textOn(ink(m, "tertiary"), s, 4.5, 60);
 					return { ok: a.ok && b.ok, value: `sec ${a.value}; ter ${b.value}` };
@@ -414,11 +417,11 @@ export function load(): void {
 				text: "selection at least ΔE 5 from canvas and from every level",
 				why: "a selection you cannot see is no selection",
 				check: (m) => {
-					const s = NU.get("state", m, "azure", "selection"),
-						d = min(lv(m).map((g) => NU.dE(s, g)));
+					const s = laws.get("state", m, "azure", "selection"),
+						d = min(lv(m).map((g) => laws.dE(s, g)));
 					return {
 						ok: d >= 5,
-						value: `canvas ${f2(NU.dE(s, NU.get("surface", m, "slate", "canvas")))}, min ${f2(d)}`,
+						value: `canvas ${f2(laws.dE(s, laws.get("surface", m, "slate", "canvas")))}, min ${f2(d)}`,
 					};
 				},
 			},
@@ -426,8 +429,8 @@ export function load(): void {
 				text: "selection at least ΔE 5 from press over base",
 				why: "selected and pressed are different states and must not be confused",
 				check: (m) => {
-					const b = NU.get("surface", m, "slate", "base"),
-						d = NU.dE(NU.get("state", m, "azure", "selection"), over(m, "press", b));
+					const b = laws.get("surface", m, "slate", "base"),
+						d = laws.dE(laws.get("state", m, "azure", "selection"), over(m, "press", b));
 					return { ok: d >= 5, value: `ΔE ${f2(d)}` };
 				},
 			},
@@ -444,7 +447,7 @@ export function load(): void {
 
 	// ---------- overlay ----------
 	// the deepest slate, at full tint share: scrims and shadows keep the ground's temperature
-	const DEEP = NU.neutral("dark-1", 0.12, { k: 1 });
+	const DEEP = laws.neutral("dark-1", 0.12, { k: 1 });
 	const solveA = (pass: (a: number) => boolean, lo = 0, hi = 0.95) => {
 		for (let i = 0; i < 30; i++) {
 			const a = (lo + hi) / 2;
@@ -457,23 +460,23 @@ export function load(): void {
 	const scrimA = (m: ModeId) =>
 		solveA(
 			(a) =>
-				NU.apca(
-					NU.blend(NU.ink(m, "primary"), DEEP, a),
-					NU.blend(NU.level(m, "canvas"), DEEP, a),
+				laws.apca(
+					laws.blend(laws.ink(m, "primary"), DEEP, a),
+					laws.blend(laws.level(m, "canvas"), DEEP, a),
 				) <= 45,
 		);
 	// shadow: the alpha that darkens canvas by a fixed lightness at full strength (light 0.10, dark 0.05; dark has little room below)
 	const SHADOW = { light: 0.1, dark: 0.05 };
 	const shadowA = (m: ModeId) => {
-		const c = NU.level(m, "canvas");
-		return solveA((a) => L(c) - L(NU.blend(c, DEEP, a)) >= SHADOW[NU.base(m)]);
+		const c = laws.level(m, "canvas");
+		return solveA((a) => L(c) - L(laws.blend(c, DEEP, a)) >= SHADOW[laws.base(m)]);
 	};
 	// media: what sits on a picture is the same in both modes. Media scrim: least alpha at which white reads 4.5:1 and Lc 60 over a white picture
 	const MEDIA_A = solveA((a) => {
-		const g = NU.blend("#ffffff", DEEP, a);
-		return NU.cr("#ffffff", g) >= 4.5 && NU.apca("#ffffff", g) >= 60;
+		const g = laws.blend("#ffffff", DEEP, a);
+		return laws.cr("#ffffff", g) >= 4.5 && laws.apca("#ffffff", g) >= 60;
 	});
-	NU.domain({
+	laws.domain({
 		name: "overlay",
 		job: "What covers the product: the scrim behind a modal, the shadow color, and what sits on pictures and video.",
 		subspheres: [
@@ -497,7 +500,7 @@ export function load(): void {
 					{
 						idx: "shadow",
 						alpha: [DEEP, shadowA(m)],
-						note: `shadow color at full strength; darkens canvas by ${SHADOW[NU.base(m)]} L`,
+						note: `shadow color at full strength; darkens canvas by ${SHADOW[laws.base(m)]} L`,
 					},
 				],
 			},
@@ -514,7 +517,7 @@ export function load(): void {
 					},
 					{
 						idx: "media-chip",
-						hex: NU.level("dark-1", "overlay"),
+						hex: laws.level("dark-1", "overlay"),
 						note: "chips and menus on a picture: the dark overlay level",
 					},
 					{ idx: "media-fg", hex: "#ffffff", note: "text and glyphs on a picture" },
@@ -526,10 +529,10 @@ export function load(): void {
 				text: "primary text behind the scrim drops to Lc 45 or less",
 				why: "what is behind a modal stays visible but stops competing for the eye",
 				check: (m) => {
-					const [x, a] = NU.item("overlay", m, "slate", "scrim").alpha as readonly [Hex, number],
-						v = NU.apca(
-							NU.blend(ink(m, "primary"), x, a),
-							NU.blend(NU.get("surface", m, "slate", "canvas"), x, a),
+					const [x, a] = laws.item("overlay", m, "slate", "scrim").alpha as readonly [Hex, number],
+						v = laws.apca(
+							laws.blend(ink(m, "primary"), x, a),
+							laws.blend(laws.get("surface", m, "slate", "canvas"), x, a),
 						);
 					return { ok: v <= 45.5, value: `Lc ${f0(v)} at ${a}` };
 				},
@@ -539,7 +542,8 @@ export function load(): void {
 				why: "the modal must lift off what it covers, in dark too where shadows barely show",
 				check: (m) => {
 					const d =
-						L(NU.get("surface", m, "slate", "overlay")) - L(NU.get("overlay", m, "slate", "scrim"));
+						L(laws.get("surface", m, "slate", "overlay")) -
+						L(laws.get("overlay", m, "slate", "scrim"));
 					return { ok: d >= 0.05, value: `ΔL ${f3(d)}` };
 				},
 			},
@@ -548,8 +552,8 @@ export function load(): void {
 				why: "controls on video must read over the brightest frame",
 				check: (m) =>
 					textOn(
-						NU.get("overlay", m, "slate", "media-fg"),
-						[NU.get("overlay", m, "slate", "media-scrim", "#ffffff")],
+						laws.get("overlay", m, "slate", "media-fg"),
+						[laws.get("overlay", m, "slate", "media-scrim", "#ffffff")],
 						4.5,
 						60,
 					),
@@ -559,8 +563,8 @@ export function load(): void {
 				why: "chip labels on a picture are body-size text",
 				check: (m) =>
 					textOn(
-						NU.get("overlay", m, "slate", "media-fg"),
-						[NU.get("overlay", m, "slate", "media-chip")],
+						laws.get("overlay", m, "slate", "media-fg"),
+						[laws.get("overlay", m, "slate", "media-chip")],
 						7,
 						75,
 					),
@@ -573,8 +577,8 @@ export function load(): void {
 						ks = ["media-scrim", "media-chip", "media-fg"];
 					const ok = ks.every(
 						(k) =>
-							JSON.stringify(NU.item("overlay", m, "slate", k)) ===
-							JSON.stringify(NU.item("overlay", o, "slate", k)),
+							JSON.stringify(laws.item("overlay", m, "slate", k)) ===
+							JSON.stringify(laws.item("overlay", o, "slate", k)),
 					);
 					return { ok, value: ok ? "holds" : "differs" };
 				},
@@ -583,8 +587,8 @@ export function load(): void {
 				text: "scrim and shadow color is tinted slate (inside the tube, chroma at least 0.02)",
 				why: "a tinted shadow keeps the ground's temperature",
 				check: () => {
-					const c = NU.lch(DEEP).C,
-						t = NU.inTube("slate", DEEP).ok;
+					const c = laws.lch(DEEP).C,
+						t = laws.inTube("slate", DEEP).ok;
 					return { ok: t && c >= 0.02, value: `${DEEP} C ${f3(c)}` };
 				},
 			},

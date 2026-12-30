@@ -50,7 +50,7 @@ export interface ColorGroup {
 	fn?: (t: number) => string;
 }
 
-// ---------- color roles (design-next 03-tokens/04-roles.md) ----------
+// ---------- color roles ----------
 
 /** What a role name starts with: the CSS property family it paints. */
 export const ROLE_PROPERTIES = ["bg", "text", "border", "ring", "fill", "stroke"] as const;
@@ -167,9 +167,9 @@ export interface DtcgDuration {
 
 export type TokenStatus = "locked" | "proposed" | "draft";
 
-export interface NuExtension {
+export interface SoftstoneExtension {
 	status: TokenStatus;
-	/** The design doc that decides this value, relative to design-next, e.g. "02-foundations/03-space/01-spacing.md". */
+	/** The design document that decides this value, e.g. "02-foundations/03-space/01-spacing.md". See README.md. */
 	source?: string;
 }
 
@@ -178,7 +178,7 @@ export interface Token<V = unknown> {
 	/** A literal, or an alias "{path.to.token}". */
 	$value: V | string;
 	$description?: string;
-	$extensions?: { "dev.nustack": NuExtension };
+	$extensions?: { "dev.nustack": SoftstoneExtension };
 }
 
 export interface TokenGroup {

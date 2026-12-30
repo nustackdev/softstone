@@ -3,18 +3,18 @@
 // nothing here is a typed hex. Labels on fills are content's (on-solid white, primary ink), referenced, not copied.
 import type { ModeId } from "../../types.ts";
 import type { Hex } from "../engine.ts";
-import * as NU from "../laws.ts";
+import * as laws from "../laws.ts";
 
 // The experiment ran this body once as a script at load; buildColor() runs it once per build, after a reset.
 export function load(): void {
 	const f2 = (x: number) => x.toFixed(2),
 		f3 = (x: number) => x.toFixed(3),
 		f0 = (x: number) => x.toFixed(0);
-	const Lof = (hx: Hex) => NU.lch(hx).L,
+	const Lof = (hx: Hex) => laws.lch(hx).L,
 		min = (a: number[]) => Math.min(...a);
-	const dark = (m: ModeId) => NU.base(m) === "dark",
+	const dark = (m: ModeId) => laws.base(m) === "dark",
 		away = (m: ModeId) => (dark(m) ? 1 : -1); // away from the grounds: darker in light, lighter in dark
-	const W = NU.LABEL.solid;
+	const W = laws.LABEL.solid;
 
 	// ---------- parameters, the only knobs ----------
 	const ACT = {
@@ -45,19 +45,19 @@ export function load(): void {
 			if (!memo.has(k)) memo.set(k, f());
 			return memo.get(k) as T;
 		};
-	const lv = (m: ModeId) => NU.levels(m),
-		wg = (m: ModeId) => NU.washGrounds(m),
-		body = (m: ModeId) => [NU.level(m, "canvas"), NU.level(m, "base")];
+	const lv = (m: ModeId) => laws.levels(m),
+		wg = (m: ModeId) => laws.washGrounds(m),
+		body = (m: ModeId) => [laws.level(m, "canvas"), laws.level(m, "base")];
 	// a value one lightness step past another, kept inside its sub-sphere. Slate takes the neutral law's band at that
 	// lightness, which is inside slate by construction; a chroma share of the slate cap would tint it past its band
 	const stepFrom = (sub: string, m: ModeId, L: number, n: number, s = ACT.step): Hex => {
 		const L1 = L - n * s;
-		return sub === "slate" ? NU.neutral(m, L1) : NU.fit(sub, NU.at(sub, L1), L1, {}, m);
+		return sub === "slate" ? laws.neutral(m, L1) : laws.fit(sub, laws.at(sub, L1), L1, {}, m);
 	};
 	// white-label fills: identical in both modes, because a solid button is the same object everywhere
 	const fill = (sub: string): Hex[] =>
 		once(`fill${sub}`, () => {
-			const r = NU.solve(sub, "light-1", {
+			const r = laws.solve(sub, "light-1", {
 				dir: -1,
 				cons: [{ vs: [W], cr: ACT.fill.cr, lc: ACT.fill.lc }],
 			});
@@ -67,14 +67,14 @@ export function load(): void {
 		once(
 			"ring",
 			() =>
-				NU.solve("violet", "light-1", { dir: -1, cons: [{ vs: fill("violet"), cr: ACT.ring }] })
+				laws.solve("violet", "light-1", { dir: -1, cons: [{ vs: fill("violet"), cr: ACT.ring }] })
 					.hex,
 		);
 	const focus = (m: ModeId): Hex =>
 		once(
 			`focus${m}`,
 			() =>
-				NU.solve("violet", m, {
+				laws.solve("violet", m, {
 					dir: away(m),
 					cons: [{ vs: [...lv(m), ...wg(m)], cr: ACT.focus.cr, lc: ACT.focus.lc }],
 				}).hex,
@@ -83,7 +83,7 @@ export function load(): void {
 		once(
 			`link${m}`,
 			() =>
-				NU.solve("violet", m, {
+				laws.solve("violet", m, {
 					dir: away(m),
 					k: ACT.link.k,
 					cons: [
@@ -96,7 +96,7 @@ export function load(): void {
 		once(
 			`linkh${m}`,
 			() =>
-				NU.solve("violet", m, {
+				laws.solve("violet", m, {
 					dir: away(m),
 					k: ACT.linkHover.k,
 					cons: [
@@ -108,7 +108,7 @@ export function load(): void {
 	// secondary moves away from the grounds (darker in light, lighter in dark), the way every slate state does
 	const secondary = (m: ModeId): Hex[] =>
 		once(`sec${m}`, () => {
-			const r = NU.solve("slate", m, { dir: away(m), cons: [{ vs: lv(m), cr: ACT.secondary }] });
+			const r = laws.solve("slate", m, { dir: away(m), cons: [{ vs: lv(m), cr: ACT.secondary }] });
 			return [
 				r.hex,
 				stepFrom("slate", m, r.L, -away(m), ACT.secStep),
@@ -118,30 +118,32 @@ export function load(): void {
 	const disabled = (m: ModeId): Hex =>
 		once(
 			`dis${m}`,
-			() => NU.solve("slate", m, { dir: away(m), cons: [{ vs: lv(m), cr: ACT.disabled }] }).hex,
+			() => laws.solve("slate", m, { dir: away(m), cons: [{ vs: lv(m), cr: ACT.disabled }] }).hex,
 		);
 	const disabledLabel = (m: ModeId): Hex =>
 		once(
 			`disl${m}`,
 			() =>
-				NU.solve("slate", m, { dir: away(m), cons: [{ vs: [disabled(m)], ...ACT.disabledLabel }] })
-					.hex,
+				laws.solve("slate", m, {
+					dir: away(m),
+					cons: [{ vs: [disabled(m)], ...ACT.disabledLabel }],
+				}).hex,
 		);
 
 	// ---------- reading back ----------
-	const A = (m: ModeId, sub: string, idx: string) => NU.get("action", m, sub, idx);
+	const A = (m: ModeId, sub: string, idx: string) => laws.get("action", m, sub, idx);
 	const states = (m: ModeId, sub: string, name: string) =>
 		["", "-hover", "-press"].map((s) => A(m, sub, name + s));
 	const prim = (m: ModeId) => states(m, "violet", "primary"),
 		dest = (m: ModeId) => states(m, "red", "destructive"),
 		sec = (m: ModeId) => states(m, "slate", "secondary");
-	const ink = (m: ModeId, i: string) => NU.get("content", m, "slate", i);
-	const surf = (m: ModeId) => NU.LEVELS.map((l) => NU.get("surface", m, "slate", l));
+	const ink = (m: ModeId, i: string) => laws.get("content", m, "slate", i);
+	const surf = (m: ModeId) => laws.LEVELS.map((l) => laws.get("surface", m, "slate", l));
 	const washes = (m: ModeId) =>
-		surf(m).flatMap((g) => ["hover", "press"].map((w) => NU.get("state", m, "slate", w, g)));
+		surf(m).flatMap((g) => ["hover", "press"].map((w) => laws.get("state", m, "slate", w, g)));
 	const textOn = (hx: Hex, grounds: Hex[], cr: number, lc: number) => {
-		const c = min(grounds.map((g) => NU.cr(hx, g))),
-			a = min(grounds.map((g) => NU.apca(hx, g)));
+		const c = min(grounds.map((g) => laws.cr(hx, g))),
+			a = min(grounds.map((g) => laws.apca(hx, g)));
 		return { ok: c >= cr && a >= lc, value: `${f2(c)}:1, Lc ${f0(a)}` };
 	};
 	const oneWay = (a: Hex[], dirSign: number) => {
@@ -149,7 +151,7 @@ export function load(): void {
 		return { ok: min(d) >= 0.02, d };
 	};
 
-	NU.domain({
+	laws.domain({
 		name: "action",
 		file: "domains/action.js",
 		job: "Where to act: primary on violet, secondary on slate, destructive on red, links, the focus ring and disabled. Brand keeps expression, status keeps meaning.",
@@ -177,7 +179,7 @@ export function load(): void {
 					{
 						idx: "primary",
 						hex: fill("violet")[0],
-						note: `rest; white ${f2(NU.cr(W, fill("violet")[0]))}:1, Lc ${f0(NU.apca(W, fill("violet")[0]))}`,
+						note: `rest; white ${f2(laws.cr(W, fill("violet")[0]))}:1, Lc ${f0(laws.apca(W, fill("violet")[0]))}`,
 					},
 					{ idx: "primary-hover", hex: fill("violet")[1], note: `hover; ${ACT.step} L darker` },
 					{
@@ -269,7 +271,7 @@ export function load(): void {
 				text: "white label at least 4.5:1 on primary and destructive, at rest, hover and press",
 				why: "a button's label is its meaning",
 				check: (m) => {
-					const c = min([...prim(m), ...dest(m)].map((h) => NU.cr(W, h)));
+					const c = min([...prim(m), ...dest(m)].map((h) => laws.cr(W, h)));
 					return { ok: c >= 4.5, value: `${f2(c)}:1 min` };
 				},
 			},
@@ -277,7 +279,7 @@ export function load(): void {
 				text: "white label at least Lc 75 (APCA target for text on a fill) on every primary and destructive state",
 				why: "button labels are short and often small; the floor Lc 60 is not enough at 13px",
 				check: (m) => {
-					const c = min([...prim(m), ...dest(m)].map((h) => NU.apca(W, h)));
+					const c = min([...prim(m), ...dest(m)].map((h) => laws.apca(W, h)));
 					return { ok: c >= 75, value: `Lc ${f0(c)} min` };
 				},
 			},
@@ -298,7 +300,7 @@ export function load(): void {
 				text: "primary and destructive at least ΔE 8 apart in every state pair",
 				why: "a wrong guess here deletes things",
 				check: (m) => {
-					const d = min(prim(m).flatMap((p) => dest(m).map((q) => NU.dE(p, q))));
+					const d = min(prim(m).flatMap((p) => dest(m).map((q) => laws.dE(p, q))));
 					return { ok: d >= 8, value: `ΔE ${f2(d)}` };
 				},
 			},
@@ -307,7 +309,9 @@ export function load(): void {
 				why: "one in twelve men sees red and violet closer; the label says it too, but the color must not lie",
 				check: (m) => {
 					const r = (["deutan", "protan"] as const).map((k) =>
-						min(prim(m).flatMap((p) => dest(m).map((q) => NU.dE(NU.sim(p, k), NU.sim(q, k))))),
+						min(
+							prim(m).flatMap((p) => dest(m).map((q) => laws.dE(laws.sim(p, k), laws.sim(q, k)))),
+						),
 					);
 					return { ok: min(r) >= 8, value: `deutan ${f2(r[0])}, protan ${f2(r[1])}` };
 				},
@@ -327,16 +331,16 @@ export function load(): void {
 				check: (m) => {
 					const l = A(m, "violet", "link"),
 						h = A(m, "violet", "link-hover"),
-						ok = surf(m).every((g) => NU.apca(h, g) > NU.apca(l, g)),
-						c = min(surf(m).map((g) => NU.cr(h, g)));
-					return { ok: ok && c >= 7, value: `${f2(c)}:1 min, ΔE to link ${f2(NU.dE(l, h))}` };
+						ok = surf(m).every((g) => laws.apca(h, g) > laws.apca(l, g)),
+						c = min(surf(m).map((g) => laws.cr(h, g)));
+					return { ok: ok && c >= 7, value: `${f2(c)}:1 min, ΔE to link ${f2(laws.dE(l, h))}` };
 				},
 			},
 			{
 				text: "link at least ΔE 8 from primary ink, and also underlined or otherwise marked",
 				why: "color is never the only signal, but it should still be a signal",
 				check: (m) => {
-					const d = NU.dE(A(m, "violet", "link"), ink(m, "primary"));
+					const d = laws.dE(A(m, "violet", "link"), ink(m, "primary"));
 					return { ok: d >= 8, value: `ΔE ${f2(d)}; underline by component` };
 				},
 			},
@@ -350,8 +354,8 @@ export function load(): void {
 				why: "ring, gap and fill must read as three bands, never as a fatter button",
 				check: (m) => {
 					const f = A(m, "violet", "focus"),
-						c = min(surf(m).map((g) => NU.cr(f, g))),
-						d = min(surf(m).flatMap((g) => [...prim(m), ...dest(m)].map((h) => NU.dE(g, h))));
+						c = min(surf(m).map((g) => laws.cr(f, g))),
+						d = min(surf(m).flatMap((g) => [...prim(m), ...dest(m)].map((h) => laws.dE(g, h))));
 					return { ok: c >= 3 && d >= 15, value: `ring ${f2(c)}:1, gap ΔE ${f2(d)}` };
 				},
 			},
@@ -359,7 +363,7 @@ export function load(): void {
 				text: "secondary stands at least ΔE 3 off every surface level",
 				why: "a button you cannot find on a card or in a dialog is not a button",
 				check: (m) => {
-					const d = min(surf(m).map((g) => NU.dE(sec(m)[0], g)));
+					const d = min(surf(m).map((g) => laws.dE(sec(m)[0], g)));
 					return { ok: d >= 3, value: `min ΔE ${f2(d)}` };
 				},
 			},
@@ -374,12 +378,12 @@ export function load(): void {
 				check: (m) => {
 					const d = A(m, "slate", "disabled"),
 						s = sec(m)[0],
-						near = surf(m).every((g) => NU.dE(d, g) < NU.dE(s, g)),
-						lab = NU.cr(A(m, "slate", "disabled-label"), d) < NU.cr(ink(m, "primary"), s),
-						dc = min([...prim(m), ...dest(m)].map((h) => NU.dE(d, h)));
+						near = surf(m).every((g) => laws.dE(d, g) < laws.dE(s, g)),
+						lab = laws.cr(A(m, "slate", "disabled-label"), d) < laws.cr(ink(m, "primary"), s),
+						dc = min([...prim(m), ...dest(m)].map((h) => laws.dE(d, h)));
 					return {
 						ok: near && lab && dc >= 15,
-						value: `nearer ${near ? "yes" : "no"}, ΔE to fills ${f2(dc)}, min ΔE to levels ${f2(min(surf(m).map((g) => NU.dE(d, g))))}`,
+						value: `nearer ${near ? "yes" : "no"}, ΔE to fills ${f2(dc)}, min ΔE to levels ${f2(min(surf(m).map((g) => laws.dE(d, g))))}`,
 					};
 				},
 			},
@@ -387,7 +391,7 @@ export function load(): void {
 				text: "primary ring at least 1.2:1 against every primary state",
 				why: "the edge keeps the fill crisp on any ground, at rest and pressed",
 				check: (m) => {
-					const c = min(prim(m).map((h) => NU.cr(A(m, "violet", "primary-ring"), h)));
+					const c = min(prim(m).map((h) => laws.cr(A(m, "violet", "primary-ring"), h)));
 					return { ok: c >= 1.2 - 0.005, value: `${f2(c)}:1 min` };
 				},
 			},
@@ -407,8 +411,6 @@ export function load(): void {
 			"Labels on fills are content's values (on-solid white, primary ink), referenced by role so a label has one address.",
 		],
 		proposals: [
-			"Docs 06-action.md: replace the open items with these decisions (disabled as one slate look, transparent focus offset, link targets), and add the APCA, deuteranopia and protanopia rules.",
-			"Docs 04-accessibility/02-focus.md: say the 2px offset is transparent, so the gap is the surface; the ring then needs 3:1 against every level and wash, nothing more.",
 			"Theme: violet above L 0.85 has a ceiling under 0.06, so dark-mode link hover sits under ΔE 5 from body ink. A slower ceiling fall above the peak for violet (s 0.32 instead of 0.27) would keep dark links more violet.",
 		],
 	});

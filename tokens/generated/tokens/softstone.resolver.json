@@ -1,8 +1,8 @@
 {
 	"$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
-	"name": "Nu",
+	"name": "softstone",
 	"version": "2025.10",
-	"description": "The Nu design language: color primitives and roles, and every foundation. Roles are aliases of primitives.",
+	"description": "The softstone design language: color primitives and roles, and every foundation. Roles are aliases of primitives.",
 	"sets": {
 		"base": {
 			"description": "Scope-free tokens: the roles and every foundation value that does not vary.",

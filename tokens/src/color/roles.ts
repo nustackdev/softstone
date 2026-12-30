@@ -1,6 +1,6 @@
-// The role formula (design-next 03-tokens/04-roles.md): closed vocabularies, one binding table per family, expanded
-// into every role. Ported from the experiment's formula.cjs; test/fixtures/roles-formula.json is its dump, and the
-// roles test proves this file gives the same names bound to the same addresses. Pure data: no engine, no mode.
+// The role formula: closed vocabularies, one binding table per family, expanded
+// into every role. Ported from the experiment the roles were designed in; test/fixtures/roles-formula.json is its dump, and
+// the roles test proves this file gives the same names bound to the same addresses. Pure data: no engine, no mode.
 
 import type { ColorRole, RoleFamily } from "../types.ts";
 

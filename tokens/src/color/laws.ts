@@ -1,6 +1,5 @@
 // The shared laws: the neutral law (slate grounds by level) and the step law (12-step chromatic scales by target contrast).
-// Ported from the experiment's laws.js, which extended the global NU after engine.js. Re-exports the engine, so a domain
-// imports one module as `NU`. Every domain places its values through these.
+// Re-exports the engine, so a domain imports one module as `laws`. Every domain places its values through these.
 //
 // API (mode is a mode id: 'light-1' | 'dark-1')
 //   LEVELS                         ['sunken', 'canvas', 'base', 'raised', 'overlay'], lowest to highest
@@ -40,7 +39,7 @@ const B = (m: ModeId | Base): Base => (m === "light" || m === "dark" ? m : base(
 // L(canvas) is the anchor; a level i above canvas sits at canvas + step * (1 + g + ... + g^(i-1)); sunken sits one step below.
 // Light: equal steps (g = 1), because shadows carry elevation there. Dark: growing steps (g > 1), because shadows are faint
 // and the levels themselves carry elevation, so a menu must clear a card by more than a card clears the page.
-// Tint (picked on the nuspace specimen, color 11: dark v3, light l3): one slate at hue 260 to 262 in both modes, in three bands.
+// Tint (picked by eye on a full interface): one slate at hue 260 to 262 in both modes, in three bands.
 //   grounds: dark a constant chroma 0.031; light follows Tailwind slate's own chroma curve, so the lightest level is nearly white and the
 //            sidebar carries visible slate. No level is pure white; every level is its own value.
 //   lines:   dark 0.028, light 0.020.

@@ -1,23 +1,23 @@
 // The code domain: syntax, diff, terminal. GitHub Primer's default light and default dark themes, placed on our grounds.
-// Every value starts from a GitHub anchor (NU.REF.github). Three documented moves are the only edits:
+// Every value starts from a GitHub anchor (laws.REF.github). Three documented moves are the only edits:
 //   lift: the least lightness move away from the code ground, at GitHub's own hue and chroma, until a rule holds
 //   fit:  the nearest value inside the bound sub-sphere at the same lightness, used when it is within ΔE NEAR of the anchor
 //   keep: the anchor stays exact when its nearest in-tube value is visibly different; a proposal names the theme change it needs
 // Grays are GitHub's lightness on slate under the neutral law (the grounds' tint share), so code text matches the product's ink.
 import type { ColorGroup, ColorItem, ModeId } from "../../types.ts";
 import type { Hex } from "../engine.ts";
-import * as NU from "../laws.ts";
+import * as laws from "../laws.ts";
 
 // The experiment ran this body once as a script at load; buildColor() runs it once per build, after a reset.
 export function load(): void {
-	const GH = NU.REF.github,
+	const GH = laws.REF.github,
 		f0 = (x: number) => x.toFixed(0),
 		f1 = (x: number) => x.toFixed(1),
 		f2 = (x: number) => x.toFixed(2),
 		f3 = (x: number) => x.toFixed(3);
-	const dark = (m: ModeId) => NU.base(m) === "dark",
-		gh = (m: ModeId) => GH[NU.base(m)];
-	const L = (hx: Hex) => NU.lch(hx).L,
+	const dark = (m: ModeId) => laws.base(m) === "dark",
+		gh = (m: ModeId) => GH[laws.base(m)];
+	const L = (hx: Hex) => laws.lch(hx).L,
 		min = (a: number[]) => Math.min(...a);
 
 	// ---------- parameters ----------
@@ -29,8 +29,8 @@ export function load(): void {
 	const MARK = { cr: 4.5, lc: 60 }; // diff markers (+, -) on their own line wash
 	const BODY = { cr: 7, lc: 75 }; // code text on every diff wash: it is the body being read
 	// the code ground: light is white (GitHub's own), dark is the sunken level (nearest to GitHub's #0d1117 and the darkest level)
-	const GROUND: Record<NU.Base, string> = { light: "overlay", dark: "sunken" };
-	const ground = (m: ModeId) => NU.level(m, GROUND[NU.base(m)]);
+	const GROUND: Record<laws.Base, string> = { light: "overlay", dark: "sunken" };
+	const ground = (m: ModeId) => laws.level(m, GROUND[laws.base(m)]);
 
 	// ---------- the three moves ----------
 	type Ok = (h: Hex) => boolean;
@@ -46,10 +46,10 @@ export function load(): void {
 		d: number;
 	};
 	const passes = (hx: Hex, vs: Hex[], t: { cr: number; lc: number }) =>
-		vs.every((v) => NU.cr(hx, v) >= t.cr && NU.apca(hx, v) >= t.lc);
+		vs.every((v) => laws.cr(hx, v) >= t.cr && laws.apca(hx, v) >= t.lc);
 	const atL = (hx: Hex, l: number) => {
-		const c = NU.lch(hx);
-		return NU.hex(l, Math.min(c.C, NU.maxC(l, c.h) * 0.97), c.h);
+		const c = laws.lch(hx);
+		return laws.hex(l, Math.min(c.C, laws.maxC(l, c.h) * 0.97), c.h);
 	};
 	// lift: least move away from the ground (dark: lighter, light: darker) until ok holds; mk makes the value at a lightness
 	const lift = (hx: Hex, m: ModeId, ok: Ok, mk = (l: number) => atL(hx, l)): Hex => {
@@ -70,13 +70,21 @@ export function load(): void {
 	// fit: the anchor if inside; else the nearest in-tube value at the same lightness if within NEAR; else the anchor, logged
 	const OUT: Record<ModeId, Outside[]> = { "light-1": [], "dark-1": [] };
 	const fit = (sub: string, hx: Hex, m: ModeId, idx: string): Placed => {
-		if (NU.inTube(sub, hx).ok) return { hex: hx, how: "in", d: 0 };
-		const c = NU.lch(hx),
-			n0 = NU.at(sub, c.L, { C: c.C, dh: NU.angD(c.h, NU.spine(sub, c.L)) }),
-			n = NU.fit(sub, n0, c.L),
-			d = NU.dE(hx, n);
-		if (d <= NEAR && NU.inTube(sub, n).ok) return { hex: n, how: "fit", d };
-		OUT[m].push({ sub, idx, hex: hx, L: c.L, C: c.C, off: NU.angD(c.h, NU.spine(sub, c.L)), d });
+		if (laws.inTube(sub, hx).ok) return { hex: hx, how: "in", d: 0 };
+		const c = laws.lch(hx),
+			n0 = laws.at(sub, c.L, { C: c.C, dh: laws.angD(c.h, laws.spine(sub, c.L)) }),
+			n = laws.fit(sub, n0, c.L),
+			d = laws.dE(hx, n);
+		if (d <= NEAR && laws.inTube(sub, n).ok) return { hex: n, how: "fit", d };
+		OUT[m].push({
+			sub,
+			idx,
+			hex: hx,
+			L: c.L,
+			C: c.C,
+			off: laws.angD(c.h, laws.spine(sub, c.L)),
+			d,
+		});
 		return { hex: hx, how: "keep", d };
 	};
 	// place: GitHub's value (fitted or kept) when it meets ok; otherwise it moves anyway, so it lifts inside the tube,
@@ -87,11 +95,11 @@ export function load(): void {
 			r = fit(sub, a, m, idx);
 		if (ok(r.hex)) return r;
 		OUT[m].length = OUT0;
-		const c = NU.lch(a),
+		const c = laws.lch(a),
 			mk = (l: number) =>
-				NU.fit(sub, NU.at(sub, l, { C: c.C, dh: NU.angD(c.h, NU.spine(sub, l)) }), l);
+				laws.fit(sub, laws.at(sub, l, { C: c.C, dh: laws.angD(c.h, laws.spine(sub, l)) }), l);
 		const h = lift(mk(c.L), m, ok, mk);
-		return { hex: h, how: "lift", d: NU.dE(a, h) };
+		return { hex: h, how: "lift", d: laws.dE(a, h) };
 	};
 	const how = (r: Placed) =>
 		r.how === "in"
@@ -102,7 +110,7 @@ export function load(): void {
 					? `GitHub exact, ΔE ${f2(r.d)} to the tube, see proposals`
 					: `moved ΔE ${f2(r.d)} from GitHub to meet its rule`;
 	const gray = (hx: Hex, m: ModeId, ok: Ok) =>
-		lift(NU.neutral(m, L(hx)), m, ok, (l: number) => NU.neutral(m, l));
+		lift(laws.neutral(m, L(hx)), m, ok, (l: number) => laws.neutral(m, l));
 
 	// ---------- the bindings ----------
 	// syntax index -> [sub-sphere, GitHub key]
@@ -141,7 +149,7 @@ export function load(): void {
 			out[`${sub}|${idx}`] = { idx, hex, note };
 			return hex;
 		};
-		const cn = (h: Hex) => `${f2(NU.cr(h, g))}:1, Lc ${f0(NU.apca(h, g))}`;
+		const cn = (h: Hex) => `${f2(laws.cr(h, g))}:1, Lc ${f0(laws.apca(h, g))}`;
 
 		// diff washes first: syntax must also read on the line washes
 		const diff: Record<string, ColorItem> = {};
@@ -171,7 +179,7 @@ export function load(): void {
 				}
 			}
 		const solid = (it: ColorItem) =>
-			it.hex ?? NU.blend(g, (it.alpha as Alpha)[0], (it.alpha as Alpha)[1]);
+			it.hex ?? laws.blend(g, (it.alpha as Alpha)[0], (it.alpha as Alpha)[1]);
 		const lines = [solid(diff["added-line"]), solid(diff["removed-line"])];
 		// syntax: TEXT on the code ground and 4.5:1 on both line washes
 		const okSyn = (h: Hex) => passes(h, [g], TEXT) && passes(h, lines, { cr: TEXT.cr, lc: 0 });
@@ -189,17 +197,17 @@ export function load(): void {
 				"red",
 				R.syntax.invalid,
 				m,
-				(h) => okSyn(h) && further(h) && NU.dE(h, kw) >= SYN_GAP,
+				(h) => okSyn(h) && further(h) && laws.dE(h, kw) >= SYN_GAP,
 				"invalid",
 			);
 			put(
 				"red",
 				"invalid",
 				r.hex,
-				`GitHub ${R.syntax.invalid}; ${how(r)}; ${cn(r.hex)}, ΔE ${f1(NU.dE(r.hex, kw))} past keyword`,
+				`GitHub ${R.syntax.invalid}; ${how(r)}; ${cn(r.hex)}, ΔE ${f1(laws.dE(r.hex, kw))} past keyword`,
 			);
 		}
-		put("slate", "ground", g, `the ${GROUND[NU.base(m)]} level; GitHub's is ${R.canvas}`);
+		put("slate", "ground", g, `the ${GROUND[laws.base(m)]} level; GitHub's is ${R.canvas}`);
 		for (const key of ["text", "comment"]) {
 			const a = R.syntax[key],
 				h = gray(
@@ -207,7 +215,7 @@ export function load(): void {
 					m,
 					key === "text" ? (x: Hex) => passes(x, [g, ...lines], BODY) && okSyn(x) : okSyn,
 				);
-			put("slate", key, h, `GitHub ${a} lightness on slate, ΔE ${f2(NU.dE(a, h))}; ${cn(h)}`);
+			put("slate", key, h, `GitHub ${a} lightness on slate, ΔE ${f2(laws.dE(a, h))}; ${cn(h)}`);
 		}
 
 		// ANSI chromatic: normal and bright, bright lighter in both modes
@@ -226,7 +234,7 @@ export function load(): void {
 					sub,
 					ab,
 					m,
-					(h) => okText(h) && L(h) > L(n.hex) && NU.dE(h, n.hex) >= GAP,
+					(h) => okText(h) && L(h) > L(n.hex) && laws.dE(h, n.hex) >= GAP,
 					`ansi-bright-${name}`,
 				);
 			} else {
@@ -235,7 +243,7 @@ export function load(): void {
 					sub,
 					an,
 					m,
-					(h) => okText(h) && L(h) < L(b.hex) && NU.dE(h, b.hex) >= GAP,
+					(h) => okText(h) && L(h) < L(b.hex) && laws.dE(h, b.hex) >= GAP,
 					`ansi-${name}`,
 				);
 			}
@@ -249,7 +257,7 @@ export function load(): void {
 				sub,
 				`ansi-bright-${name}`,
 				b.hex,
-				`GitHub ${ab}${sw ? " (GitHub normal red)" : ""}; ${how(b)}; ${cn(b.hex)}; ΔE ${f1(NU.dE(n.hex, b.hex))} from normal`,
+				`GitHub ${ab}${sw ? " (GitHub normal red)" : ""}; ${how(b)}; ${cn(b.hex)}; ΔE ${f1(laws.dE(n.hex, b.hex))} from normal`,
 			);
 		}
 		// ANSI grays on slate. Exempt by name: dark black and light bright white are the ground's own color
@@ -272,7 +280,7 @@ export function load(): void {
 				"slate",
 				`ansi-${k}`,
 				h,
-				`GitHub ${a} lightness on slate, ΔE ${f2(NU.dE(a, h))}; ${why}; ${cn(h)}`,
+				`GitHub ${a} lightness on slate, ΔE ${f2(laws.dE(a, h))}; ${why}; ${cn(h)}`,
 			);
 		}
 
@@ -297,7 +305,7 @@ export function load(): void {
 			diff[`${side}-marker`] = {
 				idx: `${side}-marker`,
 				hex: r.hex,
-				note: `GitHub ${key} ${a}; ${how(r)}; ${f2(NU.cr(r.hex, w))}:1, Lc ${f0(NU.apca(r.hex, w))} on its line wash`,
+				note: `GitHub ${key} ${a}; ${how(r)}; ${f2(laws.cr(r.hex, w))}:1, Lc ${f0(laws.apca(r.hex, w))} on its line wash`,
 			};
 		}
 
@@ -307,7 +315,7 @@ export function load(): void {
 				sub: "slate",
 				name: "ground and text",
 				kind: "set" as const,
-				note: `code ground is the ${GROUND[NU.base(m)]} level; grays are GitHub's lightness under the neutral law`,
+				note: `code ground is the ${GROUND[laws.base(m)]} level; grays are GitHub's lightness under the neutral law`,
 				items: ["ground", "text", "comment"].map((i) => item("slate", i)),
 			},
 			{
@@ -362,27 +370,27 @@ export function load(): void {
 	};
 
 	// ---------- proposals from what had to stay outside ----------
-	for (const x of NU.MODES) build(x.id);
+	for (const x of laws.MODES) build(x.id);
 	const proposals = (() => {
 		const by: Record<string, (Outside & { m: ModeId })[]> = {};
-		for (const x of NU.MODES)
+		for (const x of laws.MODES)
 			for (const o of OUT[x.id]) {
 				by[o.sub] = by[o.sub] || [];
 				by[o.sub].push({ ...o, m: x.id });
 			}
 		// every value this domain binds to a sub-sphere, both modes (alpha bases included), to size a width change honestly
 		const all = (sub: string) =>
-			NU.MODES.flatMap((x) =>
+			laws.MODES.flatMap((x) =>
 				build(x.id)
 					.filter((g) => g.sub === sub)
 					.flatMap((g) => g.items.map((it) => it.hex ?? (it.alpha as Alpha)[0])),
 			);
 		return Object.entries(by).map(([sub, os]) => {
-			const σ = NU.Σ[sub],
+			const σ = laws.Σ[sub],
 				parts: string[] = [];
 			const offs = all(sub).map((h) => {
-					const c = NU.lch(h);
-					return NU.angD(c.h, NU.spine(sub, c.L));
+					const c = laws.lch(h);
+					return laws.angD(c.h, laws.spine(sub, c.L));
 				}),
 				lo = Math.min(...offs),
 				hi = Math.max(...offs);
@@ -390,7 +398,7 @@ export function load(): void {
 				parts.push(
 					`hue: code's values span ${f1(lo)}° to +${f1(hi)}° around the spine; width ±${f1(Math.max(-lo, hi))} at h0 ${σ.h0} (now ±${f1(σ.w)}), or h0 ${f1(σ.h0 + (lo + hi) / 2)} with ±${f1(Math.max(σ.w, (hi - lo) / 2))}`,
 				);
-			const cn = os.filter((o) => o.C > NU.ceil(sub, o.L) + 0.003);
+			const cn = os.filter((o) => o.C > laws.ceil(sub, o.L) + 0.003);
 			if (cn.length) {
 				// spread above the peak that lifts the ceiling over every kept value (cmax raised first where a value passes it)
 				const cm = Math.max(σ.cmax as number, ...cn.map((o) => o.C + 0.006)),
@@ -405,7 +413,7 @@ export function load(): void {
 						.map((o) => ((σ.pk as number) - o.L) / Math.sqrt(Math.log(cm / (o.C - 0.003)))),
 					sBelow = below.length ? Math.max(0.33, ...below) : null;
 				parts.push(
-					`chroma: ${cn.map((o) => `${o.idx} C ${f3(o.C)} at L ${f3(o.L)} (ceiling ${f3(NU.ceil(sub, o.L))})`).join(", ")}; covered by ${[cm > (σ.cmax as number) ? `cmax ${f2(σ.cmax as number)} to ${f3(cm)}` : "", sAbove > 0.275 ? `spread above the peak 0.27 to ${f2(sAbove)}` : "", (sBelow as number) > 0.335 ? `spread below the peak 0.33 to ${f2(sBelow as number)}` : ""].filter(Boolean).join(" and ")}`,
+					`chroma: ${cn.map((o) => `${o.idx} C ${f3(o.C)} at L ${f3(o.L)} (ceiling ${f3(laws.ceil(sub, o.L))})`).join(", ")}; covered by ${[cm > (σ.cmax as number) ? `cmax ${f2(σ.cmax as number)} to ${f3(cm)}` : "", sAbove > 0.275 ? `spread above the peak 0.27 to ${f2(sAbove)}` : "", (sBelow as number) > 0.335 ? `spread below the peak 0.33 to ${f2(sBelow as number)}` : ""].filter(Boolean).join(" and ")}`,
 				);
 			}
 			return `Theme, ${sub}: GitHub kept exact for ${os.map((o) => `${o.idx} ${o.hex} (${o.m}, nearest in-tube ΔE ${f2(o.d)})`).join(", ")}. ${parts.join(". ")}.`;
@@ -413,35 +421,35 @@ export function load(): void {
 	})();
 
 	// ---------- rules ----------
-	const gnd = (m: ModeId) => NU.get("code", m, "slate", "ground");
+	const gnd = (m: ModeId) => laws.get("code", m, "slate", "ground");
 	const syn = (m: ModeId): [string, Hex][] => [
-		...Object.entries(SYN).map(([i, [s]]): [string, Hex] => [i, NU.get("code", m, s, i)]),
-		["invalid", NU.get("code", m, "red", "invalid")],
-		["text", NU.get("code", m, "slate", "text")],
-		["comment", NU.get("code", m, "slate", "comment")],
+		...Object.entries(SYN).map(([i, [s]]): [string, Hex] => [i, laws.get("code", m, s, i)]),
+		["invalid", laws.get("code", m, "red", "invalid")],
+		["text", laws.get("code", m, "slate", "text")],
+		["comment", laws.get("code", m, "slate", "comment")],
 	];
 	const ansiChrom = (m: ModeId) =>
 		Object.entries(ANSI).flatMap(([n, s]): [string, Hex][] => [
-			[`ansi-${n}`, NU.get("code", m, s, `ansi-${n}`)],
-			[`ansi-bright-${n}`, NU.get("code", m, s, `ansi-bright-${n}`)],
+			[`ansi-${n}`, laws.get("code", m, s, `ansi-${n}`)],
+			[`ansi-bright-${n}`, laws.get("code", m, s, `ansi-bright-${n}`)],
 		]);
 	const worst = (named: [string, Hex][], g: Hex) => {
 		let w: { k: string; c: number; a: number; s: number } | null = null;
 		for (const [k, h] of named) {
-			const c = NU.cr(h, g),
-				a = NU.apca(h, g);
+			const c = laws.cr(h, g),
+				a = laws.apca(h, g);
 			if (!w || c / 4.5 + a / 60 < w.s) w = { k, c, a, s: c / 4.5 + a / 60 };
 		}
 		return w as { k: string; c: number; a: number; s: number };
 	};
 	const wash = (m: ModeId, side: string, part: string) =>
-		NU.get("code", m, side === "added" ? "green" : "red", `${side}-${part}`, gnd(m));
+		laws.get("code", m, side === "added" ? "green" : "red", `${side}-${part}`, gnd(m));
 	const allWash = (m: ModeId) =>
 		["added", "removed"].flatMap((s) =>
 			["line", "word", "gutter"].map((p): [string, Hex] => [`${s}-${p}`, wash(m, s, p)]),
 		);
 
-	NU.domain({
+	laws.domain({
 		name: "code",
 		job: "Code on screen: syntax, diff, terminal. GitHub's default light and default dark themes on our code ground, moved only where a rule or a sub-sphere forces it.",
 		subspheres: [
@@ -490,9 +498,9 @@ export function load(): void {
 				text: "code text at least 7:1 and Lc 75 on the code ground",
 				why: "plain code is body text",
 				check: (m) => {
-					const h = NU.get("code", m, "slate", "text");
-					const c = NU.cr(h, gnd(m)),
-						a = NU.apca(h, gnd(m));
+					const h = laws.get("code", m, "slate", "text");
+					const c = laws.cr(h, gnd(m)),
+						a = laws.apca(h, gnd(m));
 					return { ok: c >= 7 && a >= 75, value: `${f2(c)}:1, Lc ${f0(a)}` };
 				},
 			},
@@ -500,7 +508,7 @@ export function load(): void {
 				text: `syntax colors pairwise at least ΔE ${SYN_GAP} apart`,
 				why: "two token kinds that look the same carry no information",
 				check: (m) => {
-					const p = NU.minPair(syn(m).filter(([k]) => k !== "heading" && k !== "list"));
+					const p = laws.minPair(syn(m).filter(([k]) => k !== "heading" && k !== "list"));
 					return { ok: p.d >= SYN_GAP, value: `closest ${p.pair} ΔE ${f1(p.d)}` };
 				},
 			},
@@ -508,11 +516,11 @@ export function load(): void {
 				text: "invalid sits further from the ground than keyword",
 				why: "both are red; the error must be the louder one",
 				check: (m) => {
-					const k = NU.get("code", m, "red", "keyword"),
-						i = NU.get("code", m, "red", "invalid"),
+					const k = laws.get("code", m, "red", "keyword"),
+						i = laws.get("code", m, "red", "invalid"),
 						g = gnd(m),
-						ok = NU.cr(i, g) > NU.cr(k, g);
-					return { ok, value: `${f2(NU.cr(i, g))} vs ${f2(NU.cr(k, g))}:1` };
+						ok = laws.cr(i, g) > laws.cr(k, g);
+					return { ok, value: `${f2(laws.cr(i, g))} vs ${f2(laws.cr(k, g))}:1` };
 				},
 			},
 			{
@@ -520,7 +528,7 @@ export function load(): void {
 				why: "terminal output is text; black and white are named for the ground, and bright black is the dim gray of faint output",
 				check: (m) => {
 					const g = gnd(m),
-						gr = (k: string) => NU.get("code", m, "slate", `ansi-${k}`),
+						gr = (k: string) => laws.get("code", m, "slate", `ansi-${k}`),
 						named = [
 							...ansiChrom(m),
 							...(dark(m) ? ["white", "bright-white"] : ["black", "bright-black", "white"]).map(
@@ -531,7 +539,7 @@ export function load(): void {
 					const dim = dark(m) ? passes(gr("bright-black"), [g], DIM) : true;
 					return {
 						ok: w.c >= 4.5 && w.a >= 60 && dim,
-						value: `weakest ${w.k} ${f2(w.c)}:1, Lc ${f0(w.a)}${dark(m) ? `; bright black ${f2(NU.cr(gr("bright-black"), g))}:1, Lc ${f0(NU.apca(gr("bright-black"), g))}` : ""}`,
+						value: `weakest ${w.k} ${f2(w.c)}:1, Lc ${f0(w.a)}${dark(m) ? `; bright black ${f2(laws.cr(gr("bright-black"), g))}:1, Lc ${f0(laws.apca(gr("bright-black"), g))}` : ""}`,
 					};
 				},
 			},
@@ -540,7 +548,7 @@ export function load(): void {
 				why: "a program that prints black or white text expects it to be there, faintly",
 				check: (m) => {
 					const k = dark(m) ? "black" : "bright-white",
-						c = NU.cr(NU.get("code", m, "slate", `ansi-${k}`), gnd(m));
+						c = laws.cr(laws.get("code", m, "slate", `ansi-${k}`), gnd(m));
 					return { ok: c >= 2, value: `${k} ${f2(c)}:1` };
 				},
 			},
@@ -549,9 +557,9 @@ export function load(): void {
 				why: "programs pick bright expecting a second, lighter color; the grays keep the names literal",
 				check: (m) => {
 					const r = Object.entries(ANSI).map(([n, s]): [string, boolean, number] => {
-						const a = NU.get("code", m, s, `ansi-${n}`),
-							b = NU.get("code", m, s, `ansi-bright-${n}`);
-						return [n, L(b) > L(a), NU.dE(a, b)];
+						const a = laws.get("code", m, s, `ansi-${n}`),
+							b = laws.get("code", m, s, `ansi-bright-${n}`);
+						return [n, L(b) > L(a), laws.dE(a, b)];
 					});
 					const w = r.reduce((x, y) => (y[2] < x[2] ? y : x));
 					return {
@@ -565,7 +573,10 @@ export function load(): void {
 				why: "ANSI names are a contract: cyan must read cyan next to blue",
 				check: (m) => {
 					const d = ["ansi-", "ansi-bright-"].map((p) =>
-						NU.dE(NU.get("code", m, "azure", `${p}blue`), NU.get("code", m, "cyan", `${p}cyan`)),
+						laws.dE(
+							laws.get("code", m, "azure", `${p}blue`),
+							laws.get("code", m, "cyan", `${p}cyan`),
+						),
 					);
 					return { ok: min(d) >= SYN_GAP, value: d.map(f1).join(" / ") };
 				},
@@ -574,11 +585,11 @@ export function load(): void {
 				text: "code text at least 7:1 and Lc 75 on line washes, 4.5:1 and Lc 60 on word and gutter washes",
 				why: "a changed line is body text; a word highlight is a short span and the gutter holds line numbers, and GitHub dark's 40% and 30% washes are kept",
 				check: (m) => {
-					const t = NU.get("code", m, "slate", "text");
+					const t = laws.get("code", m, "slate", "text");
 					const r = allWash(m).map(
 							([k, h]): [string, number, number, { cr: number; lc: number }] => {
 								const tg = k.endsWith("line") ? BODY : TEXT;
-								return [k, NU.cr(t, h), NU.apca(t, h), tg];
+								return [k, laws.cr(t, h), laws.apca(t, h), tg];
 							},
 						),
 						x = r.reduce((a, b) =>
@@ -599,7 +610,7 @@ export function load(): void {
 						k = "";
 					for (const [n, h] of syn(m))
 						for (const g of ws) {
-							const c = NU.cr(h, g);
+							const c = laws.cr(h, g);
 							if (c < w) {
 								w = c;
 								k = n;
@@ -613,9 +624,9 @@ export function load(): void {
 				why: "the sign carries added vs removed for every reader, color blind included",
 				check: (m) => {
 					const r = ["added", "removed"].map((s) => {
-						const h = NU.get("code", m, s === "added" ? "green" : "red", `${s}-marker`),
+						const h = laws.get("code", m, s === "added" ? "green" : "red", `${s}-marker`),
 							w = wash(m, s, "line");
-						return [NU.cr(h, w), NU.apca(h, w)];
+						return [laws.cr(h, w), laws.apca(h, w)];
 					});
 					return {
 						ok: r.every(([c, a]) => c >= MARK.cr && a >= MARK.lc),
@@ -627,7 +638,9 @@ export function load(): void {
 				text: "word wash at least ΔE 3 from its line wash",
 				why: "the changed characters must stand out of the changed line",
 				check: (m) => {
-					const d = ["added", "removed"].map((s) => NU.dE(wash(m, s, "word"), wash(m, s, "line")));
+					const d = ["added", "removed"].map((s) =>
+						laws.dE(wash(m, s, "word"), wash(m, s, "line")),
+					);
 					return { ok: min(d) >= 3, value: d.map(f1).join(" / ") };
 				},
 			},
@@ -636,15 +649,18 @@ export function load(): void {
 				why: "green and red are the classic deutan pair: GitHub's washes fall to ΔE 2 under it, so the sign and its color carry the difference",
 				check: (m) => {
 					const mk = (s: string) =>
-							NU.sim(NU.get("code", m, s === "added" ? "green" : "red", `${s}-marker`), "deutan"),
-						d = NU.dE(mk("added"), mk("removed"));
-					const w = NU.dE(
-							NU.sim(wash(m, "added", "word"), "deutan"),
-							NU.sim(wash(m, "removed", "word"), "deutan"),
+							laws.sim(
+								laws.get("code", m, s === "added" ? "green" : "red", `${s}-marker`),
+								"deutan",
+							),
+						d = laws.dE(mk("added"), mk("removed"));
+					const w = laws.dE(
+							laws.sim(wash(m, "added", "word"), "deutan"),
+							laws.sim(wash(m, "removed", "word"), "deutan"),
 						),
-						l = NU.dE(
-							NU.sim(wash(m, "added", "line"), "deutan"),
-							NU.sim(wash(m, "removed", "line"), "deutan"),
+						l = laws.dE(
+							laws.sim(wash(m, "added", "line"), "deutan"),
+							laws.sim(wash(m, "removed", "line"), "deutan"),
 						);
 					return { ok: d >= 3, value: `markers ΔE ${f1(d)}; washes word ${f1(w)}, line ${f1(l)}` };
 				},
@@ -668,7 +684,6 @@ export function load(): void {
 		],
 		proposals: [
 			...proposals,
-			'Doc 10-code.md: replace the syntax table with these bindings (keyword red, string and constant azure, function violet, variable orange, tag green, heading cobalt, list goldenrod), ANSI yellow goldenrod, blue azure, magenta violet; drop "red only for invalid".',
 			"Theme: code no longer picks sky, indigo, teal, yellow or magenta and now picks cobalt and goldenrod; the theme table's \"picked by\" column should follow (sky's stated reason, syntax functions, goes away).",
 			"Editor: invalid code should also carry a squiggle or a red wash, as GitHub's invalid.illegal carries a background; in dark the color alone is a paler red than keyword.",
 			"Editor search and selection highlights: take state's selection for the selected range and an amber wash for search matches, measured against syntax colors; not part of this domain yet.",

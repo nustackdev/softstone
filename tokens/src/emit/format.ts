@@ -5,7 +5,7 @@ import type { DtcgColor, DtcgDimension, DtcgDuration, TokenType } from "../types
 
 /**
  * A token path as a CSS custom property: joined by "-", without the color. head. Roles keep theirs, so each
- * role's own variable is --role-{name} (04-roles.md rule 6).
+ * role's own variable is --role-{name}.
  */
 export function cssName(path: string): string {
 	const parts = path.split(".");

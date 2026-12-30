@@ -68,7 +68,7 @@ function itemToken(color: ColorModel, item: ColorItem, source: string, note?: st
 	const t: Token = { $value: value };
 	const description = item.note ?? note;
 	if (description) t.$description = description;
-	// The values ddr-005 and ddr-011 locked by eye; the docs state them.
+	// These values were locked by eye.
 	t.$extensions = { "dev.nustack": { status: "locked", source } };
 	return t;
 }
@@ -99,7 +99,7 @@ export const ROLES_SOURCE = "03-tokens/04-roles.md";
 
 /**
  * role.{name} as aliases of the address each role binds, in the formula's order. Mode-free: the mode in effect
- * resolves the address (01-model.md).
+ * resolves the address.
  */
 export function roleTree(roles: readonly ColorRole[] = ROLES): TokenGroup {
 	const root: TokenGroup = { $type: "color" };
