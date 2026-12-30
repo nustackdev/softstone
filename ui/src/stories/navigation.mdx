@@ -1,0 +1,65 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Docs/Navigation" />
+
+# Navigation
+
+Four parts care where the page is:
+
+| Part | What it needs |
+| --- | --- |
+| BottomBarItem | the path, to light up for the page it links to |
+| AppBarBack | whether there is a page to go back to, and the back itself |
+| Drawer, Screen with `mark` | a mark on the history entry, so the system back closes them |
+
+## Without a router
+
+Nothing to do. The components use the browser's history through `browserNavigation`, and a small app can move with it too:
+
+```tsx
+import { browserNavigation } from "@softstone/ui";
+
+browserNavigation.push("/search");
+```
+
+## With a router
+
+A page has one history and should have one writer. Pass your router, and every read and every move goes through it. The default is then never called.
+
+```tsx
+import { NavigationProvider } from "@softstone/ui";
+
+<NavigationProvider value={adapter}>
+	<App />
+</NavigationProvider>
+```
+
+The adapter is an object with seven methods, `NavigationAdapter`:
+
+| Method | Says |
+| --- | --- |
+| `subscribe(listener)` | call the listener after every move, return the unsubscribe |
+| `path()` | the pathname |
+| `canGoBack()` | whether a back stays inside the app |
+| `back()` | go back one entry |
+| `hasMark(key)` | whether the current entry carries the mark |
+| `pushMark(key)` | add an entry for the same url that carries it |
+| `dropMark(key)` | leave it: one entry back, or removed in place when there is none |
+
+`back` and `dropMark` may land later, as they do in a browser. Make the adapter once, outside of a component or in a memo.
+
+## Marks
+
+A mark is a state carried by a history entry instead of a flag: "the menu is open". Opening adds an entry, so the system back, Android's back and the iOS edge swipe all close it, and forward opens it again.
+
+```tsx
+<Screen mark="menu">
+	<ScreenTrigger>Menu</ScreenTrigger>
+	<ScreenContent aria-label="Menu">...</ScreenContent>
+</Screen>
+```
+
+Two rules for an app that uses marks. `browserNavigation` has a method for each:
+
+- **A link out of a marked screen drops the mark first, then navigates.** Otherwise a back from the new page opens the menu again: `browserNavigation.dropMark("menu", () => browserNavigation.push("/a"))`
+- **The first render drops marks.** After a reload there is no page under a marked entry: `browserNavigation.settleMarks()`

@@ -55,7 +55,7 @@ describe("AppBar", () => {
 
 describe("AppBarBack", () => {
 	it("shows only once a back stays in the app", () => {
-		const { host, unmount } = mount(<AppBar start={<AppBarBack />} title="Plane" />);
+		const { host, unmount } = mount(<AppBar start={<AppBarBack />} title="Page" />);
 		expect(host.querySelector("[data-slot=app-bar-back]")).toBeNull();
 		act(() => {
 			navigation.push("/deeper");

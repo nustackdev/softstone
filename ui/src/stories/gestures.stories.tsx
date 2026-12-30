@@ -70,7 +70,7 @@ export const SwipeDismiss: StoryObj = {
 };
 
 const meta: Meta = {
-	title: "Docs/Gestures",
+	title: "Touch/Gestures",
 };
 
 export default meta;

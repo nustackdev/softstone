@@ -63,7 +63,7 @@ function Buttons() {
 			<Row label="destructive icon">
 				<Button variant="destructive">
 					<Trash2 />
-					Delete plane
+					Delete page
 				</Button>
 				<Button variant="outline">
 					Next
@@ -94,11 +94,11 @@ function IconButtons() {
 }
 
 function Fields() {
-	const [tags, setTags] = useState(["nu", "kit", "dark"]);
+	const [tags, setTags] = useState(["ui", "kit", "dark"]);
 	return (
 		<Block title="Fields">
 			<Row label="Input">
-				<Input className="w-48" defaultValue="Plane one" />
+				<Input className="w-48" defaultValue="Page one" />
 				<Input className="w-48" placeholder="Placeholder" />
 				<Input className="w-48" placeholder="Disabled" disabled />
 				<Input className="w-48" defaultValue="Bad value" invalid />
@@ -160,9 +160,9 @@ function Fields() {
 			</Row>
 			<Row label="Combobox">
 				{FIELD_VARIANTS.map((variant) => (
-					<Combobox key={variant} value="nulog">
+					<Combobox key={variant} value="radix">
 						<ComboboxTrigger variant={variant} className="w-40">
-							nulog ({variant})
+							radix ({variant})
 						</ComboboxTrigger>
 					</Combobox>
 				))}

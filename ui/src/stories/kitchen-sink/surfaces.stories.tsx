@@ -53,7 +53,7 @@ const TEXT_SIZES = ["xs", "sm", "base", "lg", "xl"] as const;
 
 const MARKDOWN = `## Release notes
 
-Planes now **resume** after a restart. See the [changelog](#) for details.
+Jobs now **resume** after a restart. See the [changelog](#) for details.
 
 - Faster cold start
 - \`examples/\` ships two new apps
@@ -65,18 +65,18 @@ Planes now **resume** after a restart. See the [changelog](#) for details.
 | a1 | done |
 `;
 
-const PYTHON = `from nu import ref
+const PYTHON = `from functools import cache
 
-@ref
+@cache
 def total(xs: list[int]) -> int:
-    # sum, but tracked
+    # sum, but remembered
     return sum(xs) + 1`;
 
 const JSON_SAMPLE = {
 	id: "run-42",
 	ok: true,
 	score: 0.97,
-	tags: ["nu", "kit"],
+	tags: ["ui", "kit"],
 	owner: null,
 	meta: { started: "2026-10-11", retries: 2 },
 };
@@ -189,9 +189,9 @@ function Containers() {
 			<Row label="Section">
 				<Section
 					className="w-full"
-					title="Planes"
-					description="Every plane in this space."
-					actions={<Button size="sm">New plane</Button>}
+					title="Pages"
+					description="Every page in this space."
+					actions={<Button size="sm">New page</Button>}
 				>
 					<Text size="sm" tone="secondary">
 						Section body.

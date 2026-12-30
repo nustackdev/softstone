@@ -9,9 +9,9 @@ export const Bullet: StoryObj = {
 	render: () => (
 		<div className="p-8">
 			<List>
-				<ListItem>Planes hold cells</ListItem>
-				<ListItem>Cells run Nu programs</ListItem>
-				<ListItem>Programs draw ui refs</ListItem>
+				<ListItem>Pages hold blocks</ListItem>
+				<ListItem>Blocks hold text, code and charts</ListItem>
+				<ListItem>Links go from page to page</ListItem>
 			</List>
 		</div>
 	),
@@ -72,7 +72,7 @@ export const Matrix: StoryObj = {
 				<List>
 					<ListItem>
 						<a className="text-accent-2 underline underline-offset-2" href="#list">
-							Untitled plane
+							Untitled page
 						</a>
 					</ListItem>
 					<ListItem>

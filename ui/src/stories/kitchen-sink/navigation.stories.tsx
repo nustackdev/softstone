@@ -115,7 +115,7 @@ function Links() {
 			<Row label="Sidebar">
 				<nav className="flex w-56 flex-col gap-0.5 rounded-lg border border-border-subtle bg-bg-surface p-1.5">
 					<NavLink href="#" active className="w-full">
-						Planes
+						Pages
 					</NavLink>
 					<NavLink href="#" className="w-full">
 						Runs
@@ -141,7 +141,7 @@ function Links() {
 						</BreadcrumbItem>
 						<BreadcrumbSeparator />
 						<BreadcrumbItem>
-							<BreadcrumbPage>nu</BreadcrumbPage>
+							<BreadcrumbPage>softstone</BreadcrumbPage>
 						</BreadcrumbItem>
 					</BreadcrumbList>
 				</Breadcrumb>
@@ -156,8 +156,8 @@ function Disclosure() {
 			<Row label="Accordion">
 				<Accordion type="single" defaultValue="two" collapsible className="w-full max-w-md">
 					<AccordionItem value="one">
-						<AccordionTrigger>What is a plane?</AccordionTrigger>
-						<AccordionContent>A running Nu program.</AccordionContent>
+						<AccordionTrigger>What is a token?</AccordionTrigger>
+						<AccordionContent>A named design decision, like a color.</AccordionContent>
 					</AccordionItem>
 					<AccordionItem value="two">
 						<AccordionTrigger>Open item</AccordionTrigger>

@@ -27,7 +27,7 @@ const COLUMNS: DataTableColumn[] = [
 const SEED: DataTableRow[] = [
 	{ key: "t1", cells: ["T-1", "Ship the grid", 8, false, "doing"] },
 	{ key: "t2", cells: ["T-2", "Write the stories", 3, true, "done"] },
-	{ key: "t3", cells: ["T-3", "Wire TableRef", 5, false, "todo"] },
+	{ key: "t3", cells: ["T-3", "Sort the table", 5, false, "todo"] },
 	{ key: "t4", cells: ["T-4", "Drag to reorder", 2, false, "review"] },
 	{ key: "t5", cells: ["T-5", "Dark theme pass", 1, true, "done"] },
 ];

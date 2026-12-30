@@ -29,7 +29,7 @@ function mount() {
 		root.render(
 			<NavigationProvider value={navigation}>
 				<Screen mark="sidebar">
-					<ScreenTrigger>Planes</ScreenTrigger>
+					<ScreenTrigger>Pages</ScreenTrigger>
 					<ScreenContent side="left" aria-label="Sidebar">
 						<p>tree</p>
 						<ScreenClose>Close</ScreenClose>

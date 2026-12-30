@@ -24,21 +24,21 @@ export const Matrix: StoryObj = {
 					</div>
 					<div className="grid grid-cols-3 gap-4">
 						<div className="rounded-md border border-border-subtle">
-							<EmptyState size={s}>No planes inside</EmptyState>
+							<EmptyState size={s}>No pages inside</EmptyState>
 						</div>
 						<div className="rounded-md border border-border-subtle">
 							<EmptyState
 								size={s}
 								icon={<Inbox />}
-								description="Planes you create show up here"
+								description="Pages you create show up here"
 								action={
 									<Button variant="secondary" size="sm">
 										<Plus />
-										New plane
+										New page
 									</Button>
 								}
 							>
-								No planes yet
+								No pages yet
 							</EmptyState>
 						</div>
 						<div className="rounded-md border border-border-subtle">

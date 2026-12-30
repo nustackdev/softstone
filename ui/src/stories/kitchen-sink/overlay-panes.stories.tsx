@@ -312,17 +312,17 @@ export const ComboboxOpen: StoryObj = {
 	render: () => (
 		<Pane>
 			<div className="w-60">
-				<Combobox open value="nulog">
-					<ComboboxTrigger className="w-60">nulog</ComboboxTrigger>
+				<Combobox open value="radix">
+					<ComboboxTrigger className="w-60">radix</ComboboxTrigger>
 					<ComboboxContent>
 						<ComboboxInput placeholder="Search projects..." />
 						<ComboboxList>
 							<ComboboxEmpty>No match.</ComboboxEmpty>
 							<ComboboxGroup heading="Projects">
-								<ComboboxItem value="nu">nu</ComboboxItem>
-								<ComboboxItem value="nulog">nulog</ComboboxItem>
-								<ComboboxItem value="nuspace">nuspace</ComboboxItem>
-								<ComboboxItem value="virtuals">virtuals</ComboboxItem>
+								<ComboboxItem value="react">react</ComboboxItem>
+								<ComboboxItem value="radix">radix</ComboboxItem>
+								<ComboboxItem value="storybook">storybook</ComboboxItem>
+								<ComboboxItem value="tailwind">tailwind</ComboboxItem>
 							</ComboboxGroup>
 						</ComboboxList>
 					</ComboboxContent>
@@ -390,9 +390,9 @@ export const DialogOpen: StoryObj = {
 			<Dialog open>
 				<DialogContent width={384}>
 					<DialogHeader>
-						<DialogTitle>Delete plane?</DialogTitle>
+						<DialogTitle>Delete page?</DialogTitle>
 						<DialogDescription>
-							This removes the plane and its 12 runs. It cannot be undone.
+							This removes the page and its 12 runs. It cannot be undone.
 						</DialogDescription>
 					</DialogHeader>
 					<DialogFooter>

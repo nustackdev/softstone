@@ -25,7 +25,7 @@ export const Default: StoryObj = {
 					</BreadcrumbItem>
 					<BreadcrumbSeparator />
 					<BreadcrumbItem>
-						<BreadcrumbPage>nu</BreadcrumbPage>
+						<BreadcrumbPage>softstone</BreadcrumbPage>
 					</BreadcrumbItem>
 				</BreadcrumbList>
 			</Breadcrumb>
@@ -51,7 +51,7 @@ export const Matrix: StoryObj = {
 						</BreadcrumbItem>
 						<BreadcrumbSeparator />
 						<BreadcrumbItem>
-							<BreadcrumbPage>nu</BreadcrumbPage>
+							<BreadcrumbPage>softstone</BreadcrumbPage>
 						</BreadcrumbItem>
 					</BreadcrumbList>
 				</Breadcrumb>
@@ -76,7 +76,7 @@ export const Matrix: StoryObj = {
 							<Slash />
 						</BreadcrumbSeparator>
 						<BreadcrumbItem>
-							<BreadcrumbPage>nu</BreadcrumbPage>
+							<BreadcrumbPage>softstone</BreadcrumbPage>
 						</BreadcrumbItem>
 					</BreadcrumbList>
 				</Breadcrumb>
@@ -106,7 +106,7 @@ export const Matrix: StoryObj = {
 	),
 };
 
-const DEEP = ["Home", "Workspaces", "nustack", "Projects", "Mobile", "Navigation"];
+const DEEP = ["Home", "Workspaces", "Acme", "Projects", "Mobile", "Navigation"];
 
 // A deep trail, built from Fragments the way a mapped one is. With room,
 // every crumb shows; where the whole trail does not fit on one line (a phone,

@@ -54,7 +54,7 @@ function SampleHeader() {
 				<TriggerRowHeader id="sample-header">
 					<div className="flex min-w-0 items-center gap-2">
 						<span className="min-w-0 flex-1 truncate text-sm font-medium text-text-primary">
-							run_tests tests/nustd/ui with a long name that truncates
+							run_tests tests/components/layout with a long name that truncates
 						</span>
 						<Badge variant="warn">running</Badge>
 						<Button size="sm" variant="ghost" onClick={() => setStops((n) => n + 1)}>

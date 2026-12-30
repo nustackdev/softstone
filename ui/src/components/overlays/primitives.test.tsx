@@ -60,16 +60,11 @@ describe("EmptyState", () => {
 				description="Create one to start"
 				action={<button type="button">New</button>}
 			>
-				No planes
+				No pages
 			</EmptyState>,
 		);
 		const parts = Array.from(host.querySelector("[data-slot=empty-state]")?.children ?? []);
-		expect(parts.map((p) => p.textContent)).toEqual([
-			"",
-			"No planes",
-			"Create one to start",
-			"New",
-		]);
+		expect(parts.map((p) => p.textContent)).toEqual(["", "No pages", "Create one to start", "New"]);
 	});
 });
 

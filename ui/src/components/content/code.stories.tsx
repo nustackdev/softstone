@@ -40,12 +40,12 @@ ORDER BY year DESC
 LIMIT 10;
 `,
 	shell: `#!/usr/bin/env bash
-uv venv --python 3.10 && uv pip install "nustd[all]==0.5.5"
+uv venv --python 3.10 && uv pip install "httpx[http2]==0.28.1"
 python examples/movies.py  # serves the demo
 `,
 	markdown: `# Notes
 
-Some **bold**, some *italic*, a [link](https://nustack.dev).
+Some **bold**, some *italic*, a [link](https://example.com).
 
 - one
 - two
@@ -75,7 +75,7 @@ export const Matrix: StoryObj = {
 			<div>
 				<div className={label}>block</div>
 				<Code block language="tsx">
-					{`import { Button } from "@nustackdev/ui-kit";
+					{`import { Button } from "@softstone/ui";
 
 export function Save() {
   return <Button>Save</Button>;
@@ -85,7 +85,7 @@ export function Save() {
 			<div>
 				<div className={label}>block + copyable</div>
 				<Code block copyable language="sh">
-					{"npm install @nustackdev/ui-kit"}
+					{"npm install @softstone/ui"}
 				</Code>
 			</div>
 			<div>
@@ -142,7 +142,7 @@ export const Copyable: StoryObj = {
 					block
 					copyable
 					language="python"
-					value={`def run(plane: str, cells: list[str], *, timeout: float = 30.0, retries: int = 3) -> dict[str, object]:\n    return {"plane": plane, "cells": cells, "timeout": timeout, "retries": retries, "ok": True}\n`}
+					value={`def run(page: str, parts: list[str], *, timeout: float = 30.0, retries: int = 3) -> dict[str, object]:\n    return {"page": page, "parts": parts, "timeout": timeout, "retries": retries, "ok": True}\n`}
 				/>
 			</div>
 			<div>
@@ -152,7 +152,7 @@ export const Copyable: StoryObj = {
 					copyable
 					wrap
 					language="sh"
-					value="uv pip install --python 3.10 --index-url https://pypi.org/simple nustack nuspace nudle"
+					value="uv pip install --python 3.10 --index-url https://pypi.org/simple httpx rich uvicorn"
 				/>
 			</div>
 		</div>

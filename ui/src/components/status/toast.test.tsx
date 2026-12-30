@@ -147,9 +147,9 @@ describe("Toaster", () => {
 			</>,
 		);
 		act(() => {
-			toast({ title: "Plane removed", description: "It is in the trash" });
+			toast({ title: "Page removed", description: "It is in the trash" });
 		});
-		expect(document.body.textContent).toContain("Plane removed");
+		expect(document.body.textContent).toContain("Page removed");
 		expect(document.body.textContent).toContain("It is in the trash");
 	});
 

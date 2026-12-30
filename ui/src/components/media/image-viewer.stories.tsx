@@ -7,10 +7,10 @@ import { ImageViewer } from "./image-viewer";
 // pointer, drag to pan, double click to toggle fit, + - 0 1 and the arrows
 // once the frame has focus.
 
-const PHOTO = "https://picsum.photos/seed/nu/1600/1000";
-const LARGE = "https://picsum.photos/seed/nu-large/4000/2667";
+const PHOTO = "https://picsum.photos/seed/softstone/1600/1000";
+const LARGE = "https://picsum.photos/seed/softstone-large/4000/2667";
 // A 32px photo: the size of a model's input, where every pixel matters.
-const SAMPLE = "https://picsum.photos/seed/nu-sample/32/32";
+const SAMPLE = "https://picsum.photos/seed/softstone-sample/32/32";
 
 // A 16x16 sprite, inline so it needs no network. Past 1:1 it draws with
 // hard pixels instead of a blur.

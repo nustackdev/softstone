@@ -90,7 +90,7 @@ export const Sidebar: StoryObj = {
 								className="flex h-7 items-center rounded-sm px-2 text-sm text-text-secondary hover:bg-bg-hover"
 							>
 								<span className="truncate">
-									{row}, a plane with a long title that does not fit the sidebar
+									{row}, a page with a long title that does not fit the sidebar
 								</span>
 							</div>
 						))}

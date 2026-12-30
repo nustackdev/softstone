@@ -19,7 +19,7 @@ export const Matrix: StoryObj = {
 				<div key={s} className="grid grid-cols-[6rem_1fr] items-baseline gap-4">
 					<div className="font-mono text-xs text-text-muted">{s}</div>
 					<Heading size={s} as="h2">
-						The nu design system
+						The softstone design system
 					</Heading>
 				</div>
 			))}

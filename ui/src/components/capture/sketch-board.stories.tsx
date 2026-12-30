@@ -11,7 +11,7 @@ import {
 	type SketchElement,
 } from "./sketch-board-model";
 
-// Elements are plain data, the same JSON a program writes from Python.
+// Elements are plain data, so a drawing can be stored or made by code.
 
 const DIAGRAM: SketchElement[] = [
 	{
@@ -185,7 +185,7 @@ export const Playground: StoryObj = {
 	),
 };
 
-/** The configs a program picks: full, pen only (the digit reader), shapes only, read-only. */
+/** The setups an app picks from: full, pen only (the digit reader), shapes only, read-only. */
 export const Configs: StoryObj = {
 	render: () => (
 		<div className="flex flex-wrap items-start gap-8 p-8">
@@ -273,7 +273,7 @@ export const Palettes: StoryObj = {
 	),
 };
 
-/** A program draws: each button writes elements the way `.set()` from Python does. */
+/** Code draws too: each button sets the elements. */
 export const AgentDraws: StoryObj = {
 	render: function AgentDraws() {
 		const [value, setValue] = useState<unknown[]>([]);

@@ -40,7 +40,7 @@ function Status() {
 						<div>
 							<AlertTitle>Alert {tone}</AlertTitle>
 							<AlertDescription>
-								The plane restarted and picked up where it left off.
+								The worker restarted and picked up where it left off.
 							</AlertDescription>
 						</div>
 					</Alert>
@@ -130,9 +130,9 @@ function Loading() {
 				<EmptyState
 					icon={<Inbox />}
 					description="Create one to start."
-					action={<Button size="sm">New plane</Button>}
+					action={<Button size="sm">New page</Button>}
 				>
-					No planes yet
+					No pages yet
 				</EmptyState>
 				<EmptyState size="sm" icon={<Spinner size="sm" />}>
 					Loading runs

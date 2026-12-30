@@ -12,17 +12,17 @@ import { Screen, ScreenClose, ScreenContent, ScreenTrigger } from "./screen";
 
 // A screen pushed over the one under it (./screen.tsx), between the AppFrame
 // edges, no scrim, the bottom bar live. Its open state is the history mark
-// "sidebar": the bar's Planes item pushes and drops it, back closes it, so
+// "sidebar": the bar's Pages item pushes and drops it, back closes it, so
 // does a swipe left (a mouse drag works too) or Esc.
-const PLANES = ["Favorites", "Weekly review", "Ideas", "Reading list", "Journal", "Recipes"];
+const PAGES = ["Favorites", "Weekly review", "Ideas", "Reading list", "Journal", "Recipes"];
 
-function PlanesScreen({ marked = true }: { marked?: boolean }) {
+function MenuScreen({ marked = true }: { marked?: boolean }) {
 	return (
 		<Screen mark={marked ? "sidebar" : undefined} defaultOpen={!marked}>
-			<ScreenContent side="left" aria-label="Planes">
-				<AppBar title="Planes" actions={<AppBarAction label="Add plane" icon={<Plus />} />} />
+			<ScreenContent side="left" aria-label="Pages">
+				<AppBar title="Pages" actions={<AppBarAction label="Add page" icon={<Plus />} />} />
 				<AppFrameBody className="px-2 pb-6">
-					{PLANES.map((p) => (
+					{PAGES.map((p) => (
 						<ScreenClose key={p} asChild>
 							<Button variant="ghost" size="lg" className="w-full justify-start">
 								{p}
@@ -44,11 +44,11 @@ function FramedDemo({ marked = true }: { marked?: boolean }) {
 	return (
 		<AppFrame
 			className="h-full"
-			overlay={<PlanesScreen marked={marked} />}
+			overlay={<MenuScreen marked={marked} />}
 			bottomBar={
 				<BottomBar label="Places">
 					<BottomBarItem
-						label="Planes"
+						label="Pages"
 						icon={<Menu />}
 						active={open}
 						aria-expanded={open}
@@ -61,7 +61,7 @@ function FramedDemo({ marked = true }: { marked?: boolean }) {
 		>
 			<AppBar title="Home" />
 			<AppFrameBody className="px-4 text-sm text-text-secondary">
-				<p className="py-4">Tap Planes in the bar to open the sidebar screen.</p>
+				<p className="py-4">Tap Pages in the bar to open the sidebar screen.</p>
 			</AppFrameBody>
 		</AppFrame>
 	);

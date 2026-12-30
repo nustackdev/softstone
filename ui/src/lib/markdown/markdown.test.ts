@@ -13,7 +13,7 @@
 //                 every lap after that is the identity. This is the honest
 //                 claim for hand-written markdown that was not written by us.
 //
-// Run: npm test -w @nustackdev/ui-kit
+// Run: npm test -w @softstone/ui
 
 import { describe, expect, it } from "vitest";
 import { table } from "../recipes";
@@ -165,7 +165,7 @@ describe("marks round-trip", () => {
 	it("keeps bold", () => stable("a **bold** b\n"));
 	it("keeps italic", () => stable("a *slanted* b\n"));
 	it("keeps code", () => stable("a `code()` b\n"));
-	it("keeps links", () => stable("see [docs](https://nustack.dev) now\n"));
+	it("keeps links", () => stable("see [docs](https://example.com) now\n"));
 	it("keeps nested marks", () => stable("a **bold *and* more** b\n"));
 	it("keeps a link around a mark", () => stable("[**bold link**](https://x.dev)\n"));
 	it("keeps marks inside a list item", () => stable("- `/` opens the menu\n"));
@@ -573,11 +573,11 @@ describe("normalization settles after one lap", () => {
 	// Hand-written markdown, hard-wrapped the way a person writes it.
 	const WRAPPED = `# Pages
 
-This is a **prose document**. One Ref, many paragraphs. Type freely, select
+This is a **prose document**. One value, many paragraphs. Type freely, select
 across paragraphs, retype a range -- inside one it behaves like a text
 editor, because it is one.
 
-The value never stops being markdown. What the server wrote is what comes
+The value never stops being markdown. What the owner wrote is what comes
 back, minus the source wrapping.
 
 - \`# \` at the start of a line makes a heading
@@ -598,9 +598,9 @@ back, minus the source wrapping.
 	it("holds for every shape a seeded document takes", () => {
 		const blocks = [
 			WRAPPED,
-			"A program block is a python module with an `out` entry\npoint that returns a Nu term.\n",
-			"The block below names a ref whose *path* is itself read from\na ref.\n",
-			"Every block above is a live Nu program in its own supervised\nsection.\n",
+			"A program block is a python module with an `out` entry\npoint that returns a value.\n",
+			"The block below names a value whose *path* is itself read from\na value.\n",
+			"Every block above is a live program in its own supervised\nsection.\n",
 		];
 		for (const md of blocks) settles(md);
 	});

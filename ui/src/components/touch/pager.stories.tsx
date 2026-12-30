@@ -65,7 +65,7 @@ function PhoneDemo() {
 		<AppFrame className="h-full">
 			{editing ? (
 				<AppBar
-					title="Edit cells"
+					title="Edit blocks"
 					subtitle="The pager holds on this page"
 					actions={<AppBarAction label="Done" onClick={() => setEditing(false)} />}
 				/>

@@ -19,7 +19,16 @@ const preview: Preview = {
 			storySort: {
 				order: [
 					"Docs",
-					["Home", "Tokens", "Typography", "Space", "Motion", "Overlays"],
+					[
+						"Home",
+						"Tokens",
+						"Typography",
+						"Space",
+						"Elevation",
+						"Motion",
+						"Overlays",
+						"Navigation",
+					],
 					"Actions",
 					"Inputs",
 					"Choice",
@@ -34,9 +43,17 @@ const preview: Preview = {
 					"Overlays",
 					"Touch",
 					"Windows",
-					"Nodes",
 					"Kitchen Sink",
-					["About", "Controls", "Surfaces", "Feedback", "Navigation", "Overlays", "Charts"],
+					[
+						"About",
+						"Controls",
+						"Surfaces",
+						"Feedback",
+						"Navigation",
+						"Overlays",
+						"Tables",
+						"Charts",
+					],
 					"*",
 				],
 			},
@@ -53,7 +70,7 @@ const preview: Preview = {
 			parentSelector: "html",
 		}),
 		// Narrow: the story inside a 360px column on a wide page, the width of
-		// a desk strip column. Layout follows the component's own width, so it
+		// a narrow pane on a desktop. Layout follows the component's own width, so it
 		// should look like the phone shot with desktop interactions.
 		(Story, { globals }) =>
 			globals.frame === "narrow" ? (

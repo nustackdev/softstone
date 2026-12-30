@@ -22,7 +22,7 @@ function Search({ size, initial = "" }: { size?: (typeof SIZES)[number]; initial
 export const Default: StoryObj = {
 	render: () => (
 		<div className="p-8 max-w-xl space-y-3">
-			<Search initial="nustd" />
+			<Search initial="radix" />
 			<PasswordInput aria-label="Password" defaultValue="correct horse" />
 		</div>
 	),

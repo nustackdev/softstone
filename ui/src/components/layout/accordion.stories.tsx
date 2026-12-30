@@ -7,8 +7,8 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "./
 const ITEMS = [
 	{
 		value: "one",
-		q: "What is Nu?",
-		a: "A programming model for building UIs as pure data structures. The kit supplies the primitives; Nu supplies the composition.",
+		q: "What is softstone?",
+		a: "A design system for tools and dashboards. It supplies the components and the tokens; your app supplies the composition.",
 	},
 	{
 		value: "two",

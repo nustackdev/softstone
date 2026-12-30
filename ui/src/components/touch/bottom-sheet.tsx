@@ -1,4 +1,4 @@
-// Bottom sheet (touch/, `@nustackdev/ui-kit/touch`): the touch-mode surface
+// Bottom sheet (`@softstone/ui/touch`): the touch-mode surface
 // every kit overlay becomes, and the kit's only bottom sheet.
 //
 // Built on vaul, itself on Radix Dialog: same portal, focus trap, Esc and

@@ -236,7 +236,7 @@ export const Edges: StoryObj = {
 };
 
 const meta: Meta = {
-	title: "Docs/Floating",
+	title: "Overlays/Floating",
 	parameters: { layout: "fullscreen" },
 };
 

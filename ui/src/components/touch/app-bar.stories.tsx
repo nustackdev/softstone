@@ -46,7 +46,7 @@ export const Subtitle: StoryObj = {
 				subtitle="Planning · 2/5"
 				actions={
 					<>
-						<AppBarAction label="Add cell" icon={<Plus />} />
+						<AppBarAction label="Add block" icon={<Plus />} />
 						<AppBarAction label="More" icon={<Ellipsis />} />
 					</>
 				}
@@ -63,8 +63,8 @@ function EditDemo() {
 		<div className="max-w-md">
 			{editing ? (
 				<AppBar
-					title="Edit cells"
-					subtitle="Tap a cell for its options"
+					title="Edit blocks"
+					subtitle="Tap a block for its options"
 					actions={<AppBarAction label="Done" onClick={() => setEditing(false)} />}
 				/>
 			) : (
@@ -85,7 +85,7 @@ export const LongTitle: StoryObj = {
 	render: () => (
 		<div className="flex max-w-sm flex-col gap-4">
 			<AppBar
-				title="A rather long plane title that cannot possibly fit"
+				title="A rather long page title that cannot possibly fit"
 				subtitle="And a subtitle that runs on well past the edge of the bar"
 				actions={<AppBarAction label="Search" icon={<Search />} />}
 			/>
@@ -113,7 +113,7 @@ export const Touch: StoryObj = {
 				subtitle="Planning"
 				actions={
 					<>
-						<AppBarAction label="Add cell" icon={<Plus />} />
+						<AppBarAction label="Add block" icon={<Plus />} />
 						<AppBarAction label="More" icon={<Ellipsis />} />
 					</>
 				}

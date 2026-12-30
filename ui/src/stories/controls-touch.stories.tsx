@@ -204,7 +204,7 @@ export const Form: StoryObj = {
 };
 
 const meta: Meta = {
-	title: "Docs/ControlsTouch",
+	title: "Touch/Controls",
 };
 
 export default meta;

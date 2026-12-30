@@ -11,12 +11,12 @@ import { StatusDot } from "../../components/status/status-dot";
 import { Block, Row, SinkPage, sinkParameters, ThemePair } from "./frame";
 
 const LONG =
-	"the plane keeps every write it has seen since the last snapshot and replays them in order when it comes back, so nothing a reader saw goes missing";
+	"the document keeps every write it has seen since the last snapshot and replays them in order when it comes back, so nothing a reader saw goes missing";
 
 function NuLink() {
 	return (
-		<a href="https://nustack.dev" className="text-accent-2 underline-offset-2 hover:underline">
-			Nu
+		<a href="https://example.com" className="text-accent-2 underline-offset-2 hover:underline">
+			softstone
 			<ExternalLink aria-hidden="true" className="ms-1 inline size-3.5 align-[-0.125em]" />
 		</a>
 	);

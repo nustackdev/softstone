@@ -22,7 +22,7 @@ function Places({ showLabels = false }: { showLabels?: boolean }) {
 	return (
 		<BottomBar label="Places" showLabels={showLabels}>
 			<BottomBarItem
-				label="Planes"
+				label="Pages"
 				icon={<Menu />}
 				active={sidebar}
 				aria-expanded={sidebar}

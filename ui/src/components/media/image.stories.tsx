@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Image } from "./image";
 
-const SRC = "https://picsum.photos/seed/nu/400/240";
+const SRC = "https://picsum.photos/seed/softstone/400/240";
 
 export const Default: StoryObj = {
 	render: () => (

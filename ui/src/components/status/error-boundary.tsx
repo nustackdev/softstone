@@ -1,18 +1,19 @@
-// Per-field error boundary.
+// ErrorBoundary: keeps a render error local.
 //
-// A renderer that throws during render must not take down the whole page.
-// React unmounts the entire root on an uncaught render error; that drops
-// `App`, whose effect cleanup closes the ws. So one bad frame would blank
-// the page and kill the connection. Wrapping each field in a boundary keeps
-// the failure local: a labeled error box, the rest of the page live, the
-// ws still open.
+// React unmounts the whole root when a render throws and nothing catches it,
+// so one broken part would blank the page. Around that part, a boundary shows
+// a labeled error box in its place and the rest of the page stays live.
 
 import { Component, type ReactNode } from "react";
 
-type Props = { label: string; children: ReactNode };
+export type ErrorBoundaryProps = {
+	/** What failed, eg "Revenue chart". Shown before the message. */
+	label: string;
+	children: ReactNode;
+};
 type State = { message: string | null };
 
-export class ErrorBoundary extends Component<Props, State> {
+export class ErrorBoundary extends Component<ErrorBoundaryProps, State> {
 	state: State = { message: null };
 
 	static getDerivedStateFromError(error: unknown): State {

@@ -3,11 +3,11 @@ import { useState } from "react";
 import { MultiSelect } from "./multi-select";
 
 const SIZES = ["sm", "md", "lg"] as const;
-const PACKAGES = ["nu", "nustd", "nudle", "nulog", "nuspace", "virtuals", "invisibles"].map(
+const PACKAGES = ["react", "radix", "tailwind", "vite", "storybook", "vitest", "biome"].map(
 	(value) => ({ value, label: value }),
 );
 
-function Sample({ seed = ["nu", "nustd"] }: { seed?: string[] }) {
+function Sample({ seed = ["react", "radix"] }: { seed?: string[] }) {
 	const [value, setValue] = useState(seed);
 	return (
 		<MultiSelect
@@ -47,7 +47,7 @@ export const Matrix: StoryObj = {
 							aria-label={s}
 							size={s}
 							options={PACKAGES}
-							value={["nu"]}
+							value={["react"]}
 							onValueChange={noop}
 						/>
 					))}
@@ -57,12 +57,12 @@ export const Matrix: StoryObj = {
 				<Label>states</Label>
 				<div className="space-y-3">
 					<Sample seed={[]} />
-					<Sample seed={["nu", "nustd", "nudle", "nulog"]} />
+					<Sample seed={["react", "radix", "tailwind", "vite"]} />
 					<MultiSelect
 						aria-label="disabled"
 						disabled
 						options={PACKAGES}
-						value={["nu"]}
+						value={["react"]}
 						onValueChange={noop}
 					/>
 					<MultiSelect

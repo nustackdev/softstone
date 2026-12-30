@@ -17,7 +17,9 @@ export const Default: StoryObj = {
 							tone,
 							title: tone === "danger" ? "Refused" : `A ${tone} notice`,
 							description:
-								tone === "danger" ? "plane home is a system plane" : "Something happened, briefly.",
+								tone === "danger"
+									? "The home page cannot be deleted"
+									: "Something happened, briefly.",
 						})
 					}
 				>
@@ -52,11 +54,11 @@ function StackAtLoad() {
 	useEffect(() => {
 		const long = 10 * 60 * 1000;
 		const ids = [
-			toast({ tone: "ok", title: "Plane saved", duration: long }),
+			toast({ tone: "ok", title: "Page saved", duration: long }),
 			toast({
 				tone: "danger",
 				title: "Refused",
-				description: "plane home is a system plane",
+				description: "The home page cannot be deleted",
 				duration: long,
 			}),
 			toast({

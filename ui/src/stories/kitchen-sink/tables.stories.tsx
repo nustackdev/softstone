@@ -232,13 +232,13 @@ const MD_TABLE = `| Run | Status | Rows |
 | export | queued | 512 |
 `;
 
-const MD_WIDE = `Planes resume after a restart. The runs from the last hour:
+const MD_WIDE = `Jobs resume after a restart. The runs from the last hour:
 
-| Plane | Owner | Started | Retries | Note |
+| Job | Owner | Started | Retries | Note |
 | --- | --- | --- | --: | --- |
-| ingest | gor | 09:12 | 0 | \`examples/\` source |
+| ingest | maya | 09:12 | 0 | \`examples/\` source |
 | train | david | 09:40 | 2 | **slow** on blue |
-| report | gor | 10:05 | 1 | see the [log](#) |
+| report | maya | 10:05 | 1 | see the [log](#) |
 `;
 
 function MarkdownTables() {

@@ -8,7 +8,7 @@ import { Markdown } from "./markdown";
 const SEED = `# Heading one
 
 A paragraph of body text. **Bold**, *italic*, \`inline code\` and a
-[link](https://nustack.dev).
+[link](https://example.com).
 
 ## Heading two
 
@@ -24,10 +24,10 @@ A paragraph of body text. **Bold**, *italic*, \`inline code\` and a
 
 > A quote, for the left rule and the slant.
 
-| Ref | Kind | Reads | Note |
+| Name | Kind | Reads | Note |
 | :--- | :---: | ---: | --- |
 | **Markdown** | input | 1284 | the value is \`markdown\` |
-| *Code* | input | 421 | [docs](https://nustack.dev) |
+| *Code* | input | 421 | [docs](https://example.com) |
 | \`TableRef\` | display | 3120 | a \\| pipe, escaped |
 
 \`\`\`python
@@ -94,11 +94,11 @@ export const add = (a: number, b: number): number => a + b;
 \`\`\`
 
 \`\`\`sql
-SELECT name, count(*) FROM refs WHERE kind = 'code' GROUP BY name;
+SELECT name, count(*) FROM blocks WHERE kind = 'code' GROUP BY name;
 \`\`\`
 
 \`\`\`shell
-uv venv --python 3.10 && uv pip install "nustd[all]"
+uv venv --python 3.10 && uv pip install "httpx[http2]"
 \`\`\`
 
 \`\`\`nulang
@@ -143,7 +143,7 @@ cells, Enter goes down a cell. The handles on the row and column under the point
 | \`run_142\` | gpt-5 | 1284 | **ok** | 820ms |
 | \`run_141\` | gpt-5-mini | 421 | ok | 180ms |
 | \`run_140\` | claude-4.7 | 3120 | *warn* | 3.4s |
-| \`run_139\` | [gpt-5](https://nustack.dev) | 640 | a \\| b |  |
+| \`run_139\` | [gpt-5](https://example.com) | 640 | a \\| b |  |
 
 | Only a header |
 | --- |
@@ -187,7 +187,7 @@ export const Tables: StoryObj = {
 // table scrolls sideways inside a narrow box.
 const CARET_TABLE = `A table with the caret in it:
 
-| Ref | Kind | Reads | Note | Owner | Updated |
+| Name | Kind | Reads | Note | Owner | Updated |
 | :--- | :---: | ---: | --- | --- | --- |
 | Markdown | input | 1284 | the value is markdown | docs | today |
 | Code | input | 421 | one code engine | kit | yesterday |

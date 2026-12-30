@@ -45,7 +45,7 @@ describe("BottomBar", () => {
 	it("marks the current place and names every item by its label", () => {
 		const { host, unmount } = mount(
 			<BottomBar label="Places">
-				<BottomBarItem label="Planes" icon={<svg />} active={false} onClick={() => {}} />
+				<BottomBarItem label="Pages" icon={<svg />} active={false} onClick={() => {}} />
 				<BottomBarItem label="Home" icon={<svg />} href="/home" />
 				<BottomBarItem label="Search" icon={<svg />} href="/search" />
 			</BottomBar>,
@@ -54,7 +54,7 @@ describe("BottomBar", () => {
 		expect(items[0]?.tagName).toBe("BUTTON");
 		expect(items[1]?.tagName).toBe("A");
 		expect([...items].map((i) => i.getAttribute("aria-label"))).toEqual([
-			"Planes",
+			"Pages",
 			"Home",
 			"Search",
 		]);

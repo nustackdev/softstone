@@ -8,36 +8,66 @@ import { Meta } from "@storybook/addon-docs/blocks";
 	<span className="inline-flex items-center rounded-sm border border-accent-line bg-bg-hover px-1.5 py-0.5 font-mono text-[10.5px] font-medium tracking-[0.01em] text-accent-text">
 		v0.1.0
 	</span>
-	<span className="font-mono text-xs text-text-muted">@nustackdev/ui-kit</span>
+	<span className="font-mono text-xs text-text-muted">@softstone/ui</span>
 </div>
 
-# Nu UI Kit
+# softstone ui
 
-IDE-flavored design system for building in-house tools, data viewers, control panels, dashboards. Dense, keyboard-first, calm on dark, polished on light. Reference set: VSCode, Fleet, Linear, Aim, Radix, shadcn.
+React components for tools, data viewers, control panels and dashboards. Dense, keyboard first, calm on dark, polished on light, and the same components on a phone.
 
-## Sections
+## Start
 
-- **[Tokens](/?path=/docs/docs-tokens--docs)**: 3-layer palette. Primitives + semantic roles, both themes.
-- **[Typography](/?path=/docs/docs-typography--docs)**: Inter + JetBrains Mono. Scale, weights, tracking.
-- **[Space + Radius](/?path=/docs/docs-space--docs)**: 4px spacing base, radius ladder, container widths.
-- **[Motion](/?path=/docs/docs-motion--docs)**: Durations, easings, reduced-motion behavior.
-- **[Primitives](/?path=/docs/actions-button--matrix)**: 51 components. Every variant, size, state.
+```bash
+npm install @softstone/ui
+```
 
-## Direction
+```tsx
+import "@softstone/ui/styles.css";
+import { Button } from "@softstone/ui";
 
-Built for in-house tools, not marketing pages. Density and calm over spectacle. Every default reads tighter than shadcn's, closer to JetBrains Fleet or VSCode.
+export function Save() {
+	return <Button onClick={() => console.log("saved")}>Save</Button>;
+}
+```
 
-## Reference set
+`styles.css` holds the tokens, the fonts and every class the components use, so an app without Tailwind needs nothing else. It brings no reset: use your own, or Tailwind's preflight.
 
-- **VSCode**: semantic token schema (`editor.foreground`, `editor.background`, activity bar tiers). Their theme JSON is the template.
-- **JetBrains Fleet**: dense/quiet, purple accent, spacing/typography rhythm.
-- **Linear**: calm dark canvas, subtle motion, restrained.
-- **Aim**: dashboards that feel IDE-native. Status hues + monospace choice.
-- **Radix Colors**: 12-step scale pattern for greys + status hues.
-- **shadcn/ui**: API shape for the primitives.
+With Tailwind 4, import the theme too. Your own classes then know the same names (`bg-bg-canvas`, `text-text-muted`, `dark:`):
 
-## Theme toggle
+```css
+@import "@softstone/ui/styles.css";
+@import "@softstone/ui/theme.css";
+@import "tailwindcss";
+```
 
-Use the theme control in the top bar to swap light and dark. Every token, primitive, and doc block re-renders with the new palette.
+Dark is the `dark` class on `<html>`, or on any element for the part of the page under it.
+
+## Entries
+
+| Import | Holds |
+| --- | --- |
+| `@softstone/ui` | everything that works on desktop and phone, and the hooks and class recipes behind it |
+| `@softstone/ui/touch` | parts for a phone: BottomSheet, Screen, Pager, AppFrame, AppBar, BottomBar |
+| `@softstone/ui/chart` | Chart. Brings ECharts |
+| `@softstone/ui/code` | Code. Brings CodeMirror |
+| `@softstone/ui/markdown` | Markdown. Brings ProseMirror |
+
+## Foundations
+
+- **[Tokens](/?path=/docs/docs-tokens--docs)**: the color language and the roles components use, both themes.
+- **[Typography](/?path=/docs/docs-typography--docs)**: Inter and JetBrains Mono. Scale, weights, tracking.
+- **[Space and radius](/?path=/docs/docs-space--docs)**: 4px spacing base, radius ladder, container widths.
+- **[Elevation](/?path=/docs/docs-elevation--docs)**: four levels, three shadows.
+- **[Motion](/?path=/docs/docs-motion--docs)**: durations, easings, reduced motion.
+- **[Overlays](/?path=/docs/docs-overlays--docs)**: which one to use, and what each becomes on a phone.
+- **[Navigation](/?path=/docs/docs-navigation--docs)**: how the components work with your router.
+
+## References
+
+- **VSCode**: the semantic token schema, and density
+- **JetBrains Fleet**: dense and quiet, a purple accent, the rhythm of spacing and type
+- **Linear**: a calm dark canvas and subtle motion
+- **Radix**: behavior and accessibility, which most components are built on
+- **shadcn/ui**: the shape of the API
 
 </div>

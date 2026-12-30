@@ -20,11 +20,3 @@ A kitchen sink page shows every component in every state on one page, light and 
 ## How the two themes render
 
 The page's `<html>` is pinned to light, and the right column carries the `.dark` class, which re-resolves every token for its subtree. Overlays portal to `<body>` and would escape that column, so the Overlays page frames each one twice, a whole document per theme.
-
-## Refs
-
-The **Nodes** stories are the other half: each draws a ref (List, Row, Grid, ...) the way a program does, by writing chains into the real tree store and rendering the root with `NodeView`, light and dark side by side. In the browser a ref is drawn by its registered node, so the kitchen sink checks the looks and the refs check the wiring. They use the harness in `stories/nodes/harness.tsx`, one story file per ref and one root segment per story.
-
-## Pages
-
-The **Pages** stories are whole pages (dashboard, detail, catalog, settings, landing) as a Python program draws them: a recorded run replayed through the same store and registry, one page per story at window width, in the toolbar's theme. They show what the kit composes into, not every state.

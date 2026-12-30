@@ -70,9 +70,9 @@ export const Form: StoryObj = {
 		<div className="p-8">
 			<BottomSheet defaultOpen>
 				<BottomSheetTrigger asChild>
-					<Button variant="secondary">Rename plane</Button>
+					<Button variant="secondary">Rename page</Button>
 				</BottomSheetTrigger>
-				<BottomSheetContent title="Rename plane">
+				<BottomSheetContent title="Rename page">
 					<Input defaultValue="deploys" aria-label="Name" />
 					<BottomSheetFooter>
 						<Button variant="secondary">Cancel</Button>

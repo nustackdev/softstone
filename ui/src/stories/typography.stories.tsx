@@ -122,7 +122,7 @@ export const Families: StoryObj = {
 					<div className="mb-3 font-mono text-xs uppercase tracking-widest text-text-muted">
 						Inter
 					</div>
-					<div className="font-display text-3xl text-text-primary">Nu UI Kit</div>
+					<div className="font-display text-3xl text-text-primary">softstone ui</div>
 					<div className="mt-2 font-display text-base text-text-secondary">
 						Display, UI labels, form values, table cells.
 					</div>
@@ -134,7 +134,7 @@ export const Families: StoryObj = {
 					<div className="mb-3 font-mono text-xs uppercase tracking-widest text-text-muted">
 						JetBrains Mono
 					</div>
-					<div className="font-mono text-3xl text-text-primary">const kit = "nu"</div>
+					<div className="font-mono text-3xl text-text-primary">const ui = "soft"</div>
 					<div className="mt-2 font-mono text-base text-text-secondary">
 						Code, kbd chips, tick labels, id columns.
 					</div>

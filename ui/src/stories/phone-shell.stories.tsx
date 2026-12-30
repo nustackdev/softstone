@@ -18,17 +18,17 @@ import { Phone, useHash } from "./phone";
 // a Pager desk. Every move goes through one navigation, so the AppBar's back, the
 // browser's back and the Screen's swipe all walk the same stack:
 //
-//   - open a plane from Home, then back (the ‹ shows only now)
-//   - Planes in the bar opens the sidebar; back, a swipe left or Planes again
-//     closes it. A row in it closes it first and then opens the plane, so
-//     back from the plane lands on Home, not on the sidebar
+//   - open a page from Home, then back (the ‹ shows only now)
+//   - Pages in the bar opens the sidebar; back, a swipe left or Pages again
+//     closes it. A row in it closes it first and then opens the page, so
+//     back from the page lands on Home, not on the sidebar
 //   - Desk pages sideways, its n/m in the AppBar; Edit locks the pager and
 //     hides the bar
 //
-// The screens live in the hash of this story's page ("#/plane/ideas"), so
+// The screens live in the hash of this story's page ("#/page/ideas"), so
 // the story's own url stays put.
 
-const PLANES = ["Favorites", "Weekly review", "Ideas", "Reading list", "Journal", "Recipes"];
+const PAGES = ["Favorites", "Weekly review", "Ideas", "Reading list", "Journal", "Recipes"];
 const PANES = ["Morning", "Inbox", "Projects", "Reading", "Evening"];
 const ROWS = Array.from({ length: 24 }, (_, i) => `Row ${i + 1}`);
 
@@ -36,13 +36,13 @@ type Route =
 	| { kind: "home" }
 	| { kind: "search" }
 	| { kind: "desk" }
-	| { kind: "plane"; name: string };
+	| { kind: "page"; name: string };
 
 function screenOf(hash: string): Route {
 	const [, kind, rest] = hash.match(/^#\/([a-z]+)(?:\/(.*))?$/) ?? [];
 	if (kind === "search") return { kind: "search" };
 	if (kind === "desk") return { kind: "desk" };
-	if (kind === "plane" && rest) return { kind: "plane", name: decodeURIComponent(rest) };
+	if (kind === "page" && rest) return { kind: "page", name: decodeURIComponent(rest) };
 	return { kind: "home" };
 }
 
@@ -56,13 +56,13 @@ function go(screen: string): void {
 	browserNavigation.dropMark("sidebar", () => browserNavigation.push(hrefOf(screen)));
 }
 
-function PlaneRow({ name }: { name: string }) {
+function PageRow({ name }: { name: string }) {
 	return (
 		<Button
 			variant="ghost"
 			size="lg"
 			className="w-full justify-start px-3"
-			onClick={() => go(`plane/${encodeURIComponent(name)}`)}
+			onClick={() => go(`page/${encodeURIComponent(name)}`)}
 		>
 			{name}
 		</Button>
@@ -75,29 +75,29 @@ function Home() {
 			<AppBar start={<AppBarBack />} title="Home" />
 			<AppFrameBody gutter={false} className="px-[calc(var(--frame-gutter)-0.75rem)] pb-6">
 				<p className="px-3 py-3 text-sm text-text-secondary">
-					Open a plane, then go back with the ‹.
+					Open a page, then go back with the ‹.
 				</p>
-				{PLANES.map((p) => (
-					<PlaneRow key={p} name={p} />
+				{PAGES.map((p) => (
+					<PageRow key={p} name={p} />
 				))}
 			</AppFrameBody>
 		</>
 	);
 }
 
-function Plane({ name }: { name: string }) {
+function Page({ name }: { name: string }) {
 	return (
 		<>
 			<AppBar
 				start={<AppBarBack />}
 				title={name}
-				subtitle="Plane"
+				subtitle="Page"
 				actions={
 					<>
 						<AppBarAction
-							label="Add cell"
+							label="Add block"
 							icon={<Plus />}
-							onClick={() => toast({ title: "Cell added", tone: "ok" })}
+							onClick={() => toast({ title: "Block added", tone: "ok" })}
 						/>
 						<AppBarAction label="More" icon={<Ellipsis />} />
 					</>
@@ -119,7 +119,7 @@ function SearchScreen() {
 		<>
 			<AppBar start={<AppBarBack />} title="Search" />
 			<AppFrameBody className="pt-2 pb-6">
-				<Input size="lg" placeholder="Search planes" aria-label="Search planes" />
+				<Input size="lg" placeholder="Search pages" aria-label="Search pages" />
 			</AppFrameBody>
 		</>
 	);
@@ -131,8 +131,8 @@ function Desk({ editing, onEditing }: { editing: boolean; onEditing: (on: boolea
 		<>
 			{editing ? (
 				<AppBar
-					title="Edit cells"
-					subtitle="Tap a cell for its options"
+					title="Edit blocks"
+					subtitle="Tap a block for its options"
 					actions={<AppBarAction label="Done" onClick={() => onEditing(false)} />}
 				/>
 			) : (
@@ -183,11 +183,11 @@ function Shell() {
 			overlay={
 				<>
 					<Screen mark="sidebar">
-						<ScreenContent side="left" aria-label="Planes">
-							<AppBar title="Planes" actions={<AppBarAction label="Add plane" icon={<Plus />} />} />
+						<ScreenContent side="left" aria-label="Pages">
+							<AppBar title="Pages" actions={<AppBarAction label="Add page" icon={<Plus />} />} />
 							<AppFrameBody gutter={false} className="px-[calc(var(--frame-gutter)-0.75rem)] pb-6">
-								{PLANES.map((p) => (
-									<PlaneRow key={p} name={p} />
+								{PAGES.map((p) => (
+									<PageRow key={p} name={p} />
 								))}
 							</AppFrameBody>
 						</ScreenContent>
@@ -198,7 +198,7 @@ function Shell() {
 			bottomBar={
 				<BottomBar label="Places" hidden={editing}>
 					<BottomBarItem
-						label="Planes"
+						label="Pages"
 						icon={<Menu />}
 						active={sidebar}
 						aria-expanded={sidebar}
@@ -225,8 +225,8 @@ function Shell() {
 				</BottomBar>
 			}
 		>
-			{screen.kind === "plane" ? (
-				<Plane name={screen.name} />
+			{screen.kind === "page" ? (
+				<Page name={screen.name} />
 			) : screen.kind === "search" ? (
 				<SearchScreen />
 			) : screen.kind === "desk" ? (

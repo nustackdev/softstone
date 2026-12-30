@@ -76,7 +76,7 @@ function Sheet() {
 				<Label>inline</Label>
 				<p className="max-w-md text-lg">
 					A <Icon icon={Rocket} inline /> launch, a <Icon icon="emoji:🌱" inline /> seedling and a{" "}
-					<Icon icon="gricon:k3Xa9P" inline /> plane, each at the text's own size on its baseline.
+					<Icon icon="gricon:k3Xa9P" inline /> page, each at the text's own size on its baseline.
 				</p>
 			</div>
 
@@ -94,7 +94,7 @@ function Sheet() {
 					{SEEDS.slice(0, 5).map((seed) => (
 						<div key={seed} className="flex h-7 items-center gap-2">
 							<Icon icon={`gricon:${seed}`} />
-							<span>Plane {seed}</span>
+							<span>Page {seed}</span>
 						</div>
 					))}
 				</div>

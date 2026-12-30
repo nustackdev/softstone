@@ -4,7 +4,7 @@ import { Video } from "./video";
 // CC0 clips MDN serves with open CORS.
 const FLOWER = "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4";
 const FRIDAY = "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/friday.mp4";
-const POSTER = "https://picsum.photos/seed/nu-video/1280/720";
+const POSTER = "https://picsum.photos/seed/softstone-video/1280/720";
 
 function Label({ children }: { children: React.ReactNode }) {
 	return (

@@ -992,8 +992,8 @@ describe("N. hints drawn through the editor", () => {
 		);
 
 	it("draws a host hint on a blank document in place of the placeholder, and clears it", async () => {
-		const h = open("", { hint: "Nu's placeholder" });
-		expect(hinted(h)).toEqual(["Nu's placeholder"]);
+		const h = open("", { hint: "The host's placeholder" });
+		expect(hinted(h)).toEqual(["The host's placeholder"]);
 		act(() => h.doc.hint("Write, or press / for cells"));
 		expect(hinted(h)).toEqual(["Write, or press / for cells"]);
 		act(() => h.doc.focus("start"));
@@ -1004,7 +1004,7 @@ describe("N. hints drawn through the editor", () => {
 		await expect.poll(() => h.doc.blank()).toBe(true);
 		expect(hinted(h)).toEqual(["Write, or press / for cells"]);
 		act(() => h.doc.hint(null));
-		expect(hinted(h)).toEqual(["Nu's placeholder"]);
+		expect(hinted(h)).toEqual(["The host's placeholder"]);
 		expect(h.doc.markdown()).toBe("");
 	});
 
@@ -1030,9 +1030,9 @@ describe("N. hints drawn through the editor", () => {
 	});
 
 	it("leaves a blank document to the placeholder, never the tail hint", () => {
-		const h = open("", { hint: "Nu's" });
+		const h = open("", { hint: "The host's" });
 		act(() => h.doc.hint("Cmd+Enter for a new cell", "tail"));
-		expect(hinted(h)).toEqual(["Nu's"]);
+		expect(hinted(h)).toEqual(["The host's"]);
 	});
 });
 

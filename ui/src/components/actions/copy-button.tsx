@@ -1,4 +1,4 @@
-// CopyButton -- the corner copy affordance of a read-only surface: code
+// CopyButton: the corner copy affordance of a read-only surface: code
 // blocks, markdown code fences, and JsonView. Never a hover reveal, so it is
 // there on touch as on desktop, with the 44px tap area of the control base.
 
@@ -9,11 +9,15 @@ import { copyText } from "../../lib/clipboard";
 import { control } from "../../lib/recipes";
 import { cn } from "../../lib/utils";
 
-/**
- * The corner copy affordance of a read-only block. Also drawn on markdown code
- * fences, and on a `JsonView` in touch mode. `label` names what it copies.
- */
-export function CopyButton({ text, label = "Copy code" }: { text: string; label?: string }) {
+export interface CopyButtonProps {
+	/** What lands on the clipboard. */
+	text: string;
+	/** Its accessible name: what it copies. */
+	label?: string;
+}
+
+/** Copies `text`. Stands in the top corner of the nearest positioned box. */
+export function CopyButton({ text, label = "Copy code" }: CopyButtonProps) {
 	const [copied, setCopied] = useState(false);
 	const copy = useCallback(() => {
 		void copyText(text).then((ok) => {

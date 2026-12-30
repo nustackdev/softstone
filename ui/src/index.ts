@@ -13,7 +13,7 @@
 // actions
 
 export { Button, type ButtonProps, buttonVariants } from "./components/actions/button";
-export { CopyButton } from "./components/actions/copy-button";
+export { CopyButton, type CopyButtonProps } from "./components/actions/copy-button";
 export {
 	IconButton,
 	type IconButtonProps,
@@ -208,7 +208,7 @@ export {
 	type EmptyStateProps,
 	emptyStateVariants,
 } from "./components/status/empty-state";
-export { ErrorBoundary } from "./components/status/error-boundary";
+export { ErrorBoundary, type ErrorBoundaryProps } from "./components/status/error-boundary";
 export { Gauge, type GaugeProps, gaugeVariants } from "./components/status/gauge";
 export { Progress, type ProgressProps, progressVariants } from "./components/status/progress";
 export { Skeleton, type SkeletonProps } from "./components/status/skeleton";
