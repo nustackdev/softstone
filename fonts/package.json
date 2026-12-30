@@ -1,0 +1,51 @@
+{
+	"name": "@softstone/fonts",
+	"version": "0.1.0",
+	"private": true,
+	"description": "The fonts of the softstone design system, self-hosted: softstone display, Inter and JetBrains Mono, as woff2 with the css that loads them.",
+	"keywords": [
+		"fonts",
+		"typeface",
+		"woff2",
+		"inter",
+		"jetbrains-mono",
+		"design-system",
+		"softstone"
+	],
+	"homepage": "https://github.com/nustackdev/softstone/tree/main/fonts#readme",
+	"bugs": "https://github.com/nustackdev/softstone/issues",
+	"license": "SEE LICENSE IN README.md",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/nustackdev/softstone.git",
+		"directory": "fonts"
+	},
+	"type": "module",
+	"sideEffects": [
+		"**/*.css"
+	],
+	"exports": {
+		"./index.css": "./index.css",
+		"./inter.css": "./inter/inter.css",
+		"./jetbrains-mono.css": "./jetbrains-mono/jetbrains-mono.css",
+		"./softstone-display.css": "./softstone-display/softstone-display.css",
+		"./inter/*.woff2": "./inter/*.woff2",
+		"./jetbrains-mono/*.woff2": "./jetbrains-mono/*.woff2",
+		"./softstone-display/*.woff2": "./softstone-display/fonts/woff2/*.woff2",
+		"./package.json": "./package.json"
+	},
+	"files": [
+		"index.css",
+		"inter",
+		"jetbrains-mono",
+		"softstone-display/LICENSE",
+		"softstone-display/softstone-display.css",
+		"softstone-display/fonts/woff2"
+	],
+	"scripts": {
+		"check": "biome check ."
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.3.15"
+	}
+}

@@ -1,0 +1,5 @@
+/* Every font of softstone. Import one of these files alone if that is all you need. */
+
+@import "./inter/inter.css";
+@import "./jetbrains-mono/jetbrains-mono.css";
+@import "./softstone-display/softstone-display.css";

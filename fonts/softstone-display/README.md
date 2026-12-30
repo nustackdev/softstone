@@ -12,27 +12,17 @@ It is made for names and headlines. From about 20 px up it is at home. For long 
 
 **On a computer:** install the files in [`fonts/otf`](fonts/otf). If a program does not take otf, use those in [`fonts/ttf`](fonts/ttf). Regular and Bold are linked, so the B button of a program turns one into the other. Some programs list Medium, SemiBold and Black as families of their own, like `softstone display Medium`.
 
-**On the web:** copy the weights you use from [`fonts/woff2`](fonts/woff2) next to your css. Each one is about 13 kB and gets its own `@font-face` with its own `font-weight`.
+**On the web:** install [`@softstone/fonts`](../README.md) and import its css.
 
 ```css
-@font-face {
-  font-family: "softstone display";
-  src: url(softstone-display-Regular.woff2) format('woff2');
-  font-weight: 400;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "softstone display";
-  src: url(softstone-display-Bold.woff2) format('woff2');
-  font-weight: 700;
-  font-display: swap;
-}
+@import "@softstone/fonts/softstone-display.css";
 
 h1 {
   font: 700 64px/1.1 "softstone display", system-ui, sans-serif;
 }
 ```
+
+Each weight is a file of about 13 kB in [`fonts/woff2`](fonts/woff2), and a browser loads only those a page uses.
 
 Kerning is part of the font and works without a setting. A very large line may stand a little tighter, about `letter-spacing: -.012em`.
 
@@ -88,6 +78,7 @@ All five weights are approved and locked: a test fails when a point, a width or 
 | Folder | Holds |
 |---|---|
 | `fonts/` | the finished files: otf, ttf, woff2 |
+| `softstone-display.css` | the rules that load the woff2 files on the web |
 | `sources/softstone_display/` | the drawings, and the build that turns them into fonts |
 | `docs/` | how the face works and why |
 | `specimen/` | the page that shows the face |
