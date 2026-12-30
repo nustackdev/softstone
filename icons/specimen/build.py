@@ -7,6 +7,7 @@ import json
 import math
 import re
 from base64 import b64encode
+from functools import cache
 from pathlib import Path
 
 from softstone_icons import parts, pen
@@ -20,7 +21,12 @@ DISPLAY = ROOT.parent / 'fonts/softstone-display/fonts/woff2/softstone-display-B
 BEND, SMALL_BEND = 'var(--bend)', 'var(--firm)'
 ORDER = ('search house settings user bell heart eye lock folder file-text trash-2 calendar mail clock star '
          'message-circle cloud image key map-pin').split()
-ICONS = every_path(names())
+
+
+@cache
+def icons():
+    """{name: both paths}. In a function, because the processes that draw load this file too."""
+    return every_path(names())
 
 
 # ---- pictures
@@ -72,7 +78,7 @@ def one(*pictures):
 
 
 def ic(name, cls=''):
-    return pic(fill(ICONS[name][0]), cls)
+    return pic(fill(icons()[name][0]), cls)
 
 
 # ---- the voice
@@ -88,8 +94,8 @@ def voice():
 
 
 def steps():
-    parts = [pic(lucide('folder')), curved(icon_path('folder')), pic(fill(ICONS['folder'][0]) + '<path d="M12 0V24M0 12H24" stroke="var(--tail)" stroke-width=".2"/>'),
-             pic(fill(ICONS['folder'][0]))]
+    parts = [pic(lucide('folder')), curved(icon_path('folder')), pic(fill(icons()['folder'][0]) + '<path d="M12 0V24M0 12H24" stroke="var(--tail)" stroke-width=".2"/>'),
+             pic(fill(icons()['folder'][0]))]
     text = ['<b>A form everyone knows.</b> Nothing to learn, nothing fancy.', '<b>Our curve on its borders.</b> This makes it warm.',
             '<b>The laws.</b> Weight, white and place come into balance. This makes it reliable.', '<b>Ours.</b>']
     return ''.join(figure(p, t) for p, t in zip(parts, text))
@@ -155,7 +161,7 @@ def sums():
 
 def laws():
     def keyline(n, guide):
-        return pic(guide + fill(ICONS[n][0]))
+        return pic(guide + fill(icons()[n][0]))
 
     g = 'fill="none" stroke="var(--tail)" stroke-width=".35"'
     wide = f'<rect x="1.5" y="3" width="21" height="18" {g}/>'
@@ -190,9 +196,9 @@ def laws():
         ('One base, many icons', 'A folder is always the same folder. A plus or a check stands in the middle, or in the lower right corner, always the same size.', 'What you learned once, you know everywhere.', 'shared',
          one(ic('folder-plus'), ic('file-plus'), ic('user-plus'), ic('calendar-x'), ic('mail-check'))),
         ('Filling in moves nothing', 'Outlined and filled share one outer shape. Outlined is the default, filled means selected or on.', 'It has to feel like the same icon, now on.', 'code',
-         one(*(pic(fill(ICONS[n][f])) for n in ('folder', 'star', 'bell') for f in (0, 1)))),
+         one(*(pic(fill(icons()[n][f])) for n in ('folder', 'star', 'bell') for f in (0, 1)))),
         ('What names it survives filling', 'The pupil of an eye, the rings of a calendar, the clapper of a bell: whatever tells you what it is stays visible in the solid.', 'Fill the pupil, and the eye becomes a nut.', 'reader',
-         one(*(pic(fill(ICONS[n][f])) for n in ('eye', 'calendar', 'bell') for f in (0, 1)))),
+         one(*(pic(fill(icons()[n][f])) for n in ('eye', 'calendar', 'bell') for f in (0, 1)))),
         ('Round things need proportion', 'What turns or looks, like a lens or a clock, has equal sides. What stands, like a head, is a little taller. And something always holds it: a handle, shoulders, hands.', 'Alone in a square, our curve looks like a tile. the typeface gives its o and a the same help.', 'review',
          one(ic('search'), ic('clock'), ic('user'), ic('key'))),
         ('It reads at 16', 'Someone who has never seen the icon names it at 16 px, without a label.', 'A beautiful icon that nobody understands has failed.', 'reader', rows16),
@@ -205,19 +211,19 @@ def laws():
 # ---- the seed
 
 def seed_row(name):
-    trio = lucide(name), fill(ICONS[name][0]), fill(ICONS[name][1])
+    trio = lucide(name), fill(icons()[name][0]), fill(icons()[name][1])
     large = ''.join(pic(p, '' if i else 'ref') for i, p in enumerate(trio))
     return f'<article><h3>{name}</h3><div class="trio">{large}</div><div class="mini">{"".join(map(pic, trio))}</div></article>'
 
 
 def cell(name):
-    forms = ''.join(f'<path class="{state}" d="{ICONS[name][i]}"/>' for i, state in enumerate(('out', 'fil')))
+    forms = ''.join(f'<path class="{state}" d="{icons()[name][i]}"/>' for i, state in enumerate(('out', 'fil')))
     return f'<li>{pic(forms)}<span>{name}</span></li>'
 
 
 def menu(dark):
     rows = [('search', 'Search'), ('house', 'Home'), ('mail', 'Inbox'), ('folder', 'Projects'), ('calendar', 'Calendar'), ('file-text', 'Notes'), ('image', 'Pictures'), ('user', 'Account'), ('settings', 'Settings'), ('trash-2', 'Trash')]
-    return f'<ul class="menu{" dark" if dark else ""}">' + ''.join(f'<li{" class=on" if i == 3 else ""}>{pic(fill(ICONS[n][i == 3]))}{t}</li>' for i, (n, t) in enumerate(rows)) + '</ul>'
+    return f'<ul class="menu{" dark" if dark else ""}">' + ''.join(f'<li{" class=on" if i == 3 else ""}>{pic(fill(icons()[n][i == 3]))}{t}</li>' for i, (n, t) in enumerate(rows)) + '</ul>'
 
 
 def face():
@@ -266,8 +272,8 @@ def docs(to):
 
 
 def page():
-    drafts = [n for n in ICONS if load(n).status != 'approved']
-    approved = [n for n in ORDER if n not in drafts] + sorted(set(ICONS) - set(drafts) - set(ORDER))
+    drafts = [n for n in icons() if load(n).status != 'approved']
+    approved = [n for n in ORDER if n not in drafts] + sorted(set(icons()) - set(drafts) - set(ORDER))
     rest = (f'<h3 class="sub">Drafts</h3><p class="lead">{len(drafts)} more are drawn and pass the check. They still have to go through the loop.</p>'
             if drafts else '')
     text = (HERE / 'page.html').read_text()
@@ -286,4 +292,4 @@ def page():
 if __name__ == '__main__':
     (HERE / 'index.html').write_text(page())
     docs(ROOT / 'docs/laws')
-    print(f'specimen/index.html, {len(ICONS)} icons, and the pictures of docs/laws')
+    print(f'specimen/index.html, {len(icons())} icons, and the pictures of docs/laws')
