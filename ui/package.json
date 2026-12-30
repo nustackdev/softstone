@@ -45,6 +45,7 @@
 		},
 		"./styles.css": "./dist/styles.css",
 		"./theme.css": "./dist/theme.css",
+		"./reset.css": "./dist/reset.css",
 		"./package.json": "./package.json"
 	},
 	"files": [
@@ -52,7 +53,7 @@
 	],
 	"scripts": {
 		"build": "tsdown && npm run build:css",
-		"build:css": "tailwindcss -i src/styles.entry.css -o dist/styles.css",
+		"build:css": "tailwindcss -i src/styles.entry.css -o dist/styles.css && tailwindcss -i src/reset.css -o dist/reset.css",
 		"prepack": "npm run build",
 		"storybook": "storybook dev -p 6006",
 		"storybook:build": "storybook build",

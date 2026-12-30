@@ -4,7 +4,8 @@
  * Published as @softstone/ui/theme.css, for an app with a Tailwind build of its
  * own: it teaches that build the names here (bg-bg-canvas, text-sm on this
  * scale, dark:) for the app's own classes. The components' classes arrive
- * already compiled in styles.css, so an app without Tailwind needs only that.
+ * already compiled in styles.css, so an app without Tailwind takes that and
+ * reset.css instead.
  *
  *   @import "@softstone/ui/styles.css";
  *   @import "@softstone/ui/theme.css";

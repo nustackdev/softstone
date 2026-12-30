@@ -16,9 +16,11 @@ export default defineConfig({
 	sourcemap: true,
 	deps: { onlyBundle: [] },
 	copy: ["src/theme.css"],
-	// React Server Components: whatever renders or holds state runs on the
-	// client. Plain modules (class names, formatters) stay usable on both sides.
 	outputOptions: {
+		// Node wants the extension, lucide types the path without it.
+		paths: { "lucide-react/dynamicIconImports": "lucide-react/dynamicIconImports.mjs" },
+		// React Server Components: whatever renders or holds state runs on the
+		// client. Plain modules (class names, formatters) stay usable on both sides.
 		banner: ({ fileName, imports }) =>
 			fileName.endsWith(".js") && imports.some((id) => id === "react" || id.startsWith("react/"))
 				? '"use client";'

@@ -1,0 +1,7 @@
+/* Published as @softstone/ui/reset.css: Tailwind's preflight, for an app that
+ * has no Tailwind of its own. The components count on it (box sizing, no
+ * default borders, margins and button chrome). It sits in the `base` layer, so
+ * any class wins over it. */
+
+@layer theme, base, components, utilities;
+@import "tailwindcss/preflight.css" layer(base);

@@ -4,13 +4,6 @@ import { Meta } from "@storybook/addon-docs/blocks";
 
 <div className="mx-auto max-w-4xl px-8 py-16">
 
-<div className="mb-3 flex items-center gap-2">
-	<span className="inline-flex items-center rounded-sm border border-accent-line bg-bg-hover px-1.5 py-0.5 font-mono text-[10.5px] font-medium tracking-[0.01em] text-accent-text">
-		v0.1.0
-	</span>
-	<span className="font-mono text-xs text-text-muted">@softstone/ui</span>
-</div>
-
 # softstone ui
 
 React components for tools, data viewers, control panels and dashboards. Dense, keyboard first, calm on dark, polished on light, and the same components on a phone.
@@ -22,6 +15,7 @@ npm install @softstone/ui
 ```
 
 ```tsx
+import "@softstone/ui/reset.css";
 import "@softstone/ui/styles.css";
 import { Button } from "@softstone/ui";
 
@@ -30,9 +24,9 @@ export function Save() {
 }
 ```
 
-`styles.css` holds the tokens, the fonts and every class the components use, so an app without Tailwind needs nothing else. It brings no reset: use your own, or Tailwind's preflight.
+`styles.css` holds the tokens, the fonts and every class the components use. `reset.css` is the reset they count on. Put the ground and the type on the body: `<body class="bg-bg-canvas font-display text-text-primary">`.
 
-With Tailwind 4, import the theme too. Your own classes then know the same names (`bg-bg-canvas`, `text-text-muted`, `dark:`):
+With Tailwind 4, take the theme in place of the reset, which Tailwind brings itself. Your own classes then know the same names (`bg-bg-canvas`, `text-text-muted`, `dark:`):
 
 ```css
 @import "@softstone/ui/styles.css";

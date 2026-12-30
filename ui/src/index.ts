@@ -9,6 +9,7 @@
 //   ./markdown    Markdown, on ProseMirror
 //   ./styles.css  the tokens, the fonts and every class the components use
 //   ./theme.css   the same tokens as a Tailwind theme, for your own classes
+//   ./reset.css   the reset the components count on, for an app without Tailwind
 
 // actions
 

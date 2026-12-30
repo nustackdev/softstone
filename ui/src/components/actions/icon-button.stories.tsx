@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Search, Star, Trash2 } from "lucide-react";
+import { TooltipProvider } from "../overlays/tooltip";
 import { IconButton } from "./icon-button";
 
 const VARIANTS = ["default", "secondary", "ghost", "soft", "outline", "destructive"] as const;
@@ -13,16 +14,19 @@ export const Default: StoryObj = {
 	),
 };
 
+/** `tip` needs a TooltipProvider above it, once, near the root of the app. */
 export const WithTip: StoryObj = {
 	render: () => (
-		<div className="flex gap-2 p-8">
-			<IconButton variant="ghost" aria-label="Search" tip="Search">
-				<Search />
-			</IconButton>
-			<IconButton variant="ghost" aria-label="Delete" tip="Delete" tipSide="top">
-				<Trash2 />
-			</IconButton>
-		</div>
+		<TooltipProvider>
+			<div className="flex gap-2 p-8">
+				<IconButton variant="ghost" aria-label="Search" tip="Search">
+					<Search />
+				</IconButton>
+				<IconButton variant="ghost" aria-label="Delete" tip="Delete" tipSide="top">
+					<Trash2 />
+				</IconButton>
+			</div>
+		</TooltipProvider>
 	),
 };
 

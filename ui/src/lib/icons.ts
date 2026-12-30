@@ -17,14 +17,15 @@ import { type IconNode, type LucideIcon, type LucideProps, Icon as LucideSvg } f
 import dynamicIconImports from "lucide-react/dynamicIconImports";
 import { createElement, forwardRef, useEffect, useState } from "react";
 
-type IconName = keyof typeof dynamicIconImports;
+const imports: Readonly<Record<string, () => Promise<{ __iconNode: IconNode }>>> =
+	dynamicIconImports;
 
 /** Every name lucide draws, its older names included. */
-export const ICON_NAMES = Object.keys(dynamicIconImports) as readonly string[];
+export const ICON_NAMES = Object.keys(imports) as readonly string[];
 
 /** Whether `name` is one of lucide's. Quiet: an emoji or a typo is just false. */
-export function isIconName(name: string): name is IconName {
-	return Object.hasOwn(dynamicIconImports, name);
+export function isIconName(name: string): boolean {
+	return Object.hasOwn(imports, name);
 }
 
 const drawn = new Map<string, IconNode>();
@@ -32,10 +33,10 @@ const loading = new Map<string, Promise<IconNode>>();
 const glyphs = new Map<string, LucideIcon>();
 const warned = new Set<string>();
 
-function load(name: IconName): Promise<IconNode> {
+function load(name: string): Promise<IconNode> {
 	let pending = loading.get(name);
 	if (!pending) {
-		pending = dynamicIconImports[name]().then((mod) => {
+		pending = imports[name]().then((mod) => {
 			drawn.set(name, mod.__iconNode);
 			return mod.__iconNode;
 		});
@@ -44,7 +45,7 @@ function load(name: IconName): Promise<IconNode> {
 	return pending;
 }
 
-function glyph(name: IconName): LucideIcon {
+function glyph(name: string): LucideIcon {
 	const Glyph = forwardRef<SVGSVGElement, Omit<LucideProps, "ref">>(
 		({ className, ...props }, ref) => {
 			const [node, setNode] = useState(() => drawn.get(name));
