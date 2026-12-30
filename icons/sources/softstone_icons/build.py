@@ -1,9 +1,8 @@
-"""Writes the svgs.
+"""Writes the svgs and the catalogue.
 
-    uv run python -m softstone_icons.build                    every icon, svg/outlined and svg/filled
-    uv run python -m softstone_icons.build bell mail          only these
-    uv run python -m softstone_icons.build --catalogue FILE   names, tags, categories and status of all as json
-    uv run python -m softstone_icons.build ... --to /tmp/x    into another folder"""
+    uv run python -m softstone_icons.build                  every icon: svg/outlined, svg/filled and catalogue.json
+    uv run python -m softstone_icons.build bell mail        only the svgs of these
+    uv run python -m softstone_icons.build ... --to /tmp/x  the svgs into another folder"""
 import argparse
 import json
 from concurrent.futures import ProcessPoolExecutor
@@ -13,6 +12,7 @@ from softstone_icons.library import ROOT, STATES, load, names
 from softstone_icons.pen import path_data
 
 OUT = ROOT / 'svg'
+CATALOGUE = ROOT / 'catalogue.json'
 SVG = ('<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">'
        '<path d="{}"/></svg>\n')
 
@@ -45,22 +45,22 @@ def write(some, to=OUT):
 
 
 def catalogue():
-    entries = map(load, names())
-    return {e.name: {'lucide': e.lucide, 'category': e.category, 'tags': e.tags, 'status': e.status} for e in entries}
+    """the json for products: what every icon is called, where it belongs and which words find it, a line for each"""
+    about = {e.name: {'category': e.category, 'tags': e.tags} for e in map(load, names())}
+    return '{\n' + ',\n'.join(f'  "{name}": {json.dumps(entry)}' for name, entry in about.items()) + '\n}\n'
 
 
 def main():
     options = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     options.add_argument('names', nargs='*')
-    options.add_argument('--to', default=OUT)
-    options.add_argument('--catalogue', metavar='FILE')
+    options.add_argument('--to', type=Path, default=OUT)
     given = options.parse_args()
-    if given.catalogue:
-        Path(given.catalogue).write_text(json.dumps(catalogue(), indent=1) + '\n')
-        return
     some = given.names or names()
     write(some, given.to)
     print(f'{len(some)} icons, both states, in {given.to}')
+    if not given.names and given.to == OUT:
+        CATALOGUE.write_text(catalogue())
+        print(f'what they are called, in {CATALOGUE}')
 
 
 if __name__ == '__main__':

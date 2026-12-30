@@ -18,11 +18,7 @@ An svg is one path in a box of 24, in the colour of the text around it:
 
 They are made for 16 px next to labels of 13 and 14 px, and for 20 and 24. They hold when they are large too. Do not stretch them, do not add a stroke, and do not mix them with icons of another set in one row.
 
-The names are those of [lucide](https://lucide.dev), so `trash-2` here stands for `trash-2` there. Names, tags, categories and status as one json for a product:
-
-```sh
-uv run python -m softstone_icons.build --catalogue icons.json
-```
+The names are those of [lucide](https://lucide.dev), so `trash-2` here stands for `trash-2` there. Tags and categories of every icon are in [catalogue.json](catalogue.json).
 
 ## What is in it
 
@@ -39,7 +35,7 @@ To see them all, download [specimen/index.html](specimen/index.html) and open it
 The icons are drawn in Python. You need [uv](https://docs.astral.sh/uv/). Run the commands in this folder, `icons/`.
 
 ```sh
-uv run python -m softstone_icons.build         # all icons, svg/outlined and svg/filled
+uv run python -m softstone_icons.build         # all icons: svg/outlined, svg/filled and catalogue.json
 uv run python -m softstone_icons.check         # does every icon keep the laws that can be measured
 uv run pytest -q tests                 # nothing approved has moved, the files are current, the check finds what it should
 uv run python specimen/build.py        # specimen/index.html and the pictures of docs/laws.md

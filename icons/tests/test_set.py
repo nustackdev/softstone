@@ -1,11 +1,12 @@
 """The set as a product: nothing approved has moved, the files are current, and every icon says what it is."""
+import json
 import re
 
 import pytest
 
 from lock import locked, moved, refusal, same
 from softstone_icons import check
-from softstone_icons.build import OUT, SVG, catalogue, every_path
+from softstone_icons.build import CATALOGUE, OUT, SVG, catalogue, every_path
 from softstone_icons.library import CATEGORIES, ROOT, STATES, listed, load, names
 from softstone_icons.plan import batches
 
@@ -60,9 +61,14 @@ def test_batches_hold_every_listed_icon_once_at_most():
 
 
 def test_catalogue_knows_every_icon():
-    about = catalogue()
+    about = json.loads(catalogue())
     assert list(about) == names()
-    assert all(entry['tags'] and entry['lucide'] for entry in about.values())
+    assert all(entry['tags'] and entry['category'] in CATEGORIES for entry in about.values())
+    assert all(load(name).lucide for name in names())
+
+
+def test_the_catalogue_is_current():
+    assert CATALOGUE.read_text() == catalogue(), 'run python -m softstone_icons.build'
 
 
 def test_a_draft_and_an_unknown_icon_cannot_be_locked():
