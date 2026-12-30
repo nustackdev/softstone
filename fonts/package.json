@@ -15,6 +15,7 @@
 	"homepage": "https://github.com/nustackdev/softstone/tree/main/fonts#readme",
 	"bugs": "https://github.com/nustackdev/softstone/issues",
 	"license": "OFL-1.1",
+	"author": "Gor Arakelyan",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/nustackdev/softstone.git",
@@ -38,7 +39,7 @@
 		"index.css",
 		"inter",
 		"jetbrains-mono",
-		"softstone-display/LICENSE",
+		"softstone-display/OFL.txt",
 		"softstone-display/softstone-display.css",
 		"softstone-display/fonts/woff2"
 	],

@@ -14,6 +14,7 @@
 	"homepage": "https://github.com/nustackdev/softstone/tree/main/tokens#readme",
 	"bugs": "https://github.com/nustackdev/softstone/issues",
 	"license": "Apache-2.0",
+	"author": "Gor Arakelyan",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/nustackdev/softstone.git",

@@ -131,4 +131,4 @@ All 1500 icons of the list are approved and locked.
 
 ## License
 
-[Apache License 2.0](LICENSE). The icons were drawn with those of lucide as a reference, see [NOTICE](NOTICE). The lucide icons in `reference/` keep [their own license](reference/LICENSE).
+[Apache License 2.0](LICENSE.md). The icons were drawn with those of lucide as a reference, see [NOTICE](NOTICE). The lucide icons in `reference/` keep [their own license](reference/LICENSE).

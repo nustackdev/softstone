@@ -173,4 +173,4 @@ CSS rules the emitter keeps:
 
 ## License
 
-[Apache License 2.0](LICENSE).
+[Apache License 2.0](LICENSE.md).

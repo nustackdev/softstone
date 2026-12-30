@@ -64,6 +64,6 @@ For the icons and the typeface, open [icons/specimen/index.html](icons/specimen/
 
 ## License
 
-softstone is open source. The code, the tokens and the icons are under the [Apache License 2.0](LICENSE), softstone display is under the [SIL Open Font License 1.1](fonts/softstone-display/LICENSE).
+softstone is open source. The code, the tokens and the icons are under the [Apache License 2.0](LICENSE.md), softstone display is under the [SIL Open Font License 1.1](fonts/softstone-display/OFL.txt).
 
 Inter, JetBrains Mono and the lucide icons kept for reference are the work of others and carry their own licenses next to the files.

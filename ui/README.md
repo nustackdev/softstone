@@ -150,4 +150,4 @@ npm run build -w ui        # writes dist/
 
 ## License
 
-[Apache License 2.0](LICENSE). The first components were made from those of [shadcn/ui](https://ui.shadcn.com), see [NOTICE](NOTICE).
+[Apache License 2.0](LICENSE.md). The first components were made from those of [shadcn/ui](https://ui.shadcn.com), see [NOTICE](NOTICE).

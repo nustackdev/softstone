@@ -4,7 +4,7 @@ The fonts of the [softstone](../README.md) design system, self-hosted: woff2 fil
 
 | Font | For | Weights | License |
 |---|---|---|---|
-| [softstone display](softstone-display/README.md) | names and headlines, from about 20 px up | 400, 500, 600, 700, 900 | [SIL Open Font License 1.1](softstone-display/LICENSE) |
+| [softstone display](softstone-display/README.md) | names and headlines, from about 20 px up | 400, 500, 600, 700, 900 | [SIL Open Font License 1.1](softstone-display/OFL.txt) |
 | [Inter](https://github.com/rsms/inter) 4.1 | interface and text | 400, 500, 600, 700 | [SIL Open Font License 1.1](inter/LICENSE) |
 | [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) 2.304 | code | 400, 500, 700 | [SIL Open Font License 1.1](jetbrains-mono/LICENSE) |
 

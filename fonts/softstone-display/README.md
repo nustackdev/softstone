@@ -105,4 +105,4 @@ All five weights are complete, approved and locked. Next:
 
 ## License
 
-[SIL Open Font License 1.1](LICENSE). Use it for anything, change it and share it. It may not be sold on its own.
+[SIL Open Font License 1.1](OFL.txt). Use it for anything, change it and share it. It may not be sold on its own.
