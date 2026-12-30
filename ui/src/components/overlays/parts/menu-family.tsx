@@ -58,6 +58,16 @@ export type MenuRowPrimitives = Pick<
 
 type P = typeof DropdownMenuPrimitive;
 
+// Interfaces, each with a name of its own: a type inferred through Radix's
+// namespace would be written out by the build with the names of packages this
+// one does not depend on.
+export interface MenuGroupProps extends React.ComponentProps<P["Group"]> {}
+export interface MenuRadioGroupProps extends React.ComponentProps<P["RadioGroup"]> {}
+export interface MenuSubProps extends React.ComponentProps<P["Sub"]> {}
+export interface MenuCheckboxItemProps extends React.ComponentProps<P["CheckboxItem"]> {}
+export interface MenuRadioItemProps extends React.ComponentProps<P["RadioItem"]> {}
+export interface MenuSeparatorProps extends React.ComponentProps<P["Separator"]> {}
+
 export interface MenuItemProps extends React.ComponentProps<P["Item"]> {
 	variant?: "default" | "danger";
 	inset?: boolean;
@@ -88,17 +98,17 @@ export function createMenuRows(
 	/** The panel's motion, for the submenu's panel: slide or zoom. */
 	motionClasses: string,
 ) {
-	function Group(props: React.ComponentProps<P["Group"]>) {
+	function Group(props: MenuGroupProps) {
 		if (useSheet()) return <TouchMenu.Group {...props} />;
 		return <Primitive.Group data-slot={`${slot}-group`} {...props} />;
 	}
 
-	function RadioGroup(props: React.ComponentProps<P["RadioGroup"]>) {
+	function RadioGroup(props: MenuRadioGroupProps) {
 		if (useSheet()) return <TouchMenu.RadioGroup {...props} />;
 		return <Primitive.RadioGroup data-slot={`${slot}-radio-group`} {...props} />;
 	}
 
-	function Sub(props: React.ComponentProps<P["Sub"]>) {
+	function Sub(props: MenuSubProps) {
 		if (useSheet()) return <TouchMenu.Sub {...props} />;
 		return <Primitive.Sub data-slot={`${slot}-sub`} {...props} />;
 	}
@@ -125,12 +135,7 @@ export function createMenuRows(
 		);
 	}
 
-	function CheckboxItem({
-		className,
-		children,
-		checked,
-		...props
-	}: React.ComponentProps<P["CheckboxItem"]>) {
+	function CheckboxItem({ className, children, checked, ...props }: MenuCheckboxItemProps) {
 		if (useSheet()) {
 			return (
 				<TouchMenu.CheckItem
@@ -160,7 +165,7 @@ export function createMenuRows(
 		);
 	}
 
-	function RadioItem({ className, children, ...props }: React.ComponentProps<P["RadioItem"]>) {
+	function RadioItem({ className, children, ...props }: MenuRadioItemProps) {
 		if (useSheet()) {
 			return (
 				<TouchMenu.RadioItem className={className} {...(props as TouchMenu.RadioItemProps)}>
@@ -196,7 +201,7 @@ export function createMenuRows(
 		);
 	}
 
-	function Separator({ className, ...props }: React.ComponentProps<P["Separator"]>) {
+	function Separator({ className, ...props }: MenuSeparatorProps) {
 		if (useSheet()) return <TouchMenu.Separator className={className} {...props} />;
 		return (
 			<Primitive.Separator

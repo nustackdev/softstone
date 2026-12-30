@@ -1,41 +1,59 @@
 {
-	"name": "@nustackdev/ui-kit",
-	"description": "Nu design kit: tokens, primitives, node types, and the tree store bindings for the UI fabric.",
+	"name": "@softstone/ui",
+	"version": "0.1.0",
+	"private": true,
+	"description": "React components of the softstone design system: dense, warm and keyboard first, for tools and dashboards, on desktop and phone.",
+	"keywords": [
+		"design-system",
+		"react",
+		"components",
+		"ui",
+		"tailwindcss",
+		"radix-ui",
+		"dashboard"
+	],
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/nustackdev/nu.git",
-		"directory": "pkgs/ts/ui-kit"
+		"url": "git+https://github.com/nustackdev/softstone.git",
+		"directory": "ui"
 	},
-	"version": "0.6.0",
 	"type": "module",
-	"main": "./src/index.ts",
-	"types": "./src/index.ts",
+	"sideEffects": [
+		"**/*.css",
+		"./dist/lib/touch.js"
+	],
 	"exports": {
 		".": {
-			"types": "./src/index.ts",
-			"import": "./src/index.ts"
-		},
-		"./tree": {
-			"types": "./src/tree/index.ts",
-			"import": "./src/tree/index.ts"
-		},
-		"./nodes": {
-			"types": "./src/nodes/index.ts",
-			"import": "./src/nodes/index.ts"
+			"types": "./dist/index.d.ts",
+			"default": "./dist/index.js"
 		},
 		"./touch": {
-			"types": "./src/touch.ts",
-			"import": "./src/touch.ts"
+			"types": "./dist/touch.d.ts",
+			"default": "./dist/touch.js"
 		},
-		"./styles": "./dist/styles.css"
+		"./chart": {
+			"types": "./dist/chart.d.ts",
+			"default": "./dist/chart.js"
+		},
+		"./code": {
+			"types": "./dist/code.d.ts",
+			"default": "./dist/code.js"
+		},
+		"./markdown": {
+			"types": "./dist/markdown.d.ts",
+			"default": "./dist/markdown.js"
+		},
+		"./styles.css": "./dist/styles.css",
+		"./theme.css": "./dist/theme.css",
+		"./package.json": "./package.json"
 	},
 	"files": [
-		"src",
 		"dist"
 	],
 	"scripts": {
-		"build:css": "tailwindcss -i src/styles.entry.css -o dist/styles.css && cat src/theme.css >> dist/styles.css",
-		"prepack": "npm run build:css",
+		"build": "tsdown && npm run build:css",
+		"build:css": "tailwindcss -i src/styles.entry.css -o dist/styles.css",
+		"prepack": "npm run build",
 		"storybook": "storybook dev -p 6006",
 		"storybook:build": "storybook build",
 		"shots": "node scripts/touch-shots.mjs",
@@ -43,6 +61,16 @@
 		"check": "biome check .",
 		"test": "vitest run",
 		"test:watch": "vitest"
+	},
+	"peerDependencies": {
+		"react": "^19.0.0",
+		"react-dom": "^19.0.0",
+		"tailwindcss": "^4.0.0"
+	},
+	"peerDependenciesMeta": {
+		"tailwindcss": {
+			"optional": true
+		}
 	},
 	"dependencies": {
 		"@codemirror/autocomplete": "^6.20.3",
@@ -54,7 +82,6 @@
 		"@codemirror/state": "^6.7.6",
 		"@codemirror/view": "^6.43.13",
 		"@lezer/highlight": "^1.2.5",
-		"@nustackdev/ui-core": "^0.3.0",
 		"@uiw/react-json-view": "^2.0.0-alpha.43",
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
@@ -76,11 +103,8 @@
 		"prosemirror-transform": "^1.12.1",
 		"prosemirror-view": "^1.42.3",
 		"radix-ui": "^1.4.3",
-		"react": "^19.2.0",
 		"react-day-picker": "^10.0.1",
-		"react-dom": "^19.2.0",
 		"tailwind-merge": "^3.4.0",
-		"tailwindcss": "^4.1.18",
 		"unicode-emoji-json": "^0.9.0",
 		"vaul": "^1.1.2"
 	},
@@ -98,7 +122,11 @@
 		"@vitest/browser": "^3.2.7",
 		"jsdom": "^27.0.1",
 		"playwright": "^1.64.1",
+		"react": "^19.2.0",
+		"react-dom": "^19.2.0",
 		"storybook": "^10.5.0",
+		"tailwindcss": "^4.1.18",
+		"tsdown": "^0.23.13",
 		"tw-animate-css": "^1.4.0",
 		"typescript": "~5.9.3",
 		"vite": "^7.3.1",

@@ -1,11 +1,17 @@
 /* =============================================================================
- * Nustack UI kit theme: the Tailwind-facing half of the tokens.
+ * softstone ui theme: the Tailwind-facing half of the tokens.
  *
- * Only Tailwind directives live here (@custom-variant, @theme, @utility), so
- * a browser ignores this file and a Tailwind build reads it. The build copies
- * it verbatim onto the end of dist/styles.css: a consumer's own Tailwind then
- * learns the kit names (bg-bg-canvas, text-sm on the kit scale, dark:) for its
- * own classes, while the kit's classes arrive already compiled.
+ * Published as @softstone/ui/theme.css, for an app with a Tailwind build of its
+ * own: it teaches that build the names here (bg-bg-canvas, text-sm on this
+ * scale, dark:) for the app's own classes. The components' classes arrive
+ * already compiled in styles.css, so an app without Tailwind needs only that.
+ *
+ *   @import "@softstone/ui/styles.css";
+ *   @import "@softstone/ui/theme.css";
+ *   @import "tailwindcss";
+ *
+ * styles.css goes first, so an app's class wins a tie with a component's.
+ * Only Tailwind directives live here: @custom-variant, @theme, @utility.
  *
  * The values it points at (L1, L2) live in ./index.css.
  * ==========================================================================*/
@@ -218,8 +224,8 @@
 }
 
 /* ============================== scrollbar-thin ============================
- * A native scroller the kit does not own (a table, code, a log inside plane
- * content) drawn thin and in the theme, close to the ScrollArea's overlay
+ * A native scroller the kit does not own (a table, code, a log inside
+ * the page) drawn thin and in the theme, close to the ScrollArea's overlay
  * bars: a border-strong thumb on no track (text-muted under the pointer in
  * Safari).
  * Firefox and Blink read the two standard properties; Safari, which lacks

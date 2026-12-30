@@ -1,8 +1,8 @@
 /* Build entry for dist/styles.css (`npm run build:css`).
  *
- * Theme and utilities only, no preflight: the host's own `@import
+ * Theme and utilities only, no preflight: an app's own `@import
  * "tailwindcss"` brings the reset, and a second copy in the bundle would
- * re-reset whatever base styles the host layered before it. The layer names
+ * re-reset whatever base styles the app layered before it. The layer names
  * are Tailwind's own, so kit and host utilities share one `utilities` layer
  * and specificity still settles variants (hover:, data-[state]:) across both.
  *
