@@ -12,12 +12,12 @@ from drawing import (
     CHARACTERS,
     COUNTEREXAMPLES,
     DIM,
+    DISPLAY,
     DOT,
     FONT,
     GROUND,
     HERE,
     INK,
-    DISPLAY,
     SLANT,
     STEM,
     TAIL,
@@ -247,7 +247,8 @@ def character_set():
     for name, characters in SET:
         out += f'<h3>{name}</h3><div class="cells">'
         for c in characters:
-            numbers = ';'.join(' '.join(f'{v * UNIT:.0f}' for v in sides(c, f'softstone-display-{w.name}')) for w in WEIGHTS)
+            numbers = ';'.join(' '.join(f'{v * UNIT:.0f}' for v in sides(c, f'softstone-display-{w.name}'))
+                               for w in WEIGHTS)
             title = unicodedata.name(c).capitalize()
             if c in SMALL + CAPITALS:
                 title = title[:-1] + c
@@ -330,7 +331,8 @@ def docs():
     save([coloured(row, space=20, full_height=True) for row in ('abcdefghi', 'jklmnopqr', 'stuvwxyz')],
          folder / 'pieces.svg')
     save([white('softstone')], folder / 'white.svg')
-    save([white('softstone', font=f'softstone-display-{w.name}', colour=GROUND) for w in WEIGHTS], folder / 'family.svg')
+    save([white('softstone', font=f'softstone-display-{w.name}', colour=GROUND) for w in WEIGHTS],
+         folder / 'family.svg')
 
 
 if __name__ == '__main__':

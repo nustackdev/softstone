@@ -1,8 +1,8 @@
 """What is locked: outline, width and kerning of every approved glyph, in a file for each approved weight.
 
-uv run python tests/lock.py fonts/otf/softstone-display-Bold.otf writes tests/locked.json from the font and prints what changed.
-Another weight gets a file of its own, tests/locked-Regular.json, and is held by the tests from then on. Lock only after
-the weight or the change was approved. Anything but an otf of softstone display is refused."""
+uv run python tests/lock.py fonts/otf/softstone-display-Bold.otf writes tests/locked.json from the font and prints what
+changed. Another weight gets a file of its own, tests/locked-Regular.json, and is held by the tests from then on. Lock
+only after the weight or the change was approved. Anything but an otf of softstone display is refused."""
 import hashlib
 import json
 import sys

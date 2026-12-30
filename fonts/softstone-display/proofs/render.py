@@ -119,7 +119,7 @@ document.fonts.load('100px "softstone display"').then(() => {
 
 def readme():
     """The picture of the README: the name, and under it lines that end where it ends."""
-    lines = 'softstone display', 'abcdefghijklmnopqrstuvwxyz', 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', '0123456789 &@#%?! “”() →✓★⌘'
+    lines = 'softstone display', SMALL, CAPITALS, '0123456789 &@#%?! “”() →✓★⌘'
     return ''.join(f'<p>{html.escape(text)}</p>' for text in lines) + README
 
 

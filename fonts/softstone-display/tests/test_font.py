@@ -94,7 +94,7 @@ STYLES = {
 
 
 def test_names_and_style(fonts, weight):
-    """Regular and Bold are linked: a program that makes softstone display bold finds Bold. The others stand for themselves."""
+    """Regular and Bold are linked: a program that makes the family bold finds Bold. The others stand for themselves."""
     *family, number, panose, bold = STYLES[weight.name]
     for font in fonts.values():
         names, os2 = {record.nameID: str(record) for record in font['name'].names}, font['OS/2']
@@ -107,7 +107,8 @@ def test_names_and_style(fonts, weight):
         assert os2.fsSelection == (1 << 5 if bold else 1 << 6) | 1 << 7 and font['head'].macStyle == int(bold)
     cff = fonts['otf']['CFF '].cff
     top = cff.topDictIndex[0]
-    assert (cff.fontNames[0], top.FamilyName, top.FullName, top.Weight) == (names[6], 'softstone display', names[4], weight.name)
+    assert (cff.fontNames[0], top.FamilyName) == (names[6], 'softstone display')
+    assert (top.FullName, top.Weight) == (names[4], weight.name)
 
 
 def shaped(file, text, script):
