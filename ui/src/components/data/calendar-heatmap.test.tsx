@@ -1,11 +1,8 @@
-// CalendarHeatmap: the window math, the quartile shades, the labels, and the
-// node reading its props off the tree.
+// CalendarHeatmap: the window math, the quartile shades and the labels.
 
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { NodeView, tree } from "../../tree";
-import "../../nodes";
 import { CalendarHeatmap } from "./calendar-heatmap";
 import {
 	buildModel,
@@ -119,7 +116,6 @@ beforeEach(() => {
 afterEach(() => {
 	act(() => root.unmount());
 	host.remove();
-	tree.remove([]);
 });
 
 describe("CalendarHeatmap", () => {
@@ -155,33 +151,5 @@ describe("CalendarHeatmap", () => {
 		});
 		const tip = document.querySelector("[data-slot=calendar-heatmap-tooltip]");
 		expect(tip?.textContent).toBe("Nov 9: 3 commits");
-	});
-});
-
-describe("CalendarHeatmap", () => {
-	it("reads values and chrome off the node", () => {
-		tree.write([
-			[
-				"n",
-				"CalendarHeatmap",
-				{
-					values: { "2026-11-10": 4 },
-					end: "2026-11-10",
-					weeks: 4,
-					title: "Commits",
-					peak_label: "",
-				},
-			],
-		]);
-		act(() => root.render(<NodeView path={["n"]} />));
-		expect(host.querySelector("[role=application]")?.children).toHaveLength(28);
-		expect(host.textContent).toContain("Commits");
-		expect(host.textContent).not.toContain("Busiest");
-	});
-
-	it("survives a bad values payload", () => {
-		tree.write([["n", "CalendarHeatmap", { values: [1, 2], weeks: "x" }]]);
-		act(() => root.render(<NodeView path={["n"]} />));
-		expect(host.querySelector("[role=application]")?.children).toHaveLength(53 * 7);
 	});
 });

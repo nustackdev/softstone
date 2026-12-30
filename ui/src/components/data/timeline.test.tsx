@@ -1,13 +1,11 @@
-// Timeline: where intervals land, how overlaps pack into rows, that capping
-// never drops a danger item or a count, and that the node reads the wire
-// leniently.
+// Timeline: where intervals land, how overlaps pack into rows, and that
+// capping never drops a danger item or a count.
 
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { formatCount } from "../../lib/count";
 import { TouchProvider } from "../../lib/touch";
-import { readItem, readLane, readLegend } from "../../nodes/data/timeline";
 import {
 	capItems,
 	formatLength,
@@ -244,26 +242,8 @@ describe("Timeline", () => {
 		mount(<Timeline start={START} end={END} lanes={[lane(0, [{ start: ago(5) }])]} />);
 		expect(host.querySelector("[data-slot=timeline-count]")?.textContent).toBe("1 item");
 	});
-});
 
-describe("node readers", () => {
-	it("reads lists and objects alike, an open end as null", () => {
-		expect(readItem([1, null, "ok", "#41"])).toEqual({
-			start: 1,
-			end: null,
-			tone: "ok",
-			label: "#41",
-		});
-		expect(readItem({ start: 1, end: 2, tone: "nope" })).toEqual({
-			start: 1,
-			end: 2,
-			tone: "neutral",
-			label: undefined,
-		});
-		expect(readItem(["x"])).toBeNull();
-	});
-
-	it("says a lane's count in the host's words when it gives them", () => {
+	it("says a lane's count in the caller's words when it gives them", () => {
 		const items: TimelineItem[] = [{ start: ago(30), end: ago(29), tone: "ok" }];
 		mount(
 			<Timeline
@@ -275,24 +255,6 @@ describe("node readers", () => {
 		const cell = host.querySelector("[data-slot=timeline-count]");
 		expect(cell?.textContent).toBe("100+ items");
 		expect(cell?.getAttribute("title")).toBe("100");
-		expect(readLane({ title: "a", items: [], count_label: "100+ runs" }, 0)?.countLabel).toBe(
-			"100+ runs",
-		);
-		expect(readLane({ title: "a", items: [] }, 0)?.countLabel).toBeUndefined();
-	});
-
-	it("reads a lane, an emoji icon as a mark, dropping bad items", () => {
-		const l = readLane({ title: "Chat", icon: "🤖", items: [[1, 2, "ok"], "bad"], count: 7 }, 0);
-		expect(l?.mark).toBe("🤖");
-		expect(l?.icon).toBeUndefined();
-		expect(l?.items).toHaveLength(1);
-		expect(l?.count).toBe(7);
-		expect(readLane("nope", 0)).toBeNull();
-	});
-
-	it("reads the legend, known tones only", () => {
-		expect(readLegend({ ok: "done", purple: "x", danger: 3 })).toEqual({ ok: "done" });
-		expect(readLegend(null)).toEqual({});
 	});
 });
 

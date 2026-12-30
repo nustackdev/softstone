@@ -18,15 +18,11 @@ import { configDefaults, defineConfig } from "vitest/config";
 // `vitest run` runs both. The browser project needs a Playwright Firefox build
 // matching the `playwright` devDependency in ~/.cache/ms-playwright.
 //
-// The kit has no build config of its own (it ships source), so this is the
-// only vite-shaped file in the package.
 const browserTests = "src/**/*.browser.test.{ts,tsx}";
 
 export default defineConfig({
 	plugins: [react()],
 	test: {
-		// Every event counts as watched unless a test says otherwise.
-		setupFiles: ["src/vitest.setup.ts"],
 		projects: [
 			{
 				extends: true,

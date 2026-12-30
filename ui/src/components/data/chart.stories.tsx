@@ -1,11 +1,11 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import type * as React from "react";
 import { useEffect, useRef, useState } from "react";
-import { type SampleName, sampleOption } from "../../stories/nodes/chart-samples";
+import { SAMPLES, type SampleName } from "../../stories/chart-samples";
 import { Chart, type ChartClick, type ChartHandle, type ChartOption } from "./chart";
 
-// The primitive on its own: one option in, one chart out. The typed samples
-// are the options the Python builders produce; the rest are raw options.
+// The primitive on its own: one option in, one chart out. The
+// samples are one option per kind of chart.
 
 const ALL: SampleName[] = [
 	"line",
@@ -52,7 +52,7 @@ export const Typed: StoryObj = {
 			{ALL.map((name) => (
 				<div key={name} className="flex min-w-0 flex-col gap-2">
 					<div className="font-mono text-xs uppercase tracking-widest text-text-muted">{name}</div>
-					<Chart option={sampleOption(name)} />
+					<Chart option={SAMPLES[name].option} />
 				</div>
 			))}
 		</div>
@@ -123,7 +123,7 @@ function Clicks() {
 	const [last, setLast] = useState<ChartClick | null>(null);
 	return (
 		<div className="flex flex-col gap-3">
-			<Chart option={sampleOption("pie")} onPointClick={setLast} />
+			<Chart option={SAMPLES.pie.option} onPointClick={setLast} />
 			<div className="font-mono text-xs text-text-muted">
 				{last ? `clicked ${last.name}: ${String(last.value)}` : "click a slice"}
 			</div>

@@ -1,13 +1,11 @@
 // The form controls in touch mode: every control carries the hit area from
-// the shared control recipe, FileInput asks for a tap and not a drop, and InlineEdit's pencil
-// shows without a hover. Outside touch mode each renders as before.
+// the shared control recipe, and FileInput asks for a tap and not a drop.
+// Outside touch mode each renders as before.
 
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { TouchProvider } from "../../lib/touch";
-import { NodeView, tree } from "../../tree";
-import "../../nodes";
 import { Button } from "../actions/button";
 import { IconButton } from "../actions/icon-button";
 import { Toggle } from "../actions/toggle";
@@ -43,7 +41,6 @@ beforeEach(() => {
 afterEach(() => {
 	act(() => root.unmount());
 	host.remove();
-	tree.remove([]);
 });
 
 const draw = (node: React.ReactNode, touch: boolean) =>
@@ -51,7 +48,7 @@ const draw = (node: React.ReactNode, touch: boolean) =>
 
 const tapped = (slot: string) =>
 	Array.from(host.querySelectorAll(`[data-slot="${slot}"]`)).every((el) =>
-		el.classList.contains("nu-tap"),
+		el.classList.contains("softstone-tap"),
 	);
 
 describe("hit areas", () => {
@@ -111,7 +108,7 @@ describe("hit areas", () => {
 			'button[aria-label="Decrement"], button[aria-label="Increment"]',
 		);
 		expect(steppers).toHaveLength(2);
-		for (const b of steppers) expect(b.classList.contains("nu-tap")).toBe(true);
+		for (const b of steppers) expect(b.classList.contains("softstone-tap")).toBe(true);
 	});
 });
 
@@ -131,23 +128,5 @@ describe("FileInput", () => {
 	it("keeps the caller's prompt in touch mode", () => {
 		draw(<FileInput prompt="Add a poster" onFiles={() => {}} />, true);
 		expect(host.textContent).toContain("Add a poster");
-	});
-});
-
-describe("InlineEdit", () => {
-	const pencil = () => host.querySelector('[data-slot="inline-edit-ref"] button svg');
-
-	it("shows the pencil without a hover in touch mode", () => {
-		tree.write([["n", "InlineEdit", { value: "Notes" }]]);
-		draw(<NodeView path={["n"]} />, true);
-		expect(pencil()?.classList.contains("opacity-100")).toBe(true);
-		expect(pencil()?.classList.contains("opacity-0")).toBe(false);
-	});
-
-	it("reveals the pencil on hover on desktop", () => {
-		tree.write([["n", "InlineEdit", { value: "Notes" }]]);
-		draw(<NodeView path={["n"]} />, false);
-		expect(pencil()?.classList.contains("opacity-0")).toBe(true);
-		expect(pencil()?.classList.contains("group-hover:opacity-100")).toBe(true);
 	});
 });
