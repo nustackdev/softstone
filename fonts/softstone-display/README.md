@@ -105,4 +105,4 @@ All five weights are complete, approved and locked. Next:
 
 ## License
 
-Proprietary, all rights reserved. Copyright 2026 Gor Arakelyan. See [LICENSE](LICENSE).
+Being settled. Until then the terms in [LICENSE](LICENSE) hold.

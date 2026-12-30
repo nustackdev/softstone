@@ -18,7 +18,7 @@ npm install @softstone/tokens
 .card {
 	background: var(--role-bg-surface-raised);
 	color: var(--role-text-primary);
-	padding: var(--space-4);
+	padding: var(--space-16);
 	border-radius: var(--radius-md);
 	box-shadow: var(--elevation-raised);
 }
@@ -29,6 +29,8 @@ Dark is the default. `data-mode="light-1"` makes a page, or any part of it, ligh
 ```html
 <html data-mode="light-1" data-pointer="coarse">
 ```
+
+The spacing steps are named by their size in px: `--space-16` is 16 px. In Tailwind the same step is `p-4`, as it is everywhere in Tailwind.
 
 Take colors by their role (`--role-bg-surface-raised`, `--role-text-danger`), not by their address (`--status-red-9`). A role is right in both modes.
 
@@ -171,4 +173,4 @@ CSS rules the emitter keeps:
 
 ## License
 
-Not settled yet. Until it is, the package is private.
+Being settled. Until then the package is not published.

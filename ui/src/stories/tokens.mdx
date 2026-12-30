@@ -5,7 +5,7 @@ import * as TokensStories from "./tokens.stories";
 
 # Tokens
 
-Three layers. L1 is the color language, L2 the kit role tokens (both themes), L3 the Tailwind v4 `@theme inline` map. Every primitive reaches only for L2/L3 names. L1 lives in `src/index.css` and nowhere else; L3 in `src/theme.css`.
+How `@softstone/ui` names its values today, in three layers. `@softstone/tokens` is a package of its own, which the components do not use yet. L1 is the color language, L2 the role tokens (both themes), L3 the Tailwind v4 `@theme inline` map. Every primitive reaches only for L2/L3 names. L1 lives in `src/index.css` and nowhere else; L3 in `src/theme.css`.
 
 The tables below are read from `index.css` itself, light and dark side by side.
 
@@ -26,7 +26,7 @@ Tree and sidebar rows share one ladder: hover `bg-hover`, open elsewhere half of
 
 <Canvas of={TokensStories.Language} />
 
-## L2 kit roles
+## L2 roles
 
 <Canvas of={TokensStories.Roles} />
 
@@ -40,7 +40,7 @@ The Afterglow fill reads 3.4:1 as text on the dark ground, so text and icons nev
 
 ## Focus ring
 
-`afterglow-text` in both themes, 2px wide, 2px offset.
+`ring`, a violet that stands out on every surface, 2px wide, 2px offset.
 
 ## Destructive
 

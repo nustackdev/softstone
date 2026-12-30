@@ -216,7 +216,7 @@ export const Roles: StoryObj = {
 	render: () => (
 		<div className="mx-auto max-w-5xl px-8 py-12">
 			<Heading as="h1" size="3xl" className="mb-2">
-				L2 kit roles
+				L2 roles
 			</Heading>
 			<Text size="sm" tone="secondary" className="mb-10">
 				The names components use, resolved in both themes. Washes are drawn over the document
