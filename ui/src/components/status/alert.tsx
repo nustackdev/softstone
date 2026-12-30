@@ -1,7 +1,7 @@
 // Alert primitive.
 //
 // Inline message surface, non-modal. AlertDialog (Radix) covers modal confirms.
-// Tone drives the wash/line/fg triple + auto icon per a11y.md §7.
+// Tone drives the wash/line/fg triple + auto icon, so color is never the only signal.
 
 import { cva, type VariantProps } from "class-variance-authority";
 import {

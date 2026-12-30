@@ -29,7 +29,7 @@
 // and the row says the microphone was disconnected.
 //
 // `ref` takes `release()`: drop a recording being made and close the
-// microphone, for a program's reset.
+// microphone, to reset it from outside.
 //
 // `readOnly` plays the take and offers nothing else. `disabled` closes the
 // microphone (a recording in progress is stopped and kept) and turns every
@@ -77,7 +77,7 @@ export interface MicTake {
 }
 
 /** What a kept take adds to its file's value. */
-export interface CaptureMeta {
+export interface MicTakeMeta {
 	duration: number;
 	width: number;
 	height: number;
@@ -92,7 +92,7 @@ export interface MicCaptureProps {
 	/** The take kept so far, or null. */
 	take: MicTake | null;
 	/** A recording was kept: the file to hold and its meta. */
-	onTake: (file: File, meta: CaptureMeta) => void;
+	onTake: (file: File, meta: MicTakeMeta) => void;
 	/** The person deleted the take. */
 	onDiscard: () => void;
 	/** The device or the recorder moved. Called once per move, never twice the same. */
@@ -112,7 +112,7 @@ export interface MicCaptureProps {
 	"aria-labelledby"?: string;
 	"aria-required"?: boolean;
 	className?: string;
-	/** Takes `release()`, for a program's reset. */
+	/** Takes `release()`, to reset it from outside. */
 	ref?: React.Ref<MicCaptureHandle>;
 }
 

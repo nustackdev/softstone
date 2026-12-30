@@ -1,11 +1,5 @@
 // StatusPill primitive. Compact status indicator: icon + label.
 //
-// Design refs:
-//   primitives.md    §StatusPill (variants danger/warn/ok/info/neutral)
-//   palette.md       status wash/line/fg
-//   space-radius.md  §Density StatusPill (radius full, pad tight)
-//   a11y.md          §7 icon paired with color for color-blind safety
-//
 // Every tone renders a default lucide icon so the semantic reads without
 // color: AlertTriangle (danger), Info (warn/info), Check (ok), Circle
 // (neutral). Consumers can override via the `icon` prop.

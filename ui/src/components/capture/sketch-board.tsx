@@ -46,7 +46,7 @@ import {
 } from "./sketch-board-model";
 
 // A board a person draws on with a pointer: mouse, pen or touch. Human input
-// first, and a surface a program can draw on by writing elements. Pen ink is
+// first, and a surface code can draw on by setting elements. Pen ink is
 // perfect-freehand, pressure-aware from a pen and simulated from speed
 // otherwise; shapes are rect, ellipse, line and arrow. No Radix equivalent,
 // and deliberately not a canvas library: SVG over the board's own pixel box,
@@ -60,11 +60,11 @@ import {
 // each point a stroke gains (each resize of a shape), with a `read` that
 // gives the elements as they would be, the one in flight last.
 //
-// Config is what a program sets: which `tools` exist, which toolbar
+// Config is what the caller sets: which `tools` exist, which toolbar
 // `controls` show (none at all is no toolbar), the starting tool, colors and
 // size in `defaults`. What the person picks in the toolbar is local state and
-// never on the wire. Undo and redo walk this board's own commits; a value
-// from outside (a server write) starts the history over.
+// never reported. Undo and redo walk this board's own commits; a value
+// from outside (a new `value`) starts the history over.
 //
 // Keys, with the board focused: P pen, R rect, O ellipse, L line, A arrow,
 // mod+Z undo, mod+shift+Z or mod+Y redo, Esc drops the element in flight.
@@ -478,7 +478,7 @@ export function SketchBoard({
 	const { tools, controls, defaults } = config;
 	const elements = React.useMemo(() => normalizeElements(value, defaults), [value, defaults]);
 
-	// What the person picked. Local, never on the wire; a new default resets it.
+	// What the person picked. Local, never reported; a new default resets it.
 	const [tool, setTool] = React.useState<SketchTool>(defaults.tool);
 	const [stroke, setStroke] = React.useState(defaults.stroke);
 	const [fill, setFill] = React.useState(defaults.fill);

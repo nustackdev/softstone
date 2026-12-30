@@ -1,9 +1,9 @@
 // ECharts option helpers that need no ECharts: merge, series lookup, and
 // which build an option needs.
 //
-// The node keeps the option it was given as plain data in the store, and a
-// `merge` from the server has to land there the way ECharts would apply it,
-// so a remount (or a theme switch, which re-inits) redraws the same chart.
+// The chart keeps what it has drawn as plain data, and a partial option has to
+// land there the way ECharts would apply it, so a remount (or a theme switch,
+// which re-inits) redraws the same chart.
 // `mergeOption` is that: pure, structurally shared, ECharts' rules.
 
 export type ChartOption = Record<string, unknown>;
@@ -96,37 +96,6 @@ export function seriesOf(option: ChartOption): Item[] {
 	const s = option.series;
 	if (Array.isArray(s)) return s.filter(isPlain);
 	return isPlain(s) ? [s] : [];
-}
-
-/** Index of the series a key names: a position, an id, or a name. -1 when none. */
-export function findSeries(option: ChartOption, key: unknown): number {
-	const list = seriesOf(option);
-	if (typeof key === "number")
-		return Number.isInteger(key) && key >= 0 && key < list.length ? key : -1;
-	if (typeof key !== "string") return -1;
-	const byId = list.findIndex((s) => s.id === key);
-	return byId >= 0 ? byId : list.findIndex((s) => s.name === key);
-}
-
-/** Which series a merge patch hands new `data` to, as indexes into the merged option. */
-export function seriesWithData(base: ChartOption, patch: ChartOption): number[] {
-	const raw = patch.series;
-	const items = Array.isArray(raw) ? raw.filter(isPlain) : isPlain(raw) ? [raw] : [];
-	const list = seriesOf(base);
-	let next = list.length;
-	const out: number[] = [];
-	placements(list, items).forEach((at, k) => {
-		const index = at >= 0 ? at : next++;
-		if ("data" in items[k]) out.push(index);
-	});
-	return out;
-}
-
-/** The option with some series' `data` swapped for what a stream holds. */
-export function withSeriesData(option: ChartOption, data: Map<number, unknown[]>): ChartOption {
-	if (data.size === 0) return option;
-	const list = seriesOf(option).map((s, i) => (data.has(i) ? { ...s, data: data.get(i) } : s));
-	return { ...option, series: list };
 }
 
 // What the modular build registers. An option that reaches past it (a geo

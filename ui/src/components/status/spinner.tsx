@@ -1,6 +1,6 @@
 // Spinner primitive.
 //
-// role=status per a11y.md §4. SVG-based rotate instead of a lucide icon so we
+// `role="status"`, so a screen reader hears it. SVG-based rotate instead of a lucide icon so we
 // control stroke width and gap arc directly.
 
 import { cva, type VariantProps } from "class-variance-authority";

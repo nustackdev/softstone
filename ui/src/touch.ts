@@ -1,7 +1,7 @@
-// Touch-only parts of @nustackdev/ui-kit, imported as `@nustackdev/ui-kit/touch`.
+// @softstone/ui/touch: parts for a phone.
 //
-// Tier 2 of the overlay hierarchy: what the root overlays turn into on a
-// phone, plus the phone's chrome. Everything in the root entry works on
+// What the overlays of the main entry turn into on a phone, plus the phone's
+// chrome. Everything in the main entry works on
 // desktop and phone alike; what lives here only makes sense under a finger,
 // and the import line says so.
 //   surface     BottomSheet, the phone's one floating surface. Dialog,

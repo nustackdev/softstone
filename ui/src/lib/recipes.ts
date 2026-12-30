@@ -2,7 +2,7 @@
 //
 // A table, a list, a heading and a code box each show up in two places: as a
 // kit component on a page (`Table`, `List`, `Heading`, `Code`) and as an
-// element in a markdown document (the prose schema's `toDOM`, the fence node
+// element in a markdown document (the prose schema's `toDOM`, the fence
 // view). Both read their classes from here, so a markdown table and a
 // DataTable are drawn by the same class list, not by two lists kept in step.
 //
@@ -197,15 +197,10 @@ const heading = { base: headingBase, size: headingSize, level: headingLevel };
 
 /**
  * Text tones, the one ink ladder every tone prop reads: the three text tiers,
- * the accent ink and the status hues. `Text`, `Icon` (plus `inherit`) and the
- * heading node build their tone variants from this, and a node reading a
- * `tone` prop off the wire checks it against the key list.
+ * the accent ink and the status hues. `Text` and `Icon` (plus `inherit`)
+ * build their tone variants from this.
  */
-const TONES = ["primary", "secondary", "muted", "accent", "ok", "warn", "danger", "info"] as const;
-
-type Tone = (typeof TONES)[number];
-
-const tone: Record<Tone, string> = {
+const tone = {
 	primary: "text-text-primary",
 	secondary: "text-text-secondary",
 	muted: "text-text-muted",
@@ -214,7 +209,9 @@ const tone: Record<Tone, string> = {
 	warn: "text-status-warn",
 	danger: "text-status-danger",
 	info: "text-status-info",
-};
+} as const;
+
+type Tone = keyof typeof tone;
 
 /* ================================= code ================================== */
 
@@ -222,7 +219,7 @@ const tone: Record<Tone, string> = {
 const codeBox =
 	"relative w-full overflow-hidden rounded-md bg-bg-sunken border border-border-subtle";
 
-export { codeBox, heading, list, type TableDensity, TONES, type Tone, table, tableHandle, tone };
+export { codeBox, heading, list, type TableDensity, type Tone, table, tableHandle, tone };
 
 /* ================================ control ================================ */
 
@@ -245,8 +242,8 @@ export { codeBox, heading, list, type TableDensity, TONES, type Tone, table, tab
  * each row's edge to its neighbour if every row grew.
  */
 const control = {
-	hit: "nu-tap",
-	base: "cursor-default nu-tap transition-colors duration-fast ease-out",
+	hit: "softstone-tap",
+	base: "cursor-default softstone-tap transition-colors duration-fast ease-out",
 } as const;
 
 /**

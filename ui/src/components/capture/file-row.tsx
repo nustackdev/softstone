@@ -11,15 +11,15 @@ import { formatBytes } from "../../lib/count";
 import { cn } from "../../lib/utils";
 import { IconButton } from "../actions/icon-button";
 
-/** Where a file stands: handed over, on its way, at the server, or failed. */
-export type FileState = "picked" | "pulling" | "landed" | "failed";
+/** Where a file stands: chosen, on its way, uploaded, or failed. */
+export type FileState = "picked" | "uploading" | "done" | "failed";
 
 // Color is never the only signal: each mark has its own glyph and a word.
 // Sending is live, so it is Starlight; Afterglow is kept for acting.
 const MARKS: Record<FileState, { icon: React.ReactNode; label: string; className: string }> = {
 	picked: { icon: <FileIcon aria-hidden />, label: "Picked", className: "text-text-muted" },
-	pulling: { icon: <Upload aria-hidden />, label: "Sending", className: "text-accent-2" },
-	landed: { icon: <Check aria-hidden />, label: "Sent", className: "text-status-ok" },
+	uploading: { icon: <Upload aria-hidden />, label: "Sending", className: "text-accent-2" },
+	done: { icon: <Check aria-hidden />, label: "Sent", className: "text-status-ok" },
 	failed: { icon: <TriangleAlert aria-hidden />, label: "Failed", className: "text-status-danger" },
 };
 

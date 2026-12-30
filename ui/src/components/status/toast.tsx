@@ -1,12 +1,6 @@
 // Toast (status/): a short, non-modal notice that comes and goes on its own.
 // Feedback, not an overlay: it never blocks and never takes focus, so it
 // lives with Alert rather than with the overlays.
-// Design refs:
-//   primitives.md    §Alert (tone triple: wash, line, icon)
-//   palette.md       backgrounds (`bg-bg-elevated`), status tones
-//   space-radius.md  §Density (pad 12, radius `md`)
-//   motion.md        §Property picks (Toast: fade + slight y-shift)
-//   a11y.md          §7 (role per tone: danger is assertive, the rest polite)
 //
 // Two parts. `Toaster` is mounted once near the app root and draws every
 // toast in a corner stack. `toast()` shows one from anywhere, an event
@@ -149,7 +143,7 @@ const toastVariants = cva(
 	[
 		"pointer-events-auto relative flex w-full items-start gap-3 overflow-hidden rounded-md border p-3",
 		"bg-bg-elevated text-text-primary shadow-floating font-display text-sm",
-		// Motion per motion.md: fade + slight y-shift.
+		// Motion: fade + slight y-shift.
 		"data-[state=open]:animate-in data-[state=closed]:animate-out",
 		"data-[state=open]:fade-in-0 data-[state=closed]:fade-out-0",
 		"data-[state=open]:duration-base data-[state=closed]:duration-fast",

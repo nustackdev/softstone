@@ -1,7 +1,7 @@
 // StatusDot primitive. A bare tone dot, StatusPill without the words.
 //
 // Tones are the shared status set (tone.ts). A dot is color only,
-// so a11y.md §7 is on the caller: pass `label` when nothing next to the dot
+// so naming the state is on the caller: pass `label` when nothing next to the dot
 // says the state in words, and it becomes a named image; without one it is
 // hidden from assistive tech as decoration.
 //

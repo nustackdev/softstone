@@ -1,6 +1,5 @@
 // The sketch board's data: elements, palette, normalization and geometry.
-// React-free, so the node's write handler and the tests share it with the
-// component.
+// No React in it, so it is tested as plain functions.
 //
 // A board's value is a list of elements. Every coordinate is normalized to
 // 0..1 of the board, origin top-left, x across the width and y down the
@@ -137,7 +136,7 @@ function points(raw: unknown, withPressure: boolean): SketchPoint[] {
 	return out;
 }
 
-/** One element off the wire, or null when there is nothing drawable in it. */
+/** One stored element, or null when there is nothing drawable in it. */
 export function normalizeElement(
 	raw: unknown,
 	defaults: Pick<SketchDefaults, "stroke" | "fill" | "size"> = SKETCH_DEFAULTS,
@@ -182,7 +181,7 @@ export function normalizeElement(
 	}
 }
 
-/** Wire value -> elements. Anything off-shape is dropped, never thrown on. */
+/** Stored value to elements. Anything off-shape is dropped, never thrown on. */
 export function normalizeElements(
 	raw: unknown,
 	defaults: Pick<SketchDefaults, "stroke" | "fill" | "size"> = SKETCH_DEFAULTS,
@@ -196,7 +195,7 @@ export function normalizeElements(
 	return out;
 }
 
-/** Board config off the wire: known tools and controls only, defaults filled in. */
+/** The board as asked for: known tools and controls only, defaults filled in. */
 export function sketchConfig(raw: { tools?: unknown; controls?: unknown; defaults?: unknown }): {
 	tools: SketchTool[];
 	controls: SketchControl[];

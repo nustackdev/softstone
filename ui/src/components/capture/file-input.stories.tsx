@@ -54,8 +54,8 @@ export const Zone: StoryObj = {
 
 const ROWS: { name: string; size: number; state: FileState; error?: string }[] = [
 	{ name: "orders.csv", size: 48_213, state: "picked" },
-	{ name: "photo.jpg", size: 3_481_002, state: "pulling" },
-	{ name: "config.toml", size: 812, state: "landed" },
+	{ name: "photo.jpg", size: 3_481_002, state: "uploading" },
+	{ name: "config.toml", size: 812, state: "done" },
 	{ name: "dump.sql", size: 1_204_331_009, state: "failed", error: "network" },
 	{ name: "ledger.xlsx", size: 90_211, state: "failed", error: "unreadable" },
 	{
@@ -80,7 +80,7 @@ export const Rows: StoryObj = {
 				<Caption>disabled, no remove</Caption>
 				<ul className="flex flex-col">
 					<FileRow name="orders.csv" size={48_213} disabled onRemove={noop} />
-					<FileRow name="config.toml" size={812} state="landed" />
+					<FileRow name="config.toml" size={812} state="done" />
 				</ul>
 			</div>
 		</div>
@@ -137,7 +137,7 @@ export const SingleFile: StoryObj = {
 					<Caption>picked, states</Caption>
 					<div className="space-y-3">
 						<FileInput
-							file={{ name: "photo.jpg", size: 3_481_002, state: "pulling" }}
+							file={{ name: "photo.jpg", size: 3_481_002, state: "uploading" }}
 							onRemove={noop}
 							onFiles={noop}
 						/>
@@ -154,7 +154,7 @@ export const SingleFile: StoryObj = {
 						/>
 						<FileInput
 							readOnly
-							file={{ name: "orders.csv", size: 48_213, state: "landed" }}
+							file={{ name: "orders.csv", size: 48_213, state: "done" }}
 							onFiles={noop}
 						/>
 						<FileInput

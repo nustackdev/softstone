@@ -1,9 +1,7 @@
 // CameraCapture: a photo or a video a person takes with a camera, in place.
 //
-// Props only, no tree. The take comes in as `take` (a Blob and its meta) and
-// goes out through `onTake(file, meta)` and `onDiscard()`; the
-// CameraCapture node (nodes/capture/camera-capture.tsx) keeps it in its
-// handle map. `onStatus` hears every move of the device and the recorder,
+// The take comes in as `take` (a Blob and its meta) and goes out through
+// `onTake(file, meta)` and `onDiscard()`; the caller keeps it. `onStatus` hears every move of the device and the recorder,
 // once per move.
 //
 // One frame holds every state, so the page does not jump between them:
@@ -94,7 +92,7 @@ export interface CameraTakeMeta {
 	height: number;
 }
 
-/** The take on show: the file the node holds, and its meta. */
+/** The take on show: the file, and its meta. */
 export interface CameraTake extends CameraTakeMeta {
 	blob: Blob;
 	mime: string;

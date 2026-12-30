@@ -1,9 +1,4 @@
 // Icon primitive. One icon on the kit's size and tone ladders, whatever kind.
-// Design refs:
-//   typography.md    §Body sizes (glyph sizes track the text they sit by; an
-//                    emoji is text, sized to fill the box)
-//   palette.md       text tiers, status hues, accent soft fill and washes
-//   space-radius.md  §radius md for the framed tile
 //
 // `icon` is a lucide component, or a stored value read by ./icon-value.ts:
 // "lucide:<name>", "emoji:<char>", "gricon:<seed>", or a bare lucide name.
@@ -33,7 +28,7 @@ import type * as React from "react";
 
 import { griconShapes } from "../../lib/gricon";
 import { iconFor } from "../../lib/icons";
-import { TONES, tone as toneClasses } from "../../lib/recipes";
+import { tone as toneClasses } from "../../lib/recipes";
 import { cn } from "../../lib/utils";
 import { type IconValue, parseIcon } from "./icon-value";
 
@@ -57,10 +52,6 @@ const iconVariants = cva("shrink-0", {
 		tone: "inherit",
 	},
 });
-
-/** Icon sizes and tones by key, for a node checking a prop off the wire. */
-export const ICON_SIZES = ["xs", "sm", "md", "lg", "xl", "2xl", "3xl"] as const;
-export const ICON_TONES = ["inherit", ...TONES] as const;
 
 // The framed square: the glyph plus 8px a side at md, so a framed md icon
 // is a 32px tile, one control row high; lg is the 44 row.
@@ -133,14 +124,6 @@ function read(icon: IconSource | null | undefined): Shown | null {
 /** Whether `icon` draws: a component, or a value that reads (a bare emoji does not). */
 export function hasIcon(icon: IconSource | null | undefined): boolean {
 	return read(icon) !== null;
-}
-
-/** A node's `icon` off the wire: the value when it reads, else undefined, warned once. */
-export function wireIcon(value: string): string | undefined {
-	if (hasIcon(value)) return value;
-	// The warning is iconFor's, once per name, so a typo shows in the console.
-	if (value !== "") iconFor(value);
-	return undefined;
 }
 
 export interface IconProps

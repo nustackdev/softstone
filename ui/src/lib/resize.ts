@@ -81,9 +81,6 @@ export function writeStored(key: string, value: string): void {
 	}
 }
 
-/** Sidebar width bounds, px, the same in every app. */
-export const SIDEBAR_WIDTH = { MIN: 200, DEFAULT: 260, MAX: 540 } as const;
-
 /**
  * The accent line every resize handle draws in its `after` box: hidden at
  * rest, fading in on hover, full while pressed or while a drag is live
@@ -95,8 +92,8 @@ export const resizeLine = [
 ].join(" ");
 
 /**
- * The look of a handle between two split panels. It sits in the flow, as the 1px hairline that divides them, and its `before`
- * box widens the hit area to 8px over both neighbours. `orientation` is the
+ * The look of a handle between two split panels. It sits in the flow, as the 1px hairline
+ * that divides them, and its `before` box widens the hit area to 8px over both neighbours. `orientation` is the
  * group's: a horizontal group puts its panels side by side, so the handle is
  * a vertical line with a col-resize cursor, and the other way round.
  */

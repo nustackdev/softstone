@@ -8,11 +8,6 @@ export const STATUS_TONES = ["danger", "warn", "info", "ok", "neutral"] as const
 
 export type StatusTone = (typeof STATUS_TONES)[number];
 
-/** A wire value as a tone; anything unknown reads as `neutral`. */
-export function readStatusTone(value: unknown): StatusTone {
-	return (STATUS_TONES as readonly unknown[]).includes(value) ? (value as StatusTone) : "neutral";
-}
-
 /** Solid fill per tone, for marks that carry the tone as color only. */
 export const STATUS_FILL_CLASSES: Record<StatusTone, string> = {
 	danger: "bg-status-danger",

@@ -1,18 +1,11 @@
 // Table primitive family. Plain <table> + cva variants; no radix.
 //
-// Design refs:
-//   primitives.md    §Table (compound parts, variants, density, states)
-//   palette.md       backgrounds, borders
-//   space-radius.md  §Density Table (rows 24/28/32, cell pad 6x8, header 8x8)
-//   typography.md    §4 Table cell (sm 400 for cells, sm 600 uppercase for header)
-//   a11y.md          §4 <th scope>, aria-sort on sortable headers
-//
 // Density: compact / default / comfortable -> row heights 24 / 28 / 32.
 //
 // The classes are the table recipes (lib/recipes.ts), which the markdown
 // schema draws its tables with too, so a DataTable and a markdown table match.
 //
-// Columns: both nu tables (the content Table and the DataTable) describe a
+// Columns: a hand-built Table and the DataTable both describe a
 // column with one record, and lay it out with the helpers at the end of this
 // file: `align` (start | center | end), `width` / `minWidth` / `maxWidth`
 // (CSS lengths), `wrap` (wrap | nowrap | truncate, truncate being one line
@@ -126,8 +119,8 @@ export function TableRow({ className, selected, ...props }: TableRowProps) {
 
 export interface TableHeadProps extends React.ThHTMLAttributes<HTMLTableCellElement> {}
 
-// Header cell. text-xs uppercase + medium weight per the IDE-flavored table
-// header tier (typography.md §4 Table).
+// Header cell. text-xs uppercase + medium weight for a dense table
+// header.
 export function TableHead({ className, ...props }: TableHeadProps) {
 	const { density } = React.useContext(TableContext);
 	return (
@@ -253,13 +246,6 @@ export const COLUMN_JUSTIFY: Record<ColumnAlign, string> = {
 	end: "justify-end",
 };
 
-/** The flex alignment (across a stacked cell) per column alignment. */
-export const COLUMN_ITEMS: Record<ColumnAlign, string> = {
-	start: "items-start",
-	center: "items-center",
-	end: "items-end",
-};
-
 const WRAP_CLASSES: Record<ColumnWrap, string | undefined> = {
 	wrap: undefined,
 	nowrap: "whitespace-nowrap",
@@ -280,23 +266,21 @@ export function columnCellStyle(hidden: boolean): React.CSSProperties | undefine
 	return hidden ? { display: "none" } : undefined;
 }
 
+export interface ColumnBoxProps {
+	col: ColumnLayout;
+	/** The full text, for the hover title of a truncated cell. */
+	title?: string;
+	className?: string;
+	children?: React.ReactNode;
+}
+
 /**
  * What a cell holds, in the column's box: its min and max width (a table
  * cell itself ignores both) and its wrap. A column that asks for neither
  * draws its content bare. `title` is the full text a truncated cell shows on
  * hover.
  */
-export function ColumnBox({
-	col,
-	title,
-	className,
-	children,
-}: {
-	col: ColumnLayout;
-	title?: string;
-	className?: string;
-	children?: React.ReactNode;
-}) {
+export function ColumnBox({ col, title, className, children }: ColumnBoxProps) {
 	const wrap = col.wrap ?? "wrap";
 	if (!col.minWidth && !col.maxWidth && wrap === "wrap" && !className) return <>{children}</>;
 	const truncate = wrap === "truncate";

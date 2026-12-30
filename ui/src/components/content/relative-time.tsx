@@ -1,8 +1,8 @@
 // RelativeTime primitive. A stamp drawn as time from now, kept live in the
 // browser.
 //
-// The server sends an absolute stamp (epoch ms) once; the string moves with
-// the clock here, so a host never redraws for time passing. Two modes:
+// The caller passes an absolute stamp (epoch ms) once; the string moves with
+// the clock here, so nothing above renders again for time passing. Two modes:
 //   ago        "just now", "42s ago", "4m ago", "3h ago", "3d ago", "2mo ago"
 //   duration   time since the stamp, two units: "12s", "3m 12s", "2h 4m",
 //              "3d 4h", for uptime and running time
@@ -23,7 +23,6 @@ import { useTouch } from "../../lib/touch";
 import { cn } from "../../lib/utils";
 
 export type RelativeTimeMode = "ago" | "duration";
-export const RELATIVE_TIME_MODES: readonly RelativeTimeMode[] = ["ago", "duration"];
 
 const S = 1_000;
 const M = 60 * S;

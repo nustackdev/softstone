@@ -52,5 +52,3 @@ export function useKeyScope<E extends HTMLElement = HTMLElement>(
  * never a send: it is left for the app around the input.
  */
 export type SubmitOn = "shift+enter" | "enter";
-
-export const SUBMIT_ON = ["shift+enter", "enter"] as const;

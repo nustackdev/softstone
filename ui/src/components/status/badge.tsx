@@ -1,7 +1,7 @@
 // Badge primitive.
 //
-// cva over kit semantic tokens. Status variants pair color with icon/dot per
-// a11y.md §7 (color is never the only signal); consumer supplies the glyph.
+// cva over kit semantic tokens. Status variants pair color with an icon or a dot,
+// since color is never the only signal; consumer supplies the glyph.
 
 import { cva, type VariantProps } from "class-variance-authority";
 import { Slot } from "radix-ui";
