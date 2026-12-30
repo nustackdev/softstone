@@ -76,7 +76,7 @@ uv run python specimen/guide.py        # docs/guide/*.png; needs Chrome
 uv run python proofs/render.py readme  # proofs/nuglyph.png; needs Chrome
 ```
 
-The specimen takes its titles from `../nupen`, so it is built inside the brand repo. `specimen/mistakes.json` holds forms that were dropped on the way. They show what a rule prevents and have no sources here.
+The specimen takes its titles from `../fonts/nupen`, so it is built inside this repo. `specimen/mistakes.json` holds forms that were dropped on the way. They show what a rule prevents and have no sources here.
 
 ## The reference
 

@@ -16,7 +16,7 @@ from nuglyph.library import ROOT, load, names
 from nuglyph.pen import BIG, END, FIRM, INSIDE, SIGN, box, outline, path_data
 
 HERE = Path(__file__).resolve().parent
-NUPEN = ROOT.parent / 'nupen/fonts/woff2/nupen-Bold.woff2'
+NUPEN = ROOT.parent / 'fonts/nupen/fonts/woff2/nupen-Bold.woff2'
 BEND, SMALL_BEND = 'var(--bend)', 'var(--firm)'
 ORDER = ('search house settings user bell heart eye lock folder file-text trash-2 calendar mail clock star '
          'message-circle cloud image key map-pin').split()

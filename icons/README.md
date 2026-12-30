@@ -4,7 +4,7 @@ The icons of nustack. One curve at the core, a few laws, and every icon composed
 
 ![the approved icons of nuglyph, outlined and filled](proofs/nuglyph.png)
 
-It draws with the same curve as the typeface [nupen](../nupen/README.md) and the pattern [nubend](../nubend/README.md).
+It draws with the same curve as the typeface [nupen](../fonts/nupen/README.md) and the pattern nubend.
 
 ## Use it
 
@@ -36,7 +36,7 @@ To see them all, download [specimen/index.html](specimen/index.html) and open it
 
 ## Build and test
 
-The icons are drawn in Python. You need [uv](https://docs.astral.sh/uv/). Run the commands in this folder, `nuglyph/`.
+The icons are drawn in Python. You need [uv](https://docs.astral.sh/uv/). Run the commands in this folder, `icons/`.
 
 ```sh
 uv run python -m nuglyph.build         # all icons, svg/outlined and svg/filled

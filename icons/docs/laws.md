@@ -1,6 +1,6 @@
 # The laws
 
-The icons of nustack. One curve at the core, a few laws, and every icon composed from them. They draw with the same curve as the typeface [nupen](../../nupen/README.md) and the pattern [nubend](../../nubend/README.md).
+The icons of nustack. One curve at the core, a few laws, and every icon composed from them. They draw with the same curve as the typeface [nupen](../../fonts/nupen/README.md) and the pattern nubend.
 
 ## Warm and reliable
 

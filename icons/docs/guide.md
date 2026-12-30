@@ -4,7 +4,7 @@ There are two sets, outlined and filled, but every icon is drawn once. You write
 
 ## Quick start
 
-You need [uv](https://docs.astral.sh/uv/) and Google Chrome. Run the commands in the folder `nuglyph/`.
+You need [uv](https://docs.astral.sh/uv/) and Google Chrome. Run the commands in the folder `icons/`.
 
 ```sh
 uv run python proofs/render.py show bell mail   # proofs/out/show.png: large, next to lucide. show-16.png: real pixels at 16
