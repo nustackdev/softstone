@@ -1,14 +1,208 @@
 # Changelog
 
-One list for the four packages, `tokens`, `icons`, `fonts` and `ui`. The newest is on top. How versions work is in [docs/releases.md](docs/releases.md).
+One changelog for `@softstone/ui`, `@softstone/tokens`, `@softstone/icons` and `@softstone/fonts`, which share one version. Newest first.
 
-The icons and the typeface were drawn before this repo and keep the history of that time: [icons](icons/CHANGELOG.md), [softstone display](fonts/softstone-display/CHANGELOG.md).
+## Unreleased
 
-## 0.1.0, unreleased
+- License the code, tokens and icons under Apache 2.0, and softstone display under the SIL Open Font License
+- Add the check and publish workflows
+- Add the docs, and a readme for every package
+- Take the fonts of ui from `@softstone/fonts`
+- Package the fonts as `@softstone/fonts`, with the licenses of Inter and JetBrains Mono
+- Package the icons as `@softstone/icons`, with React components
+- Package the tokens as `@softstone/tokens`
+- Name the typeface softstone display
+- Add a catalogue of the icons
+- Add a reset for apps without Tailwind
+- Package the components as `@softstone/ui`, built and with types
+- Give charts, code and markdown imports of their own
+- Add a navigation contract with a browser default, so an app can bring its own router
 
-The first version.
+# softstone starts here
 
-- tokens: color, type, space, shape, elevation and motion, as css, a Tailwind 4 theme, TypeScript and DTCG json
-- icons: 1500 icons, outlined and filled, as React components and svg files, with a catalogue to search
-- fonts: softstone display in five weights, Inter and JetBrains Mono, as woff2 with their css
-- ui: React components for desktop and phone, light and dark, with Tailwind and without
+Until this point the components, the tokens, the icons and the typeface lived in other repositories, some under other names. From now on they are softstone.
+
+# Before softstone
+
+- Approve the last icons, make beer curly and power round
+- Approve five redrawn icons, redraw three more
+- Approve 990 icons, make round what turns, swap the two git folder icons
+- Add 199 draft icons for nature, food, animals, vehicles and buildings
+- Add 200 draft icons for letters, shapes, turns, devices and scanning
+- Add 200 draft icons for panels, squares, charts, places, weather and git
+- Add 159 draft icons for files, folders, people, books and currencies
+- Add 120 draft icons for arrows, frames, badges and messages
+- Add 120 draft icons for data, panels, files, talk and places
+- Add 89 icons for code, things and life
+- Add 81 icons for files, writing and people, soften corners and triangles
+- Add 107 icons for directions, media, signs, layout and status
+- Add 157 icons, natural curves only where an icon breaks with ours
+- Add squircle and make circle and square pure shapes
+- Add 40 icons for frames, tables, search and status
+- Add marketing colors for brand surfaces to the tokens
+- Add the icons
+- Set the typeface as the display face in the tokens
+- Add Regular, Medium, SemiBold and Black to the typeface
+- Add the build of the typeface and the Bold fonts
+- Add the figures and signs of the typeface
+- Add the letters of the typeface and their spacing
+- Add the typeface: the pen, its measures and pieces
+- Lock the reduced motion duration in the tokens
+- Lock the elevation shadows: raised and floating, with a calm modal
+- Paint the generated hex in tokens.css instead of a re-rounded oklch()
+- Generate color roles from the formula
+- Fix the slate button steps to take the neutral band
+- Add the token document, its emitters and the generated outputs
+- Add foundation tokens for type, space, shape, elevation, icons, motion and input
+- Add the tokens with the color generator
+- Fix tray docked box rounding that looped measures on window resize
+- Edit Skeleton to wait before it shows, by default
+- Add keyed WindowedList with per-key heights
+- Add useScrollAnchor with follow-bottom pin
+- Add useEdgeLoader with one request in flight per edge
+- Add windowing primitives
+- Reorganize the components by family and rebuild the overlay hierarchy
+- Fix drops onto an empty tray bar
+- Edit tray eviction to keep windows in view when the stack is full
+- Edit tray drop marks to overlay the bar and windows
+- Add tray drop and drag API, select menu rows only on full clicks
+- Rework tray resizing, size limits and placement per mode
+- Keep icon picker focus in modal popovers and add 3xl icon size
+- Keep floating surfaces inside the window
+- Add header context menu and controlled menu to tray
+- Add icon slot to breadcrumb items
+- Restructure icons into one Icon
+- Add Gricon
+- Rename Float to Tray
+- Add content class to the Float window menu
+- Rework Float into bottom, side and free modes
+- Add Float floating window stack
+- Add float stack model
+- Add frame keyline for phone screens
+- Add live page preview to Pager
+- Add Pager
+- Add screen variant and history mark to Sheet
+- Add AppFrame
+- Add BottomBar
+- Add AppBar
+- Edit touch rows and palette input to the full lg size
+- Add delay to Skeleton
+- Edit bottom sheet to hold its content while closing, add its separator
+- Remove tap sizing utilities
+- Move touch hit area into the control recipe
+- Edit lg control size to 44
+- Add tap size token and size up sheet controls on touch
+- Edit touch tables to select on tap and edit on a second tap
+- Edit bottom sheet to ride the on-screen keyboard without stretching
+- Add icon picker and tap to edit table cells on touch
+- Show tapped timeline and waterfall tips in place
+- Stack resizable groups only in touch mode
+- Add touch time sheet to TimePicker and DateTimePicker
+- Add touch row menu button to tree, measure breadcrumb fold in code
+- Edit the touch select separator to match the menu sheets
+- Edit chart, timeline and waterfall to read the shared stack width
+- Keep the image viewer double tap to touch mode
+- Edit date calendar nav in sheets and wrap a narrow date time row
+- Add touch sheet and narrow columns to the waterfall
+- Add touch mode to the data table and its handles
+- Pin the first column of a table wider than its frame
+- Add touch sheet and narrow stacking to the timeline
+- Edit command palette to go full screen on touch
+- Add touch mode to the pickers
+- Add touch sheets to dropdown and context menus
+- Turn tooltips off in touch mode
+- Make side sheets full width in touch mode
+- Show dialogs as bottom sheets in touch mode
+- Stack resizable groups in touch mode and when narrow, step the container gutter by its width
+- Add touch tap areas to nav and page links
+- Add breadcrumb middle fold for narrow trails
+- Edit tabs to scroll sideways when they overflow
+- Edit tree for touch: no drag, chevron at rest, menu on long press
+- Add tap to show a day on the calendar heatmap in touch mode
+- Add narrow ticks and tap tooltips to the chart
+- Make media players, image viewer and sketch board work on touch
+- Make prose editor table handles follow the caret in touch mode
+- Add touch copy to code blocks and json views
+- Hide key hints and the relative time title in touch mode
+- Move toasts to the top edge in touch mode
+- Add stack width and stack placed grids and row splits below it
+- Edit file input prompt and inline edit pencil for touch
+- Add touch tap areas to the form controls
+- Add touch mode and the bottom sheet
+- Add read-only details block to the dropdown menu
+- Add action button and timer line to toast
+- Edit disclosure content to clip from the first frame of its animation
+- Edit section and card headers to center their actions
+- Add a diff mode to code
+- Add header rows to Collapsible and Accordion
+- Add Quote container
+- Add mic and camera capture
+- Edit segmented track to the press wash
+- Add Popover and inline Field with actions
+- Move media volume slider into a popover
+- Add file row for any file with name, size and type
+- Add download links to the media players and images
+- Edit media controls to read over pictures and match across players
+- Add lazy loading to images
+- Add audio player primitive with waveform scrubbing
+- Add video player primitive
+- Add ImageViewer primitive with zoom, pan and fullscreen
+- Edit the upload drop zone into a polished FileInput
+- Add choice, time, range, color and inline edit inputs, input types and input groups
+- Add field chrome, button type and loading, and control pass-throughs
+- Edit the chart palette to 10 slots, retune moonlight, add starlight-line
+- Edit split panels to stay folded at a px collapsed size
+- Add a tooltip prop to the icon button
+- Edit scroll area to keep sideways content full height in Firefox
+- Add ScrollArea and a thin scrollbar utility
+- Edit tooltip to break long words
+- Add a waterfall
+- Add a timeline
+- Add a calendar heatmap
+- Add relative time
+- Add status squares
+- Add close focus control to the command palette
+- Add a toast
+- Keep empty lines through the markdown round-trip
+- Replace curated icon map with on-demand lucide icons
+- Add html that draws any document in a sandboxed frame
+- Add a sketch board input: pen, shapes, colors, undo
+- Edit checkbox with hover and press states, keep its tick white inside command rows
+- Edit elevation shadows to a lighter modal, softer in dark
+- Move the charts to ECharts
+- Add Resizable split panels
+- Edit table row states to follow the hover and press ladder
+- Fix Row and Column sizing: fill children share width, wrap at a min width
+- Add a searchable select
+- Add Sheet with side and size
+- Add the Line primitive for inline runs that wrap like a paragraph
+- Add the Grid primitive
+- Add Collapsible
+- Add boxed accordion variant with flush rows
+- Add elevation levels and press states, fix focus ring, tick and accordion
+- Rename the light ground Paper to Dawn
+- Edit the colors to Dusk and Paper grounds
+- Use the arrow cursor on controls, keep the hand for text links
+- Fix table handles jumping and vanishing as the pointer moves
+- Fix picking a value in an empty select cell
+- Add column requests to DataTable
+- Add shared row and column handles to tables, also in markdown
+- Add an editable DataTable
+- Open code fences on Enter after the opening backticks
+- Add tables to markdown
+- Render markdown code fences with the code view
+- Add Tree
+- Keep tooltip delays intact and hand over between neighbours
+- Size prose for reading and pad text outputs evenly
+- Add List
+- Add checklists to prose
+- Restyle Kbd and Shortcut as one soft chip
+- Show menu shortcuts as key caps
+- Use IconButton for dialog and sheet close
+- Add Shortcut and Kbd variants
+- Add soft button variant and shrink xs icon button glyph
+- Ship the components with precompiled styles
+- Add empty state, status dot and dashed badge
+- Slow the default tooltip delay
+- Add the design system: tokens, fonts, 51 primitives
+- Add shadcn/ui

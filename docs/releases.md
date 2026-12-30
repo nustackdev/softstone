@@ -13,7 +13,7 @@ The font files of softstone display also carry a version, of the drawing. It gro
 ## Make one
 
 1. `npm run version:set -- 0.2.0` writes the version into the four packages, the dependency of ui on fonts, and the lockfile
-2. In the changelog, give the entry its date: `## 0.2.0, 2027-02-01`
+2. In the changelog, rename `Unreleased` to the version and the date: `## 0.2.0 - 2027-02-01`
 3. Commit, push to main, and wait for the checks
 4. `git tag softstone@0.2.0 && git push origin softstone@0.2.0`
 

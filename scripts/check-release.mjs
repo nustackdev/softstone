@@ -22,6 +22,6 @@ const heading = readFileSync(join(ROOT, "CHANGELOG.md"), "utf8")
 	.split("\n")
 	.find((line) => line.startsWith(`## ${version}`));
 if (!heading || !/\d{4}-\d\d-\d\d/.test(heading))
-	problems.push(`CHANGELOG.md has no entry "## ${version}, <date>"`);
+	problems.push(`CHANGELOG.md has no entry "## ${version} - <date>"`);
 
 report("release", problems, `${tag} can go out`);
