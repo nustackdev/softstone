@@ -4,7 +4,7 @@ softstone is a warm and reliable design system.
 
 ![the word softstone in five weights of its typeface](fonts/softstone-display/docs/family.svg)
 
-It has a typeface of its own, 1500 icons, the values for color, type, space and motion, and React components for tools and dashboards. Take all of it, or one part.
+It has a typeface of its own, 1500 icons, the values for color, type, space and motion, and React components for tools and dashboards.
 
 | Folder | Package | Holds |
 | --- | --- | --- |
