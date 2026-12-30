@@ -2,15 +2,15 @@
 
 1500 icons in 11 categories. The names are those of lucide 0.564. Nobody edits this list to add an icon: whether one is drawn or approved stands in its own file.
 
-- **bold**: in use in the products of nustack, 204 icons. They come first
+- **bold**: in use in our own apps when the list was made, 204 icons. They come first
 - *slanted*: only in tests, stories and examples there, 18 icons
 - plain: useful next, chosen by hand
 
 In use means: imported from lucide-react, or given by name as an icon. Names that are put together while a program runs are not found this way. A few plain words that are also names of icons, like type, table and move, may be counted by mistake.
 
-The icon picker of the ui-kit offers all of lucide, and people may already have stored any of its names. Icons outside this list need an answer there: lucide as the fallback, or only ours.
+The icon picker of [`@softstone/ui`](../../ui/README.md) offers all of lucide, and people may already have stored any of its names. Icons outside this list need an answer there: lucide as the fallback, or only ours.
 
-`github` is the logo of someone else and not part of the set. Products use it as it is.
+`github` is the logo of someone else and not part of the set. Apps use it as it is.
 
 What is drawn and what is open: `uv run python -m softstone_icons.plan`. The order of work is in [batches.md](batches.md).
 

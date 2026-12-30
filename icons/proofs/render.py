@@ -147,9 +147,19 @@ def show(studio, some, to):
     studio.shoot(pixels, to / 'show-16.png', width * 4, 1)
 
 
+README = '''
+house bell mail search settings user heart star trash-2 calendar
+folder file-text image camera mic play cloud sun moon flame
+terminal code git-branch database cpu bot rocket palette key lock
+message-circle send phone map-pin compass plane car bike gift coffee
+cat dog bird fish leaf flower tree-pine apple cake pizza
+chart-pie layers wrench shield eye smile lightbulb book-open bookmark flag
+'''.split()
+
+
 def readme(studio):
-    """the approved icons, in the colours of the brand"""
-    cells = ''.join(f'<div class=r style="gap:8px;justify-content:center">{both(n, 30, 8)}</div>' for n in names('approved'))
+    """a few icons from every corner of the set, in the colours of the brand. The specimen has them all"""
+    cells = ''.join(f'<div class=r style="gap:8px;justify-content:center">{both(n, 30, 8)}</div>' for n in README)
     studio.shoot(f'<div style="background:#0f1826;color:#eef2f7;display:grid;grid-template-columns:repeat(10,1fr);gap:28px 0;'
                  f'padding:44px 24px">{cells}</div>', HERE / 'icons.png', 960, 2)
 

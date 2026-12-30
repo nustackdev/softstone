@@ -1,6 +1,6 @@
 # Batches
 
-The order in which the icons of [list.md](list.md) are drawn: 40 at most in a batch, one or two categories each, so that one hand keeps a family together. A batch goes through [the loop](loop.md) as a whole. Batches 1 to 4 are what the products of nustack use today.
+The order in which the icons of [list.md](list.md) are drawn: 40 at most in a batch, one or two categories each, so that one hand keeps a family together. A batch goes through [the loop](loop.md) as a whole. Batches 1 to 4 are what our own apps used when the list was made.
 
 Batch 1 is the pilot. Its icons are boxes, grids, frames and round containers: they lean on each other and on what is there, and still ask for judgement. It shows whether the guide is enough for someone new, before many draw at the same time.
 

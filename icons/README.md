@@ -2,7 +2,7 @@
 
 The icons of the [softstone](../README.md) design system: 1500 of them, outlined and filled. One curve at the core, a few laws, and every icon composed from them. Warm comes from the curve, reliable from balance: weight, white and size agree, and nothing pulls.
 
-![the icons, outlined and filled](proofs/icons.png)
+![a few of the icons, each outlined and filled](proofs/icons.png)
 
 ## Install
 
@@ -131,4 +131,4 @@ All 1500 icons of the list are approved and locked.
 
 ## License
 
-Proprietary, all rights reserved. Copyright 2026 Gor Arakelyan. The products of nustack may ship the icons as part of them. See [LICENSE](LICENSE). The lucide icons in `reference/` keep [their own license](reference/LICENSE).
+Being settled. Until then the terms in [LICENSE](LICENSE) hold. The lucide icons in `reference/` keep [their own license](reference/LICENSE).
